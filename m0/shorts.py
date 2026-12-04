@@ -2,6 +2,8 @@
 
     python3 m0/shorts.py ep_7ccf0615b49b [--lang en] [--music track.mp3 | data/music] [--out out/shorts/x.mp4]
     → out/shorts/<world>-<title>_<lang>.mp4, e.g. rh_10_kostarika-kostarika-doma_cs.mp4
+    python3 m0/shorts.py gb_pohovor_lechat_p1 --images out/pohovor [--lang en] [--music x.mp3] [--no-end]
+    → a story rendered on this machine (no backend): data/stories/<id>/storyboard.json + <images>/<id>/pNN_s0.png
 
 Panel by panel: portrait panels fill the frame with a slow zoom, landscape panels and Wan loops sit on a blurred
 copy of themselves, bubbles (same drawing as compose.py) are lettered big below the app's top bar. Each panel
@@ -48,7 +50,10 @@ def api_get(api, path, user=None):
 
 
 def media_file(rel, api):
-    """backend/<rel> when this machine has the media, otherwise downloaded from the API once (out/shorts/_media)."""
+    """backend/<rel> when this machine has the media, otherwise downloaded from the API once (out/shorts/_media).
+    An absolute path (a locally rendered story, --images) is used as is."""
+    if Path(rel).is_absolute():
+        return Path(rel)
     local = ROOT / "backend" / rel.lstrip("/")
     if local.exists():
         return local
@@ -195,6 +200,18 @@ def card_segment(text, under, dur, size=R["cards"]["title"]["size"]):
     return Segment(dur, lambda t: bg)
 
 
+def local_episode(story_id, images):
+    """A story rendered on this machine, shaped like a backend episode: storyboard bubbles + panel PNGs.
+    Panel n is <images>/<story_id>/p{n:02d}_s0.png (0-based, as render.py names them); missing panels are skipped."""
+    sb = json.loads((DATA / "stories" / story_id / "storyboard.json").read_text())
+    world = json.loads((DATA / "stories" / story_id / "world.json").read_text())["id"]
+    panels = []
+    for n, p in enumerate(sb["panels"]):
+        img = (images / story_id / f"p{n:02d}_s0.png").resolve()
+        panels.append({"image_url": str(img) if img.exists() else None, "bubbles": p.get("bubbles") or []})
+    return {"title": sb["title"], "title_i18n": sb.get("title_i18n"), "panels": panels}, world
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("episode")
@@ -205,10 +222,14 @@ def main():
     ap.add_argument("--user", default="player", help="X-User-ID of the episode's owner")
     ap.add_argument("--out", default=None)
     ap.add_argument("--no-end", action="store_true", help="no end card (a chapter that is followed by another one)")
+    ap.add_argument("--images", default=None, help="local mode: `episode` is a story id, panels are <images>/<id>/pNN_s0.png")
     args = ap.parse_args()
 
-    ep = json.load(api_get(args.api, f"/episodes/{args.episode}", args.user))
-    world = json.load(api_get(args.api, f"/campaigns/{ep['campaign_id']}", args.user))["world_id"]
+    if args.images:
+        ep, world = local_episode(args.episode, Path(args.images))
+    else:
+        ep = json.load(api_get(args.api, f"/episodes/{args.episode}", args.user))
+        world = json.load(api_get(args.api, f"/campaigns/{ep['campaign_id']}", args.user))["world_id"]
     if world.startswith(rules.get("pack.forbidden_world_prefix")):
         raise SystemExit("free strips are never published")
     sb = DATA / "stories" / world.removeprefix("w_") / "storyboard.json"
