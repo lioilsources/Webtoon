@@ -1,0 +1,119 @@
+{
+  "title": "Prolog",
+  "panels": [
+    {
+      "shot": "establishing",
+      "location_id": "l_jeviste",
+      "characters": [],
+      "visual_tags": [
+        "dark stage",
+        "silhouette of a table",
+        "three empty chairs",
+        "closed blue shutters",
+        "no humans",
+        "no humans"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium",
+      "animate": true,
+      "motion": "starlight flickering through the shutter slats, slow drift of darkness"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_jeviste",
+      "characters": [
+        {
+          "id": "vypravec_pohovor_lechat"
+        }
+      ],
+      "visual_tags": [
+        "lighting a lantern",
+        "warm lantern glow",
+        "standing",
+        "from front"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_jeviste",
+      "characters": [
+        {
+          "id": "vypravec_pohovor_lechat"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "holding a lantern",
+        "from front",
+        "serious expression",
+        "holding up a lantern"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "vypravec_pohovor_lechat",
+          "text": "Jedna budova. Jedna komise. Jedno zadání: navrhněte softwarovou továrnu. Hraje se dvakrát.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_jeviste",
+      "characters": [
+        {
+          "id": "vypravec_pohovor_lechat"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "holding a lantern",
+        "from front",
+        "kind expression",
+        "looking at the viewer"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "vypravec_pohovor_lechat",
+          "text": "Stejné repliky, stejná komise, stejných šedesát minut. Liší se jen jeden člověk.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_jeviste",
+      "characters": [
+        {
+          "id": "vypravec_pohovor_lechat"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "holding a lantern",
+        "from front",
+        "slight smile",
+        "lantern light on the face"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "vypravec_pohovor_lechat",
+          "text": "Poslouchejte, co se stane, když kandidát přijde mluvit — a co se stane, když přijde poslouchat.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "large"
+    }
+  ]
+}

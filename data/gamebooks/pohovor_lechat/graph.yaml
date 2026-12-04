@@ -1,0 +1,200 @@
+# Gamebook — Kafíčko s miliardáři. Verze „Le Chat“: balík Pohovor, scénář napsal model Le Chat (data/scripts/pohovor/lechat.md).
+# Divadelní hra o jednom kole pohovoru, které se hraje dvakrát: v každé scéně nejdřív MARÖN (neúspěšný, Olinova podoba),
+# pak JAN (úspěšný). VYPRÁVĚČ zastavuje čas a komentuje. Lineární, bez voleb: prolog p0, šest scén p1–p6, epilog p7.
+# Text je hra modelu, jak ji napsal: repliky doslova, scénické poznámky jako obrazy (`see`). Vypravěčovy komentáře při
+# zamrzlém obrazu jsou titulky (`caption`) nad vybledlou zasedačkou; jako postava (stařec s lucernou) se objeví jen
+# v prologu a epilogu na vytmaveném jevišti.
+#
+# Prostředí (přepisuje dekor ze hry): zasedačka v Marseille nad Starým přístavem, žluté stěny, terakota, modré okenice,
+# cypřiše, moře. Varianty: l_marseille (slunce), l_marseille_zamrzla (zastavený čas), l_marseille_vecer (verdikt),
+# l_jeviste (tma s lucernou). Styl: pohovor_vangogh. Plakát a papíry bez čitelného textu, hodiny bez ručiček.
+#
+# Postavy: Marön = sdílená Olinova postava ol1n_pohovor (ve všech světech balíku stejná, tady se jmenuje Marön).
+# Jan, Věra, Miloš a Vypravěč jsou vlastní postavy tohoto světa. Marön a Jan nikdy v jednom obraze.
+
+schema: 1
+id: pohovor_lechat
+title: "Kafíčko s miliardáři (Le Chat)"
+title_i18n: {de: "Kaffee mit Milliardären (Le Chat)", en: "Coffee with Billionaires (Le Chat)", fr: "Un café avec des milliardaires (Le Chat)", it: "Un caffè con i miliardari (Le Chat)", ja: "億万長者とコーヒーを（Le Chat）", ko: "억만장자와 커피 한 잔 (Le Chat)", pl: "Kawka z miliarderami (Le Chat)", pt-BR: "Um cafezinho com bilionários (Le Chat)", ru: "Кофе с миллиардерами (Le Chat)", uk: "Кава з мільярдерами (Le Chat)", vi: "Cà phê với các tỷ phú (Le Chat)"}
+world: w_pohovor_lechat
+audience: adult
+language: cs
+style_id: pohovor_vangogh
+profile: drama
+product_id: pack_pohovor_1
+start: p0
+
+premise: >
+  Jedna komise, jedno zadání, šedesát minut, a to celé dvakrát. Marön přijde mluvit, Jan přijde poslouchat.
+  Vypravěč s lucernou zastaví čas pokaždé, když se rozhoduje, a na konci spočítá šest rozdílů.
+
+characters: [ol1n_pohovor, jan_pohovor_lechat, vera_pohovor_lechat, milos_pohovor_lechat, vypravec_pohovor_lechat]
+
+locations:
+  - {id: l_marseille, name: Zasedačka v Marseille, description: "slunce nad Starým přístavem"}
+  - {id: l_marseille_zamrzla, name: Zasedačka – zamrzlý obraz, description: "vybledlé barvy, čas stojí"}
+  - {id: l_marseille_vecer, name: Zasedačka – večer, description: "večerní světlo, verdikt"}
+  - {id: l_jeviste, name: Vytmavené jeviště, description: "tma, jediné světlo z lucerny"}
+
+draft:
+  speakers: {MARÖN: maron, JAN: jan, VĚRA: vera, MILOŠ: milos, VYPRÁVĚČ: vypravec}
+  faces:
+    maron: [[eager expression, talking fast], [confident smile, looking at another], [defensive expression, looking at another]]
+    jan: [[calm expression, looking at another], [slight smile, attentive], [thoughtful expression, looking at another]]
+    vera: [[composed expression, looking at another], [raised eyebrow, looking at another], [serious expression, hands folded]]
+    milos: [[quiet expression, looking at another], [neutral expression, reading papers], [slight smile, looking at another]]
+    vypravec: [[kind expression, looking at the viewer], [serious expression, looking at the viewer], [slight smile, holding up a lantern]]
+  speaking: {vera: [upper body, sitting at a table, from front], milos: [upper body, sitting at a table, from front], vypravec: [upper body, standing, holding a lantern, from front], default: [upper body, sitting, from front]}
+
+nodes:
+  p0:
+    title: "Prolog"
+    location: l_jeviste
+    cast: {vypravec: vypravec_pohovor_lechat}
+    next: p1
+    script:
+      - {see: "Vytmavené jeviště.", shot: establishing, tags: [dark stage, silhouette of a table, three empty chairs, closed blue shutters, no humans], gap: medium, animate: "starlight flickering through the shutter slats, slow drift of darkness"}
+      - {see: "VYPRÁVĚČ rozsvítí lucernu.", shot: medium, who: vypravec, tags: [lighting a lantern, warm lantern glow, standing, from front]}
+      - {say: vypravec, text: "Jedna budova. Jedna komise. Jedno zadání: navrhněte softwarovou továrnu. Hraje se dvakrát.", tags: [serious expression, holding up a lantern]}
+      - {say: vypravec, text: "Stejné repliky, stejná komise, stejných šedesát minut. Liší se jen jeden člověk.", tags: [kind expression, looking at the viewer]}
+      - {say: vypravec, text: "Poslouchejte, co se stane, když kandidát přijde mluvit — a co se stane, když přijde poslouchat.", shot: close-up, tags: [slight smile, lantern light on the face]}
+
+  p1:
+    title: "Příchod"
+    location: l_marseille
+    cast: {maron: ol1n_pohovor, jan: jan_pohovor_lechat, vera: vera_pohovor_lechat, milos: milos_pohovor_lechat}
+    next: p2
+    script:
+      - {see: "Zasedačka nad přístavem. Stůl, dvě židle pro komisi, jedna pro kandidáta.", shot: establishing, caption: "Case Study: Design Your Software Factory", tags: [yellow walls, open blue shutters, harbour with sailing boats, wooden table, three empty chairs, no humans], gap: medium, animate: "sailing boats rocking in the harbour, shutters moving in the breeze"}
+      - {see: "Vstoupí MARÖN, aktovka plná, uklidňuje se.", shot: medium, who: maron, tags: [walking in, holding a full briefcase, taking a deep breath, from front]}
+      - {say: maron, text: "Dobrý den. Připravil jsem si prezentaci, mám ji promyšlenou do posledního slidu. Jdu na to rovnou?", tags: [eager expression, holding a briefcase]}
+      - {say: vera, text: "Máte hodinu. Tak jako tak se dostaneme k vašim slidům.", tags: [composed expression, hands folded]}
+      - {say: maron, text: "Dobrá, ale upozorňuju předem, téma AI adopce je široké, takže se mi nevejde všechno.", tags: [confident smile, raising a finger]}
+      - {see: "VYPRÁVĚČ zamrazí scénu.", shot: medium, who: maron, loc: l_marseille_zamrzla, caption: "Všimli jste si? První věta, kterou dnes MARÖN řekl, byla o něm. Druhá byla výhrada. Komise zatím neví nic o jeho návrhu, ale už ví, že přijde obhajovat, ne navrhovat.", tags: [frozen mid-gesture, raised finger, motionless, from front]}
+      - {see: "Zmizí MARÖN, vstoupí JAN.", shot: medium, who: jan, tags: [walking in, empty hands, calm expression, from front]}
+      - {say: jan, text: "Dobrý den. Než začnu, mám tři otázky. Můžu je položit hned, nebo až po prezentaci?", tags: [calm expression, looking at another]}
+      - {say: milos, text: "Po. Ale líbí se mi, že je máte.", tags: [interested expression, looking up from papers]}
+      - {say: jan, text: "Tak jen krátce, ať vím, kam mluvím. Co už u vás stojí? Kdo z těch sedmi lidí ze zadání vás trápí nejvíc? A jak byste poznali, že se to povedlo?", tags: [attentive, counting on fingers]}
+      - {say: vera, text: "To jsou dobré otázky. Přijdou na řadu.", tags: [slight smile, nodding]}
+      - {see: "VYPRÁVĚČ zamrazí scénu.", shot: medium, who: jan, loc: l_marseille_zamrzla, caption: "JAN nečeká na odpovědi. Zajímá ho, komu navrhuje. Komise si ho hned zapsala jako „ptá se“. MARÖNA si zapsali jako „říká“.", tags: [frozen, three fingers raised, motionless, from front]}
+
+  p2:
+    title: "Prezentace, první minuty"
+    location: l_marseille
+    cast: {maron: ol1n_pohovor, jan: jan_pohovor_lechat, vera: vera_pohovor_lechat, milos: milos_pohovor_lechat}
+    next: p3
+    script:
+      - {see: "Zasedačka. Plakát na stěně, moře za okenicí.", shot: establishing, tags: [yellow wall, poster without text, open blue shutters, harbour and sea, no humans], gap: medium}
+      - {say: maron, text: "AI adopce v organizacích prochází fázemi. Začněme u lidí, kteří nevěří agentům…", tags: [eager expression, talking fast, gesturing]}
+      - {see: "MILOŠ se dívá do zadání.", shot: medium, who: milos, tags: [reading papers, bored expression, sitting at a table]}
+      - {see: "VĚRA na hodiny bez ručiček.", shot: close-up, tags: [round wall clock, clock without hands, yellow wall]}
+      - {say: maron, text: "…a proto komunikace musí být otevřená a tým se nesmí bát zeptat, když něco nejde.", tags: [confident smile, open hands]}
+      - {say: vera, text: "To je pěkné, ale co konkrétně navrhujete?", tags: [raised eyebrow, looking at another]}
+      - {say: maron, text: "To právě teď vysvětluju, vydržte. Je to široké téma.", tags: [defensive expression, raising a palm]}
+      - {see: "VYPRÁVĚČ zamrazí scénu.", shot: medium, who: maron, loc: l_marseille_zamrzla, caption: "„Vydržte.“ Kandidát, který říká komisi, ať vydrží. A všimněte si slova „široké“ — MARÖN ho použije ještě čtyřikrát. Zadání přitom říká: jděte hluboko na dvě, tři věci. Šířka je tady zločin, ne kvalita.", tags: [frozen, raised palm, motionless, from front]}
+      - {see: "Scéna se změní. JAN.", shot: medium, who: jan, tags: [sitting, hands on the table, calm expression, from front]}
+      - {say: jan, text: "Moje definice: továrna není pipeline. Továrna je sada záruk, se kterými může kdokoliv pustit agenta do práce, a vědět, co se stane.", tags: [calm expression, open hand]}
+      - {say: jan, text: "Tři věci navrhnu hluboko: záruky pro seniorního inženýra, cestu pro neinženýra a audit. Zbytek zmíním větou, ať víte, že na něj myslím.", tags: [attentive, counting on fingers]}
+      - {say: milos, text: "A co je to *není*?", tags: [quiet expression, leaning forward]}
+      - {say: jan, text: "Není to nástroj, který donutí seniorního inženýra z obchodní platformy měnit návyky. Toho si nechám jako klienta, ne jako cílovou skupinu první verze.", tags: [thoughtful expression, looking at another]}
+      - {see: "VYPRÁVĚČ zamrazí scénu.", shot: medium, who: jan, loc: l_marseille_zamrzla, caption: "JAN si vybral. Výběr je rozhodnutí. MARÖN si vybral všechno, což je taky rozhodnutí — rozhodnutí neříct nic.", tags: [frozen, open hand, motionless, from front]}
+
+  p3:
+    title: "Dotazy komise"
+    location: l_marseille
+    cast: {maron: ol1n_pohovor, jan: jan_pohovor_lechat, vera: vera_pohovor_lechat, milos: milos_pohovor_lechat}
+    next: p4
+    script:
+      - {see: "Zasedačka. Komise za stolem, židle pro kandidáta.", shot: establishing, tags: [wooden table, papers without text, terracotta floor, cypresses outside, no humans], gap: medium}
+      - {say: vera, text: "Jak byste řešili, že půlka týmu agenta používá a půlka ne?", tags: [composed expression, looking at another]}
+      - {say: maron, text: "Dobrá otázka. Já jsem to řešil u sebe, mám servisáka, který teď vyvíjí sám, úplně bez mě. To je důkaz, že to jde.", tags: [confident smile, hand on the chest]}
+      - {say: milos, text: "Ale ptám se na *naše* týmy.", tags: [serious expression, looking at another]}
+      - {say: maron, text: "To je totéž, jen v jiném měřítku.", tags: [dismissive wave, confident smile]}
+      - {see: "VYPRÁVĚČ zamrazí scénu.", shot: medium, who: maron, loc: l_marseille_zamrzla, caption: "MARÖN dostal otázku a odpověděl na jinou — svou. Dostal druhou šanci a řekl, že to je totéž. Komise se přestala ptát. Pozor: když komise přestane ptát, není to smír. Je to verdikt.", tags: [frozen, dismissive wave, motionless, from front]}
+      - {see: "JAN.", shot: medium, who: jan, tags: [sitting, attentive, hands on the table, from front]}
+      - {say: vera, text: "Týž dotaz, pane Jan.", tags: [composed expression, slight smile]}
+      - {say: jan, text: "Mohu si dovolit proti-otázku? Vaše půlka s agentem — posílá velké pull requesty, které recenzent odsouhlasí bez čtení?", tags: [thoughtful expression, raising a hand]}
+      - {say: vera, text: "Přesně tak.", tags: [surprised expression, nodding]}
+      - {say: jan, text: "Pak problém není „používá nebo nepoužívá“, ale chybí záruka za výstup. Navrhnu review bránu, kterou popíšu na dalším slidu,", tags: [calm expression, open hand]}
+      - {say: jan, text: "a pro nepoužívající polovinu nabídnu útěch: agent, který neprorazí invarianty, jim ušetří review čas. To je jediný argument, který na seniorního inženýra platí.", tags: [slight smile, looking at another]}
+      - {see: "VYPRÁVĚČ zamrazí scénu.", shot: medium, who: jan, loc: l_marseille_zamrzla, caption: "JAN vzal otázku komise jako vstupní bod do svého návrhu. MARÖN vzal svůj návrh jako odpověď na jakoukoliv otázku.", tags: [frozen, open hand, motionless, from front]}
+
+  p4:
+    title: "Čas"
+    location: l_marseille
+    cast: {maron: ol1n_pohovor, jan: jan_pohovor_lechat, vera: vera_pohovor_lechat, milos: milos_pohovor_lechat}
+    next: p5
+    script:
+      - {see: "Hodiny tikají.", shot: establishing, tags: [round wall clock without hands, yellow wall, sunlight stripes, no humans], gap: medium, animate: "sunlight stripes sliding slowly across the yellow wall"}
+      - {see: "VĚRA se podívá na čas.", shot: medium, who: vera, tags: [glancing at a wall clock, sitting at a table, from side]}
+      - {say: vera, text: "Pane Maröne, času je bohužel už málo.", tags: [serious expression, hands folded]}
+      - {say: maron, text: "Rozumím, dokončím myšlenku.", tags: [eager expression, raising a finger]}
+      - {say: maron, text: "Takže jak říkám, adopce prochází i ne engineering, legal, HR, takže…", tags: [talking fast, gesturing, looking aside]}
+      - {see: "MINUTA UPLYNE.", shot: close-up, caption: "Minuta uplyne.", tags: [round wall clock without hands, long shadow, yellow wall], gap: medium}
+      - {say: maron, text: "…a to je v podstatě všechno. Co mám říct dál?", tags: [confident smile, open hands, looking at another]}
+      - {see: "VYPRÁVĚČ zamrazí scénu.", shot: medium, who: maron, loc: l_marseille_zamrzla, caption: "Podívejte se na to v pomalém záběru. Komise dvakrát signalizovala, že nechce slyšet víc. Kandidát dokončil myšlenku, o kterou nikdo nestál, a pak se zeptal, co má říct dál — jako by program měla komise.", tags: [frozen, open hands, motionless, from front]}
+      - {see: "Zamrzlý obraz trvá.", shot: close-up, loc: l_marseille_zamrzla, caption: "Program měl mít on. Tenhle střih mu stál posledních deset minut, tedy diskusi o jejich skutečných problémech.", tags: [faded wall clock without hands, still air, no humans]}
+      - {see: "JAN.", shot: medium, who: jan, tags: [sitting, attentive, hands on the table, from front]}
+      - {say: vera, text: "Času je málo.", tags: [serious expression, glancing aside]}
+      - {say: jan, text: "Tak zastavím. Co z toho, co jste viděli, chcete probrat? Nebo mám raději přeskočit rovnou k cestě pro neinženýra?", tags: [calm expression, open hand]}
+      - {say: milos, text: "K analytikovi. Ten mě zajímá.", tags: [interested expression, leaning forward]}
+      - {say: jan, text: "Skáču tam. Zbývajících pět slidů nechám písemně.", tags: [slight smile, closing a laptop]}
+      - {see: "VYPRÁVĚČ zamrazí scénu.", shot: medium, who: jan, loc: l_marseille_zamrzla, caption: "JAN složil zbraň dřív, než ho vyzvali, a nabídl komisi řízení. Nikdo mu nevděčil nahlas. Oba si ale zapsali: „umí si řídit čas“ — a to je u člověka, který má stavět továrnu na šedesáti lidech, známka zralosti.", tags: [frozen, hand on a closed laptop, motionless, from front]}
+
+  p5:
+    title: "Neengineering a močál"
+    location: l_marseille
+    cast: {maron: ol1n_pohovor, jan: jan_pohovor_lechat, vera: vera_pohovor_lechat, milos: milos_pohovor_lechat}
+    next: p6
+    script:
+      - {see: "Zasedačka. Slunce stojí vysoko nad přístavem.", shot: establishing, tags: [open blue shutters, harbour with sailing boats, cypresses, empty chair, no humans], gap: medium}
+      - {say: vera, text: "Přes továrnu budou chtít stavět i právníci a HR. Jak na to?", tags: [composed expression, looking at another]}
+      - {say: maron, text: "No, právě. To je spíš mocenská hra, ne. Někdo si chce ukázat, že AI architekturu má pod palcem…", tags: [cold smile, leaning back]}
+      - {say: milos, text: "…myslel jsem to technicky.", tags: [speechless, blank expression, looking at another]}
+      - {say: maron, text: "Vím, ale je to tak. Nakonec to stejně bude řídit ten, kdo má mandát.", tags: [defensive expression, arms crossed]}
+      - {see: "VYPRÁVĚČ zamrazí scénu.", shot: medium, who: maron, loc: l_marseille_zamrzla, caption: "A tady to prasklo. MARÖN nazval problém komise „mocenskou hrou“. Komise je tým, který má změnit chování stovek inženýrů bez mandátu — jejich denní realita je přesvědčování.", tags: [frozen, arms crossed, motionless, from front]}
+      - {see: "Zamrzlý obraz trvá.", shot: close-up, loc: l_marseille_zamrzla, caption: "Když to nazvete mocenskou hrou, neříkáte pravdu o nich. Říkáte pravdu o sobě.", tags: [faded harbour through shutters, still sea, no humans]}
+      - {see: "JAN.", shot: medium, who: jan, tags: [sitting, thoughtful expression, hands on the table, from front]}
+      - {say: jan, text: "Analytik už jeden nástroj postavil sám, na notebooku, proti produkčnímu exportu. To je nejnebezpečnější postava v celém zadání — a největší příležitost.", tags: [thoughtful expression, looking at another]}
+      - {say: jan, text: "Navrhnu hlídanou cestu: šablona, sandbox, revize před nasazením. Bez toho mu zakážu počítač, s tím dostane zábradlí.", tags: [calm expression, counting on fingers]}
+      - {say: jan, text: "A přiznám se: nevím, jak moc otevřít. To bych se vás v první měsíci zeptal.", tags: [sincere expression, open hands]}
+      - {say: vera, text: "To by mě zajímalo taky.", tags: [slight smile, turning sideways]}
+      - {see: "VYPRÁVĚČ zamrazí scénu.", shot: medium, who: jan, loc: l_marseille_zamrzla, caption: "JAN přiznal nevědomost a proměnil ji v plán. V regulované firmě není „nevím“ slabost. Slabostí je „vím“ bez záruk.", tags: [frozen, open hands, motionless, from front]}
+
+  p6:
+    title: "Verdikt"
+    location: l_marseille_vecer
+    cast: {maron: ol1n_pohovor, jan: jan_pohovor_lechat, vera: vera_pohovor_lechat, milos: milos_pohovor_lechat}
+    next: p7
+    script:
+      - {see: "Komise se na chvíli oddělí, jako by byli na jevišti sami. Světla klesnou.", shot: establishing, tags: [evening light, golden sun over sea, long shadows, empty table, no humans], gap: medium, animate: "low sun sinking over the sea, shadows lengthening on the terracotta"}
+      - {say: milos, text: "Ten první uměl všechno.", tags: [quiet expression, looking aside]}
+      - {say: vera, text: "Ten druhý uměl ptát. My jsme mu nemuseli vysvětlovat naše problémy — on si je zadal sám, otázkami.", tags: [composed expression, hands folded]}
+      - {say: vera, text: "U týmu, který má měnit chování bez mandátu, si nedovedu představit lepší zkoušku.", tags: [serious expression, looking at another]}
+      - {say: milos, text: "A ten první by u nás asi strašně rychle začal navrhovat vlastní architekturu…", tags: [neutral expression, looking at another]}
+      - {say: vera, text: "…a bojoval o ni i proti nám. Přesně. Proto.", tags: [serious expression, nodding]}
+      - {see: "Světla na MARÖNA.", shot: medium, who: maron, tags: [standing alone, spotlight, evening light, from front]}
+      - {say: vera, text: "Pane Maröne, byl jste technicky přesvědčivý a práci byste zvládl. Ale tuhle pozici neobsazujeme technicky. Děkuji.", tags: [kind but firm expression, looking at another]}
+      - {say: maron, text: "Pořád nechápu. Byla to moje prezentace a AI adopce je široké téma, takže…", pose: [upper body, standing, from front], tags: [confused expression, open hands]}
+      - {say: milos, text: "Přesně proto.", tags: [quiet, whispering, looking down]}
+      - {see: "Světla na JANA.", shot: medium, who: jan, tags: [standing alone, spotlight, evening light, from front]}
+      - {say: vera, text: "Pane Jan, vyhráváte. A víte co je nejlepší? My jsme Vás nevybrali za prezentaci.", tags: [warm smile, looking at another]}
+      - {say: vera, text: "Vybrali jsme Vás za tři otázky, které jste položil v první minutě, a za tu minutu, kdy jste se zastavil, když jsme řekli, že času je málo.", tags: [slight smile, hands folded]}
+      - {say: jan, text: "Tak to mi nedáš — já si myslel, že rozhodl ten prototyp.", pose: [upper body, standing, from front], tags: [surprised, laughing softly]}
+      - {say: milos, text: "Prototyp Vás dostal na shortlist. Zbytek rozhodla ta minuta.", tags: [first real smile, looking at another]}
+
+  p7:
+    title: "Epilog"
+    location: l_jeviste
+    cast: {vypravec: vypravec_pohovor_lechat}
+    script:
+      - {see: "Vytmavené jeviště. VYPRÁVĚČ vchází doprostřed.", shot: establishing, tags: [dark stage, empty table, three empty chairs, pool of lantern light, no humans], gap: medium, animate: "lantern light flickering on the floor, stars through the shutter slats"}
+      - {say: vypravec, text: "Stejné zadání. Stejná komise. Šest rozdílů, které rozhodly:", shot: medium, pose: [full body, standing, holding a lantern, from front], tags: [serious expression, centre stage]}
+      - {say: vypravec, text: "První minuta: MARÖN mluvil o sobě, JAN se zeptal, co už stojí a co je bolí. Zadání úlohy je „měsíc poslouchání“ — zkouška začala dřív, než slidi.", tags: [kind expression, raising one finger]}
+      - {say: vypravec, text: "Šířka proti hloubce: MARÖN pokryl všechno povrchů, JAN vybral dvě tři věci a šel hluboko. Zadání to říká slovy „go deep“. Kdo ukáže všechno, neukáže nic.", tags: [serious expression, raising two fingers]}
+      - {say: vypravec, text: "Otázky: MARÖN odpovídal na své téma, JAN vzal cizí otázku a navázal na ni návrhem. Komise, která přestane ptát, už odpověděla.", tags: [kind expression, raising three fingers]}
+      - {say: vypravec, text: "Signál o čase: „Času je málo“ není útrapa, je rozhodovací okamžik. Kdo dokončí myšlenku, o kterou nikdo nestál, přichází o diskusi — a diskuse byla půlka zkoušky.", tags: [serious expression, lantern raised]}
+      - {say: vypravec, text: "Rámec: „Mocenská hra“, „žába na prameni“ — tak to říká kandidát, který přišel bojovat. Komise nenajme generála na pozici diplomata.", tags: [wry smile, looking at the viewer]}
+      - {say: vypravec, text: "„Nevím“: JAN to řekl nahlas a proměnil v plán prvního měsíce. V regulovaném světě je to jediná důvěryhodná odpověď.", tags: [kind expression, looking at the viewer]}
+      - {see: "A poslední věta.", shot: close-up, who: vypravec, caption: "Kafíčko s miliardáři nebude proto, že jste technicky slabý. Nebude proto, že komise nehledá toho, kdo má nejlepší odpovědi. Hledá toho, kdo umí stavět pro lidi, které ani nezná — a začíná tím, že se zeptá.", tags: [lantern light on the face, gentle expression, looking at the viewer]}
+      - {see: "Zhasne lucerna.", shot: wide, caption: "KONEC", tags: [dark stage, extinguished lantern, thin smoke, starry night through shutters, no humans], gap: large}
