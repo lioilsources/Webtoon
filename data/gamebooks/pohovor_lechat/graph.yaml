@@ -66,7 +66,7 @@ nodes:
     next: p2
     script:
       - {see: "Zasedačka nad přístavem. Stůl, dvě židle pro komisi, jedna pro kandidáta.", shot: establishing, caption: "Case Study: Design Your Software Factory", tags: [yellow walls, open blue shutters, harbour with sailing boats, wooden table, three empty chairs, no humans], gap: medium, animate: "sailing boats rocking in the harbour, shutters moving in the breeze"}
-      - {see: "Vstoupí MARÖN, aktovka plná, uklidňuje se.", shot: medium, who: maron, tags: [walking in, holding a full briefcase, taking a deep breath, from front]}
+      - {see: "Vstoupí MARÖN, aktovka plná, uklidňuje se.", shot: medium, who: maron, tags: [walking in, holding a full briefcase, (short hair:1.3), from front]}
       - {say: maron, text: "Dobrý den. Připravil jsem si prezentaci, mám ji promyšlenou do posledního slidu. Jdu na to rovnou?", tags: [eager expression, holding a briefcase]}
       - {say: vera, text: "Máte hodinu. Tak jako tak se dostaneme k vašim slidům.", tags: [composed expression, hands folded]}
       - {say: maron, text: "Dobrá, ale upozorňuju předem, téma AI adopce je široké, takže se mi nevejde všechno.", tags: [confident smile, raising a finger]}
