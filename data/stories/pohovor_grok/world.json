@@ -1,0 +1,167 @@
+{
+ "id": "w_pohovor_grok",
+ "title": "Dva kandidáti, jedna tabule (Grok)",
+ "title_i18n": {
+  "de": "Zwei Kandidaten, eine Tafel (Grok)",
+  "en": "Two Candidates, One Whiteboard (Grok)",
+  "fr": "Deux candidats, un tableau (Grok)",
+  "it": "Due candidati, una lavagna (Grok)",
+  "ja": "二人の候補者、一枚のホワイトボード（Grok）",
+  "ko": "두 명의 지원자, 하나의 화이트보드 (Grok)",
+  "pl": "Dwóch kandydatów, jedna tablica (Grok)",
+  "pt-BR": "Dois candidatos, um quadro (Grok)",
+  "ru": "Два кандидата, одна доска (Grok)",
+  "uk": "Два кандидати, одна дошка (Grok)",
+  "vi": "Hai ứng viên, một tấm bảng (Grok)"
+ },
+ "synopsis": "Zasedačka na vesmírné stanici, Země v okně a čtyřicet minut na case study. Marek přijde s hotovou architekturou, Tomáš nejdřív s otázkami.",
+ "synopsis_i18n": {
+  "de": "Ein Besprechungsraum auf einer Raumstation, die Erde im Fenster und vierzig Minuten für eine Fallstudie. Marek kommt mit einer fertigen Architektur, Tomáš zuerst mit Fragen.",
+  "en": "A meeting room on a space station, Earth in the window and forty minutes for a case study. Marek arrives with a finished architecture, Tomáš with questions first.",
+  "fr": "Une salle de réunion sur une station spatiale, la Terre dans le hublot et quarante minutes pour une étude de cas. Marek arrive avec une architecture toute faite, Tomáš d'abord avec des questions.",
+  "it": "Una sala riunioni su una stazione spaziale, la Terra nell'oblò e quaranta minuti per un caso di studio. Marek arriva con un'architettura già pronta, Tomáš prima con delle domande.",
+  "ja": "宇宙ステーションの会議室、窓の外には地球、ケーススタディに与えられた時間は四十分。マレクは完成したアーキテクチャを携えて、トマーシュはまず質問から始める。",
+  "ko": "우주정거장의 회의실, 창밖의 지구, 케이스 스터디에 주어진 사십 분. 마레크는 완성된 아키텍처를 들고 오고, 토마시는 먼저 질문부터 한다.",
+  "pl": "Sala konferencyjna na stacji kosmicznej, Ziemia w oknie i czterdzieści minut na case study. Marek przychodzi z gotową architekturą, Tomáš najpierw z pytaniami.",
+  "pt-BR": "Uma sala de reunião numa estação espacial, a Terra na janela e quarenta minutos para um estudo de caso. Marek chega com uma arquitetura pronta, Tomáš primeiro com perguntas.",
+  "ru": "Переговорная на космической станции, Земля в иллюминаторе и сорок минут на кейс. Марек приходит с готовой архитектурой, Томаш — сначала с вопросами.",
+  "uk": "Переговорна на космічній станції, Земля в ілюмінаторі й сорок хвилин на кейс. Марек приходить із готовою архітектурою, Томаш — спершу із запитаннями.",
+  "vi": "Một phòng họp trên trạm vũ trụ, Trái Đất ngoài cửa sổ và bốn mươi phút cho một bài tình huống. Marek đến với một kiến trúc làm sẵn, còn Tomáš thì bắt đầu bằng câu hỏi."
+ },
+ "tone": "komorní, napjatý, střízlivý",
+ "audience": "adult",
+ "language": "cs",
+ "style_id": "pohovor_manga",
+ "profile": "drama",
+ "bible": {
+  "rules": [
+   "SFW. Žádná romantika. Pracovní pohovor, nikdo nikomu neubližuje.",
+   "Obrazovky, papíry a whiteboard bez čitelného textu; nadpisy na tabuli jsou jen v titulcích.",
+   "Kdo zrovna nemluví, stojí v polostínu a jen naslouchá. Kandidáti nikdy spolu v jednom obraze."
+  ],
+  "factions": []
+ },
+ "canon": {
+  "nodes": [],
+  "constraints": [
+   "Vyhraje Tomáš: Marek zůstane u tabule plné diagramů, Tomáš má na tabuli jen čtyři boxy a poznámky z jejich odpovědí."
+  ]
+ },
+ "permissions": {
+  "allowed_locations": [
+   "l_zasedacka",
+   "l_dvere",
+   "l_konec"
+  ]
+ },
+ "characters": [
+  {
+   "id": "ol1n_pohovor",
+   "name": "Marek",
+   "role": "playable",
+   "gender": "m",
+   "count_tag": "1boy",
+   "human": true,
+   "description": "a Czech engineer aged 36, with short blond hair, a full blond beard, thin-framed glasses and blue-grey eyes, quick, confident, restless",
+   "base": "adult, young adult male, short blond hair, full blond beard, blue-grey eyes, glasses, youthful face, looks mid thirties, smooth skin, no wrinkles",
+   "outfits": {
+    "default": "navy blazer over a white shirt, dark trousers"
+   },
+   "photo": "a Czech engineer aged 36, with short blond hair, a full blond beard, thin-framed glasses and blue-grey eyes",
+   "tag_prompt": "adult, young adult male, short blond hair, full blond beard, blue-grey eyes, glasses, youthful face, looks mid thirties, smooth skin, no wrinkles, navy blazer over a white shirt, dark trousers",
+   "identity_level": "prompt",
+   "reference_images": []
+  },
+  {
+   "id": "tomas_pohovor_grok",
+   "name": "Tomáš",
+   "role": "playable",
+   "gender": "m",
+   "count_tag": "1boy",
+   "human": true,
+   "description": "a calm Czech engineer aged 38, with short neatly combed dark brown hair, clean-shaven, no glasses, attentive brown eyes, unhurried",
+   "base": "adult, male, short neatly combed dark brown hair, clean-shaven, no glasses, brown eyes, calm face, looks late thirties",
+   "outfits": {
+    "default": "grey crewneck sweater over a collared shirt, dark chinos"
+   },
+   "photo": "a calm Czech engineer aged 38, with short neatly combed dark brown hair, clean-shaven, attentive brown eyes",
+   "tag_prompt": "adult, male, short neatly combed dark brown hair, clean-shaven, no glasses, brown eyes, calm face, looks late thirties, grey crewneck sweater over a collared shirt, dark chinos",
+   "identity_level": "prompt",
+   "reference_images": []
+  },
+  {
+   "id": "ailead_pohovor_grok",
+   "name": "AI Lead",
+   "role": "playable",
+   "gender": "m",
+   "count_tag": "1boy",
+   "human": true,
+   "description": "an AI lead aged 40, with short black hair greying at the temples, dark stubble, tired dark eyes under heavy lids, calm and a little weary",
+   "base": "adult, mature male, short black hair, grey temples, dark stubble, tired eyes, dark eyes, no glasses, looks forty",
+   "outfits": {
+    "default": "dark grey space station crew jacket over a black t-shirt, cargo trousers"
+   },
+   "photo": "an AI lead aged 40, with short black hair greying at the temples, dark stubble, tired dark eyes",
+   "tag_prompt": "adult, mature male, short black hair, grey temples, dark stubble, tired eyes, dark eyes, no glasses, looks forty, dark grey space station crew jacket over a black t-shirt, cargo trousers",
+   "identity_level": "prompt",
+   "reference_images": []
+  },
+  {
+   "id": "platform_pohovor_grok",
+   "name": "Platform Lead",
+   "role": "playable",
+   "gender": "f",
+   "count_tag": "1girl",
+   "human": true,
+   "description": "a pragmatic platform lead aged 42, with straight dark hair pulled back in a tight low bun, sharp grey eyes, a firm mouth, no-nonsense",
+   "base": "adult, mature female, straight dark hair, tight low bun, grey eyes, sharp eyes, no glasses, looks early forties",
+   "outfits": {
+    "default": "fitted dark space station crew jumpsuit with rolled-up sleeves, a lanyard"
+   },
+   "photo": "a pragmatic platform lead aged 42, with straight dark hair in a tight low bun and sharp grey eyes",
+   "tag_prompt": "adult, mature female, straight dark hair, tight low bun, grey eyes, sharp eyes, no glasses, looks early forties, fitted dark space station crew jumpsuit with rolled-up sleeves, a lanyard",
+   "identity_level": "prompt",
+   "reference_images": []
+  },
+  {
+   "id": "em_pohovor_grok",
+   "name": "Engineering Manager",
+   "role": "playable",
+   "gender": "m",
+   "count_tag": "1boy",
+   "human": true,
+   "description": "a young engineering manager aged 29, with short curly black hair, a round open face, wide curious dark eyes, eager",
+   "base": "adult, young adult male, short curly black hair, round face, dark eyes, wide eyes, clean-shaven, no glasses, looks late twenties",
+   "outfits": {
+    "default": "light space station crew polo shirt, cargo trousers"
+   },
+   "photo": "a young engineering manager aged 29, with short curly black hair, a round open face and wide curious dark eyes",
+   "tag_prompt": "adult, young adult male, short curly black hair, round face, dark eyes, wide eyes, clean-shaven, no glasses, looks late twenties, light space station crew polo shirt, cargo trousers",
+   "identity_level": "prompt",
+   "reference_images": []
+  }
+ ],
+ "locations": [
+  {
+   "id": "l_zasedacka",
+   "name": "Zasedačka na stanici",
+   "description": "Malá zasedačka na vesmírné stanici: Země v kulatém okně, velký whiteboard s magnetickými fixy, madla, beztížné kapky vody.",
+   "tag_prompt": "indoors, small meeting room on a space station in orbit, a big round window with the Earth from orbit outside, a large whiteboard with magnetic markers, a long table with chairs, handrails along padded walls, small water droplets floating in the air, soft even light",
+   "mood": ""
+  },
+  {
+   "id": "l_dvere",
+   "name": "Dveře s kolem",
+   "description": "Dveře s kolem přechodové komory; za nimi čekají kandidáti.",
+   "tag_prompt": "indoors, space station interior, a round airlock hatch door with a big locking wheel, handrails, a small porthole with stars, padded walls, small water droplets floating in the air, dim light",
+   "mood": ""
+  },
+  {
+   "id": "l_konec",
+   "name": "Zasedačka – zhasínání",
+   "description": "Světla zhasínají: tabule plná diagramů proti čtyřem boxům.",
+   "tag_prompt": "indoors, small meeting room on a space station in orbit, lights dimming, deep shadows, a big round window with the glowing Earth outside, a large whiteboard, one half crowded with dense diagrams, boxes and arrows, the other half with only four small simple boxes and many small notes, no readable text, small water droplets floating in the air",
+   "mood": ""
+  }
+ ]
+}

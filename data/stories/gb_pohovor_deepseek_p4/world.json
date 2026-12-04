@@ -1,0 +1,163 @@
+{
+  "id": "w_gb_pohovor_deepseek_p4",
+  "title": "Dva pohovory (DeepSeek) — Vyhlášení",
+  "title_i18n": {
+    "de": "Zwei Vorstellungsgespräche (DeepSeek)",
+    "en": "Two Interviews (DeepSeek)",
+    "fr": "Deux entretiens (DeepSeek)",
+    "it": "Due colloqui (DeepSeek)",
+    "ja": "二つの面接（DeepSeek）",
+    "ko": "두 번의 면접 (DeepSeek)",
+    "pl": "Dwie rozmowy kwalifikacyjne (DeepSeek)",
+    "pt-BR": "Duas entrevistas (DeepSeek)",
+    "ru": "Два собеседования (DeepSeek)",
+    "uk": "Дві співбесіди (DeepSeek)",
+    "vi": "Hai cuộc phỏng vấn (DeepSeek)"
+  },
+  "synopsis": "Jedna komise, jedno kolo pohovoru a dva uchazeči: Nedo přijde s hotovým řešením a devíti tématy, Ido přijde s otázkou. Tragikomedie o tom, proč místo dostane zvědavost.",
+  "synopsis_i18n": {
+    "de": "Ein Gremium, eine Interviewrunde, zwei Bewerber: Nedo kommt mit einer fertigen Lösung und neun Themen, Ido kommt mit einer Frage. Eine Tragikomödie darüber, warum die Neugier die Stelle bekommt.",
+    "en": "One committee, one interview round, two candidates: Nedo arrives with a finished solution and nine topics, Ido arrives with a question. A tragicomedy about why curiosity gets the job.",
+    "fr": "Un jury, un tour d'entretien, deux candidats : Nedo arrive avec une solution toute faite et neuf sujets, Ido arrive avec une question. Une tragicomédie sur la raison pour laquelle la curiosité décroche le poste.",
+    "it": "Una commissione, un colloquio, due candidati: Nedo arriva con una soluzione già pronta e nove argomenti, Ido arriva con una domanda. Una tragicommedia sul perché il posto va alla curiosità.",
+    "ja": "一つの面接委員会、一回の面接、二人の候補者。ネドは完成した解決策と九つのテーマを持って来て、イドは一つの質問を持って来る。なぜ好奇心が採用されるのかを描く悲喜劇。",
+    "ko": "하나의 면접위원회, 한 번의 면접, 두 명의 지원자. 네도는 완성된 해법과 아홉 가지 주제를 들고 오고, 이도는 질문 하나를 들고 온다. 왜 호기심이 합격하는지에 관한 희비극.",
+    "pl": "Jedna komisja, jedna runda rozmów, dwóch kandydatów: Nedo przychodzi z gotowym rozwiązaniem i dziewięcioma tematami, Ido przychodzi z pytaniem. Tragikomedia o tym, dlaczego posadę dostaje ciekawość.",
+    "pt-BR": "Uma banca, uma rodada de entrevista, dois candidatos: Nedo chega com uma solução pronta e nove temas, Ido chega com uma pergunta. Uma tragicomédia sobre por que a curiosidade fica com a vaga.",
+    "ru": "Одна комиссия, один раунд собеседования, два кандидата: Недо приходит с готовым решением и девятью темами, Идо приходит с вопросом. Трагикомедия о том, почему место достаётся любопытству.",
+    "uk": "Одна комісія, один раунд співбесіди, два кандидати: Недо приходить із готовим рішенням і дев'ятьма темами, Ідо приходить із запитанням. Трагікомедія про те, чому посаду отримує цікавість.",
+    "vi": "Một hội đồng, một vòng phỏng vấn, hai ứng viên: Nedo đến với một giải pháp làm sẵn và chín chủ đề, Ido đến với một câu hỏi. Một bi hài kịch về lý do sự tò mò giành được công việc."
+  },
+  "tone": "tragikomický, komorní, tichý",
+  "audience": "adult",
+  "language": "cs",
+  "style_id": "pohovor_tus",
+  "profile": "drama",
+  "bible": {
+    "rules": [
+      "SFW. Žádná romantika. Nedo a Ido nikdy spolu v jednom obraze, ani ve vyhlášení, kdy stojí proti sobě.",
+      "Tabule, plátno projektoru, slidy, notebooky a svitky bez čitelného textu; repliky a čísla slidů jsou jen v bublinách a titulcích.",
+      "Komise sedí za dlouhým stolem; HR mlčí a zapisuje, promluví jen dvakrát."
+    ],
+    "factions": []
+  },
+  "canon": {
+    "nodes": [],
+    "constraints": [
+      "Místo dostane Ido, protože přišel s otázkou; Nedo odchází a Ido zůstává."
+    ]
+  },
+  "permissions": {
+    "allowed_locations": [
+      "l_poklona",
+      "l_tma"
+    ]
+  },
+  "characters": [
+    {
+      "id": "ol1n_pohovor",
+      "name": "Nedo",
+      "role": "playable",
+      "gender": "m",
+      "count_tag": "1boy",
+      "human": true,
+      "description": "a Czech engineer aged 36, with short blond hair, a full blond beard, thin-framed glasses and blue-grey eyes, quick, confident, restless",
+      "base": "adult, young adult male, short blond hair, full blond beard, blue-grey eyes, glasses, youthful face, looks mid thirties, smooth skin, no wrinkles",
+      "outfits": {
+        "default": "navy blazer over a white shirt, dark trousers"
+      },
+      "photo": "a Czech engineer aged 36, with short blond hair, a full blond beard, thin-framed glasses and blue-grey eyes",
+      "tag_prompt": "adult, young adult male, short blond hair, full blond beard, blue-grey eyes, glasses, youthful face, looks mid thirties, smooth skin, no wrinkles, navy blazer over a white shirt, dark trousers",
+      "identity_level": "prompt",
+      "reference_images": []
+    },
+    {
+      "id": "ido_pohovor_deepseek",
+      "name": "Ido",
+      "role": "playable",
+      "gender": "m",
+      "count_tag": "1boy",
+      "human": true,
+      "description": "an engineer aged 33 with neat short black hair, clean-shaven, warm brown eyes and a calm attentive face, no glasses",
+      "base": "adult, young adult male, short neat black hair, clean-shaven, brown eyes, no glasses, calm face, looks early thirties, smooth skin",
+      "outfits": {
+        "default": "charcoal grey sweater over a light blue collared shirt, grey trousers"
+      },
+      "photo": "an engineer aged 33 with neat short black hair, clean-shaven, warm brown eyes and a calm attentive face, no glasses",
+      "tag_prompt": "adult, young adult male, short neat black hair, clean-shaven, brown eyes, no glasses, calm face, looks early thirties, smooth skin, charcoal grey sweater over a light blue collared shirt, grey trousers",
+      "identity_level": "prompt",
+      "reference_images": []
+    },
+    {
+      "id": "architekt_pohovor_deepseek",
+      "name": "Architekt",
+      "role": "playable",
+      "gender": "m",
+      "count_tag": "1boy",
+      "human": true,
+      "description": "a Chinese software architect aged 55 with swept-back silver hair, clean-shaven, a narrow thoughtful face and sharp dark eyes, no glasses",
+      "base": "adult, mature male, swept-back silver hair, clean-shaven, narrow face, dark eyes, no glasses, looks mid fifties",
+      "outfits": {
+        "default": "dark mandarin-collar jacket, black trousers"
+      },
+      "photo": "a Chinese software architect aged 55 with swept-back silver hair, clean-shaven, a narrow thoughtful face and sharp dark eyes, no glasses",
+      "tag_prompt": "adult, mature male, swept-back silver hair, clean-shaven, narrow face, dark eyes, no glasses, looks mid fifties, dark mandarin-collar jacket, black trousers",
+      "identity_level": "prompt",
+      "reference_images": []
+    },
+    {
+      "id": "lead_pohovor_deepseek",
+      "name": "Lead",
+      "role": "playable",
+      "gender": "f",
+      "count_tag": "1girl",
+      "human": true,
+      "description": "a Chinese AI team lead aged 40 with a short black bob haircut, a friendly face and dark eyes, no glasses",
+      "base": "adult, mature female, short black bob haircut, dark eyes, no glasses, friendly face, looks around forty",
+      "outfits": {
+        "default": "olive green blazer over a cream blouse, dark trousers"
+      },
+      "photo": "a Chinese AI team lead aged 40 with a short black bob haircut, a friendly face and dark eyes, no glasses",
+      "tag_prompt": "adult, mature female, short black bob haircut, dark eyes, no glasses, friendly face, looks around forty, olive green blazer over a cream blouse, dark trousers",
+      "identity_level": "prompt",
+      "reference_images": []
+    },
+    {
+      "id": "hr_pohovor_deepseek",
+      "name": "HR",
+      "role": "playable",
+      "gender": "f",
+      "count_tag": "1girl",
+      "human": true,
+      "description": "a young HR specialist aged 29 with long dark brown hair in a low ponytail, a quiet serious face, always holding a notebook and a pen",
+      "base": "adult, young adult female, long dark brown hair, low ponytail, brown eyes, no glasses, quiet serious face, looks late twenties",
+      "outfits": {
+        "default": "white blouse, grey cardigan, holding a notebook and a pen"
+      },
+      "photo": "a young HR specialist aged 29 with long dark brown hair in a low ponytail, a quiet serious face, always holding a notebook and a pen",
+      "tag_prompt": "adult, young adult female, long dark brown hair, low ponytail, brown eyes, no glasses, quiet serious face, looks late twenties, white blouse, grey cardigan, holding a notebook and a pen",
+      "identity_level": "prompt",
+      "reference_images": []
+    }
+  ],
+  "locations": [
+    {
+      "id": "l_tma",
+      "name": "Zasedací síň – tma",
+      "description": "Tma mezi koly pohovoru, síň bez lidí.",
+      "tag_prompt": "indoors, dark empty meeting hall of a Chinese university, unlit, dark wooden wall panelling in deep shadow, silhouette of a long table and three empty chairs, faint moonlight through a lattice window, bamboo shadows, deep ink black, misty",
+      "mood": ""
+    },
+    {
+      "id": "l_poklona",
+      "name": "Zasedací síň – vyhlášení",
+      "description": "Síň jako jeviště při vyhlášení a závěrečné pokloně, světlo shora.",
+      "tag_prompt": "indoors, meeting hall of a Chinese university, dark wooden wall panelling, hanging calligraphy scrolls with abstract brush strokes, lattice window with bamboo and misty hills outside, a blank white board, a blank projector screen, a long wooden table for three with teacups and notebooks, the chairs pushed back, a warm spotlight from above on the floor in front of the table, dusk light through the lattice window, golden mist",
+      "mood": ""
+    }
+  ],
+  "gamebook": {
+    "id": "pohovor_deepseek",
+    "node": "p4"
+  }
+}

@@ -1,0 +1,725 @@
+{
+  "title": "V. dějství: Diskuse a naslouchání",
+  "panels": [
+    {
+      "shot": "establishing",
+      "location_id": "l_zasedacka",
+      "characters": [],
+      "visual_tags": [
+        "tiled stove",
+        "winter dusk outside the window",
+        "snowy village",
+        "geraniums",
+        "no humans"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium",
+      "animate": true,
+      "motion": "snow falling outside the window, warm glow from the stove, static camera"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "moderator_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "looking at a wristwatch",
+        "raised wrist",
+        "serious"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "moderator_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "holding up a wristwatch",
+        "polite smile"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "moderator_pohovor_chatgpt",
+          "text": "Zbývá nám deset minut.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "cto_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "hands clasped",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "cto_pohovor_chatgpt",
+          "text": "Olíne, jak byste měřil úspěch adopce?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "talking fast",
+        "counting on fingers"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "Počet uživatelů, počet PR, počet úloh, které agenti dokončí, úspora času, spokojenost…",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "cto_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "raised eyebrow",
+        "thinking"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "cto_pohovor_chatgpt",
+          "text": "To je hodně metrik. Která je nejdůležitější?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "sweeping gesture",
+        "confident expression"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "Záleží na kontextu. Musíme sledovat celý ekosystém.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "architekt_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "skeptical",
+        "arms crossed"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "architekt_pohovor_chatgpt",
+          "text": "Ale jak zjistíte, jestli se skutečně zlepšila kvalita?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "restless",
+        "gesturing"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "To je právě kombinace metrik. Můžeme dělat evaluace, sledovat incidenty, review…",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "architekt_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "stern expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "architekt_pohovor_chatgpt",
+          "text": "A jak poznáte, že review nezanedbává kvalitu?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "slightly impatient",
+        "open arms"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "To musí být součást procesu. Jak říkám, tým se musí nebát komunikovat.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "cto_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "neutral expression",
+        "closing a notepad"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "cto_pohovor_chatgpt",
+          "text": "Dobře. Děkujeme.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "sitting down on a chair",
+        "surprised expression",
+        "blinking"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "wide",
+      "location_id": "l_zasedacka_adam",
+      "characters": [],
+      "visual_tags": [
+        "spotlight on the right lectern",
+        "dim room",
+        "no humans"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "cto_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "hands clasped",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "cto_pohovor_chatgpt",
+          "text": "Jak byste měřil úspěch adopce?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka_adam",
+      "characters": [
+        {
+          "id": "adam_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "calm expression",
+        "slight head shake"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "Nezačal bych počtem uživatelů. To může být zavádějící.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "cto_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "interested",
+        "leaning forward"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "cto_pohovor_chatgpt",
+          "text": "Co tedy?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka_adam",
+      "characters": [
+        {
+          "id": "adam_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "counting on fingers",
+        "calm expression"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "Tři věci. Zaprvé, zda lidé skutečně dodávají změny rychleji. Zadruhé, zda se nezhoršuje kvalita, bezpečnost a náklady na review.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_adam",
+      "characters": [
+        {
+          "id": "adam_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "three fingers raised",
+        "slight smile"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "Zatřetí, zda se zlepšuje zkušenost lidí, kteří s tím pracují.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "architekt_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "skeptical",
+        "raised eyebrow"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "architekt_pohovor_chatgpt",
+          "text": "Co když budou výsledky negativní?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_adam",
+      "characters": [
+        {
+          "id": "adam_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "serious",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "Pak změním hypotézu. Nechci adopci vykazovat jako úspěch jen proto, že lidé používají nový nástroj.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "hr_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "serious expression",
+        "holding a pen"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "hr_pohovor_chatgpt",
+          "text": "A co když budou inženýři proti?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_adam",
+      "characters": [
+        {
+          "id": "adam_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "gentle expression",
+        "hand on chest"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "Pak se vrátím k jejich problémům. Možná jim nabízíme špatnou věc. Nechci vyhrát debatu. Chci, aby se zlepšila jejich práce.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "cto_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "slight smile",
+        "nodding"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "cto_pohovor_chatgpt",
+          "text": "To je dobrá odpověď.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "architekt_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "stern expression",
+        "testing look"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "architekt_pohovor_chatgpt",
+          "text": "Ještě jedna věc. Co když vám řeknu, že váš návrh je příliš komplikovaný?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka_adam",
+      "characters": [
+        {
+          "id": "adam_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "attentive",
+        "head tilted"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "Zeptám se, která část vám připadá komplikovaná a proč. Pokud je to skutečně zbytečná komplexita, odstraním ji.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_adam",
+      "characters": [
+        {
+          "id": "adam_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "smile",
+        "open palm gesture"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "Pokud řeší konkrétní riziko, vysvětlím, proč ji tam mám. Ale rád si nechám návrh rozporovat.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "wide",
+      "location_id": "l_zasedacka",
+      "characters": [],
+      "visual_tags": [
+        "quiet meeting room",
+        "untouched snacks",
+        "water bottles",
+        "dusk window",
+        "no humans"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "architekt_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "slight smile",
+        "nodding"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "architekt_pohovor_chatgpt",
+          "text": "Dobře. Děkujeme.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_olin",
+      "characters": [],
+      "visual_tags": [
+        "blank whiteboard",
+        "marker tray",
+        "no readable text",
+        "spotlight",
+        "no humans"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "",
+          "text": "OLINOVA CHYBA č. 5: Považovat diskusi za prostor pro dokončení vlastní argumentace.",
+          "kind": "narration"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "wide",
+      "location_id": "l_zasedacka_olin",
+      "characters": [],
+      "visual_tags": [
+        "empty chair by the left lectern",
+        "spotlight",
+        "dim room",
+        "no humans"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "",
+          "text": "Adam dokáže přijmout, že se jeho původní představa může změnit. Olin se snaží vysvětlit, proč jeho původní představa dává smysl.",
+          "kind": "narration"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "large"
+    }
+  ]
+}

@@ -1,0 +1,531 @@
+{
+  "title": "I. dějství: Vize",
+  "panels": [
+    {
+      "shot": "establishing",
+      "location_id": "l_zasedacka_olin",
+      "characters": [],
+      "visual_tags": [
+        "spotlight on the left lectern",
+        "blank whiteboard",
+        "tiled stove in shadow",
+        "no humans"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "cto_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "hands clasped",
+        "neutral expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "cto_pohovor_chatgpt",
+          "text": "Olíne, začněme jednoduše. Co pro vás znamená software factory?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "eager expression",
+        "counting on fingers"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "Software factory je podle mě prostředí, kde agenti spolupracují na vývoji softwaru.",
+          "kind": "speech"
+        },
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "Máme planner, implementera, review agenta, evaluaci, kontextové úložiště, orchestraci.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "confident smile",
+        "pointing at a whiteboard"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "Já jsem to pojal jako komplexní systém. Ukážu vám architekturu.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "standing",
+        "from side",
+        "drawing on a whiteboard",
+        "holding a marker",
+        "boxes and arrows",
+        "no readable text",
+        "focused"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium",
+      "animate": true,
+      "motion": "the marker moving across the whiteboard, lines and arrows appearing"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "architekt_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "skeptical",
+        "raised eyebrow",
+        "arms crossed"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "architekt_pohovor_chatgpt",
+          "text": "A proč právě takhle?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "talking fast",
+        "gesturing",
+        "marker in hand"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "Protože současné nástroje mají několik zásadních omezení.",
+          "kind": "speech"
+        },
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "Kontext se ztrácí, agenti neumí dlouhodobě plánovat, review není nezávislé, bezpečnost je nedostatečná. Tohle všechno lze řešit.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "cto_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "thinking",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "cto_pohovor_chatgpt",
+          "text": "A co byste řešil jako první?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "restless",
+        "waving a marker",
+        "eager expression"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "To je právě ono, ono to všechno souvisí. Bez orchestrátoru nemáte kontext, bez kontextu nemáte kvalitní review, bez review nemáte důvěru…",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "cto_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "polite nod",
+        "turning to the side"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "cto_pohovor_chatgpt",
+          "text": "Rozumím. Adame?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "wide",
+      "location_id": "l_zasedacka_adam",
+      "characters": [],
+      "visual_tags": [
+        "spotlight on the right lectern",
+        "dim room",
+        "snowy window",
+        "no humans"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_adam",
+      "characters": [
+        {
+          "id": "adam_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "calm expression",
+        "hands resting on a lectern"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "Pro mě je software factory především bezpečný a opakovatelný způsob, jak dostat změnu od zadání až do produkce.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka_adam",
+      "characters": [
+        {
+          "id": "adam_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "slight smile",
+        "open palm gesture"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "Agent může napsat kód, připravit testy a navrhnout pull request. Člověk ale zůstává vlastníkem změny.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "cto_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "thinking",
+        "hands clasped"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "cto_pohovor_chatgpt",
+          "text": "Co byste řešil jako první?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka_adam",
+      "characters": [
+        {
+          "id": "adam_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "thinking",
+        "counting on fingers"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "Nejdřív bych si ověřil, kde dnes vzniká největší bolest.",
+          "kind": "speech"
+        },
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "Z předloženého zadání vidím tři kandidáty: nekontrolované PR od early adopters, ztrátu kontextu u dlouhých úloh a bezpečnostní rizika agentů.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_adam",
+      "characters": [
+        {
+          "id": "adam_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "calm expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "Nezačínal bych vším najednou.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "architekt_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "stern expression",
+        "arms crossed"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "architekt_pohovor_chatgpt",
+          "text": "Takže byste nestavěl orchestrátor?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_adam",
+      "characters": [
+        {
+          "id": "adam_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "attentive",
+        "slight smile"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "Možná ano, ale až ve chvíli, kdy budeme vědět, jaký problém má řešit. Nechci zavádět další infrastrukturu jen proto, že je technicky zajímavá.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "wide",
+      "location_id": "l_zasedacka",
+      "characters": [],
+      "visual_tags": [
+        "quiet meeting room",
+        "untouched snacks",
+        "water bottles",
+        "snowy window",
+        "no humans"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "cto_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "slight smile",
+        "nodding"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "cto_pohovor_chatgpt",
+          "text": "Dobře. Pokračujme.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_olin",
+      "characters": [],
+      "visual_tags": [
+        "blank whiteboard",
+        "marker tray",
+        "no readable text",
+        "spotlight",
+        "no humans"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "",
+          "text": "OLINOVA CHYBA č. 1: Vlastní architektura před prioritami.",
+          "kind": "narration"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "wide",
+      "location_id": "l_zasedacka_olin",
+      "characters": [],
+      "visual_tags": [
+        "empty left lectern",
+        "crowded whiteboard of boxes and arrows",
+        "no readable text",
+        "no humans"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "",
+          "text": "Olin předvádí šíři svého technického myšlení. Adam nejdřív definuje výsledek a vybírá priority.",
+          "kind": "narration"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "large"
+    }
+  ]
+}

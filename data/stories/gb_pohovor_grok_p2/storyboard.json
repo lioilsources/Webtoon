@@ -1,0 +1,415 @@
+{
+  "title": "Marek",
+  "panels": [
+    {
+      "shot": "establishing",
+      "location_id": "l_zasedacka",
+      "characters": [],
+      "visual_tags": [
+        "large blank whiteboard",
+        "magnetic markers",
+        "big round window",
+        "Earth from orbit",
+        "floating water droplets",
+        "no humans"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "standing at a whiteboard",
+        "drawing big boxes with a marker",
+        "spotlight",
+        "energetic",
+        "from side"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "",
+          "text": "Software Factory · Agent Orchestration · Governance Layer…",
+          "kind": "narration"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "talking fast",
+        "pointing at a whiteboard",
+        "spotlight"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "Takže software factory pro mě není pipeline. Je to protokol, jak spolu agenti mluví, jak sdílí kontext a jak se předává ownership.",
+          "kind": "speech"
+        },
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "Tady je moje architektura…",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [],
+      "visual_tags": [
+        "a hand holding a marker",
+        "crowded whiteboard",
+        "big boxes and arrows",
+        "no readable text"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "confident smile",
+        "gesturing",
+        "spotlight"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "Senior engineer, co nevěří agentům – to je klasika. Já bych ho přesvědčil tím, že mu ukážu evals a audit trail.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "talking fast",
+        "counting on fingers",
+        "spotlight"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "Early adopter, co generuje obří PR – tomu bych dal guardrails. Non-engineer, co si postavil recon tool na laptopu – tomu bych dal guarded path…",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "ailead_pohovor_grok"
+        }
+      ],
+      "visual_tags": [
+        "glancing at a wristwatch",
+        "sitting at a table",
+        "tired expression"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "ailead_pohovor_grok"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a table",
+        "from front",
+        "quiet",
+        "tired eyes",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ailead_pohovor_grok",
+          "text": "Máme jen 40 minut.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "not stopping",
+        "turned to a whiteboard",
+        "talking fast",
+        "spotlight"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "Jasně, jen ještě rychle governance… Když agent napíše kód, autor je pořád člověk, který to schválil. Audit trail musí být…",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "platform_pohovor_grok"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a table",
+        "from front",
+        "arms crossed",
+        "raised eyebrow",
+        "pragmatic expression"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "platform_pohovor_grok",
+          "text": "Co už u nás teď běží?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "pausing",
+        "marker raised",
+        "uncertain expression",
+        "spotlight"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "To nevím, ale obecně je potřeba…",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [],
+      "visual_tags": [
+        "a hand drawing an arrow",
+        "crowded whiteboard",
+        "no readable text"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "em_pohovor_grok"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a table",
+        "from front",
+        "curious expression",
+        "head tilt",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "em_pohovor_grok",
+          "text": "Jak bys přistoupil k tomu, že polovina týmu agenty používá a polovina ne?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "talking fast",
+        "turned to a whiteboard",
+        "spotlight"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "Musí se sjednotit setup. Sdílené prompty, společné evals…",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "wide",
+      "location_id": "l_zasedacka",
+      "characters": [],
+      "visual_tags": [
+        "whiteboard filling up with diagrams",
+        "boxes and arrows everywhere",
+        "no readable text",
+        "big round window",
+        "Earth from orbit",
+        "floating water droplets",
+        "no humans"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "tomas_pohovor_grok"
+        }
+      ],
+      "visual_tags": [
+        "half in shadow",
+        "listening quietly",
+        "calm expression",
+        "sitting at a table"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "wide",
+      "location_id": "l_zasedacka",
+      "characters": [],
+      "visual_tags": [
+        "big round window",
+        "Earth from orbit",
+        "sunlight moving across the Earth",
+        "floating water droplets",
+        "no humans"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "",
+          "text": "Po 18 minutách",
+          "kind": "narration"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "medium",
+      "animate": true,
+      "motion": "Earth slowly turning in the round window, water droplets drifting"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "ailead_pohovor_grok"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a table",
+        "from front",
+        "calm",
+        "tired eyes",
+        "looking to the side"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ailead_pohovor_grok",
+          "text": "Děkujeme. Tomáši?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "large"
+    }
+  ]
+}

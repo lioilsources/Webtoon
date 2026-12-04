@@ -1,0 +1,641 @@
+{
+  "title": "II. dějství: Lidé",
+  "panels": [
+    {
+      "shot": "establishing",
+      "location_id": "l_zasedacka",
+      "characters": [],
+      "visual_tags": [
+        "meeting table",
+        "untouched snacks",
+        "water bottles",
+        "geraniums",
+        "snowy village outside",
+        "no humans"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "hr_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "holding a pen",
+        "attentive",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "hr_pohovor_chatgpt",
+          "text": "V zadání máme sedm různých uživatelů. Skeptického seniorního inženýra, nadšeného early adoptera, team leada, platform inženýra, compliance a další.",
+          "kind": "speech"
+        },
+        {
+          "speaker_id": "hr_pohovor_chatgpt",
+          "text": "Jak je získáte na svou stranu?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "confident smile",
+        "open arms"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "To je podle mě především otázka otevřené komunikace. Tým se nesmí bát zeptat, když něco nejde. Musí existovat sdílení know-how a transparentnost.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "hr_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "serious expression",
+        "taking notes"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "hr_pohovor_chatgpt",
+          "text": "A co když seniorní inženýr nechce AI používat?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "shrugging",
+        "confident expression"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "Tak ho nemůžete nutit. Musí vidět přínos.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "proud smile",
+        "gesturing"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "Já mám třeba servisáka, který teď sám vajbí. Není to programátor, ale s AI si dokáže vytvořit nástroje, které potřebuje.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "hr_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "gentle smile",
+        "head tilted"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "hr_pohovor_chatgpt",
+          "text": "To je zajímavé. Jak byste podobnou zkušenost přenesl do prostředí legal nebo HR?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "eager expression",
+        "pointing"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "Právě tak, že jim umožníte používat AI. Nesmíte jim stavět překážky.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "hr_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "serious expression",
+        "pen raised"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "hr_pohovor_chatgpt",
+          "text": "A jak zajistíte, aby nevznikaly nekontrolované aplikace s přístupem k citlivým datům?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "dismissive wave",
+        "restless"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "Tak samozřejmě bezpečnost. Ale nesmíme adopci zabít byrokracií.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "standing",
+        "from side",
+        "drawing a box on a whiteboard",
+        "holding a marker",
+        "no readable text"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "architekt_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "neutral expression",
+        "looking to the side"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "architekt_pohovor_chatgpt",
+          "text": "Adame?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_adam",
+      "characters": [
+        {
+          "id": "adam_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "calm expression",
+        "hands resting on a lectern"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "Nezačal bych školením všech zaměstnanců. Nejdřív bych zjistil, co konkrétně potřebují dělat.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "hr_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "attentive",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "hr_pohovor_chatgpt",
+          "text": "Jak?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_adam",
+      "characters": [
+        {
+          "id": "adam_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "thinking",
+        "counting on fingers"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "Udělal bych rozhovory s několika lidmi z engineeringu, legal a operations. U každého bych hledal konkrétní úlohu, její riziko a současný způsob práce.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "hr_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "gentle smile",
+        "holding a pen"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "hr_pohovor_chatgpt",
+          "text": "A co ten skeptický seniorní inženýr?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_adam",
+      "characters": [
+        {
+          "id": "adam_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "attentive",
+        "slight smile"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "Neříkal bych mu, že musí používat AI. Zeptal bych se ho, co mu na agentickém kódu vadí.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka_adam",
+      "characters": [
+        {
+          "id": "adam_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "serious",
+        "open palm gesture"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "Pokud je problém v tom, že review zabere víc času než napsání kódu, nabídnu mu experiment: nezávislé testy, menší PR, měření času review.",
+          "kind": "speech"
+        },
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "Když to nepomůže, nebudu tvrdit, že jsme uspěli.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "hr_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "taking notes",
+        "looking up"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "hr_pohovor_chatgpt",
+          "text": "A lidé mimo engineering?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka_adam",
+      "characters": [
+        {
+          "id": "adam_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "calm expression",
+        "gesturing"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "Ti potřebují jinou vstupní cestu. Například schválené šablony, omezené datové zdroje, sandbox a jednoduché schvalování.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_adam",
+      "characters": [
+        {
+          "id": "adam_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "slight smile",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "Nechci z každého analytika dělat programátora ani bezpečnostního experta.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "hr_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "gentle smile",
+        "nodding"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "hr_pohovor_chatgpt",
+          "text": "To zní rozumně.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_adam",
+      "characters": [
+        {
+          "id": "adam_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "thinking",
+        "hand on chin"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "A ještě bych se jich zeptal, co už si sami postavili. Nechci jim přinášet řešení problému, který už vyřešili lépe.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "slight frown",
+        "portrait",
+        "spotlight from above",
+        "in dim light"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_olin",
+      "characters": [],
+      "visual_tags": [
+        "blank whiteboard",
+        "marker tray",
+        "no readable text",
+        "spotlight",
+        "no humans"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "",
+          "text": "OLINOVA CHYBA č. 2: Odpovídání argumentem místo zkoumání problému.",
+          "kind": "narration"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "wide",
+      "location_id": "l_zasedacka",
+      "characters": [],
+      "visual_tags": [
+        "empty meeting table",
+        "notepads and pens",
+        "water bottles",
+        "snowy window",
+        "no humans"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "",
+          "text": "Olin má pravdu, že adopce musí být dobrovolná. Ale přeskočí zjišťování konkrétních překážek.",
+          "kind": "narration"
+        },
+        {
+          "speaker_id": "",
+          "text": "Adam nejprve zjišťuje, co lidi brzdí, a teprve potom navrhuje intervenci.",
+          "kind": "narration"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "large"
+    }
+  ]
+}

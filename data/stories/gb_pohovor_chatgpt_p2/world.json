@@ -1,0 +1,156 @@
+{
+  "id": "w_gb_pohovor_chatgpt_p2",
+  "title": "Dva kandidáti, jedna židle (ChatGPT) — II. dějství: Lidé",
+  "title_i18n": {
+    "en": "Two Candidates, One Chair (ChatGPT)",
+    "de": "Zwei Kandidaten, ein Stuhl (ChatGPT)",
+    "fr": "Deux candidats, une chaise (ChatGPT)",
+    "it": "Due candidati, una sedia (ChatGPT)",
+    "ja": "二人の候補者、一つの椅子（ChatGPT）",
+    "ko": "두 명의 후보, 하나의 의자 (ChatGPT)",
+    "pl": "Dwóch kandydatów, jedno krzesło (ChatGPT)",
+    "pt-BR": "Dois candidatos, uma cadeira (ChatGPT)",
+    "ru": "Два кандидата, один стул (ChatGPT)",
+    "uk": "Два кандидати, один стілець (ChatGPT)",
+    "vi": "Hai ứng viên, một chiếc ghế (ChatGPT)"
+  },
+  "synopsis": "Dva inženýři se ucházejí o místo AI Engineera před stejnou komisí, se stejným zadáním, a nikdy se nepotkají. Olin ukazuje, co všechno dokáže postavit, Adam se ptá, co komise potřebuje.",
+  "synopsis_i18n": {
+    "en": "Two engineers apply for an AI Engineer job before the same committee with the same brief, and never meet. Olin shows everything he can build; Adam asks what the committee needs.",
+    "de": "Zwei Ingenieure bewerben sich vor demselben Gremium mit derselben Aufgabe als AI Engineer und begegnen sich nie. Olin zeigt, was er alles bauen kann; Adam fragt, was das Gremium braucht.",
+    "fr": "Deux ingénieurs postulent à un poste d'AI Engineer devant le même jury, avec le même sujet, sans jamais se croiser. Olin montre tout ce qu'il sait construire ; Adam demande ce dont le jury a besoin.",
+    "it": "Due ingegneri si candidano come AI Engineer davanti alla stessa commissione, con lo stesso compito, e non si incontrano mai. Olin mostra tutto ciò che sa costruire; Adam chiede di cosa ha bisogno la commissione.",
+    "ja": "二人のエンジニアが同じ課題で同じ面接官たちの前に立ち、AIエンジニアの職を争う。二人は一度も顔を合わせない。オリンは自分に作れるものをすべて見せ、アダムは面接官たちに何が必要かを尋ねる。",
+    "ko": "두 엔지니어가 같은 과제를 들고 같은 면접관들 앞에서 AI 엔지니어 자리에 지원하지만, 서로 마주치지 않는다. 올린은 자신이 만들 수 있는 모든 것을 보여주고, 아담은 면접관들에게 무엇이 필요한지 묻는다.",
+    "pl": "Dwóch inżynierów ubiega się o stanowisko AI Engineera przed tą samą komisją, z tym samym zadaniem, i nigdy się nie spotykają. Olin pokazuje, co potrafi zbudować; Adam pyta, czego potrzebuje komisja.",
+    "pt-BR": "Dois engenheiros disputam uma vaga de AI Engineer diante da mesma banca, com a mesma tarefa, e nunca se encontram. Olin mostra tudo o que sabe construir; Adam pergunta do que a banca precisa.",
+    "ru": "Два инженера претендуют на должность AI Engineer перед одной и той же комиссией с одним и тем же заданием и ни разу не встречаются. Олин показывает всё, что умеет построить, Адам спрашивает, что нужно комиссии.",
+    "uk": "Два інженери претендують на посаду AI Engineer перед тією самою комісією з тим самим завданням і жодного разу не зустрічаються. Олін показує все, що вміє збудувати, Адам питає, що потрібно комісії.",
+    "vi": "Hai kỹ sư cùng ứng tuyển vị trí AI Engineer trước cùng một hội đồng, cùng một đề bài, và không bao giờ gặp nhau. Olin cho thấy mọi thứ anh có thể xây dựng; Adam hỏi hội đồng cần gì."
+  },
+  "tone": "komorní, ironický, vážný, lidský",
+  "audience": "adult",
+  "language": "cs",
+  "style_id": "pohovor_lada",
+  "profile": "drama",
+  "bible": {
+    "rules": [
+      "SFW. Žádná romantika mezi postavami.",
+      "Olin a Adam se nepotkají až do rozhodnutí v VI. dějství; do té doby nikdy spolu v jednom obraze.",
+      "V každém obraze nejvýš jedna postava; komise sedí u stolu, kandidáti stojí u pultu.",
+      "Obrazovky, projekce a whiteboard bez čitelného textu; obsah whiteboardu (OLINOVA CHYBA, epilog) je jen v titulcích.",
+      "Zasedačka v české kancelářské budově jako lidová ilustrace Josefa Lady: kachlová kamna, muškáty, zasněžená vesnice za oknem."
+    ],
+    "factions": []
+  },
+  "canon": {
+    "nodes": [],
+    "constraints": [
+      "Komise vybere Adama; Olin se poprvé zastaví a neodpoví hned, a na whiteboardu zůstane pět dvojic vět."
+    ]
+  },
+  "permissions": {
+    "allowed_locations": [
+      "l_zasedacka",
+      "l_zasedacka_adam",
+      "l_zasedacka_olin"
+    ]
+  },
+  "characters": [
+    {
+      "id": "ol1n_pohovor",
+      "name": "Olin",
+      "role": "playable",
+      "gender": "m",
+      "count_tag": "1boy",
+      "human": true,
+      "description": "a Czech engineer aged 36, with short blond hair, a full blond beard, thin-framed glasses and blue-grey eyes, quick, confident, restless",
+      "base": "adult, young adult male, short blond hair, full blond beard, blue-grey eyes, glasses, youthful face, looks mid thirties, smooth skin, no wrinkles",
+      "outfits": {
+        "default": "navy blazer over a white shirt, dark trousers"
+      },
+      "photo": "a Czech engineer aged 36, with short blond hair, a full blond beard, thin-framed glasses and blue-grey eyes",
+      "tag_prompt": "adult, young adult male, short blond hair, full blond beard, blue-grey eyes, glasses, youthful face, looks mid thirties, smooth skin, no wrinkles, navy blazer over a white shirt, dark trousers",
+      "identity_level": "prompt",
+      "reference_images": []
+    },
+    {
+      "id": "adam_pohovor_chatgpt",
+      "name": "Adam",
+      "role": "playable",
+      "gender": "m",
+      "count_tag": "1boy",
+      "human": true,
+      "description": "a Czech engineer aged 33 with short neat dark brown hair, clean-shaven, warm brown eyes and a calm, attentive look, a good listener",
+      "base": "adult, young adult male, short neat dark brown hair, clean-shaven, brown eyes, no glasses, calm attentive face, looks early thirties, smooth skin",
+      "outfits": {
+        "default": "light grey crew-neck sweater over a collared shirt, dark chinos"
+      },
+      "photo": "a Czech engineer aged 33 with short neat dark brown hair, clean-shaven, warm brown eyes and a calm, attentive look",
+      "tag_prompt": "adult, young adult male, short neat dark brown hair, clean-shaven, brown eyes, no glasses, calm attentive face, looks early thirties, smooth skin, light grey crew-neck sweater over a collared shirt, dark chinos",
+      "identity_level": "prompt",
+      "reference_images": []
+    },
+    {
+      "id": "architekt_pohovor_chatgpt",
+      "name": "AI architekt",
+      "role": "playable",
+      "gender": "m",
+      "count_tag": "1boy",
+      "human": true,
+      "description": "a Czech AI architect aged 48 with a shaved head, a short dark grey goatee and sharp dark eyes, a technical authority, a little territorial",
+      "base": "adult, mature male, shaved head, short dark grey goatee, dark eyes, no glasses, sharp features, looks late forties",
+      "outfits": {
+        "default": "black turtleneck under a dark grey jacket"
+      },
+      "photo": "a Czech AI architect aged 48 with a shaved head, a short dark grey goatee and sharp dark eyes",
+      "tag_prompt": "adult, mature male, shaved head, short dark grey goatee, dark eyes, no glasses, sharp features, looks late forties, black turtleneck under a dark grey jacket",
+      "identity_level": "prompt",
+      "reference_images": []
+    },
+    {
+      "id": "hr_pohovor_chatgpt",
+      "name": "HR director",
+      "role": "playable",
+      "gender": "f",
+      "count_tag": "1girl",
+      "human": true,
+      "description": "a Czech HR director aged 45 with auburn hair in a neat low bun, green eyes and small pearl earrings, attentive and warm but firm",
+      "base": "adult, mature female, auburn hair, low bun, green eyes, pearl earrings, no glasses, looks mid forties",
+      "outfits": {
+        "default": "burgundy high-neck blouse, charcoal blazer, long charcoal skirt"
+      },
+      "photo": "a Czech HR director aged 45 with auburn hair in a neat low bun, green eyes and small pearl earrings",
+      "tag_prompt": "adult, mature female, auburn hair, low bun, green eyes, pearl earrings, no glasses, looks mid forties, burgundy high-neck blouse, charcoal blazer, long charcoal skirt",
+      "identity_level": "prompt",
+      "reference_images": []
+    }
+  ],
+  "locations": [
+    {
+      "id": "l_zasedacka",
+      "name": "Zasedačka",
+      "description": "Zasedací místnost za denního světla: kachlová kamna, muškáty, whiteboard, za oknem zasněžená vesnice.",
+      "tag_prompt": "indoors, meeting room in a Czech office building, Josef Lada folk illustration, white tiled stove in the corner, red geraniums in pots on the windowsill, big blank whiteboard, ceiling projector, glass wall, long meeting table, water bottles, untouched plate of snacks, open laptops, two wooden lecterns, window view of a snowy Czech village with pointed roofs, bright winter daylight, warm cozy light",
+      "mood": ""
+    },
+    {
+      "id": "l_zasedacka_olin",
+      "name": "Zasedačka – Olinův pult",
+      "description": "Světlo jen na levém pultu u whiteboardu, zbytek místnosti v příšeří.",
+      "tag_prompt": "indoors, meeting room in a Czech office building, Josef Lada folk illustration, white tiled stove in the corner, red geraniums in pots on the windowsill, big blank whiteboard, ceiling projector, glass wall, long meeting table, water bottles, untouched plate of snacks, open laptops, two wooden lecterns, window view of a snowy Czech village with pointed roofs, spotlight on the left lectern, warm pool of light, rest of the room in soft blue shadow, winter dusk outside",
+      "mood": ""
+    },
+    {
+      "id": "l_zasedacka_adam",
+      "name": "Zasedačka – Adamův pult",
+      "description": "Světlo jen na pravém pultu, zbytek místnosti v příšeří.",
+      "tag_prompt": "indoors, meeting room in a Czech office building, Josef Lada folk illustration, white tiled stove in the corner, red geraniums in pots on the windowsill, big blank whiteboard, ceiling projector, glass wall, long meeting table, water bottles, untouched plate of snacks, open laptops, two wooden lecterns, window view of a snowy Czech village with pointed roofs, spotlight on the right lectern, warm pool of light, rest of the room in soft blue shadow, winter dusk outside",
+      "mood": ""
+    }
+  ],
+  "gamebook": {
+    "id": "pohovor_chatgpt",
+    "node": "p2"
+  }
+}

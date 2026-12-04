@@ -1,0 +1,143 @@
+{
+  "title": "Prolog: Představení",
+  "panels": [
+    {
+      "shot": "establishing",
+      "location_id": "l_zasedacka",
+      "characters": [],
+      "visual_tags": [
+        "tiled stove",
+        "geraniums on the windowsill",
+        "snowy village outside the window",
+        "meeting table",
+        "water bottles",
+        "no humans"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium",
+      "animate": true,
+      "motion": "snow falling softly outside the window, geranium leaves trembling, static camera"
+    },
+    {
+      "shot": "wide",
+      "location_id": "l_zasedacka",
+      "characters": [],
+      "visual_tags": [
+        "two empty wooden lecterns",
+        "blank whiteboard",
+        "glass wall",
+        "no humans"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "cto_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "sitting at a meeting table",
+        "hands clasped",
+        "water bottle",
+        "open laptop"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "moderator_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "holding papers",
+        "formal expression"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "moderator_pohovor_chatgpt",
+          "text": "Máme před sebou dva kandidáty na pozici AI Engineer. Jejich úkolem bylo navrhnout software factory pro regulovanou tradingovou firmu.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "moderator_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "looking at a wristwatch",
+        "neutral expression"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "moderator_pohovor_chatgpt",
+          "text": "Oba dostali stejné zadání. Oba měli čtyři hodiny na přípravu. Oba postavili funkční prototyp.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "cto_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "slight smile",
+        "leaning back"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "cto_pohovor_chatgpt",
+          "text": "Tak se podívejme, co nám předvedou.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "wide",
+      "location_id": "l_zasedacka_olin",
+      "characters": [],
+      "visual_tags": [
+        "spotlight on an empty left lectern",
+        "dim room",
+        "no humans"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "large"
+    }
+  ]
+}

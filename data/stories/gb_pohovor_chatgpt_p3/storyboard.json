@@ -1,0 +1,606 @@
+{
+  "title": "III. dějství: Konfrontace s AI architektem",
+  "panels": [
+    {
+      "shot": "establishing",
+      "location_id": "l_zasedacka",
+      "characters": [],
+      "visual_tags": [
+        "big blank whiteboard",
+        "projector",
+        "glass wall",
+        "tiled stove",
+        "no humans"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "architekt_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "standing up from a chair",
+        "walking to a whiteboard",
+        "serious expression"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "architekt_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "standing by a whiteboard",
+        "arms crossed",
+        "stern expression"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "architekt_pohovor_chatgpt",
+          "text": "My už máme nějaké vlastní experimenty. Máme několik agentických workflow a určitou představu o cílové architektuře.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "eager expression",
+        "gesturing"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "Jasně. Ale právě proto je důležité mít centrální orchestrace. Pokud každý tým používá něco jiného, vzniká chaos.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "architekt_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "skeptical",
+        "raised eyebrow"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "architekt_pohovor_chatgpt",
+          "text": "To ale není úplně tak. My už jsme některé věci standardizovali.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "confident smile",
+        "pointing"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "Ano, ale standardizace sama o sobě neřeší problém. Potřebujete skutečně funkční systém.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "architekt_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "annoyed",
+        "arms crossed",
+        "narrowed eyes"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "architekt_pohovor_chatgpt",
+          "text": "A proč si myslíte, že to, co máme, nefunguje?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "raising a hand",
+        "defensive expression"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "To neříkám. Jen říkám, že…",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "architekt_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "stern expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "architekt_pohovor_chatgpt",
+          "text": "Ale vy jste to ještě neviděl.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "restless",
+        "open mouth",
+        "gesturing"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "To je pravda, ale z principu…",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "cto_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "neutral expression",
+        "raising a hand"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "cto_pohovor_chatgpt",
+          "text": "Pojďme dál.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "stepping back from a lectern",
+        "frustrated",
+        "looking down"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "wide",
+      "location_id": "l_zasedacka_adam",
+      "characters": [],
+      "visual_tags": [
+        "spotlight on the right lectern",
+        "blank whiteboard",
+        "dim room",
+        "no humans"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "architekt_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "standing by a whiteboard",
+        "arms crossed",
+        "stern expression"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "architekt_pohovor_chatgpt",
+          "text": "My už máme nějaké vlastní experimenty. Máme několik agentických workflow a určitou představu o cílové architektuře.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_adam",
+      "characters": [
+        {
+          "id": "adam_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "interested",
+        "slight smile"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "Výborně. Můžete mi ukázat, co už máte v produkci a co je zatím experiment?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "architekt_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "arms uncrossing",
+        "thinking"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "architekt_pohovor_chatgpt",
+          "text": "Něco máme v CI, něco běží lokálně. Zkoušíme různé modely a nástroje.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_adam",
+      "characters": [
+        {
+          "id": "adam_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "attentive",
+        "head tilted"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "A kde vidíte největší problém?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "architekt_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "serious",
+        "rubbing his chin"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "architekt_pohovor_chatgpt",
+          "text": "Konzistence. Každý si to dělá trochu jinak. A nemáme dostatečnou kontrolu nad tím, co agenti skutečně provedli.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_adam",
+      "characters": [
+        {
+          "id": "adam_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "thinking",
+        "hand on chin"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "Rozumím. Takže možná nepotřebujete další agentický framework, ale společnou provozní vrstvu a standardy pro audit a evaluaci?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "architekt_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "surprised",
+        "nodding"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "architekt_pohovor_chatgpt",
+          "text": "Přesně. To je jeden z našich směrů.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_adam",
+      "characters": [
+        {
+          "id": "adam_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "attentive",
+        "slight smile"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "To bych rád pochopil podrobněji. Které části už fungují a které byste chtěli změnit?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "architekt_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "relaxed",
+        "open palm gesture"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "architekt_pohovor_chatgpt",
+          "text": "To vám můžeme ukázat.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_adam",
+      "characters": [
+        {
+          "id": "adam_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "smile",
+        "open palm gesture"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "Skvělé. Pak můžeme porovnat váš směr s mým prototypem a najít, kde se doplňujeme.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "architekt_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "first smile",
+        "portrait",
+        "softened eyes"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_olin",
+      "characters": [],
+      "visual_tags": [
+        "blank whiteboard",
+        "marker tray",
+        "no readable text",
+        "spotlight",
+        "no humans"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "",
+          "text": "OLINOVA CHYBA č. 3: Vstoupit do cizího prostředí jako jeho opravář.",
+          "kind": "narration"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "wide",
+      "location_id": "l_zasedacka_olin",
+      "characters": [],
+      "visual_tags": [
+        "empty left lectern",
+        "spotlight",
+        "dim room",
+        "snowy window",
+        "no humans"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "",
+          "text": "Olin předpokládá, co je potřeba, aniž zná existující řešení. Adam neustupuje ze své odbornosti. Ale nejprve uzná práci ostatních a zjistí její limity.",
+          "kind": "narration"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "large"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+# Gamebook — Dva kandidáti, jedna tabule. Verze „Grok“: scénu pohovoru napsal model Grok (data/scripts/pohovor/grok.md)
+# Balík Pohovor: stejný pohovor, každý model jinak; jeden nákup (pack_pohovor_1) odemkne všechny varianty.
+# Lineární, bez voleb: pět scén hry = pět uzlů p1–p5. Repliky doslova, jen dlouhé rozdělené do více bublin.
+#
+# Prostředí (přebíjí scénickou poznámku hry): malá zasedačka na vesmírné stanici na oběžné dráze. Země v kulatém okně,
+# velký whiteboard s magnetickými fixy, madla, beztížné kapky vody, dveře s kolem přechodové komory, za nimi čekají kandidáti.
+# Styl: pohovor_manga (černobílá manga, rastry, tuš).
+#
+# Postavy: Marek = neúspěšný kandidát, kreslený jako Olin (sdílená postava ol1n_pohovor, v tomto světě jménem Marek):
+# krátké blond vlasy, plnovous, brýle, vypadá pod 40. Tomáš = úspěšný, tmavé vlasy, oholený, bez brýlí.
+# Komise: AI Lead (muž 40, klidný, unavený), Platform Lead (pragmatická žena), Engineering Manager (mladší, zvědavý).
+#
+# Kreslí se z `script` (m0/gamebook.py draft): `say` = replika ve vlastním panelu mluvčího, `see` = scénická poznámka
+# jako obraz, `caption` = nadpis na tabuli nebo vypravěč, nikdy kreslený text. Nikdy dva lidé v jednom obraze.
+# Světlo podle hry: kdo nemluví, stojí v polostínu a jen naslouchá (tagy half in shadow / spotlight).
+# Žádný čitelný text na tabuli, papírech ani obrazovkách; nadpisy „Software Factory“ atd. jen v titulku.
+
+schema: 1
+id: pohovor_grok
+title: "Dva kandidáti, jedna tabule (Grok)"
+title_i18n: {de: "Zwei Kandidaten, eine Tafel (Grok)", en: "Two Candidates, One Whiteboard (Grok)", fr: "Deux candidats, un tableau (Grok)", it: "Due candidati, una lavagna (Grok)", ja: "二人の候補者、一枚のホワイトボード（Grok）", ko: "두 명의 지원자, 하나의 화이트보드 (Grok)", pl: "Dwóch kandydatów, jedna tablica (Grok)", pt-BR: "Dois candidatos, um quadro (Grok)", ru: "Два кандидата, одна доска (Grok)", uk: "Два кандидати, одна дошка (Grok)", vi: "Hai ứng viên, một tấm bảng (Grok)"}
+world: w_pohovor_grok
+audience: adult
+language: cs
+style_id: pohovor_manga
+profile: drama
+product_id: pack_pohovor_1
+start: p1
+
+premise: >
+  Malá zasedačka na vesmírné stanici, Země v okně, čtyřicet minut na case study. Dva kandidáti na jedno místo:
+  Marek přijde s hotovou architekturou, Tomáš se nejdřív ptá, co už běží a co nejvíc bolí.
+
+characters: [ol1n_pohovor, tomas_pohovor_grok, ailead_pohovor_grok, platform_pohovor_grok, em_pohovor_grok]
+
+locations:
+  - {id: l_zasedacka, name: Zasedačka na stanici, description: "Země v kulatém okně, whiteboard, madla, kapky vody"}
+  - {id: l_dvere, name: Dveře s kolem, description: "dveře přechodové komory, za nimi čekají kandidáti"}
+  - {id: l_konec, name: Zasedačka – zhasínání, description: "tabule plná diagramů proti čtyřem boxům"}
+
+draft:
+  speakers: {Marek: marek, Tomáš: tomas, AI Lead: ai, Platform Lead: platform, Engineering Manager: em}
+  faces:
+    marek: [[eager expression, spotlight], [talking fast, open mouth, spotlight], [confident smile, spotlight]]
+    tomas: [[calm expression, spotlight], [thoughtful expression, spotlight], [slight smile, spotlight]]
+    ai: [[calm expression, tired eyes], [serious expression, looking at another], [slight nod, tired eyes]]
+    platform: [[serious expression, looking at another], [raised eyebrow, arms crossed], [pragmatic expression, looking at another]]
+    em: [[curious expression, looking at another], [interested expression, head tilt], [slight smile, looking at another]]
+  speaking: {ai: [upper body, sitting at a table, from front], platform: [upper body, sitting at a table, from front], em: [upper body, sitting at a table, from front], default: [upper body, standing, from front]}
+
+nodes:
+  p1:
+    title: "Vstup"
+    location: l_zasedacka
+    cast: {marek: ol1n_pohovor, tomas: tomas_pohovor_grok, ai: ailead_pohovor_grok, platform: platform_pohovor_grok, em: em_pohovor_grok}
+    next: p2
+    script:
+      - {see: "Malá zasedačka na stanici na oběžné dráze. Uprostřed velký whiteboard, v kulatém okně Země. U stolu sedí tři lidé.", shot: establishing, tags: [big round window, Earth from orbit, large blank whiteboard, long table, floating water droplets], gap: medium, animate: "Earth slowly turning in the round window, water droplets drifting in the air"}
+      - {see: "Dveře s kolem přechodové komory. Za nimi čekají dva kandidáti.", shot: medium, loc: l_dvere, caption: "Když mluví jeden, druhý stojí v polostínu a jen naslouchá. Střídají se.", tags: [round airlock hatch door, big locking wheel, handrails, closed door, dim light]}
+      - {say: ai, text: "Máme 40 minut. Case study jste oba dostali. Chceme vidět, jak přemýšlíte. Kdo začne?", tags: [looking down at papers, calm, tired eyes]}
+      - {say: marek, text: "Já. Mám připravenou prezentaci.", tags: [standing up quickly, holding a marker, eager expression, spotlight]}
+      - {say: tomas, text: "Já bych nejdřív rád pochopil, kde jste teď. Ale klidně ať začne Marek.", pose: [upper body, sitting, from front], tags: [calm expression, still seated, open hand gesture]}
+      - {see: "Marek jde k tabuli.", shot: medium, who: marek, tags: [walking to a whiteboard, holding a marker, from side, spotlight]}
+      - {see: "Tomáš zůstává sedět a jen pozoruje.", shot: medium, who: tomas, tags: [sitting at a table, half in shadow, watching quietly, hands resting on the table]}
+
+  p2:
+    title: "Marek"
+    location: l_zasedacka
+    cast: {marek: ol1n_pohovor, tomas: tomas_pohovor_grok, ai: ailead_pohovor_grok, platform: platform_pohovor_grok, em: em_pohovor_grok}
+    next: p3
+    script:
+      - {see: "Zasedačka. Na tabuli zatím nic.", shot: establishing, tags: [large blank whiteboard, magnetic markers, big round window, Earth from orbit, floating water droplets], gap: medium}
+      - {see: "Marek už píše na tabuli velké nadpisy.", shot: medium, who: marek, caption: "Software Factory · Agent Orchestration · Governance Layer…", tags: [standing at a whiteboard, drawing big boxes with a marker, spotlight, energetic, from side]}
+      - {say: marek, text: "Takže software factory pro mě není pipeline. Je to protokol, jak spolu agenti mluví, jak sdílí kontext a jak se předává ownership. Tady je moje architektura…", tags: [talking fast, pointing at a whiteboard, spotlight]}
+      - {see: "Kreslí velké diagramy, mluví rychle.", shot: close-up, tags: [a hand holding a marker, crowded whiteboard, big boxes and arrows, no readable text]}
+      - {say: marek, text: "Senior engineer, co nevěří agentům – to je klasika. Já bych ho přesvědčil tím, že mu ukážu evals a audit trail.", tags: [confident smile, gesturing, spotlight]}
+      - {say: marek, text: "Early adopter, co generuje obří PR – tomu bych dal guardrails. Non-engineer, co si postavil recon tool na laptopu – tomu bych dal guarded path…", tags: [talking fast, counting on fingers, spotlight]}
+      - {see: "AI Lead se podívá na hodinky. Marek si toho nevšimne.", shot: close-up, who: ai, tags: [glancing at a wristwatch, sitting at a table, tired expression]}
+      - {say: ai, text: "Máme jen 40 minut.", tags: [quiet, tired eyes, looking at another]}
+      - {say: marek, text: "Jasně, jen ještě rychle governance… Když agent napíše kód, autor je pořád člověk, který to schválil. Audit trail musí být…", tags: [not stopping, turned to a whiteboard, talking fast, spotlight]}
+      - {say: platform, text: "Co už u nás teď běží?", tags: [arms crossed, raised eyebrow, pragmatic expression]}
+      - {say: marek, text: "To nevím, ale obecně je potřeba…", tags: [pausing, marker raised, uncertain expression, spotlight]}
+      - {see: "A zase kreslí.", shot: close-up, tags: [a hand drawing an arrow, crowded whiteboard, no readable text]}
+      - {say: em, text: "Jak bys přistoupil k tomu, že polovina týmu agenty používá a polovina ne?", tags: [curious expression, head tilt, looking at another]}
+      - {say: marek, text: "Musí se sjednotit setup. Sdílené prompty, společné evals…", tags: [talking fast, turned to a whiteboard, spotlight]}
+      - {see: "Mluví dál, tabule se plní.", shot: wide, tags: [whiteboard filling up with diagrams, boxes and arrows everywhere, no readable text, big round window, Earth from orbit, floating water droplets]}
+      - {see: "Tomáš sedí v polostínu a jen naslouchá.", shot: medium, who: tomas, tags: [half in shadow, listening quietly, calm expression, sitting at a table]}
+      - {see: "Po 18 minutách.", shot: wide, caption: "Po 18 minutách", tags: [big round window, Earth from orbit, sunlight moving across the Earth, floating water droplets], animate: "Earth slowly turning in the round window, water droplets drifting"}
+      - {say: ai, text: "Děkujeme. Tomáši?", tags: [calm, tired eyes, looking to the side]}
+
+  p3:
+    title: "Tomáš"
+    location: l_zasedacka
+    cast: {marek: ol1n_pohovor, tomas: tomas_pohovor_grok, ai: ailead_pohovor_grok, platform: platform_pohovor_grok, em: em_pohovor_grok}
+    next: p4
+    script:
+      - {see: "Tabule plná Markových diagramů. Země za oknem se pootočila.", shot: establishing, tags: [crowded whiteboard, dense diagrams, big round window, Earth from orbit, floating water droplets], gap: medium}
+      - {see: "Tomáš vstane, k tabuli jde pomalu, fixu zatím nebere.", shot: medium, who: tomas, tags: [standing up slowly, empty hands, calm expression, spotlight]}
+      - {see: "Marek ustoupí do polostínu a naslouchá.", shot: medium, who: marek, tags: [standing in half shadow, arms crossed, listening, marker in hand]}
+      - {say: tomas, text: "Než začnu cokoliv kreslit… můžu se vás na tři věci zeptat?", tags: [calm expression, hands open, spotlight]}
+      - {say: ai, text: "Ano.", tags: [nodding, slightly surprised]}
+      - {say: tomas, text: "Co už z té „factory“ reálně běží? I když je to jen pár skriptů nebo interní bot.", tags: [raising one finger, calm expression, spotlight]}
+      - {say: tomas, text: "Která z těch bolestí, co jste napsali v case study, vás teď bolí nejvíc?", tags: [raising two fingers, thoughtful expression, spotlight]}
+      - {say: tomas, text: "A co by se stalo, kdybychom za 90 dní nedodali skoro nic viditelného pro inženýry – jen infrastrukturu?", tags: [raising three fingers, serious expression, spotlight]}
+      - {see: "Ticho. AI Lead se podívá na Platform Lead.", shot: close-up, who: ai, tags: [silence, glancing to the side, thoughtful expression, sitting at a table]}
+      - {say: ai, text: "Momentálně máme…", tags: [thinking, explaining, calm]}
+      - {see: "Mluví dvě tři minuty o tom, co mají. Tomáš si zapisuje na okraj tabule.", shot: medium, who: tomas, tags: [standing by a whiteboard, making small notes with a marker, listening, nodding]}
+      - {say: tomas, text: "Díky. Takže největší bolest je teď ten senior na trading platformě a absence audit trailu. A non-engineering lidi už začínají stavět věci mimo dohled.", tags: [calm expression, summarizing, spotlight]}
+      - {see: "Teprve teď bere fixu.", shot: close-up, tags: [a hand picking up a marker, magnetic marker holder, whiteboard edge, floating water droplet]}
+      - {say: tomas, text: "Já bych první tři měsíce nepostavil „factory“. Postavil bych jen jednu úzkou věc:", tags: [holding a marker, calm expression, spotlight]}
+      - {say: tomas, text: "Sandboxovaný agent, který smí sahat jen na jeden konkrétní repozitář, všechno loguje, a výstup musí projít lidským review s explicitním „já jsem to četl“.", tags: [holding a marker, explaining, spotlight]}
+      - {see: "Kreslí velmi malý, jednoduchý diagram – jen 4 boxy.", shot: close-up, tags: [a hand holding a marker, four small simple boxes, connecting arrows, whiteboard, lots of empty space, no readable text]}
+      - {say: tomas, text: "Tady je, proč to řeší ty dvě největší bolesti…", tags: [pointing at a whiteboard, calm expression, spotlight]}
+      - {see: "Mluví čtyři minuty, pak se zastaví.", shot: medium, who: em, tags: [listening attentively, chin on hand, sitting at a table, curious expression]}
+      - {say: tomas, text: "Chcete, abych šel hlouběji do evals, nebo do toho, jak bych přesvědčil toho seniora, nebo do non-engineer path?", tags: [open hand gesture, looking at another, spotlight]}
+      - {say: platform, text: "Jak bys přesvědčil seniora, co nechce?", tags: [arms crossed, serious expression, looking at another]}
+      - {say: tomas, text: "Nejdřív bych s ním strávil dva dny. Nechal bych ho, ať mi ukáže tři místa, kde mu agenti naposledy rozbili invarianty.", tags: [calm expression, thoughtful, spotlight]}
+      - {say: tomas, text: "Pak bych ty samé scénáře pustil přes můj sandbox a ukázal mu diff + eval score. Až když uvidí, že to umí chytit to, co on chytá, teprve bych mu nabídl, ať to zkusí na jednom malém ticketu.", tags: [explaining, gesturing with a marker, spotlight]}
+      - {say: tomas, text: "Žádný mandate. Jen důkaz.", shot: close-up, tags: [slight smile, quiet, spotlight]}
+      - {see: "AI Lead pomalu přikývne.", shot: close-up, who: ai, tags: [slow nod, faint smile, tired eyes, sitting at a table]}
+
+  p4:
+    title: "Střídání"
+    location: l_zasedacka
+    cast: {marek: ol1n_pohovor, tomas: tomas_pohovor_grok, ai: ailead_pohovor_grok, platform: platform_pohovor_grok, em: em_pohovor_grok}
+    next: p5
+    script:
+      - {see: "Zasedačka. Na tabuli vedle sebe velké diagramy a čtyři malé boxy.", shot: establishing, tags: [whiteboard, dense diagrams, four small boxes, big round window, Earth from orbit, handrails], gap: medium}
+      - {see: "Marek znovu u tabule, už nervózní.", shot: medium, who: marek, tags: [standing at a crowded whiteboard, nervous expression, sweat drop, spotlight]}
+      - {see: "Tomáš v polostínu naslouchá.", shot: medium, who: tomas, tags: [half in shadow, listening, calm expression, sitting]}
+      - {say: marek, text: "Já bych to stejně postavil šíř. Protože adopce musí jít napříč…", tags: [nervous expression, gesturing wide, spotlight]}
+      - {say: marek, text: "Když jste zmínili legal a HR, tak já mám příklad ze své firmy – servisák si teď sám generuje skripty a…", tags: [talking fast, eager expression, spotlight]}
+      - {say: ai, text: "A jak to řešíte u vás s compliance?", tags: [interrupting, raised hand, calm, looking at another]}
+      - {say: marek, text: "No… zatím nijak oficiálně, ale ten princip je stejný…", tags: [hesitant, looking away, spotlight]}
+      - {see: "Střídají se. Marek ustoupí do polostínu.", shot: medium, who: marek, tags: [stepping back into half shadow, marker in hand, downcast expression]}
+      - {say: tomas, text: "Když jste zmínili legal a HR – jak to teď u vás vypadá? Mají už nějaké AI nástroje, nebo je to zatím divoký západ?", tags: [curious expression, calm, spotlight]}
+      - {say: tomas, text: "A kdo je u vás ten člověk, který by musel říct „ano, tohle smí jít do produkce“?", tags: [thoughtful expression, looking at another, spotlight]}
+      - {see: "AI Lead a Platform Lead se dívají na sebe a začínají mluvit.", shot: medium, who: ai, tags: [glancing to the side, starting to talk, gesturing, sitting at a table]}
+      - {see: "Platform Lead vysvětluje.", shot: medium, who: platform, tags: [talking, explaining with hands, engaged expression, sitting at a table]}
+      - {see: "Tomáš jen poslouchá a občas se doptá.", shot: medium, who: tomas, tags: [listening, nodding, making small notes with a marker, calm expression]}
+
+  p5:
+    title: "Konec"
+    location: l_zasedacka
+    cast: {marek: ol1n_pohovor, tomas: tomas_pohovor_grok, ai: ailead_pohovor_grok, platform: platform_pohovor_grok, em: em_pohovor_grok}
+    ending: good
+    script:
+      - {see: "Zasedačka. Čas vypršel.", shot: establishing, tags: [long table, empty chairs, whiteboard, big round window, Earth from orbit, floating water droplets], gap: medium}
+      - {say: ai, text: "Čas. Děkujeme oběma.", tags: [calm, tired eyes, putting papers together]}
+      - {see: "Krátká porada u stolu.", shot: close-up, tags: [papers on a table, tablet, floating water droplets, big round window, Earth from orbit]}
+      - {see: "Pak vstane.", shot: medium, who: ai, tags: [standing up from a table, papers in hand, calm expression]}
+      - {say: ai, text: "Máme rozhodnutí.", pose: [upper body, standing, from front], tags: [serious expression, looking at another]}
+      - {say: ai, text: "Marek – jsi technicky silný, máš vizi, umíš stavět. Ale dnes jsi k nám přišel s hotovou odpovědí.", pose: [upper body, standing, from front], tags: [calm, serious expression, looking at another]}
+      - {say: ai, text: "My jsme ti dali case study, abychom viděli, jak přemýšlíš s námi, ne za nás.", pose: [upper body, standing, from front], tags: [calm, tired eyes, looking at another]}
+      - {see: "Marek mlčí.", shot: close-up, who: marek, tags: [half in shadow, frozen, tight jaw, looking down]}
+      - {say: ai, text: "Tomáši – ty jsi nejdřív přišel o mapu. Pak jsi navrhl malou věc, která bolí právě teď. A pořád jsi nechával prostor, abychom tě mohli opravit.", pose: [upper body, standing, from front], tags: [faint smile, looking to the side]}
+      - {say: ai, text: "Vítěz je Tomáš.", shot: close-up, pose: [upper body, standing, from front], tags: [calm, final, tired eyes]}
+      - {see: "Světla pomalu zhasínají.", shot: wide, loc: l_konec, tags: [lights dimming, glowing Earth in a round window, floating water droplets], gap: medium, animate: "lights slowly dimming, water droplets drifting in the Earth glow"}
+      - {see: "Marek stojí u tabule plné diagramů.", shot: medium, who: marek, loc: l_konec, tags: [standing alone, crowded whiteboard, dense diagrams, half in shadow, from side, dim light]}
+      - {see: "Tomáš sedí a má na tabuli jen čtyři boxy a spoustu poznámek z jejich odpovědí.", shot: medium, who: tomas, loc: l_konec, tags: [sitting at a table, calm expression, whiteboard behind him, four small boxes, many small notes, dim light]}
+      - {see: "Tma.", shot: wide, loc: l_konec, tags: [darkness, whiteboard, dense diagrams, four small boxes, no readable text, faint Earth glow], gap: large}

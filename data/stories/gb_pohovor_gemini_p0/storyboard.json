@@ -1,0 +1,364 @@
+{
+  "title": "Jednání I: Rámec a zadání",
+  "panels": [
+    {
+      "shot": "establishing",
+      "location_id": "l_stanford",
+      "characters": [],
+      "visual_tags": [
+        "empty seminar room",
+        "palm trees in the window",
+        "big blank whiteboard",
+        "laptops on a long table",
+        "blinking red recording light",
+        "no humans",
+        "no humans"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium",
+      "animate": true,
+      "motion": "red recording light blinking, palm leaves swaying outside, sunlight flickering"
+    },
+    {
+      "shot": "wide",
+      "location_id": "l_stanford_olin",
+      "characters": [],
+      "visual_tags": [
+        "harsh hot pink light",
+        "acid yellow glare",
+        "whiteboard full of arrows",
+        "scattered markers",
+        "no humans",
+        "no humans"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "",
+          "text": "Olinův běh.",
+          "kind": "narration"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_stanford_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "standing at a whiteboard",
+        "drawing with a marker",
+        "dense diagram of boxes and arrows",
+        "intense focus",
+        "from side"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_stanford_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "confident grin",
+        "pointing at the whiteboard",
+        "holding a marker"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "Takže já to vidím jednoduše – AI adopce je obrovský téma, nedá se to zúžit na jednu krabičku.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_stanford_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "proud expression",
+        "tapping the whiteboard",
+        "marker in hand"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "Tady mám svoji továrnu, funguje mi lokálně, stavím na tom celé věci a mám to promyšlené do šroubku.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_stanford_olin",
+      "characters": [
+        {
+          "id": "architekt_pohovor_gemini"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a table",
+        "from front",
+        "raised eyebrow",
+        "fingers steepled",
+        "laptop open"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "architekt_pohovor_gemini",
+          "text": "Zajímavý. Ale připomeňme si kontext – regulovaný trading, reálné peníze, auditní stopa. Jak tohle sedí na to, co teď řeší naše týmy?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_stanford_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "shrugging",
+        "self-assured smile",
+        "marker in hand"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "No já to beru jako svojí prezentaci a cross-team pozici, tak ukazuju, jak to má vypadat správně.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_stanford_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "dismissive hand wave",
+        "looking at the whiteboard"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "Vlastně ani nevidím důvod se vracet k tomu, co už je, když chceme postavit továrnu.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_stanford_olin",
+      "characters": [],
+      "visual_tags": [
+        "hand writing in a notebook",
+        "blinking red recording light",
+        "laptop edge",
+        "pen"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "wide",
+      "location_id": "l_stanford",
+      "characters": [],
+      "visual_tags": [
+        "dark room",
+        "lights off",
+        "faint window glow",
+        "silhouettes of palm trees",
+        "no humans",
+        "no humans"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "large"
+    },
+    {
+      "shot": "wide",
+      "location_id": "l_stanford_karel",
+      "characters": [],
+      "visual_tags": [
+        "calm turquoise light",
+        "tidy whiteboard with two columns",
+        "orderly table",
+        "soft shadows",
+        "no humans",
+        "no humans"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "",
+          "text": "Karlův běh.",
+          "kind": "narration"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_stanford_karel",
+      "characters": [
+        {
+          "id": "karel_pohovor_gemini"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "calm expression",
+        "looking at another",
+        "hands relaxed"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "karel_pohovor_gemini",
+          "text": "Díky. Než půjdu do detailu, chci si ověřit jednu věc: zadání mluví o tom, že jsem měsíc poslouchal lidi od tradingu přes compliance až po ops.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_stanford_karel",
+      "characters": [
+        {
+          "id": "karel_pohovor_gemini"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "attentive expression",
+        "open palm gesture",
+        "head tilted"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "karel_pohovor_gemini",
+          "text": "Chci navrhnout továrnu, která jim pomůže, aniž by rozbila order handling nebo audit. Souhlasí tenhle fokus?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_stanford_karel",
+      "characters": [
+        {
+          "id": "compliance_pohovor_gemini"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a table",
+        "from front",
+        "nodding",
+        "serious expression",
+        "pen in hand"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "compliance_pohovor_gemini",
+          "text": "Přesně tak. Nejvíc nás pálí důvěra seniorů a bezpečnost změn.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_stanford_karel",
+      "characters": [
+        {
+          "id": "karel_pohovor_gemini"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "slight smile",
+        "raising two fingers",
+        "standing at a tidy whiteboard"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "karel_pohovor_gemini",
+          "text": "Super, tak ukážu jen dva pilíře do hloubky – bezpečné hranice a adopci – a zbytek nechám na diskuzi.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_stanford_karel",
+      "characters": [],
+      "visual_tags": [
+        "hand drawing two clean columns",
+        "blue marker",
+        "tidy whiteboard",
+        "calm light"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "large"
+    }
+  ]
+}

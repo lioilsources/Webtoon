@@ -1,0 +1,131 @@
+{
+  "id": "w_gb_pohovor_claude_p3",
+  "title": "Dvě tabule (Claude) — Obraz třetí: Právníci a personalisté",
+  "title_i18n": {
+    "de": "Zwei Tafeln (Claude)",
+    "en": "Two Whiteboards (Claude)",
+    "fr": "Deux tableaux (Claude)",
+    "it": "Due lavagne (Claude)",
+    "ja": "二枚のホワイトボード（Claude）",
+    "ko": "두 개의 화이트보드 (Claude)",
+    "pl": "Dwie tablice (Claude)",
+    "pt-BR": "Dois quadros (Claude)",
+    "ru": "Две доски (Claude)",
+    "uk": "Дві дошки (Claude)",
+    "vi": "Hai tấm bảng (Claude)"
+  },
+  "synopsis": "Dva uchazeči, stejná praxe, stejný materiál a stejná komise v zasedačce uvnitř bezprašné místnosti. Každé kolo pohovoru se hraje dvakrát a liší se jen tím, co kdo udělá s tím, co mu komise řekne.",
+  "synopsis_i18n": {
+    "de": "Zwei Bewerber, gleiche Erfahrung, gleiches Material und dieselbe Kommission in einem Besprechungsraum mitten im Reinraum. Jede Runde des Vorstellungsgesprächs wird zweimal gespielt und unterscheidet sich nur darin, was jeder mit dem macht, was ihm die Kommission sagt.",
+    "en": "Two candidates, the same experience, the same material and the same panel, in a meeting room inside a cleanroom. Every round of the interview is played twice, and the only difference is what each of them does with what the panel tells him.",
+    "fr": "Deux candidats, la même expérience, le même matériel et le même jury, dans une salle de réunion au cœur d'une salle blanche. Chaque tour de l'entretien se joue deux fois, et seule change la façon dont chacun utilise ce que le jury lui dit.",
+    "it": "Due candidati, la stessa esperienza, lo stesso materiale e la stessa commissione, in una sala riunioni dentro una camera bianca. Ogni round del colloquio si recita due volte e cambia solo ciò che ciascuno fa di quello che la commissione gli dice.",
+    "ja": "同じ経歴、同じ資料、同じ面接官。クリーンルームの中の会議室で、二人の候補者が面接を受ける。各場面は二度演じられ、違うのは面接官の言葉を二人がどう受け止めるかだけ。",
+    "ko": "같은 경력, 같은 자료, 같은 면접관. 클린룸 안 회의실에서 두 지원자가 면접을 본다. 모든 장면은 두 번 연기되고, 다른 것은 면접관의 말을 각자 어떻게 다루느냐뿐이다.",
+    "pl": "Dwóch kandydatów, to samo doświadczenie, ten sam materiał i ta sama komisja, w sali narad wewnątrz pomieszczenia czystego. Każda runda rozmowy rozgrywa się dwa razy, a różni się tylko tym, co każdy zrobi z tym, co powie mu komisja.",
+    "pt-BR": "Dois candidatos, a mesma experiência, o mesmo material e a mesma banca, numa sala de reuniões dentro de uma sala limpa. Cada rodada da entrevista é encenada duas vezes, e só muda o que cada um faz com o que a banca lhe diz.",
+    "ru": "Два кандидата, одинаковый опыт, одинаковые материалы и одна и та же комиссия в переговорной внутри чистой комнаты. Каждый раунд собеседования разыгрывается дважды, и разница лишь в том, что каждый делает с тем, что ему говорит комиссия.",
+    "uk": "Два кандидати, однаковий досвід, однакові матеріали й та сама комісія в переговорній усередині чистої кімнати. Кожен раунд співбесіди розігрується двічі, і різниця лише в тому, що кожен робить із тим, що йому каже комісія.",
+    "vi": "Hai ứng viên, cùng kinh nghiệm, cùng tài liệu và cùng một hội đồng, trong phòng họp bên trong một phòng sạch. Mỗi vòng phỏng vấn được diễn hai lần, và chỉ khác ở chỗ mỗi người làm gì với điều hội đồng nói với mình."
+  },
+  "tone": "komorní, přesný, ironický, lidský",
+  "audience": "adult",
+  "language": "cs",
+  "style_id": "pohovor_vektor",
+  "profile": "drama",
+  "bible": {
+    "rules": [
+      "SFW. Žádná romantika. Pracovní pohovor, nikdo nikomu neubližuje.",
+      "Vševěd a Zeptal nikdy spolu v jednom obraze; kdo nehraje, v obraze není.",
+      "Všichni v bílých overalech pro bezprašnou místnost s kuklou staženou dozadu, aby byl vidět obličej a vlasy; žádné roušky.",
+      "Tabule, zápisník, notebook a zadání na stěně bez čitelného textu; slova z tabule jsou jen v titulcích.",
+      "Nápověda je hlas z budky, nikdy postava v obraze: jen titulek."
+    ],
+    "factions": []
+  },
+  "canon": {
+    "nodes": [],
+    "constraints": [
+      "Komise vybere Zeptala. Vševěd v prázdné zasedačce smaže svých dvanáct témat, napíše tři otázky a zápisník si nechá v kapse."
+    ]
+  },
+  "permissions": {
+    "allowed_locations": [
+      "l_zasedacka_krabice",
+      "l_zasedacka_sipky"
+    ]
+  },
+  "characters": [
+    {
+      "id": "ol1n_pohovor",
+      "name": "Vševěd",
+      "role": "playable",
+      "gender": "m",
+      "count_tag": "1boy",
+      "human": true,
+      "description": "a Czech engineer aged 36, with short blond hair, a full blond beard, thin-framed glasses and blue-grey eyes, quick, confident, restless",
+      "base": "adult, young adult male, short blond hair, full blond beard, blue-grey eyes, glasses, youthful face, looks mid thirties, smooth skin, no wrinkles",
+      "outfits": {
+        "default": "white cleanroom coverall, hood pulled back so the face and hair stay visible, blue nitrile gloves"
+      },
+      "photo": "a Czech engineer aged 36, with short blond hair, a full blond beard, thin-framed glasses and blue-grey eyes",
+      "tag_prompt": "adult, young adult male, short blond hair, full blond beard, blue-grey eyes, glasses, youthful face, looks mid thirties, smooth skin, no wrinkles, white cleanroom coverall, hood pulled back so the face and hair stay visible, blue nitrile gloves",
+      "identity_level": "prompt",
+      "reference_images": []
+    },
+    {
+      "id": "zeptal_pohovor_claude",
+      "name": "Zeptal",
+      "role": "playable",
+      "gender": "m",
+      "count_tag": "1boy",
+      "human": true,
+      "description": "a Czech engineer aged 38, with short neatly combed dark brown hair, clean-shaven, no glasses, calm brown eyes, attentive, unhurried, a listener",
+      "base": "adult, young adult male, short neatly combed dark brown hair, clean-shaven, no beard, no glasses, brown eyes, calm attentive face, looks late thirties, smooth skin, no wrinkles",
+      "outfits": {
+        "default": "white cleanroom coverall, hood pulled back so the face and hair stay visible, blue nitrile gloves"
+      },
+      "photo": "a Czech engineer aged 38, with short neatly combed dark brown hair, clean-shaven, no glasses and calm brown eyes",
+      "tag_prompt": "adult, young adult male, short neatly combed dark brown hair, clean-shaven, no beard, no glasses, brown eyes, calm attentive face, looks late thirties, smooth skin, no wrinkles, white cleanroom coverall, hood pulled back so the face and hair stay visible, blue nitrile gloves",
+      "identity_level": "prompt",
+      "reference_images": []
+    },
+    {
+      "id": "personalistka_pohovor_claude",
+      "name": "Personalistka",
+      "role": "playable",
+      "gender": "f",
+      "count_tag": "1girl",
+      "human": true,
+      "description": "a Czech HR manager aged 34, with long dark auburn hair tied in a low ponytail, warm brown eyes and a friendly, watchful face",
+      "base": "adult, young adult female, long dark auburn hair, low ponytail, brown eyes, friendly face, no glasses, looks mid thirties",
+      "outfits": {
+        "default": "white cleanroom coverall, hood pulled back so the face and hair stay visible, blue nitrile gloves"
+      },
+      "photo": "a Czech HR manager aged 34, with long dark auburn hair tied in a low ponytail and warm brown eyes",
+      "tag_prompt": "adult, young adult female, long dark auburn hair, low ponytail, brown eyes, friendly face, no glasses, looks mid thirties, white cleanroom coverall, hood pulled back so the face and hair stay visible, blue nitrile gloves",
+      "identity_level": "prompt",
+      "reference_images": []
+    }
+  ],
+  "locations": [
+    {
+      "id": "l_zasedacka_sipky",
+      "name": "Zasedačka – levá tabule",
+      "description": "Levá, Vševědova tabule plná šipek a krabic.",
+      "tag_prompt": "indoors, meeting room inside a pharmaceutical cleanroom, white and teal walls, glass partition walls, a sealed airlock door with a round pressure gauge, laminar flow ceiling panels, a long brushed steel table, white steel chairs, two white whiteboards side by side on the wall, sterile, bright even light, clean floor, the left whiteboard densely covered in arrows and boxes pointing everywhere, illegible marks, no letters",
+      "mood": ""
+    },
+    {
+      "id": "l_zasedacka_krabice",
+      "name": "Zasedačka – pravá tabule",
+      "description": "Pravá, Zeptalova tabule s jednou krabicí a třemi výstupy.",
+      "tag_prompt": "indoors, meeting room inside a pharmaceutical cleanroom, white and teal walls, glass partition walls, a sealed airlock door with a round pressure gauge, laminar flow ceiling panels, a long brushed steel table, white steel chairs, two white whiteboards side by side on the wall, sterile, bright even light, clean floor, the right whiteboard with a single box and three arrows, a few short marks, lots of white space, no letters",
+      "mood": ""
+    }
+  ],
+  "gamebook": {
+    "id": "pohovor_claude",
+    "node": "p3"
+  }
+}

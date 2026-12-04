@@ -1,0 +1,720 @@
+{
+  "title": "IV. dějství: Prototyp",
+  "panels": [
+    {
+      "shot": "establishing",
+      "location_id": "l_zasedacka",
+      "characters": [],
+      "visual_tags": [
+        "ceiling projector beam",
+        "bright blank projection screen",
+        "meeting table",
+        "laptops",
+        "no humans"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium",
+      "animate": true,
+      "motion": "dust motes drifting in the projector beam, static camera"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "moderator_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "polite smile",
+        "holding papers"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "moderator_pohovor_chatgpt",
+          "text": "Přejdeme k prototypu. Ukažte nám, co jste vytvořili.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "grabbing a laptop",
+        "eager expression",
+        "typing fast"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "pointing at a projection",
+        "eager expression"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "Tady mám kompletní workflow. Planner rozdělí úlohu, implementer vytvoří kód, reviewer provede kontrolu.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "proud smile",
+        "hand on a laptop"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "Je tu persistentní kontext, evaluace, konfigurace modelů. Všechno jsem postavil pomocí Claude.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "architekt_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "skeptical",
+        "arms crossed"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "architekt_pohovor_chatgpt",
+          "text": "Jak jste ověřoval kvalitu výstupu?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "talking fast",
+        "counting on fingers"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "Máme testy, review agenta, kontrolu výsledků.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "architekt_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "raised eyebrow",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "architekt_pohovor_chatgpt",
+          "text": "A reviewer je nezávislý na implementerovi?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "confident smile"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "Ano, je to jiná role.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "architekt_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "stern expression",
+        "narrowed eyes"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "architekt_pohovor_chatgpt",
+          "text": "Ale používá stejný model a stejné instrukce?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "awkward smile",
+        "scratching his head"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "To můžeme upravit.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "cto_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "hands clasped",
+        "serious expression"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "cto_pohovor_chatgpt",
+          "text": "Co byste v prvních devadesáti dnech nasadil?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "eager expression",
+        "sweeping gesture"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "V podstatě celý systém bych postupně rozšířil…",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "cto_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "thinking",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "cto_pohovor_chatgpt",
+          "text": "A co byste zatím nedělal?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_olin",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "hesitant",
+        "shrugging"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "To je těžké říct. Všechno má nějakou hodnotu.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "wide",
+      "location_id": "l_zasedacka_olin",
+      "characters": [],
+      "visual_tags": [
+        "crowded projection of boxes and arrows",
+        "no readable text",
+        "laptop on a lectern",
+        "no humans"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium",
+      "animate": true,
+      "motion": "more boxes and arrows appearing on the projection, static camera"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_adam",
+      "characters": [],
+      "visual_tags": [
+        "hand opening a laptop",
+        "lectern",
+        "spotlight",
+        "no readable text"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka_adam",
+      "characters": [
+        {
+          "id": "adam_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "calm expression",
+        "hand on a laptop"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "Já jsem záměrně postavil jen jednu úzkou část.",
+          "kind": "speech"
+        },
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "Workflow, které vezme úlohu, provede změnu v testovacím repozitáři a připraví pull request s doloženými výsledky.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "architekt_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "skeptical",
+        "raised eyebrow"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "architekt_pohovor_chatgpt",
+          "text": "Proč tak malý rozsah?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka_adam",
+      "characters": [
+        {
+          "id": "adam_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "thinking",
+        "one finger raised"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "Protože jsem chtěl ověřit jednu konkrétní hypotézu: zda dokážeme agentovi svěřit implementaci a přitom neztratit kontrolu nad výsledkem.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "architekt_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "serious",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "architekt_pohovor_chatgpt",
+          "text": "Co je na tom nejrizikovější?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka_adam",
+      "characters": [
+        {
+          "id": "adam_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "serious",
+        "counting on fingers"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "To, že agent může vytvořit přesvědčivý výsledek, který je chybný. Proto mám nezávislé testy, omezené oprávnění a lidské schválení.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_adam",
+      "characters": [
+        {
+          "id": "adam_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "slight smile",
+        "open palm gesture"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "A samozřejmě zatím žádné automatické nasazení do produkce.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "cto_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "interested",
+        "leaning forward"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "cto_pohovor_chatgpt",
+          "text": "Co jste nechal mimo?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_adam",
+      "characters": [
+        {
+          "id": "adam_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "calm expression",
+        "gesturing"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "Automatickou orchestraci více týmů, univerzální agentický framework a přístup k produkčním datům. Pro první experiment to není nutné.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "architekt_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "curious",
+        "arms uncrossed"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "architekt_pohovor_chatgpt",
+          "text": "A co jste se naučil?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_adam",
+      "characters": [
+        {
+          "id": "adam_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing at a lectern",
+        "from front",
+        "thoughtful",
+        "looking down",
+        "slight smile"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "adam_pohovor_chatgpt",
+          "text": "Že největší problém nebylo napsat kód. Bylo obtížnější určit, jak ověřit, že výsledek skutečně splňuje zadání, a jak předat odpovědnost člověku.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "cto_pohovor_chatgpt"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a meeting table",
+        "from front",
+        "slight smile",
+        "nodding"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "cto_pohovor_chatgpt",
+          "text": "Dobře.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_olin",
+      "characters": [],
+      "visual_tags": [
+        "blank whiteboard",
+        "marker tray",
+        "no readable text",
+        "spotlight",
+        "no humans"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "",
+          "text": "OLINOVA CHYBA č. 4: Šíře místo průkaznosti.",
+          "kind": "narration"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "wide",
+      "location_id": "l_zasedacka",
+      "characters": [],
+      "visual_tags": [
+        "two laptops on two lecterns",
+        "projector beam",
+        "snowy window",
+        "no humans"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "",
+          "text": "Zadání výslovně říká: úzká funkční věc je lepší než široká nedokončená. Olin se snaží demonstrovat schopnosti systému jako celku.",
+          "kind": "narration"
+        },
+        {
+          "speaker_id": "",
+          "text": "Adam demonstruje jednu ověřitelnou hodnotu.",
+          "kind": "narration"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "large"
+    }
+  ]
+}

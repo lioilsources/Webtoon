@@ -1,0 +1,159 @@
+{
+  "title": "Vstup",
+  "panels": [
+    {
+      "shot": "establishing",
+      "location_id": "l_zasedacka",
+      "characters": [],
+      "visual_tags": [
+        "big round window",
+        "Earth from orbit",
+        "large blank whiteboard",
+        "long table",
+        "floating water droplets",
+        "no humans"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium",
+      "animate": true,
+      "motion": "Earth slowly turning in the round window, water droplets drifting in the air"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_dvere",
+      "characters": [],
+      "visual_tags": [
+        "round airlock hatch door",
+        "big locking wheel",
+        "handrails",
+        "closed door",
+        "dim light"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "",
+          "text": "Když mluví jeden, druhý stojí v polostínu a jen naslouchá. Střídají se.",
+          "kind": "narration"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "ailead_pohovor_grok"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting at a table",
+        "from front",
+        "looking down at papers",
+        "calm",
+        "tired eyes"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ailead_pohovor_grok",
+          "text": "Máme 40 minut. Case study jste oba dostali. Chceme vidět, jak přemýšlíte. Kdo začne?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "standing up quickly",
+        "holding a marker",
+        "eager expression",
+        "spotlight"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "Já. Mám připravenou prezentaci.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "tomas_pohovor_grok"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting",
+        "from front",
+        "calm expression",
+        "still seated",
+        "open hand gesture"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "tomas_pohovor_grok",
+          "text": "Já bych nejdřív rád pochopil, kde jste teď. Ale klidně ať začne Marek.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "walking to a whiteboard",
+        "holding a marker",
+        "from side",
+        "spotlight"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "tomas_pohovor_grok"
+        }
+      ],
+      "visual_tags": [
+        "sitting at a table",
+        "half in shadow",
+        "watching quietly",
+        "hands resting on the table"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "large"
+    }
+  ]
+}

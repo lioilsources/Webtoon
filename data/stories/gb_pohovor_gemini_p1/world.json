@@ -1,0 +1,147 @@
+{
+  "id": "w_gb_pohovor_gemini_p1",
+  "title": "Dvě továrny na sny (Gemini) — Jednání II: Čas, poslech a „ne-engineering“",
+  "title_i18n": {
+    "en": "Two Dream Factories (Gemini)",
+    "de": "Zwei Traumfabriken (Gemini)",
+    "fr": "Deux usines à rêves (Gemini)",
+    "it": "Due fabbriche di sogni (Gemini)",
+    "ja": "二つの夢工場（Gemini）",
+    "ko": "두 개의 꿈 공장 (Gemini)",
+    "pl": "Dwie fabryki snów (Gemini)",
+    "pt-BR": "Duas fábricas de sonhos (Gemini)",
+    "ru": "Две фабрики грёз (Gemini)",
+    "uk": "Дві фабрики мрій (Gemini)",
+    "vi": "Hai nhà máy giấc mơ (Gemini)"
+  },
+  "synopsis": "Pohovor na Stanfordu: dva kandidáti, jedna AI továrna pro regulovanou tradingovou firmu a komise, která hlídá čas. Olin jede svou vlastní show, Karel se ptá a poslouchá – a vyhraje.",
+  "synopsis_i18n": {
+    "en": "A job interview at Stanford: two candidates, one AI factory for a regulated trading firm, and a committee watching the clock. Olin runs his own show, Karel asks and listens – and wins.",
+    "de": "Ein Vorstellungsgespräch in Stanford: zwei Kandidaten, eine KI-Fabrik für eine regulierte Handelsfirma und eine Kommission, die auf die Uhr schaut. Olin zieht seine eigene Show ab, Karel fragt und hört zu – und gewinnt.",
+    "fr": "Un entretien à Stanford : deux candidats, une usine d'IA pour une société de trading régulée et un jury qui surveille l'horloge. Olin fait son propre show, Karel pose des questions et écoute – et il gagne.",
+    "it": "Un colloquio a Stanford: due candidati, una fabbrica di IA per una società di trading regolamentata e una commissione che guarda l'orologio. Olin fa il suo show, Karel chiede e ascolta – e vince.",
+    "ja": "スタンフォードでの面接。二人の候補者、規制下のトレーディング会社のためのAI工場、そして時間を気にする審査員。オリンは自分のショーを続け、カレルは質問し耳を傾ける――そして勝つ。",
+    "ko": "스탠퍼드에서의 면접. 두 명의 지원자, 규제를 받는 트레이딩 회사를 위한 AI 공장, 그리고 시간을 지켜보는 위원회. 올린은 자기만의 쇼를 펼치고, 카렐은 묻고 듣는다 – 그리고 이긴다.",
+    "pl": "Rozmowa kwalifikacyjna na Stanfordzie: dwóch kandydatów, jedna fabryka AI dla regulowanej firmy tradingowej i komisja pilnująca czasu. Olin robi własne show, Karel pyta i słucha – i wygrywa.",
+    "pt-BR": "Uma entrevista em Stanford: dois candidatos, uma fábrica de IA para uma empresa de trading regulada e uma banca de olho no relógio. Olin faz o próprio show, Karel pergunta e escuta – e vence.",
+    "ru": "Собеседование в Стэнфорде: два кандидата, одна ИИ-фабрика для регулируемой трейдинговой фирмы и комиссия, которая следит за временем. Олин устраивает собственное шоу, Карел спрашивает и слушает – и побеждает.",
+    "uk": "Співбесіда в Стенфорді: два кандидати, одна ШІ-фабрика для регульованої трейдингової фірми і комісія, що стежить за часом. Олін влаштовує власне шоу, Карел питає і слухає – і перемагає.",
+    "vi": "Một buổi phỏng vấn ở Stanford: hai ứng viên, một nhà máy AI cho một công ty giao dịch bị quản lý chặt chẽ, và một hội đồng luôn để mắt tới đồng hồ. Olin diễn màn của riêng mình, Karel hỏi và lắng nghe – và thắng."
+  },
+  "tone": "satirický, svižný, hořký",
+  "audience": "adult",
+  "language": "cs",
+  "style_id": "pohovor_warhol",
+  "profile": "drama",
+  "bible": {
+    "rules": [
+      "SFW. Žádná romantika mezi postavami. Pracovní pohovor, nikdo nikomu neubližuje.",
+      "Nikdy dvě postavy v jednom obraze: každá replika ve vlastním panelu mluvčího.",
+      "Whiteboard, notebooky a papíry bez čitelného textu: jen rámečky, šipky a barevné bloky; slova jsou jen v bublinách a titulcích.",
+      "Olinův běh má ostré horké světlo (růžová, žlutá), Karlův klidné tyrkysové."
+    ],
+    "factions": []
+  },
+  "canon": {
+    "nodes": [],
+    "constraints": [
+      "Komise vybere Karla, protože stavěl pro její lidi a její kontext; Olin, plný nápadů, odchází jako neúspěšný kandidát."
+    ]
+  },
+  "permissions": {
+    "allowed_locations": [
+      "l_stanford_karel",
+      "l_stanford_olin"
+    ]
+  },
+  "characters": [
+    {
+      "id": "ol1n_pohovor",
+      "name": "Olin",
+      "role": "playable",
+      "gender": "m",
+      "count_tag": "1boy",
+      "human": true,
+      "description": "a Czech engineer aged 36, with short blond hair, a full blond beard, thin-framed glasses and blue-grey eyes, quick, confident, restless",
+      "base": "adult, young adult male, short blond hair, full blond beard, blue-grey eyes, glasses, youthful face, looks mid thirties, smooth skin, no wrinkles",
+      "outfits": {
+        "default": "navy blazer over a white shirt, dark trousers"
+      },
+      "photo": "a Czech engineer aged 36, with short blond hair, a full blond beard, thin-framed glasses and blue-grey eyes",
+      "tag_prompt": "adult, young adult male, short blond hair, full blond beard, blue-grey eyes, glasses, youthful face, looks mid thirties, smooth skin, no wrinkles, navy blazer over a white shirt, dark trousers",
+      "identity_level": "prompt",
+      "reference_images": []
+    },
+    {
+      "id": "karel_pohovor_gemini",
+      "name": "Karel",
+      "role": "playable",
+      "gender": "m",
+      "count_tag": "1boy",
+      "human": true,
+      "description": "a Czech software architect aged 38, with short neat dark brown hair, clean-shaven, brown eyes and no glasses, calm, attentive, focused",
+      "base": "adult, young adult male, short neat dark brown hair, clean-shaven, brown eyes, no glasses, calm face, looks late thirties, smooth skin",
+      "outfits": {
+        "default": "light grey crew-neck sweater over a collared shirt, dark trousers"
+      },
+      "photo": "a Czech software architect aged 38, with short neat dark brown hair, clean-shaven, brown eyes and no glasses",
+      "tag_prompt": "adult, young adult male, short neat dark brown hair, clean-shaven, brown eyes, no glasses, calm face, looks late thirties, smooth skin, light grey crew-neck sweater over a collared shirt, dark trousers",
+      "identity_level": "prompt",
+      "reference_images": []
+    },
+    {
+      "id": "architekt_pohovor_gemini",
+      "name": "AI Architekt",
+      "role": "playable",
+      "gender": "m",
+      "count_tag": "1boy",
+      "human": true,
+      "description": "an American AI architect aged 52, with a shaved head, a short salt-and-pepper goatee and dark brown eyes, dry, precise, watching the time",
+      "base": "adult, mature male, shaved head, short salt-and-pepper goatee, dark brown eyes, no glasses, dark skin, looks early fifties",
+      "outfits": {
+        "default": "black turtleneck, dark grey trousers"
+      },
+      "photo": "an American AI architect aged 52, with a shaved head, a short salt-and-pepper goatee and dark brown eyes",
+      "tag_prompt": "adult, mature male, shaved head, short salt-and-pepper goatee, dark brown eyes, no glasses, dark skin, looks early fifties, black turtleneck, dark grey trousers",
+      "identity_level": "prompt",
+      "reference_images": []
+    },
+    {
+      "id": "compliance_pohovor_gemini",
+      "name": "Compliance/Product",
+      "role": "playable",
+      "gender": "f",
+      "count_tag": "1girl",
+      "human": true,
+      "description": "an American compliance and product lead aged 44, with a sleek black bob and dark eyes, composed, pragmatic",
+      "base": "adult, mature female, sleek black bob haircut, dark eyes, no glasses, East Asian, looks mid forties",
+      "outfits": {
+        "default": "burgundy blouse under a charcoal blazer, dark trousers"
+      },
+      "photo": "an American compliance and product lead aged 44, with a sleek black bob and dark eyes",
+      "tag_prompt": "adult, mature female, sleek black bob haircut, dark eyes, no glasses, East Asian, looks mid forties, burgundy blouse under a charcoal blazer, dark trousers",
+      "identity_level": "prompt",
+      "reference_images": []
+    }
+  ],
+  "locations": [
+    {
+      "id": "l_stanford_olin",
+      "name": "Seminárka – Olinův běh",
+      "description": "Ostré, horké světlo, růžová a žlutá, whiteboard hustě počmáraný diagramy.",
+      "tag_prompt": "indoors, seminar room at Stanford University, tall windows onto red-brick sandstone arcades and palm trees, California sun, a big whiteboard covered in boxes and arrows, a long table with open laptops, a small blinking red recording light on the table, Andy Warhol pop art silkscreen, flat color blocks, halftone dots, harsh glaring light, hot pink and acid yellow color blocks, hard shadows, cluttered dense diagrams, scattered markers, hectic energy",
+      "mood": ""
+    },
+    {
+      "id": "l_stanford_karel",
+      "name": "Seminárka – Karlův běh",
+      "description": "Klidné tyrkysové světlo, uklizený whiteboard se dvěma sloupci.",
+      "tag_prompt": "indoors, seminar room at Stanford University, tall windows onto red-brick sandstone arcades and palm trees, California sun, a big whiteboard covered in boxes and arrows, a long table with open laptops, a small blinking red recording light on the table, Andy Warhol pop art silkscreen, flat color blocks, halftone dots, calm soft light, turquoise and pale mint color blocks, gentle shadows, a tidy whiteboard with two clear columns, orderly table",
+      "mood": ""
+    }
+  ],
+  "gamebook": {
+    "id": "pohovor_gemini",
+    "node": "p1"
+  }
+}

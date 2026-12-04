@@ -1,0 +1,463 @@
+{
+  "title": "Obraz sedmý: Porada a vyhlášení",
+  "panels": [
+    {
+      "shot": "establishing",
+      "location_id": "l_zasedacka",
+      "characters": [],
+      "visual_tags": [
+        "two whiteboards side by side",
+        "left one crowded with arrows",
+        "right one with a single box",
+        "chairs pushed back",
+        "empty steel table",
+        "no humans"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium",
+      "animate": true,
+      "motion": "laminar airflow from the ceiling, faint dust motes drifting down, static camera"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_sipky",
+      "characters": [
+        {
+          "id": "architekt_pohovor_claude"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "impressed expression",
+        "pointing at a crowded whiteboard"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "architekt_pohovor_claude",
+          "text": "Tenhle toho umí víc. Vlastní inferenční stack, broker, evaly. Byl jsem ohromený.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka_sipky",
+      "characters": [
+        {
+          "id": "predsedkyne_pohovor_claude"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "arms crossed",
+        "serious expression",
+        "looking at a whiteboard"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "predsedkyne_pohovor_claude",
+          "text": "Já taky. A co ví on o nás?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "wide",
+      "location_id": "l_zasedacka_sipky",
+      "characters": [],
+      "visual_tags": [
+        "crowded whiteboard",
+        "silent room",
+        "glass walls",
+        "no humans"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_krabice",
+      "characters": [
+        {
+          "id": "personalistka_pohovor_claude"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "pointing at a whiteboard",
+        "surprised smile"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "personalistka_pohovor_claude",
+          "text": "Tady jsou naše slova. „Fronta před schválením.“ „Kdo schválil.“ To jsem říkala já.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka_krabice",
+      "characters": [
+        {
+          "id": "architekt_pohovor_claude"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "quiet smile",
+        "pointing at a whiteboard",
+        "small box"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "architekt_pohovor_claude",
+          "text": "A tady je můj agent. Nechal ho tam.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "predsedkyne_pohovor_claude"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "serious expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "predsedkyne_pohovor_claude",
+          "text": "S kým z nich chcete v pondělí ráno řešit incident?",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_krabice",
+      "characters": [],
+      "visual_tags": [
+        "whiteboard with one box",
+        "three arrows and one underlined line",
+        "lots of white space",
+        "no letters",
+        "no humans"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [],
+      "visual_tags": [
+        "airlock door sliding open",
+        "round pressure gauge",
+        "glass wall",
+        "bright light",
+        "no humans"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "predsedkyne_pohovor_claude"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "composed expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "predsedkyne_pohovor_claude",
+          "text": "Pane Vševěde, byli jsme z vás ohromeni. Do týmu vás ale nevezmeme. Vítězem dnešního kola je pan Zeptal.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "standing",
+        "from front",
+        "aside",
+        "looking at viewer",
+        "bitter smile"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "ol1n_pohovor",
+          "text": "Mocenská hra. Ten architekt je žába na prameni.",
+          "kind": "speech"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka",
+      "characters": [],
+      "visual_tags": [
+        "closed airlock door",
+        "round pressure gauge needle settling",
+        "no humans"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "",
+          "text": "Nápověda: Možná. Z budky mu do hlavy nevidím. Vím jen, že Zeptal potkal stejnou žábu u stejného pramene.",
+          "kind": "narration"
+        },
+        {
+          "speaker_id": "",
+          "text": "Zeptal se jí, jakou má vodu, a ona mu ji sama nabrala.",
+          "kind": "narration"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "establishing",
+      "location_id": "l_zasedacka_prazdna",
+      "characters": [],
+      "visual_tags": [
+        "empty meeting room",
+        "two whiteboards",
+        "chairs pushed back",
+        "dimmed light",
+        "no humans"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "",
+          "text": "Epilog",
+          "kind": "narration"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka_prazdna",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "standing at a crowded whiteboard",
+        "from side",
+        "long stare",
+        "quiet expression"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_prazdna",
+      "characters": [],
+      "visual_tags": [
+        "gloved hand wiping a whiteboard",
+        "eraser",
+        "smeared marker",
+        "clean white streaks"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium",
+      "animate": true,
+      "motion": "the eraser sweeping across the whiteboard, marks vanishing, static camera"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_prazdna",
+      "characters": [],
+      "visual_tags": [
+        "clean whiteboard",
+        "three short lines at the top",
+        "a hand holding a marker",
+        "no letters"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "",
+          "text": "Co už máte postavené? Co z toho chcete zachovat? Kde vás to nejvíc bolí?",
+          "kind": "narration"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_zasedacka_prazdna",
+      "characters": [
+        {
+          "id": "ol1n_pohovor"
+        }
+      ],
+      "visual_tags": [
+        "putting a notebook into a pocket",
+        "stepping back",
+        "calm expression",
+        "from front"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "wide",
+      "location_id": "l_zasedacka_prazdna",
+      "characters": [],
+      "visual_tags": [
+        "clean whiteboard",
+        "three short lines",
+        "empty room",
+        "dimmed light",
+        "no humans"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "",
+          "text": "Nápověda: Všechno, co umí, má dál v kapse.",
+          "kind": "narration"
+        },
+        {
+          "speaker_id": "",
+          "text": "Od Zeptala ho nedělí nic, co by se musel roky učit: pět minut otázek na začátku, tři témata místo dvanácti a jedna podtržená věta na konci.",
+          "kind": "narration"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "wide",
+      "location_id": "l_zasedacka_prazdna",
+      "characters": [],
+      "visual_tags": [
+        "dark empty room",
+        "lights off",
+        "faint teal glow",
+        "pressure gauge",
+        "no humans"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "large"
+    },
+    {
+      "shot": "wide",
+      "location_id": "l_zasedacka_prazdna",
+      "characters": [],
+      "visual_tags": [
+        "two whiteboards side by side",
+        "dim light",
+        "empty room",
+        "no humans"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "",
+          "text": "Oba uchazeči věděli v každém obraze totéž. Rozhodlo, co udělali s tím, co komise řekla.",
+          "kind": "narration"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_prazdna",
+      "characters": [],
+      "visual_tags": [
+        "a clean whiteboard",
+        "a marker on the ledge",
+        "dim light",
+        "no humans"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "",
+          "text": "„Co už máte postavené, co chcete zachovat a kde to bolí?“ „Mám toho víc, dnes vám pomůžou tyhle tři věci.“ „Co přesně je tam těžší?“",
+          "kind": "narration"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_zasedacka_prazdna",
+      "characters": [],
+      "visual_tags": [
+        "closed notebook",
+        "steel table",
+        "dim light",
+        "no humans"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "",
+          "text": "„Mám A nebo B, volil bych B. Souhlasíte?“ „Dřív týdny, potom hodiny až dny.“ „Co z toho na vaši firmu nesedí?“",
+          "kind": "narration"
+        }
+      ],
+      "sfx": [],
+      "gap_after": "large"
+    }
+  ]
+}
