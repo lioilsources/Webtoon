@@ -55,8 +55,8 @@ nodes:
     script:
       - {see: "Vytmavené jeviště.", shot: establishing, tags: [dark stage, silhouette of a table, three empty chairs, closed blue shutters, no humans], gap: medium, animate: "starlight flickering through the shutter slats, slow drift of darkness"}
       - {see: "VYPRÁVĚČ rozsvítí lucernu.", shot: medium, who: vypravec, tags: [lighting a lantern, warm lantern glow, standing, from front]}
-      - {say: vypravec, text: "Jedna budova. Jedna komise. Jedno zadání: navrhněte softwarovou továrnu. Hraje se dvakrát.", tags: [serious expression, holding up a lantern]}
-      - {say: vypravec, text: "Stejné repliky, stejná komise, stejných šedesát minut. Liší se jen jeden člověk.", tags: [kind expression, looking at the viewer]}
+      - {say: vypravec, text: "Jedna budova. Jedna komise. Jedno zadání: navrhněte softwarovou továrnu. Hraje se dvakrát.", shot: wide, pose: [full body, walking, from side], tags: [walking across a dark stage, lantern held low, long shadow]}
+      - {say: vypravec, text: "Stejné repliky, stejná komise, stejných šedesát minut. Liší se jen jeden člověk.", pose: [upper body, from behind], tags: [standing behind an empty chair, hand on the chair back, lantern on the table]}
       - {say: vypravec, text: "Poslouchejte, co se stane, když kandidát přijde mluvit — a co se stane, když přijde poslouchat.", shot: close-up, tags: [slight smile, lantern light on the face]}
 
   p1:
