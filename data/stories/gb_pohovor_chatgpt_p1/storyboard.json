@@ -1,5 +1,18 @@
 {
   "title": "I. dějství: Vize",
+  "title_i18n": {
+    "de": "1. Akt: Vision",
+    "en": "Act I: Vision",
+    "fr": "Acte I : La vision",
+    "it": "Atto I: La visione",
+    "ja": "第一幕:ビジョン",
+    "ko": "제1막: 비전",
+    "pl": "Akt I: Wizja",
+    "pt-BR": "Ato I: Visão",
+    "ru": "Действие I: Видение",
+    "uk": "Дія I: Бачення",
+    "vi": "Hồi I: Tầm nhìn"
+  },
   "panels": [
     {
       "shot": "establishing",
@@ -35,6 +48,19 @@
         {
           "speaker_id": "cto_pohovor_chatgpt",
           "text": "Olíne, začněme jednoduše. Co pro vás znamená software factory?",
+          "i18n": {
+            "de": "Olin, fangen wir einfach an. Was bedeutet für Sie eine Software Factory?",
+            "en": "Olin, let's start simple. What does a software factory mean to you?",
+            "fr": "Olin, commençons simplement. Que signifie pour vous une software factory ?",
+            "it": "Olin, cominciamo dalle basi. Che cos'è per lei una software factory?",
+            "ja": "オリンさん、簡単なところから。あなたにとってソフトウェアファクトリーとは?",
+            "ko": "올린 씨, 쉬운 것부터 하죠. 당신에게 소프트웨어 팩토리란 뭡니까?",
+            "pl": "Panie Olinie, zacznijmy prosto. Czym jest dla pana software factory?",
+            "pt-BR": "Olin, vamos começar pelo simples. O que é uma software factory para você?",
+            "ru": "Олин, начнём с простого. Что для вас значит software factory?",
+            "uk": "Оліне, почнімо з простого. Що для вас означає software factory?",
+            "vi": "Anh Olin, bắt đầu đơn giản nhé. Với anh, software factory là gì?"
+          },
           "kind": "speech"
         }
       ],
@@ -60,11 +86,37 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Software factory je podle mě prostředí, kde agenti spolupracují na vývoji softwaru.",
+          "i18n": {
+            "de": "Eine Software Factory ist für mich eine Umgebung, in der Agenten gemeinsam Software entwickeln.",
+            "en": "To me, a software factory is an environment where agents collaborate on building software.",
+            "fr": "Pour moi, une software factory, c'est un environnement où des agents collaborent au développement logiciel.",
+            "it": "Per me una software factory è un ambiente in cui gli agenti collaborano allo sviluppo del software.",
+            "ja": "私の考えでは、ソフトウェアファクトリーとはエージェントが協力してソフトウェアを開発する環境です。",
+            "ko": "제 생각에 소프트웨어 팩토리는 에이전트들이 협업해서 소프트웨어를 개발하는 환경입니다.",
+            "pl": "Moim zdaniem software factory to środowisko, w którym agenci współpracują przy tworzeniu oprogramowania.",
+            "pt-BR": "Para mim, uma software factory é um ambiente onde agentes colaboram no desenvolvimento de software.",
+            "ru": "По-моему, software factory — это среда, где агенты совместно разрабатывают софт.",
+            "uk": "На мою думку, software factory — це середовище, де агенти спільно розробляють софт.",
+            "vi": "Theo tôi, software factory là môi trường nơi các agent cùng nhau phát triển phần mềm."
+          },
           "kind": "speech"
         },
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Máme planner, implementera, review agenta, evaluaci, kontextové úložiště, orchestraci.",
+          "i18n": {
+            "de": "Wir haben einen Planner, einen Implementer, einen Review-Agenten, Evaluation, einen Kontextspeicher, Orchestrierung.",
+            "en": "We have a planner, an implementer, a review agent, evaluation, a context store, orchestration.",
+            "fr": "On a un planner, un implementer, un agent de review, de l'évaluation, un stockage de contexte, de l'orchestration.",
+            "it": "Abbiamo un planner, un implementer, un agente di review, la valutazione, un archivio di contesto, l'orchestrazione.",
+            "ja": "プランナー、インプリメンター、レビューエージェント、評価、コンテキストストア、オーケストレーション。",
+            "ko": "플래너, 임플리멘터, 리뷰 에이전트, 평가, 컨텍스트 저장소, 오케스트레이션이 있습니다.",
+            "pl": "Mamy plannera, implementera, agenta do review, ewaluację, magazyn kontekstu, orkiestrację.",
+            "pt-BR": "Temos um planner, um implementer, um agente de review, avaliação, um repositório de contexto, orquestração.",
+            "ru": "У нас есть planner, implementer, review-агент, оценка, хранилище контекста, оркестрация.",
+            "uk": "У нас є planner, implementer, review-агент, оцінювання, сховище контексту, оркестрація.",
+            "vi": "Chúng ta có planner, implementer, agent review, đánh giá, kho ngữ cảnh, điều phối."
+          },
           "kind": "speech"
         }
       ],
@@ -90,6 +142,19 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Já jsem to pojal jako komplexní systém. Ukážu vám architekturu.",
+          "i18n": {
+            "de": "Ich habe es als komplexes System angelegt. Ich zeige Ihnen die Architektur.",
+            "en": "I approached it as a complex system. Let me show you the architecture.",
+            "fr": "Je l'ai conçu comme un système complet. Je vais vous montrer l'architecture.",
+            "it": "L'ho impostato come un sistema complesso. Le mostro l'architettura.",
+            "ja": "私はこれを複合的なシステムとして捉えました。アーキテクチャをお見せします。",
+            "ko": "저는 이걸 하나의 복합 시스템으로 설계했습니다. 아키텍처를 보여 드리죠.",
+            "pl": "Podszedłem do tego jak do złożonego systemu. Pokażę państwu architekturę.",
+            "pt-BR": "Eu tratei isso como um sistema complexo. Vou mostrar a arquitetura.",
+            "ru": "Я подошёл к этому как к комплексной системе. Покажу вам архитектуру.",
+            "uk": "Я підійшов до цього як до комплексної системи. Покажу вам архітектуру.",
+            "vi": "Tôi tiếp cận nó như một hệ thống phức hợp. Để tôi cho các vị xem kiến trúc."
+          },
           "kind": "speech"
         }
       ],
@@ -139,6 +204,19 @@
         {
           "speaker_id": "architekt_pohovor_chatgpt",
           "text": "A proč právě takhle?",
+          "i18n": {
+            "de": "Und warum gerade so?",
+            "en": "And why this way?",
+            "fr": "Et pourquoi précisément comme ça ?",
+            "it": "E perché proprio così?",
+            "ja": "なぜ、その形なんです?",
+            "ko": "왜 하필 그렇게죠?",
+            "pl": "A dlaczego właśnie tak?",
+            "pt-BR": "E por que exatamente assim?",
+            "ru": "А почему именно так?",
+            "uk": "А чому саме так?",
+            "vi": "Vậy sao lại làm đúng như thế?"
+          },
           "kind": "speech"
         }
       ],
@@ -165,11 +243,37 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Protože současné nástroje mají několik zásadních omezení.",
+          "i18n": {
+            "de": "Weil die heutigen Tools einige grundlegende Grenzen haben.",
+            "en": "Because current tools have several fundamental limitations.",
+            "fr": "Parce que les outils actuels ont plusieurs limites fondamentales.",
+            "it": "Perché gli strumenti attuali hanno diversi limiti fondamentali.",
+            "ja": "今のツールには根本的な制約がいくつもあるからです。",
+            "ko": "현재 도구들엔 근본적인 한계가 몇 가지 있기 때문입니다.",
+            "pl": "Bo obecne narzędzia mają kilka zasadniczych ograniczeń.",
+            "pt-BR": "Porque as ferramentas atuais têm várias limitações fundamentais.",
+            "ru": "Потому что у нынешних инструментов есть ряд принципиальных ограничений.",
+            "uk": "Бо сучасні інструменти мають кілька принципових обмежень.",
+            "vi": "Vì các công cụ hiện nay có vài hạn chế căn bản."
+          },
           "kind": "speech"
         },
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Kontext se ztrácí, agenti neumí dlouhodobě plánovat, review není nezávislé, bezpečnost je nedostatečná. Tohle všechno lze řešit.",
+          "i18n": {
+            "de": "Kontext geht verloren, Agenten können nicht langfristig planen, das Review ist nicht unabhängig, die Sicherheit reicht nicht. Das alles lässt sich lösen.",
+            "en": "Context gets lost, agents can't plan long-term, review isn't independent, security is inadequate. All of this can be solved.",
+            "fr": "Le contexte se perd, les agents ne savent pas planifier à long terme, la review n'est pas indépendante, la sécurité est insuffisante. Tout cela peut se résoudre.",
+            "it": "Il contesto si perde, gli agenti non sanno pianificare a lungo termine, la review non è indipendente, la sicurezza è insufficiente. Tutto questo si può risolvere.",
+            "ja": "コンテキストは失われ、エージェントは長期計画ができず、レビューは独立しておらず、セキュリティも不十分。全部解決できます。",
+            "ko": "컨텍스트는 사라지고, 에이전트는 장기 계획을 못 하고, 리뷰는 독립적이지 않고, 보안은 부족하죠. 이 모든 걸 해결할 수 있습니다.",
+            "pl": "Kontekst się gubi, agenci nie potrafią planować długoterminowo, review nie jest niezależne, bezpieczeństwo jest niewystarczające. To wszystko da się rozwiązać.",
+            "pt-BR": "O contexto se perde, os agentes não conseguem planejar a longo prazo, o review não é independente, a segurança é insuficiente. Tudo isso dá para resolver.",
+            "ru": "Контекст теряется, агенты не умеют планировать надолго, review не независимое, безопасность недостаточна. Всё это можно решить.",
+            "uk": "Контекст губиться, агенти не вміють планувати надовго, review не незалежне, безпека недостатня. Усе це можна розв'язати.",
+            "vi": "Ngữ cảnh bị mất, agent không biết lập kế hoạch dài hạn, review không độc lập, bảo mật thì chưa đủ. Tất cả đều giải quyết được."
+          },
           "kind": "speech"
         }
       ],
@@ -195,6 +299,19 @@
         {
           "speaker_id": "cto_pohovor_chatgpt",
           "text": "A co byste řešil jako první?",
+          "i18n": {
+            "de": "Und was würden Sie zuerst angehen?",
+            "en": "And what would you tackle first?",
+            "fr": "Et que régleriez-vous en premier ?",
+            "it": "E cosa affronterebbe per primo?",
+            "ja": "では、最初に何に取り組みますか?",
+            "ko": "그럼 가장 먼저 뭘 해결하시겠어요?",
+            "pl": "A czym zająłby się pan najpierw?",
+            "pt-BR": "E o que você resolveria primeiro?",
+            "ru": "И что бы вы решали в первую очередь?",
+            "uk": "І що б ви розв'язували насамперед?",
+            "vi": "Vậy anh sẽ giải quyết điều gì trước tiên?"
+          },
           "kind": "speech"
         }
       ],
@@ -221,6 +338,19 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "To je právě ono, ono to všechno souvisí. Bez orchestrátoru nemáte kontext, bez kontextu nemáte kvalitní review, bez review nemáte důvěru…",
+          "i18n": {
+            "de": "Genau das ist es, das hängt alles zusammen. Ohne Orchestrator kein Kontext, ohne Kontext kein gutes Review, ohne Review kein Vertrauen…",
+            "en": "That's just it, it's all connected. Without an orchestrator you have no context, without context no quality review, without review no trust…",
+            "fr": "C'est bien là le truc, tout est lié. Sans orchestrateur, pas de contexte ; sans contexte, pas de bonne review ; sans review, pas de confiance…",
+            "it": "È proprio questo, è tutto collegato. Senza orchestratore non hai contesto, senza contesto niente review di qualità, senza review niente fiducia…",
+            "ja": "そこなんです、全部つながっているんです。オーケストレーターがなければコンテキストがなく、コンテキストがなければ良いレビューもなく、レビューがなければ信頼もない…",
+            "ko": "바로 그겁니다, 전부 연결돼 있어요. 오케스트레이터 없이는 컨텍스트가 없고, 컨텍스트 없이는 제대로 된 리뷰가 없고, 리뷰 없이는 신뢰도 없고…",
+            "pl": "No właśnie, to wszystko się łączy. Bez orkiestratora nie ma kontekstu, bez kontekstu nie ma porządnego review, bez review nie ma zaufania…",
+            "pt-BR": "É justamente isso, está tudo ligado. Sem orquestrador não há contexto, sem contexto não há review de qualidade, sem review não há confiança…",
+            "ru": "В том-то и дело, всё взаимосвязано. Без оркестратора нет контекста, без контекста нет качественного review, без review нет доверия…",
+            "uk": "У тому й річ, усе пов'язане. Без оркестратора немає контексту, без контексту немає якісного review, без review немає довіри…",
+            "vi": "Chính là vậy, mọi thứ liên quan với nhau. Không có orchestrator thì không có ngữ cảnh, không có ngữ cảnh thì không có review tốt, không có review thì không có niềm tin…"
+          },
           "kind": "speech"
         }
       ],
@@ -246,6 +376,19 @@
         {
           "speaker_id": "cto_pohovor_chatgpt",
           "text": "Rozumím. Adame?",
+          "i18n": {
+            "de": "Verstehe. Adam?",
+            "en": "I see. Adam?",
+            "fr": "Je vois. Adam ?",
+            "it": "Capisco. Adam?",
+            "ja": "なるほど。アダムさん?",
+            "ko": "알겠습니다. 아담 씨?",
+            "pl": "Rozumiem. Panie Adamie?",
+            "pt-BR": "Entendi. Adam?",
+            "ru": "Понимаю. Адам?",
+            "uk": "Розумію. Адаме?",
+            "vi": "Tôi hiểu. Anh Adam?"
+          },
           "kind": "speech"
         }
       ],
@@ -285,6 +428,19 @@
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "Pro mě je software factory především bezpečný a opakovatelný způsob, jak dostat změnu od zadání až do produkce.",
+          "i18n": {
+            "de": "Für mich ist eine Software Factory vor allem ein sicherer, wiederholbarer Weg, eine Änderung von der Anforderung bis in die Produktion zu bringen.",
+            "en": "For me, a software factory is above all a safe, repeatable way to get a change from the request all the way to production.",
+            "fr": "Pour moi, une software factory, c'est avant tout un moyen sûr et reproductible d'amener un changement de la demande jusqu'en production.",
+            "it": "Per me una software factory è soprattutto un modo sicuro e ripetibile per portare una modifica dalla richiesta fino in produzione.",
+            "ja": "私にとってソフトウェアファクトリーとは、何よりも変更を要件から本番まで安全かつ再現可能に届ける仕組みです。",
+            "ko": "저에게 소프트웨어 팩토리는 무엇보다 변경을 요구사항부터 프로덕션까지 안전하고 반복 가능하게 옮기는 방법입니다.",
+            "pl": "Dla mnie software factory to przede wszystkim bezpieczny i powtarzalny sposób, by przeprowadzić zmianę od zlecenia aż do produkcji.",
+            "pt-BR": "Para mim, uma software factory é antes de tudo um jeito seguro e repetível de levar uma mudança do pedido até a produção.",
+            "ru": "Для меня software factory — это прежде всего безопасный и воспроизводимый способ довести изменение от задачи до продакшена.",
+            "uk": "Для мене software factory — це насамперед безпечний і відтворюваний спосіб довести зміну від завдання до продакшену.",
+            "vi": "Với tôi, software factory trước hết là một cách an toàn và lặp lại được để đưa một thay đổi từ yêu cầu đến tận production."
+          },
           "kind": "speech"
         }
       ],
@@ -310,6 +466,19 @@
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "Agent může napsat kód, připravit testy a navrhnout pull request. Člověk ale zůstává vlastníkem změny.",
+          "i18n": {
+            "de": "Ein Agent kann Code schreiben, Tests vorbereiten und einen Pull Request vorschlagen. Aber der Mensch bleibt Eigentümer der Änderung.",
+            "en": "An agent can write code, prepare tests and propose a pull request. But a human stays the owner of the change.",
+            "fr": "Un agent peut écrire du code, préparer des tests et proposer une pull request. Mais c'est l'humain qui reste propriétaire du changement.",
+            "it": "Un agente può scrivere codice, preparare test e proporre una pull request. Ma il proprietario della modifica resta una persona.",
+            "ja": "エージェントはコードを書き、テストを用意し、プルリクエストを提案できます。でも変更のオーナーは人間のままです。",
+            "ko": "에이전트는 코드를 쓰고, 테스트를 준비하고, 풀 리퀘스트를 제안할 수 있습니다. 하지만 변경의 주인은 여전히 사람입니다.",
+            "pl": "Agent może napisać kod, przygotować testy i zaproponować pull request. Ale właścicielem zmiany pozostaje człowiek.",
+            "pt-BR": "Um agente pode escrever código, preparar testes e propor um pull request. Mas o dono da mudança continua sendo uma pessoa.",
+            "ru": "Агент может написать код, подготовить тесты и предложить pull request. Но владельцем изменения остаётся человек.",
+            "uk": "Агент може написати код, підготувати тести й запропонувати pull request. Але власником зміни лишається людина.",
+            "vi": "Agent có thể viết code, chuẩn bị test và đề xuất pull request. Nhưng con người vẫn là chủ sở hữu của thay đổi."
+          },
           "kind": "speech"
         }
       ],
@@ -335,6 +504,19 @@
         {
           "speaker_id": "cto_pohovor_chatgpt",
           "text": "Co byste řešil jako první?",
+          "i18n": {
+            "de": "Was würden Sie zuerst angehen?",
+            "en": "What would you tackle first?",
+            "fr": "Que régleriez-vous en premier ?",
+            "it": "Cosa affronterebbe per primo?",
+            "ja": "最初に何に取り組みますか?",
+            "ko": "가장 먼저 뭘 해결하시겠어요?",
+            "pl": "Czym zająłby się pan najpierw?",
+            "pt-BR": "O que você resolveria primeiro?",
+            "ru": "Что бы вы решали в первую очередь?",
+            "uk": "Що б ви розв'язували насамперед?",
+            "vi": "Anh sẽ giải quyết điều gì trước tiên?"
+          },
           "kind": "speech"
         }
       ],
@@ -360,11 +542,37 @@
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "Nejdřív bych si ověřil, kde dnes vzniká největší bolest.",
+          "i18n": {
+            "de": "Zuerst würde ich prüfen, wo es heute am meisten weh tut.",
+            "en": "First I'd check where the biggest pain is today.",
+            "fr": "D'abord, je vérifierais où ça fait le plus mal aujourd'hui.",
+            "it": "Prima verificherei dove oggi fa più male.",
+            "ja": "まず、今いちばん痛みが出ているところを確かめます。",
+            "ko": "먼저 지금 가장 큰 고통이 어디서 생기는지 확인하겠습니다.",
+            "pl": "Najpierw sprawdziłbym, gdzie dziś najbardziej boli.",
+            "pt-BR": "Primeiro eu verificaria onde está a maior dor hoje.",
+            "ru": "Сначала я бы выяснил, где сегодня болит сильнее всего.",
+            "uk": "Спершу я б з'ясував, де сьогодні болить найдужче.",
+            "vi": "Trước hết tôi sẽ kiểm tra xem hiện giờ chỗ nào đau nhất."
+          },
           "kind": "speech"
         },
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "Z předloženého zadání vidím tři kandidáty: nekontrolované PR od early adopters, ztrátu kontextu u dlouhých úloh a bezpečnostní rizika agentů.",
+          "i18n": {
+            "de": "Aus der Aufgabe sehe ich drei Kandidaten: unkontrollierte PRs von Early Adopters, Kontextverlust bei langen Aufgaben und die Sicherheitsrisiken der Agenten.",
+            "en": "From the brief I see three candidates: unchecked PRs from early adopters, context loss on long tasks, and agent security risks.",
+            "fr": "Dans le sujet, je vois trois candidats : des PR non contrôlées venant des early adopters, la perte de contexte sur les tâches longues et les risques de sécurité des agents.",
+            "it": "Dal compito vedo tre candidati: PR non controllate degli early adopter, perdita di contesto nei task lunghi e rischi di sicurezza degli agenti.",
+            "ja": "課題から見える候補は三つ。アーリーアダプターの未チェックのPR、長いタスクでのコンテキスト喪失、エージェントのセキュリティリスクです。",
+            "ko": "과제에서 세 가지 후보가 보입니다. 얼리 어답터의 검증 안 된 PR, 긴 작업에서의 컨텍스트 손실, 그리고 에이전트의 보안 위험이죠.",
+            "pl": "W zadaniu widzę trzech kandydatów: niekontrolowane PR od early adopterów, utratę kontekstu przy długich zadaniach i ryzyka bezpieczeństwa agentów.",
+            "pt-BR": "Na tarefa vejo três candidatos: PRs sem controle vindos dos early adopters, perda de contexto em tarefas longas e os riscos de segurança dos agentes.",
+            "ru": "Из задания я вижу трёх кандидатов: неконтролируемые PR от early adopters, потерю контекста в длинных задачах и риски безопасности агентов.",
+            "uk": "Із завдання я бачу трьох кандидатів: неконтрольовані PR від early adopters, втрату контексту в довгих задачах і безпекові ризики агентів.",
+            "vi": "Từ đề bài tôi thấy ba ứng viên: PR không được kiểm soát từ early adopter, mất ngữ cảnh ở tác vụ dài, và rủi ro bảo mật của agent."
+          },
           "kind": "speech"
         }
       ],
@@ -390,6 +598,19 @@
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "Nezačínal bych vším najednou.",
+          "i18n": {
+            "de": "Ich würde nicht mit allem auf einmal anfangen.",
+            "en": "I wouldn't start with everything at once.",
+            "fr": "Je ne commencerais pas par tout à la fois.",
+            "it": "Non partirei con tutto insieme.",
+            "ja": "全部を一度に始めはしません。",
+            "ko": "한꺼번에 다 시작하진 않겠습니다.",
+            "pl": "Nie zaczynałbym od wszystkiego naraz.",
+            "pt-BR": "Eu não começaria com tudo de uma vez.",
+            "ru": "Я бы не начинал со всего сразу.",
+            "uk": "Я б не починав з усього одразу.",
+            "vi": "Tôi sẽ không bắt đầu tất cả cùng lúc."
+          },
           "kind": "speech"
         }
       ],
@@ -415,6 +636,19 @@
         {
           "speaker_id": "architekt_pohovor_chatgpt",
           "text": "Takže byste nestavěl orchestrátor?",
+          "i18n": {
+            "de": "Sie würden also keinen Orchestrator bauen?",
+            "en": "So you wouldn't build an orchestrator?",
+            "fr": "Donc vous ne construiriez pas d'orchestrateur ?",
+            "it": "Quindi non costruirebbe un orchestratore?",
+            "ja": "つまり、オーケストレーターは作らないと?",
+            "ko": "그러니까 오케스트레이터는 안 만드시겠다고요?",
+            "pl": "Czyli nie budowałby pan orkiestratora?",
+            "pt-BR": "Então você não construiria um orquestrador?",
+            "ru": "То есть оркестратор вы бы не строили?",
+            "uk": "Тобто оркестратор ви б не будували?",
+            "vi": "Vậy anh sẽ không xây orchestrator?"
+          },
           "kind": "speech"
         }
       ],
@@ -440,6 +674,19 @@
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "Možná ano, ale až ve chvíli, kdy budeme vědět, jaký problém má řešit. Nechci zavádět další infrastrukturu jen proto, že je technicky zajímavá.",
+          "i18n": {
+            "de": "Vielleicht doch, aber erst, wenn wir wissen, welches Problem er lösen soll. Ich will keine weitere Infrastruktur einführen, nur weil sie technisch spannend ist.",
+            "en": "Maybe, but only once we know what problem it's supposed to solve. I don't want to add more infrastructure just because it's technically interesting.",
+            "fr": "Peut-être, mais seulement quand on saura quel problème il doit résoudre. Je ne veux pas ajouter d'infrastructure juste parce qu'elle est techniquement intéressante.",
+            "it": "Forse sì, ma solo quando sapremo quale problema deve risolvere. Non voglio introdurre altra infrastruttura solo perché è tecnicamente interessante.",
+            "ja": "作るかもしれません。ただ、それが何の問題を解くのか分かってからです。技術的に面白いという理由だけでインフラを増やしたくはありません。",
+            "ko": "만들 수도 있죠. 하지만 그게 어떤 문제를 풀어야 하는지 알게 된 다음에요. 기술적으로 흥미롭다는 이유만으로 인프라를 더 들이고 싶진 않습니다.",
+            "pl": "Może tak, ale dopiero wtedy, gdy będziemy wiedzieć, jaki problem ma rozwiązać. Nie chcę wprowadzać kolejnej infrastruktury tylko dlatego, że jest technicznie ciekawa.",
+            "pt-BR": "Talvez sim, mas só quando soubermos que problema ele deve resolver. Não quero criar mais infraestrutura só porque ela é tecnicamente interessante.",
+            "ru": "Возможно, да, но только когда мы будем знать, какую проблему он должен решать. Не хочу вводить ещё инфраструктуру лишь потому, что она технически интересна.",
+            "uk": "Можливо, так, але лише тоді, коли знатимемо, яку проблему він має розв'язувати. Не хочу запроваджувати ще інфраструктуру лише тому, що вона технічно цікава.",
+            "vi": "Có thể có, nhưng chỉ khi ta biết nó phải giải quyết vấn đề gì. Tôi không muốn thêm hạ tầng chỉ vì nó thú vị về mặt kỹ thuật."
+          },
           "kind": "speech"
         }
       ],
@@ -480,6 +727,19 @@
         {
           "speaker_id": "cto_pohovor_chatgpt",
           "text": "Dobře. Pokračujme.",
+          "i18n": {
+            "de": "Gut. Machen wir weiter.",
+            "en": "Good. Let's continue.",
+            "fr": "Bien. Continuons.",
+            "it": "Bene. Andiamo avanti.",
+            "ja": "結構。続けましょう。",
+            "ko": "좋습니다. 계속하죠.",
+            "pl": "Dobrze. Kontynuujmy.",
+            "pt-BR": "Certo. Vamos continuar.",
+            "ru": "Хорошо. Продолжим.",
+            "uk": "Добре. Продовжимо.",
+            "vi": "Được. Ta tiếp tục."
+          },
           "kind": "speech"
         }
       ],
@@ -501,6 +761,19 @@
         {
           "speaker_id": "",
           "text": "OLINOVA CHYBA č. 1: Vlastní architektura před prioritami.",
+          "i18n": {
+            "de": "OLINS FEHLER NR. 1: Eigene Architektur vor Prioritäten.",
+            "en": "OLIN'S MISTAKE NO. 1: His own architecture before priorities.",
+            "fr": "ERREUR D'OLIN N° 1 : Sa propre architecture avant les priorités.",
+            "it": "ERRORE DI OLIN N. 1: La propria architettura prima delle priorità.",
+            "ja": "オリンの失敗その1:優先順位より自分のアーキテクチャ。",
+            "ko": "올린의 실수 1: 우선순위보다 자기 아키텍처.",
+            "pl": "BŁĄD OLINA NR 1: Własna architektura przed priorytetami.",
+            "pt-BR": "ERRO DO OLIN Nº 1: A própria arquitetura antes das prioridades.",
+            "ru": "ОШИБКА ОЛИНА № 1: Своя архитектура прежде приоритетов.",
+            "uk": "ПОМИЛКА ОЛІНА № 1: Власна архітектура понад пріоритети.",
+            "vi": "SAI LẦM CỦA OLIN SỐ 1: Kiến trúc của mình trước cả ưu tiên."
+          },
           "kind": "narration"
         }
       ],
@@ -521,6 +794,19 @@
         {
           "speaker_id": "",
           "text": "Olin předvádí šíři svého technického myšlení. Adam nejdřív definuje výsledek a vybírá priority.",
+          "i18n": {
+            "de": "Olin zeigt die Breite seines technischen Denkens. Adam definiert zuerst das Ergebnis und wählt Prioritäten.",
+            "en": "Olin shows off the breadth of his technical thinking. Adam first defines the outcome and picks priorities.",
+            "fr": "Olin étale l'étendue de sa pensée technique. Adam définit d'abord le résultat et choisit ses priorités.",
+            "it": "Olin sfoggia l'ampiezza del suo pensiero tecnico. Adam prima definisce il risultato e sceglie le priorità.",
+            "ja": "オリンは技術的思考の幅を披露する。アダムはまず成果を定義し、優先順位を選ぶ。",
+            "ko": "올린은 기술적 사고의 폭을 과시한다. 아담은 먼저 결과를 정의하고 우선순위를 고른다.",
+            "pl": "Olin pokazuje szerokość swojego technicznego myślenia. Adam najpierw definiuje rezultat i wybiera priorytety.",
+            "pt-BR": "Olin exibe a amplitude do seu pensamento técnico. Adam primeiro define o resultado e escolhe as prioridades.",
+            "ru": "Олин демонстрирует широту своего технического мышления. Адам сначала определяет результат и выбирает приоритеты.",
+            "uk": "Олін демонструє широту свого технічного мислення. Адам спершу визначає результат і обирає пріоритети.",
+            "vi": "Olin phô bày tầm rộng của tư duy kỹ thuật. Adam thì trước hết xác định kết quả và chọn ưu tiên."
+          },
           "kind": "narration"
         }
       ],

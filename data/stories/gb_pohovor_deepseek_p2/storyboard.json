@@ -1,5 +1,18 @@
 {
   "title": "Prezentace prototypu",
+  "title_i18n": {
+    "de": "Präsentation des Prototyps",
+    "en": "Prototype Presentation",
+    "fr": "Présentation du prototype",
+    "it": "Presentazione del prototipo",
+    "ja": "プロトタイプ発表",
+    "ko": "프로토타입 발표",
+    "pl": "Prezentacja prototypu",
+    "pt-BR": "Apresentação do protótipo",
+    "ru": "Презентация прототипа",
+    "uk": "Презентація прототипу",
+    "vi": "Trình bày nguyên mẫu"
+  },
   "panels": [
     {
       "shot": "establishing",
@@ -56,11 +69,37 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Tady je můj harness. Agent dostane task, udělá PR, reviewer to zkontroluje. Mám tam tři agenty – planner, implementer, reviewer.",
+          "i18n": {
+            "de": "Hier ist mein Harness. Der Agent kriegt einen Task, macht einen PR, der Reviewer prüft ihn. Ich habe drei Agenten – Planner, Implementer, Reviewer.",
+            "en": "Here's my harness. The agent gets a task, opens a PR, the reviewer checks it. I've got three agents – planner, implementer, reviewer.",
+            "fr": "Voici mon harness. L'agent reçoit une task, fait une PR, le reviewer la vérifie. J'ai trois agents – planner, implementer, reviewer.",
+            "it": "Ecco il mio harness. L'agente riceve un task, apre una PR, il reviewer la controlla. Ho tre agenti – planner, implementer, reviewer.",
+            "ja": "これが僕のharnessです。エージェントがタスクを受けてPRを出し、reviewerがチェック。エージェントは3つ――planner、implementer、reviewer。",
+            "ko": "이게 제 harness입니다. 에이전트가 task를 받아 PR을 올리고, reviewer가 검토합니다. 에이전트는 셋이에요 – planner, implementer, reviewer.",
+            "pl": "Oto mój harness. Agent dostaje task, robi PR, reviewer go sprawdza. Mam trzech agentów – planner, implementer, reviewer.",
+            "pt-BR": "Aqui está meu harness. O agente recebe uma task, abre um PR, o reviewer confere. Tenho três agentes – planner, implementer, reviewer.",
+            "ru": "Вот мой harness. Агент получает таск, делает PR, ревьюер проверяет. У меня три агента – planner, implementer, reviewer.",
+            "uk": "Ось мій harness. Агент отримує таск, робить PR, ревʼюер перевіряє. У мене три агенти – planner, implementer, reviewer.",
+            "vi": "Đây là harness của tôi. Agent nhận task, tạo PR, reviewer kiểm tra. Tôi có ba agent – planner, implementer, reviewer."
+          },
           "kind": "speech"
         },
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Je to docela cool, podívejte.",
+          "i18n": {
+            "de": "Ist ziemlich cool, schauen Sie.",
+            "en": "It's pretty cool, look.",
+            "fr": "C'est plutôt cool, regardez.",
+            "it": "È piuttosto figo, guardate.",
+            "ja": "結構クールでしょ、見てください。",
+            "ko": "꽤 멋지죠, 보세요.",
+            "pl": "Całkiem cool, proszę popatrzeć.",
+            "pt-BR": "É bem legal, olhem só.",
+            "ru": "Довольно круто, смотрите.",
+            "uk": "Доволі круто, дивіться.",
+            "vi": "Khá là cool đấy, xem này."
+          },
           "kind": "speech"
         }
       ],
@@ -120,6 +159,19 @@
         {
           "speaker_id": "architekt_pohovor_deepseek",
           "text": "Promiňte, my jsme se chtěli zeptat – jak to zapadá do toho, co už u nás běží?",
+          "i18n": {
+            "de": "Entschuldigung, wir wollten fragen – wie passt das zu dem, was bei uns schon läuft?",
+            "en": "Sorry, we wanted to ask – how does this fit with what we already have running?",
+            "fr": "Pardon, nous voulions demander – comment ça s'intègre à ce qui tourne déjà chez nous ?",
+            "it": "Scusi, volevamo chiedere – come si inserisce in quello che abbiamo già in funzione?",
+            "ja": "すみません、お聞きしたかったんですが――うちで既に動いているものと、それはどう噛み合うんですか?",
+            "ko": "죄송한데, 여쭤보고 싶었던 게 – 이게 저희가 이미 돌리고 있는 것과 어떻게 맞물리죠?",
+            "pl": "Przepraszam, chcieliśmy zapytać – jak to pasuje do tego, co już u nas działa?",
+            "pt-BR": "Desculpe, a gente queria perguntar – como isso se encaixa no que já roda aqui?",
+            "ru": "Простите, мы хотели спросить – как это вписывается в то, что у нас уже работает?",
+            "uk": "Перепрошую, ми хотіли спитати – як це вписується в те, що в нас уже працює?",
+            "vi": "Xin lỗi, chúng tôi muốn hỏi – cái này khớp thế nào với những gì đang chạy ở chỗ chúng tôi?"
+          },
           "kind": "speech"
         }
       ],
@@ -146,6 +198,19 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "No… já nevím, co u vás běží. Ale tohle je podle mě nejlepší způsob.",
+          "i18n": {
+            "de": "Na ja… ich weiß nicht, was bei Ihnen läuft. Aber das hier ist meiner Meinung nach der beste Weg.",
+            "en": "Well… I don't know what you have running. But in my opinion this is the best way.",
+            "fr": "Ben… je ne sais pas ce qui tourne chez vous. Mais à mon avis, c'est la meilleure façon.",
+            "it": "Beh… non so cosa avete in funzione. Ma secondo me questo è il modo migliore.",
+            "ja": "えっと…御社で何が動いてるかは知りません。でも、僕はこれが一番いいやり方だと思います。",
+            "ko": "음… 거기서 뭐가 돌아가는지는 모르겠어요. 그래도 제 생각엔 이게 최선입니다.",
+            "pl": "No… nie wiem, co u was działa. Ale moim zdaniem to jest najlepszy sposób.",
+            "pt-BR": "Bom… eu não sei o que roda aqui. Mas na minha opinião esse é o melhor jeito.",
+            "ru": "Ну… я не знаю, что у вас работает. Но, по-моему, это лучший способ.",
+            "uk": "Ну… я не знаю, що у вас працює. Але, як на мене, це найкращий спосіб.",
+            "vi": "À… tôi không biết bên anh chị đang chạy gì. Nhưng theo tôi đây là cách tốt nhất."
+          },
           "kind": "speech"
         }
       ],
@@ -167,6 +232,19 @@
         {
           "speaker_id": "",
           "text": "slide 23 ze 47",
+          "i18n": {
+            "de": "Folie 23 von 47",
+            "en": "slide 23 of 47",
+            "fr": "diapo 23 sur 47",
+            "it": "slide 23 di 47",
+            "ja": "スライド 23/47",
+            "ko": "슬라이드 23/47",
+            "pl": "slajd 23 z 47",
+            "pt-BR": "slide 23 de 47",
+            "ru": "слайд 23 из 47",
+            "uk": "слайд 23 з 47",
+            "vi": "slide 23 trên 47"
+          },
           "kind": "narration"
         }
       ],
@@ -193,6 +271,19 @@
         {
           "speaker_id": "lead_pohovor_deepseek",
           "text": "On se neptal, co máme.",
+          "i18n": {
+            "de": "Er hat nicht gefragt, was wir haben.",
+            "en": "He didn't ask what we have.",
+            "fr": "Il n'a pas demandé ce qu'on a.",
+            "it": "Non ha chiesto cosa abbiamo.",
+            "ja": "彼、うちに何があるか聞かなかったね。",
+            "ko": "저 사람, 우리가 뭘 쓰는지 안 물어봤어요.",
+            "pl": "Nie zapytał, co mamy.",
+            "pt-BR": "Ele não perguntou o que a gente tem.",
+            "ru": "Он не спросил, что у нас есть.",
+            "uk": "Він не спитав, що в нас є.",
+            "vi": "Anh ta không hỏi chúng ta có gì."
+          },
           "kind": "speech"
         }
       ],
@@ -219,6 +310,19 @@
         {
           "speaker_id": "architekt_pohovor_deepseek",
           "text": "Všiml jsem si.",
+          "i18n": {
+            "de": "Ist mir aufgefallen.",
+            "en": "I noticed.",
+            "fr": "J'ai remarqué.",
+            "it": "L'ho notato.",
+            "ja": "気づいてた。",
+            "ko": "봤어요.",
+            "pl": "Zauważyłem.",
+            "pt-BR": "Eu percebi.",
+            "ru": "Я заметил.",
+            "uk": "Я помітив.",
+            "vi": "Tôi để ý rồi."
+          },
           "kind": "speech"
         }
       ],
@@ -277,6 +381,19 @@
         {
           "speaker_id": "ido_pohovor_deepseek",
           "text": "Než vám ukážu prototyp, chci říct, co jsem pochopil z vašeho zadání: máte dva stacky, dva soubory zvyků, a lidi, kteří si AI používají po svém.",
+          "i18n": {
+            "de": "Bevor ich den Prototyp zeige, will ich sagen, was ich aus Ihrer Aufgabe verstanden habe: Sie haben zwei Stacks, zwei Sätze Gewohnheiten und Leute, die KI auf ihre eigene Art nutzen.",
+            "en": "Before I show you the prototype, let me say what I understood from your brief: you have two stacks, two sets of habits, and people who use AI their own way.",
+            "fr": "Avant de vous montrer le prototype, je veux dire ce que j'ai compris de votre brief : vous avez deux stacks, deux jeux d'habitudes et des gens qui utilisent l'IA à leur façon.",
+            "it": "Prima di mostrarvi il prototipo, vorrei dire cosa ho capito dal vostro brief: avete due stack, due set di abitudini e persone che usano l'AI a modo loro.",
+            "ja": "プロトタイプをお見せする前に、課題から理解したことを言わせてください。スタックが2つ、習慣も2通り、そしてAIを自己流で使う人たち。",
+            "ko": "프로토타입 보여드리기 전에, 과제에서 제가 이해한 걸 말씀드릴게요. 스택이 두 개, 습관도 두 갈래, 그리고 AI를 각자 방식대로 쓰는 사람들.",
+            "pl": "Zanim pokażę prototyp, powiem, co zrozumiałem z waszego zadania: macie dwa stacki, dwa zestawy nawyków i ludzi, którzy używają AI po swojemu.",
+            "pt-BR": "Antes de mostrar o protótipo, quero dizer o que entendi do briefing: vocês têm dois stacks, dois conjuntos de hábitos e pessoas que usam IA do seu jeito.",
+            "ru": "Прежде чем показать прототип, скажу, что я понял из вашего задания: у вас два стека, два набора привычек и люди, которые используют AI по-своему.",
+            "uk": "Перш ніж показати прототип, скажу, що я зрозумів із вашого завдання: у вас два стеки, два набори звичок і люди, які користуються AI по-своєму.",
+            "vi": "Trước khi cho xem nguyên mẫu, tôi muốn nói điều tôi hiểu từ đề bài: các anh chị có hai stack, hai bộ thói quen, và những người dùng AI theo cách riêng."
+          },
           "kind": "speech"
         }
       ],
@@ -302,6 +419,19 @@
         {
           "speaker_id": "ido_pohovor_deepseek",
           "text": "Takže jsem nestavěl „svůj\" factory – postavil jsem slice, který se dá napojit na to, co už máte. Tady je.",
+          "i18n": {
+            "de": "Also habe ich nicht „meine“ Factory gebaut – sondern einen Slice, der sich an das anschließen lässt, was Sie schon haben. Hier ist er.",
+            "en": "So I didn't build “my” factory – I built a slice that plugs into what you already have. Here it is.",
+            "fr": "Donc je n'ai pas construit « ma » factory – j'ai construit une slice qui se branche sur ce que vous avez déjà. La voici.",
+            "it": "Quindi non ho costruito la «mia» factory – ho costruito una slice che si aggancia a quello che avete già. Eccola.",
+            "ja": "だから「自分の」ファクトリーは作っていません。今あるものにつなげられるsliceを作りました。これです。",
+            "ko": "그래서 ‘제’ 팩토리를 만들지 않았습니다. 이미 있는 것에 붙일 수 있는 slice를 만들었어요. 이겁니다.",
+            "pl": "Więc nie budowałem „swojej” factory – zbudowałem slice, który da się podpiąć do tego, co już macie. Oto on.",
+            "pt-BR": "Então eu não construí a “minha” factory – construí uma slice que se conecta ao que vocês já têm. Aqui está.",
+            "ru": "Поэтому я не строил «свою» фабрику – я сделал slice, который можно подключить к тому, что у вас уже есть. Вот он.",
+            "uk": "Тому я не будував «свою» фабрику – я зробив slice, який можна підключити до того, що у вас уже є. Ось він.",
+            "vi": "Nên tôi không xây factory “của tôi” – tôi làm một slice có thể nối vào những gì các anh chị đã có. Đây."
+          },
           "kind": "speech"
         }
       ],
@@ -324,6 +454,19 @@
         {
           "speaker_id": "",
           "text": "slide 3 ze 3",
+          "i18n": {
+            "de": "Folie 3 von 3",
+            "en": "slide 3 of 3",
+            "fr": "diapo 3 sur 3",
+            "it": "slide 3 di 3",
+            "ja": "スライド 3/3",
+            "ko": "슬라이드 3/3",
+            "pl": "slajd 3 z 3",
+            "pt-BR": "slide 3 de 3",
+            "ru": "слайд 3 из 3",
+            "uk": "слайд 3 з 3",
+            "vi": "slide 3 trên 3"
+          },
           "kind": "narration"
         }
       ],
@@ -349,6 +492,19 @@
         {
           "speaker_id": "architekt_pohovor_deepseek",
           "text": "A co když to, co máme, je jiné, než si myslíte?",
+          "i18n": {
+            "de": "Und wenn das, was wir haben, anders ist, als Sie denken?",
+            "en": "And what if what we have is different from what you think?",
+            "fr": "Et si ce qu'on a est différent de ce que vous pensez ?",
+            "it": "E se quello che abbiamo fosse diverso da come pensa?",
+            "ja": "で、うちの実態があなたの想定と違ったら?",
+            "ko": "그런데 저희가 가진 게 생각하시는 것과 다르면요?",
+            "pl": "A jeśli to, co mamy, jest inne, niż pan myśli?",
+            "pt-BR": "E se o que a gente tem for diferente do que você pensa?",
+            "ru": "А если то, что у нас есть, не такое, как вы думаете?",
+            "uk": "А якщо те, що в нас є, не таке, як ви думаєте?",
+            "vi": "Còn nếu những gì chúng tôi có khác với anh nghĩ thì sao?"
+          },
           "kind": "speech"
         }
       ],
@@ -375,6 +531,19 @@
         {
           "speaker_id": "ido_pohovor_deepseek",
           "text": "Pak to rád upravím. Proto se ptám – co už běží? Co bolí? Můžete mi to říct teď, nebo po demu?",
+          "i18n": {
+            "de": "Dann passe ich es gern an. Deshalb frage ich ja – was läuft schon? Was tut weh? Sagen Sie es mir jetzt oder nach der Demo?",
+            "en": "Then I'll happily adjust it. That's why I'm asking – what's already running? What hurts? Can you tell me now, or after the demo?",
+            "fr": "Alors je l'adapterai volontiers. C'est pour ça que je demande – qu'est-ce qui tourne déjà ? Qu'est-ce qui fait mal ? Vous me dites maintenant ou après la démo ?",
+            "it": "Allora lo adatto volentieri. Per questo chiedo – cosa gira già? Cosa fa male? Me lo dite ora o dopo la demo?",
+            "ja": "それなら喜んで直します。だから聞くんです――今何が動いていて、何が痛いのか。今教えていただけますか、それともデモの後に?",
+            "ko": "그럼 기꺼이 고치겠습니다. 그래서 여쭙는 거예요 – 지금 뭐가 돌아가나요? 어디가 아프죠? 지금 말씀해 주실래요, 데모 후에 하실래요?",
+            "pl": "To chętnie to dopasuję. Dlatego pytam – co już działa? Co boli? Powiecie mi teraz czy po demo?",
+            "pt-BR": "Aí eu ajusto com prazer. Por isso pergunto – o que já roda? O que dói? Podem me dizer agora ou depois da demo?",
+            "ru": "Тогда с радостью поправлю. Поэтому и спрашиваю – что уже работает? Что болит? Расскажете сейчас или после демо?",
+            "uk": "Тоді радо підлаштую. Тому й питаю – що вже працює? Що болить? Розкажете зараз чи після демо?",
+            "vi": "Thì tôi sẵn lòng chỉnh. Vì vậy tôi mới hỏi – cái gì đang chạy? Chỗ nào đang đau? Anh chị nói luôn bây giờ, hay sau demo?"
+          },
           "kind": "speech"
         }
       ],
@@ -400,6 +569,19 @@
         {
           "speaker_id": "lead_pohovor_deepseek",
           "text": "Teď.",
+          "i18n": {
+            "de": "Jetzt.",
+            "en": "Now.",
+            "fr": "Maintenant.",
+            "it": "Adesso.",
+            "ja": "今で。",
+            "ko": "지금요.",
+            "pl": "Teraz.",
+            "pt-BR": "Agora.",
+            "ru": "Сейчас.",
+            "uk": "Зараз.",
+            "vi": "Bây giờ."
+          },
           "kind": "speech"
         }
       ],
@@ -461,6 +643,19 @@
         {
           "speaker_id": "ido_pohovor_deepseek",
           "text": "Aha. Takže tenhle předpoklad v mém designu je špatný. Dobře, to je přesně to, co potřebuju vědět.",
+          "i18n": {
+            "de": "Aha. Dann ist diese Annahme in meinem Design falsch. Gut, genau das muss ich wissen.",
+            "en": "I see. So this assumption in my design is wrong. Good – that's exactly what I need to know.",
+            "fr": "Ah. Donc cette hypothèse de mon design est fausse. Bien, c'est exactement ce que j'ai besoin de savoir.",
+            "it": "Ah. Quindi questa ipotesi nel mio design è sbagliata. Bene, è proprio quello che mi serve sapere.",
+            "ja": "なるほど。じゃあ僕の設計のこの前提は間違いですね。よし、まさにそれが知りたかったんです。",
+            "ko": "아, 그렇군요. 그럼 제 설계의 이 전제가 틀렸네요. 좋습니다, 바로 그게 제가 알아야 할 거예요.",
+            "pl": "Aha. Czyli to założenie w moim designie jest błędne. Dobrze, właśnie to muszę wiedzieć.",
+            "pt-BR": "Ah. Então essa premissa do meu design está errada. Ótimo, é exatamente isso que eu preciso saber.",
+            "ru": "Ага. Значит, это допущение в моём дизайне неверно. Хорошо, это ровно то, что мне нужно знать.",
+            "uk": "Ага. Отже, це припущення в моєму дизайні хибне. Добре, це саме те, що мені треба знати.",
+            "vi": "À. Vậy giả định này trong thiết kế của tôi sai rồi. Tốt, đó đúng là điều tôi cần biết."
+          },
           "kind": "speech"
         }
       ],

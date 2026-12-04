@@ -1,5 +1,18 @@
 {
   "title": "Marek",
+  "title_i18n": {
+    "de": "Marek",
+    "en": "Marek",
+    "fr": "Marek",
+    "it": "Marek",
+    "ja": "マレク",
+    "ko": "마렉",
+    "pl": "Marek",
+    "pt-BR": "Marek",
+    "ru": "Марек",
+    "uk": "Марек",
+    "vi": "Marek"
+  },
   "panels": [
     {
       "shot": "establishing",
@@ -36,7 +49,20 @@
         {
           "speaker_id": "",
           "text": "Software Factory · Agent Orchestration · Governance Layer…",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Software Factory · Agent Orchestration · Governance Layer…",
+            "en": "Software Factory · Agent Orchestration · Governance Layer…",
+            "fr": "Software Factory · Agent Orchestration · Governance Layer…",
+            "it": "Software Factory · Agent Orchestration · Governance Layer…",
+            "ja": "Software Factory · Agent Orchestration · Governance Layer…",
+            "ko": "Software Factory · Agent Orchestration · Governance Layer…",
+            "pl": "Software Factory · Agent Orchestration · Governance Layer…",
+            "pt-BR": "Software Factory · Agent Orchestration · Governance Layer…",
+            "ru": "Software Factory · Agent Orchestration · Governance Layer…",
+            "uk": "Software Factory · Agent Orchestration · Governance Layer…",
+            "vi": "Software Factory · Agent Orchestration · Governance Layer…"
+          }
         }
       ],
       "sfx": [],
@@ -62,12 +88,38 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Takže software factory pro mě není pipeline. Je to protokol, jak spolu agenti mluví, jak sdílí kontext a jak se předává ownership.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Eine Software Factory ist für mich also keine Pipeline. Sie ist ein Protokoll: wie Agenten miteinander reden, wie sie Kontext teilen und wie Ownership übergeben wird.",
+            "en": "So to me, a software factory isn't a pipeline. It's a protocol for how agents talk to each other, share context, and hand over ownership.",
+            "fr": "Donc, pour moi, une software factory n'est pas un pipeline. C'est un protocole : comment les agents se parlent, partagent le contexte et se passent l'ownership.",
+            "it": "Quindi per me una software factory non è una pipeline. È un protocollo: come gli agenti si parlano, condividono il contesto e si passano l'ownership.",
+            "ja": "つまり僕にとってソフトウェアファクトリーはパイプラインじゃない。エージェント同士がどう話し、どうコンテキストを共有し、どうオーナーシップを渡すかのプロトコルなんです。",
+            "ko": "그러니까 제게 소프트웨어 팩토리는 파이프라인이 아닙니다. 에이전트들이 어떻게 대화하고, 컨텍스트를 공유하고, 오너십을 넘기는지에 대한 프로토콜이죠.",
+            "pl": "Czyli software factory to dla mnie nie pipeline. To protokół: jak agenci ze sobą rozmawiają, jak dzielą się kontekstem i jak przekazują ownership.",
+            "pt-BR": "Então, pra mim, software factory não é um pipeline. É um protocolo de como os agentes conversam, compartilham contexto e passam o ownership.",
+            "ru": "Так вот, software factory для меня — это не pipeline. Это протокол: как агенты общаются, как делят контекст и как передаётся ownership.",
+            "uk": "Тож software factory для мене — не pipeline. Це протокол: як агенти спілкуються, як діляться контекстом і як передається ownership.",
+            "vi": "Vậy với tôi, software factory không phải là pipeline. Nó là giao thức: các agent nói chuyện với nhau ra sao, chia sẻ context thế nào và chuyển giao ownership thế nào."
+          }
         },
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Tady je moje architektura…",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Hier ist meine Architektur…",
+            "en": "Here's my architecture…",
+            "fr": "Voici mon architecture…",
+            "it": "Ecco la mia architettura…",
+            "ja": "これが僕のアーキテクチャです…",
+            "ko": "이게 제 아키텍처입니다…",
+            "pl": "Oto moja architektura…",
+            "pt-BR": "Aqui está minha arquitetura…",
+            "ru": "Вот моя архитектура…",
+            "uk": "Ось моя архітектура…",
+            "vi": "Đây là kiến trúc của tôi…"
+          }
         }
       ],
       "sfx": [],
@@ -107,7 +159,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Senior engineer, co nevěří agentům – to je klasika. Já bych ho přesvědčil tím, že mu ukážu evals a audit trail.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Ein Senior Engineer, der Agenten nicht traut – der Klassiker. Den würde ich überzeugen, indem ich ihm Evals und den Audit Trail zeige.",
+            "en": "A senior engineer who doesn't trust agents – that's a classic. I'd win him over by showing him evals and the audit trail.",
+            "fr": "Un senior engineer qui ne fait pas confiance aux agents – un classique. Je le convaincrais en lui montrant les evals et l'audit trail.",
+            "it": "Il senior engineer che non si fida degli agenti – un classico. Lo convincerei mostrandogli gli eval e l'audit trail.",
+            "ja": "エージェントを信用しないシニアエンジニア――定番ですね。evalsと監査証跡を見せて説得します。",
+            "ko": "에이전트를 안 믿는 시니어 엔지니어 – 전형적이죠. 저라면 evals와 audit trail을 보여줘서 설득하겠습니다.",
+            "pl": "Senior engineer, który nie ufa agentom – klasyka. Przekonałbym go, pokazując mu evale i audit trail.",
+            "pt-BR": "Senior engineer que não confia em agentes – clássico. Eu convenceria ele mostrando os evals e o audit trail.",
+            "ru": "Senior engineer, который не доверяет агентам, – классика. Я бы убедил его, показав evals и audit trail.",
+            "uk": "Senior engineer, який не довіряє агентам, – класика. Я б переконав його, показавши evals і audit trail.",
+            "vi": "Senior engineer không tin agent – kinh điển. Tôi sẽ thuyết phục anh ta bằng cách cho xem evals và audit trail."
+          }
         }
       ],
       "sfx": [],
@@ -133,7 +198,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Early adopter, co generuje obří PR – tomu bych dal guardrails. Non-engineer, co si postavil recon tool na laptopu – tomu bych dal guarded path…",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Der Early Adopter, der riesige PRs generiert – dem gebe ich Guardrails. Der Non-Engineer, der sich ein Recon-Tool auf dem Laptop gebaut hat – dem gebe ich einen Guarded Path…",
+            "en": "The early adopter generating giant PRs – he gets guardrails. The non-engineer who built a recon tool on his laptop – he gets a guarded path…",
+            "fr": "L'early adopter qui génère des PR énormes – je lui donnerais des guardrails. Le non-engineer qui s'est bricolé un outil de recon sur son laptop – je lui donnerais un guarded path…",
+            "it": "L'early adopter che genera PR giganteschi – a lui darei dei guardrail. Il non-engineer che si è costruito un tool di recon sul laptop – a lui darei un guarded path…",
+            "ja": "巨大なPRを生成するアーリーアダプター――彼にはガードレールを。ノートPCでreconツールを自作した非エンジニア――彼にはguarded pathを…",
+            "ko": "거대한 PR을 만들어내는 얼리 어답터 – 그 사람한텐 가드레일을. 노트북에 recon 툴을 직접 만든 비엔지니어 – 그 사람한텐 guarded path를…",
+            "pl": "Early adopter, który generuje gigantyczne PR-y – jemu dałbym guardrails. Non-engineer, który zbudował sobie recon tool na laptopie – jemu dałbym guarded path…",
+            "pt-BR": "Early adopter que gera PR gigante – pra ele, guardrails. Non-engineer que montou uma recon tool no laptop – pra ele, um guarded path…",
+            "ru": "Early adopter, который генерирует гигантские PR, – ему я бы дал guardrails. Non-engineer, который собрал себе recon tool на ноутбуке, – ему я бы дал guarded path…",
+            "uk": "Early adopter, що генерує величезні PR, – йому я б дав guardrails. Non-engineer, що зібрав собі recon tool на ноутбуці, – йому я б дав guarded path…",
+            "vi": "Early adopter tạo ra những PR khổng lồ – tôi sẽ cho guardrails. Non-engineer tự dựng recon tool trên laptop – tôi sẽ cho guarded path…"
+          }
         }
       ],
       "sfx": [],
@@ -176,7 +254,20 @@
         {
           "speaker_id": "ailead_pohovor_grok",
           "text": "Máme jen 40 minut.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Wir haben nur 40 Minuten.",
+            "en": "We only have 40 minutes.",
+            "fr": "On n'a que 40 minutes.",
+            "it": "Abbiamo solo 40 minuti.",
+            "ja": "40分しかないんだが。",
+            "ko": "40분밖에 없습니다.",
+            "pl": "Mamy tylko 40 minut.",
+            "pt-BR": "Só temos 40 minutos.",
+            "ru": "У нас всего 40 минут.",
+            "uk": "У нас лише 40 хвилин.",
+            "vi": "Chúng ta chỉ có 40 phút thôi."
+          }
         }
       ],
       "sfx": [],
@@ -203,7 +294,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Jasně, jen ještě rychle governance… Když agent napíše kód, autor je pořád člověk, který to schválil. Audit trail musí být…",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Klar, nur noch schnell Governance… Wenn ein Agent Code schreibt, ist der Autor immer noch der Mensch, der ihn freigegeben hat. Der Audit Trail muss…",
+            "en": "Sure, just quickly governance… When an agent writes code, the author is still the human who approved it. The audit trail has to be…",
+            "fr": "Bien sûr, juste vite fait la governance… Quand un agent écrit du code, l'auteur reste l'humain qui l'a validé. L'audit trail doit être…",
+            "it": "Certo, solo un attimo la governance… Quando un agente scrive codice, l'autore resta la persona che l'ha approvato. L'audit trail deve essere…",
+            "ja": "ええ、あとガバナンスだけ手短に… エージェントがコードを書いても、作者は承認した人間のままです。監査証跡は…",
+            "ko": "네, 거버넌스만 빨리… 에이전트가 코드를 써도 작성자는 여전히 그걸 승인한 사람입니다. Audit trail은 반드시…",
+            "pl": "Jasne, jeszcze tylko szybko governance… Kiedy agent pisze kod, autorem wciąż jest człowiek, który go zatwierdził. Audit trail musi być…",
+            "pt-BR": "Claro, só mais um pouco de governance… Quando o agente escreve o código, o autor continua sendo a pessoa que aprovou. O audit trail precisa ser…",
+            "ru": "Конечно, только быстро про governance… Когда агент пишет код, автор — всё равно человек, который его одобрил. Audit trail должен быть…",
+            "uk": "Звісно, тільки швидко про governance… Коли агент пише код, автор — однаково людина, яка його схвалила. Audit trail має бути…",
+            "vi": "Vâng, chỉ nhanh phần governance thôi… Khi agent viết code, tác giả vẫn là người đã duyệt nó. Audit trail phải…"
+          }
         }
       ],
       "sfx": [],
@@ -229,7 +333,20 @@
         {
           "speaker_id": "platform_pohovor_grok",
           "text": "Co už u nás teď běží?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Was läuft bei uns denn schon?",
+            "en": "What's already running here?",
+            "fr": "Qu'est-ce qui tourne déjà chez nous ?",
+            "it": "Cosa gira già da noi?",
+            "ja": "うちで今、何がもう動いてる?",
+            "ko": "지금 저희 쪽에서 이미 돌아가는 건 뭐죠?",
+            "pl": "Co już u nas teraz działa?",
+            "pt-BR": "O que já está rodando aqui hoje?",
+            "ru": "А что у нас уже работает?",
+            "uk": "А що в нас уже працює?",
+            "vi": "Hiện bên chúng tôi đã có gì đang chạy?"
+          }
         }
       ],
       "sfx": [],
@@ -256,7 +373,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "To nevím, ale obecně je potřeba…",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Das weiß ich nicht, aber generell braucht man…",
+            "en": "I don't know that, but in general you need…",
+            "fr": "Ça, je ne sais pas, mais en général il faut…",
+            "it": "Questo non lo so, ma in generale serve…",
+            "ja": "それは分かりませんが、一般的には…",
+            "ko": "그건 모르겠지만, 일반적으로는…",
+            "pl": "Tego nie wiem, ale ogólnie trzeba…",
+            "pt-BR": "Isso eu não sei, mas no geral é preciso…",
+            "ru": "Этого я не знаю, но в целом нужно…",
+            "uk": "Цього я не знаю, але загалом потрібно…",
+            "vi": "Cái đó tôi không biết, nhưng nói chung cần…"
+          }
         }
       ],
       "sfx": [],
@@ -295,7 +425,20 @@
         {
           "speaker_id": "em_pohovor_grok",
           "text": "Jak bys přistoupil k tomu, že polovina týmu agenty používá a polovina ne?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Wie würdest du damit umgehen, dass die Hälfte des Teams Agenten nutzt und die andere nicht?",
+            "en": "How would you handle half the team using agents and half not?",
+            "fr": "Comment tu gérerais le fait que la moitié de l'équipe utilise des agents et l'autre non ?",
+            "it": "Come affronteresti il fatto che metà del team usa gli agenti e metà no?",
+            "ja": "チームの半分がエージェントを使っていて、半分は使っていない。どう向き合う?",
+            "ko": "팀 절반은 에이전트를 쓰고 절반은 안 쓴다면, 어떻게 접근하겠어요?",
+            "pl": "Jak podszedłbyś do tego, że połowa zespołu używa agentów, a połowa nie?",
+            "pt-BR": "Como você lidaria com metade do time usando agentes e metade não?",
+            "ru": "Как бы ты подошёл к тому, что половина команды пользуется агентами, а половина — нет?",
+            "uk": "Як би ти підійшов до того, що половина команди користується агентами, а половина — ні?",
+            "vi": "Anh sẽ xử lý thế nào khi nửa team dùng agent còn nửa kia thì không?"
+          }
         }
       ],
       "sfx": [],
@@ -321,7 +464,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Musí se sjednotit setup. Sdílené prompty, společné evals…",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Das Setup muss vereinheitlicht werden. Geteilte Prompts, gemeinsame Evals…",
+            "en": "The setup has to be unified. Shared prompts, common evals…",
+            "fr": "Il faut unifier le setup. Des prompts partagés, des evals communs…",
+            "it": "Bisogna uniformare il setup. Prompt condivisi, eval comuni…",
+            "ja": "セットアップを統一すべきです。共有プロンプト、共通のevals…",
+            "ko": "셋업을 통일해야 합니다. 공유 프롬프트, 공통 evals…",
+            "pl": "Trzeba ujednolicić setup. Wspólne prompty, wspólne evale…",
+            "pt-BR": "Tem que unificar o setup. Prompts compartilhados, evals em comum…",
+            "ru": "Нужно унифицировать setup. Общие промпты, общие evals…",
+            "uk": "Треба уніфікувати setup. Спільні промпти, спільні evals…",
+            "vi": "Phải thống nhất setup. Prompt dùng chung, evals chung…"
+          }
         }
       ],
       "sfx": [],
@@ -377,7 +533,20 @@
         {
           "speaker_id": "",
           "text": "Po 18 minutách",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Nach 18 Minuten",
+            "en": "18 minutes later",
+            "fr": "18 minutes plus tard",
+            "it": "Dopo 18 minuti",
+            "ja": "18分後",
+            "ko": "18분 후",
+            "pl": "Po 18 minutach",
+            "pt-BR": "18 minutos depois",
+            "ru": "Спустя 18 минут",
+            "uk": "Через 18 хвилин",
+            "vi": "18 phút sau"
+          }
         }
       ],
       "sfx": [],
@@ -405,7 +574,20 @@
         {
           "speaker_id": "ailead_pohovor_grok",
           "text": "Děkujeme. Tomáši?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Danke. Tomáš?",
+            "en": "Thank you. Tomáš?",
+            "fr": "Merci. Tomáš ?",
+            "it": "Grazie. Tomáš?",
+            "ja": "ありがとう。トマーシュ?",
+            "ko": "감사합니다. 토마시?",
+            "pl": "Dziękujemy. Tomáš?",
+            "pt-BR": "Obrigado. Tomáš?",
+            "ru": "Спасибо. Томаш?",
+            "uk": "Дякуємо. Томаше?",
+            "vi": "Cảm ơn. Tomáš?"
+          }
         }
       ],
       "sfx": [],

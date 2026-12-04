@@ -1,5 +1,18 @@
 {
   "title": "Diskuse a feedback",
+  "title_i18n": {
+    "de": "Diskussion und Feedback",
+    "en": "Discussion and Feedback",
+    "fr": "Discussion et feedback",
+    "it": "Discussione e feedback",
+    "ja": "ディスカッションとフィードバック",
+    "ko": "토론과 피드백",
+    "pl": "Dyskusja i feedback",
+    "pt-BR": "Discussão e feedback",
+    "ru": "Обсуждение и фидбэк",
+    "uk": "Обговорення і фідбек",
+    "vi": "Thảo luận và phản hồi"
+  },
   "panels": [
     {
       "shot": "establishing",
@@ -37,6 +50,19 @@
         {
           "speaker_id": "architekt_pohovor_deepseek",
           "text": "Máte dobrý technický základ. Ale přijde mi, že jste na nás naložil příliš mnoho témat a moc jste neposlouchal, co říkáme.",
+          "i18n": {
+            "de": "Sie haben eine gute technische Basis. Aber mir scheint, Sie haben uns zu viele Themen aufgeladen und kaum zugehört, was wir sagen.",
+            "en": "You have a solid technical foundation. But it feels like you piled too many topics on us and didn't really listen to what we were saying.",
+            "fr": "Vous avez une bonne base technique. Mais j'ai l'impression que vous nous avez noyés sous les thèmes et que vous n'avez pas vraiment écouté ce qu'on disait.",
+            "it": "Ha una buona base tecnica. Ma mi sembra che ci abbia rovesciato addosso troppi temi e non abbia ascoltato molto quello che dicevamo.",
+            "ja": "技術的な土台はしっかりしています。でも、テーマを詰め込みすぎて、私たちの話をあまり聞いていなかった気がします。",
+            "ko": "기술적 기반은 좋으세요. 그런데 주제를 너무 많이 쏟아내시고, 저희 말은 별로 안 들으신 것 같아요.",
+            "pl": "Ma pan dobrą bazę techniczną. Ale mam wrażenie, że zarzucił nas pan zbyt wieloma tematami i niezbyt słuchał, co mówimy.",
+            "pt-BR": "Você tem uma boa base técnica. Mas me parece que jogou temas demais em cima da gente e não ouviu muito o que a gente dizia.",
+            "ru": "У вас хорошая техническая база. Но мне кажется, вы вывалили на нас слишком много тем и почти не слушали, что мы говорим.",
+            "uk": "У вас гарна технічна база. Але мені здається, ви вивалили на нас забагато тем і майже не слухали, що ми кажемо.",
+            "vi": "Anh có nền tảng kỹ thuật tốt. Nhưng tôi thấy anh dồn cho chúng tôi quá nhiều chủ đề và chẳng mấy lắng nghe chúng tôi nói gì."
+          },
           "kind": "speech"
         }
       ],
@@ -63,6 +89,19 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Byla to ale moje prezentace. A AI adopce je široké téma, takže výtce nerozumím.",
+          "i18n": {
+            "de": "Es war aber meine Präsentation. Und KI-Adoption ist ein breites Thema, also verstehe ich den Vorwurf nicht.",
+            "en": "But it was my presentation. And AI adoption is a broad topic, so I don't understand the criticism.",
+            "fr": "Mais c'était ma présentation. Et l'adoption de l'IA, c'est un vaste sujet, donc je ne comprends pas le reproche.",
+            "it": "Ma era la mia presentazione. E l'adozione dell'AI è un tema ampio, quindi non capisco la critica.",
+            "ja": "でも、僕のプレゼンですから。AI導入は幅広いテーマですし、その指摘はよく分かりません。",
+            "ko": "그래도 제 발표였잖아요. 그리고 AI 도입은 범위가 넓은 주제라, 그 지적은 이해가 안 됩니다.",
+            "pl": "Ale to była moja prezentacja. A adopcja AI to szeroki temat, więc nie rozumiem zarzutu.",
+            "pt-BR": "Mas a apresentação era minha. E adoção de IA é um tema amplo, então não entendo a crítica.",
+            "ru": "Но это была моя презентация. А внедрение AI – широкая тема, так что упрёка я не понимаю.",
+            "uk": "Але це була моя презентація. А впровадження AI – широка тема, тож закиду я не розумію.",
+            "vi": "Nhưng đó là bài thuyết trình của tôi mà. Áp dụng AI là chủ đề rộng, nên tôi không hiểu lời chê."
+          },
           "kind": "speech"
         }
       ],
@@ -102,6 +141,19 @@
         {
           "speaker_id": "lead_pohovor_deepseek",
           "text": "Dobře. A co jste si odnesl z toho, co jsme říkali o našich lidech?",
+          "i18n": {
+            "de": "Gut. Und was haben Sie aus dem mitgenommen, was wir über unsere Leute gesagt haben?",
+            "en": "Okay. And what did you take away from what we said about our people?",
+            "fr": "D'accord. Et qu'avez-vous retenu de ce qu'on a dit sur nos équipes ?",
+            "it": "Va bene. E cosa si è portato via da quello che abbiamo detto sulle nostre persone?",
+            "ja": "分かりました。では、うちの人たちについて私たちが話したことから、何を受け取りましたか?",
+            "ko": "좋아요. 그럼 저희가 우리 사람들에 대해 한 얘기에서 뭘 가져가셨나요?",
+            "pl": "Dobrze. A co pan wyniósł z tego, co mówiliśmy o naszych ludziach?",
+            "pt-BR": "Certo. E o que você tirou do que a gente falou sobre o nosso pessoal?",
+            "ru": "Хорошо. А что вы вынесли из того, что мы говорили о наших людях?",
+            "uk": "Добре. А що ви винесли з того, що ми казали про наших людей?",
+            "vi": "Được. Vậy anh rút ra được gì từ những điều chúng tôi nói về con người ở đây?"
+          },
           "kind": "speech"
         }
       ],
@@ -128,6 +180,19 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "No… vy jste mluvili, já jsem poslouchal, občas řekli, že je málo času, tak jsem dokončil myšlenku a zeptal se, co dál.",
+          "i18n": {
+            "de": "Na ja… Sie haben geredet, ich habe zugehört, ab und zu hieß es, die Zeit ist knapp, also habe ich den Gedanken zu Ende gebracht und gefragt, wie's weitergeht.",
+            "en": "Well… you talked, I listened, now and then someone said time was short, so I finished my thought and asked what's next.",
+            "fr": "Ben… vous parliez, j'écoutais, de temps en temps on disait que le temps manquait, alors j'ai fini ma pensée et demandé la suite.",
+            "it": "Beh… voi parlavate, io ascoltavo, ogni tanto dicevate che c'era poco tempo, così ho finito il pensiero e ho chiesto cosa veniva dopo.",
+            "ja": "えっと…皆さんが話して、僕は聞いてました。時々時間がないと言われたので、考えを言い切って、次は何かと聞きました。",
+            "ko": "음… 여러분이 말씀하시고, 저는 들었죠. 가끔 시간이 없다고 하셔서, 하던 생각을 마무리하고 다음은 뭐냐고 물었어요.",
+            "pl": "No… wy mówiliście, ja słuchałem, czasem ktoś mówił, że jest mało czasu, to dokończyłem myśl i zapytałem, co dalej.",
+            "pt-BR": "Bom… vocês falaram, eu ouvi, às vezes disseram que o tempo era curto, aí eu terminei o raciocínio e perguntei o que vinha depois.",
+            "ru": "Ну… вы говорили, я слушал, иногда говорили, что мало времени, так что я договорил мысль и спросил, что дальше.",
+            "uk": "Ну… ви говорили, я слухав, іноді казали, що мало часу, тож я договорив думку й спитав, що далі.",
+            "vi": "À… các anh chị nói, tôi nghe, thỉnh thoảng có người bảo hết giờ, nên tôi nói nốt ý rồi hỏi tiếp theo là gì."
+          },
           "kind": "speech"
         }
       ],
@@ -153,6 +218,19 @@
         {
           "speaker_id": "architekt_pohovor_deepseek",
           "text": "A napadlo vás zeptat se, co řešíme my?",
+          "i18n": {
+            "de": "Und ist Ihnen eingefallen zu fragen, womit wir uns herumschlagen?",
+            "en": "And did it occur to you to ask what we're dealing with?",
+            "fr": "Et l'idée vous est venue de demander à quoi, nous, on est confrontés ?",
+            "it": "E le è venuto in mente di chiedere di cosa ci occupiamo noi?",
+            "ja": "私たちが何に取り組んでいるか、聞こうとは思いませんでしたか?",
+            "ko": "저희가 뭘 고민하는지 물어볼 생각은 안 드셨어요?",
+            "pl": "A przyszło panu do głowy zapytać, z czym my się mierzymy?",
+            "pt-BR": "E passou pela sua cabeça perguntar o que a gente está enfrentando?",
+            "ru": "А вам не пришло в голову спросить, что решаем мы?",
+            "uk": "А вам не спало на думку спитати, що вирішуємо ми?",
+            "vi": "Thế anh có nghĩ đến việc hỏi chúng tôi đang phải xử lý những gì không?"
+          },
           "kind": "speech"
         }
       ],
@@ -178,6 +256,19 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Ne. Ale řekl jsem jim o svém servisákovi, který teď vajbí sám. To je dobrý příklad.",
+          "i18n": {
+            "de": "Nein. Aber ich habe ihnen von meinem Servicetechniker erzählt, der jetzt selbst Vibe Coding macht. Das ist ein gutes Beispiel.",
+            "en": "No. But I told them about my repair guy who's now vibe coding on his own. That's a good example.",
+            "fr": "Non. Mais je leur ai parlé de mon réparateur, qui fait maintenant du vibe coding tout seul. C'est un bon exemple.",
+            "it": "No. Ma gli ho raccontato del mio tecnico, che adesso fa vibe coding da solo. È un buon esempio.",
+            "ja": "いいえ。でも、今は自分でvibe codingしてる、うちの修理屋の話はしました。いい例でしょう。",
+            "ko": "아뇨. 그래도 이제 혼자 vibe coding 하는 제 수리기사 얘기는 했잖아요. 좋은 예죠.",
+            "pl": "Nie. Ale opowiedziałem im o moim serwisancie, który teraz sam robi vibe coding. To dobry przykład.",
+            "pt-BR": "Não. Mas contei pra eles do meu técnico de manutenção, que agora faz vibe coding sozinho. É um bom exemplo.",
+            "ru": "Нет. Но я рассказал им про своего мастера-ремонтника, который теперь сам занимается vibe coding. Хороший пример.",
+            "uk": "Ні. Але я розповів їм про свого майстра-ремонтника, який тепер сам займається vibe coding. Гарний приклад.",
+            "vi": "Không. Nhưng tôi đã kể với họ về anh thợ sửa chữa của tôi, giờ tự vibe coding luôn. Ví dụ hay mà."
+          },
           "kind": "speech"
         }
       ],
@@ -204,6 +295,19 @@
         {
           "speaker_id": "lead_pohovor_deepseek",
           "text": "To není odpověď na naši otázku.",
+          "i18n": {
+            "de": "Das ist keine Antwort auf unsere Frage.",
+            "en": "That's not an answer to our question.",
+            "fr": "Ce n'est pas une réponse à notre question.",
+            "it": "Questa non è una risposta alla nostra domanda.",
+            "ja": "それは私たちの質問への答えになっていません。",
+            "ko": "그건 저희 질문에 대한 답이 아니에요.",
+            "pl": "To nie jest odpowiedź na nasze pytanie.",
+            "pt-BR": "Isso não responde a nossa pergunta.",
+            "ru": "Это не ответ на наш вопрос.",
+            "uk": "Це не відповідь на наше запитання.",
+            "vi": "Đó không phải câu trả lời cho câu hỏi của chúng tôi."
+          },
           "kind": "speech"
         }
       ],
@@ -229,6 +333,19 @@
         {
           "speaker_id": "architekt_pohovor_deepseek",
           "text": "Poslední věc. Když se něco pokazí, co uděláte?",
+          "i18n": {
+            "de": "Letzte Frage. Wenn etwas schiefgeht, was tun Sie?",
+            "en": "One last thing. When something goes wrong, what do you do?",
+            "fr": "Dernière chose. Quand quelque chose tourne mal, que faites-vous ?",
+            "it": "Ultima cosa. Quando qualcosa va storto, cosa fa?",
+            "ja": "最後に一つ。何かがうまくいかなくなったら、どうしますか?",
+            "ko": "마지막으로요. 뭔가 잘못되면 어떻게 하시겠어요?",
+            "pl": "Ostatnia rzecz. Kiedy coś się zepsuje, co pan zrobi?",
+            "pt-BR": "Última coisa. Quando algo dá errado, o que você faz?",
+            "ru": "Последнее. Когда что-то ломается, что вы делаете?",
+            "uk": "Останнє. Коли щось ламається, що ви робите?",
+            "vi": "Câu cuối. Khi có gì trục trặc, anh sẽ làm gì?"
+          },
           "kind": "speech"
         }
       ],
@@ -255,6 +372,19 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "No, podle mě je to hlavně o tom, že komunikace musí být otevřená a tým se nesmí bát zeptat, když něco nejde.",
+          "i18n": {
+            "de": "Na ja, für mich geht es vor allem darum, dass die Kommunikation offen sein muss und das Team keine Angst haben darf zu fragen, wenn etwas nicht klappt.",
+            "en": "Well, to me it's mainly about open communication – the team mustn't be afraid to ask when something isn't working.",
+            "fr": "Eh bien, pour moi, l'essentiel c'est que la communication soit ouverte et que l'équipe n'ait pas peur de demander quand ça ne marche pas.",
+            "it": "Beh, per me si tratta soprattutto di comunicazione aperta: il team non deve avere paura di chiedere quando qualcosa non va.",
+            "ja": "そうですね、大事なのはオープンなコミュニケーションで、うまくいかない時にチームが質問をためらわないことだと思います。",
+            "ko": "음, 제 생각엔 결국 소통이 열려 있어야 하고, 뭔가 안 될 때 팀이 묻는 걸 두려워하면 안 된다는 거죠.",
+            "pl": "No, moim zdaniem chodzi głównie o to, żeby komunikacja była otwarta, a zespół nie bał się pytać, kiedy coś nie działa.",
+            "pt-BR": "Bom, pra mim o principal é a comunicação ser aberta e o time não ter medo de perguntar quando algo não funciona.",
+            "ru": "Ну, по-моему, главное – открытая коммуникация, и команда не должна бояться спрашивать, когда что-то не получается.",
+            "uk": "Ну, як на мене, головне – відкрита комунікація, і команда не має боятися питати, коли щось не виходить.",
+            "vi": "À, theo tôi chủ yếu là giao tiếp phải cởi mở, và team không được ngại hỏi khi có gì không ổn."
+          },
           "kind": "speech"
         }
       ],
@@ -281,6 +411,19 @@
         {
           "speaker_id": "hr_pohovor_deepseek",
           "text": "A zeptal jste se vy jich, když něco nešlo?",
+          "i18n": {
+            "de": "Und haben Sie selbst sie gefragt, als etwas nicht klappte?",
+            "en": "And did you ask them when something wasn't working?",
+            "fr": "Et vous, vous leur avez demandé, quand ça ne marchait pas ?",
+            "it": "E lei, l'ha chiesto a loro, quando qualcosa non andava?",
+            "ja": "では、あなた自身は、うまくいかない時に彼らに聞きましたか?",
+            "ko": "그럼 본인은 뭔가 안 될 때 그분들께 물어보셨나요?",
+            "pl": "A pan ich zapytał, kiedy coś nie szło?",
+            "pt-BR": "E você perguntou a eles quando algo não estava indo bem?",
+            "ru": "А вы сами их спросили, когда что-то не шло?",
+            "uk": "А ви самі їх спитали, коли щось не йшло?",
+            "vi": "Thế chính anh có hỏi họ khi có gì không ổn không?"
+          },
           "kind": "speech"
         }
       ],
@@ -341,6 +484,19 @@
         {
           "speaker_id": "architekt_pohovor_deepseek",
           "text": "Myslím, že by vás to tady asi nebavilo. Hodně z té práce je poslouchat lidi a mapovat, co mají. Vy jste přišel s hotovým řešením.",
+          "i18n": {
+            "de": "Ich glaube, es würde Ihnen hier wohl keinen Spaß machen. Ein Großteil der Arbeit ist, Leuten zuzuhören und zu erfassen, was sie haben. Sie kamen mit einer fertigen Lösung.",
+            "en": "I don't think you'd enjoy it here. A lot of this job is listening to people and mapping what they have. You came with a ready-made solution.",
+            "fr": "Je pense que vous ne vous plairiez pas ici. Une grande partie du travail, c'est écouter les gens et cartographier ce qu'ils ont. Vous êtes arrivé avec une solution toute faite.",
+            "it": "Credo che qui non si divertirebbe. Gran parte del lavoro è ascoltare le persone e mappare quello che hanno. Lei è arrivato con una soluzione già pronta.",
+            "ja": "ここの仕事は、たぶん楽しめないと思います。仕事の多くは人の話を聞いて、今あるものを把握すること。あなたは完成した答えを持ってきました。",
+            "ko": "여기 일은 아마 재미없으실 것 같아요. 이 일의 상당 부분은 사람들 얘기를 듣고 뭘 가졌는지 파악하는 거예요. 그런데 완성된 해답을 들고 오셨죠.",
+            "pl": "Myślę, że chyba by się tu panu nie podobało. Duża część tej pracy to słuchanie ludzi i mapowanie, co mają. Pan przyszedł z gotowym rozwiązaniem.",
+            "pt-BR": "Acho que você não ia curtir trabalhar aqui. Boa parte do trabalho é ouvir as pessoas e mapear o que elas têm. Você chegou com uma solução pronta.",
+            "ru": "Думаю, вам бы здесь, пожалуй, не понравилось. Большая часть работы – слушать людей и разбираться, что у них есть. А вы пришли с готовым решением.",
+            "uk": "Гадаю, вам би тут, мабуть, не сподобалося. Значна частина роботи – слухати людей і з'ясовувати, що в них є. А ви прийшли з готовим рішенням.",
+            "vi": "Tôi nghĩ anh sẽ chẳng thấy vui khi làm ở đây. Phần lớn công việc là lắng nghe mọi người và nắm xem họ có gì. Còn anh đến với một giải pháp làm sẵn."
+          },
           "kind": "speech"
         }
       ],
@@ -367,6 +523,19 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Takže mě nechcete?",
+          "i18n": {
+            "de": "Sie wollen mich also nicht?",
+            "en": "So you don't want me?",
+            "fr": "Donc vous ne voulez pas de moi ?",
+            "it": "Quindi non mi volete?",
+            "ja": "つまり、僕は不要ってことですか?",
+            "ko": "그러니까 저를 원하지 않으신다는 거죠?",
+            "pl": "Czyli mnie nie chcecie?",
+            "pt-BR": "Então vocês não me querem?",
+            "ru": "То есть я вам не нужен?",
+            "uk": "Тобто я вам не потрібен?",
+            "vi": "Vậy là các anh chị không muốn tôi?"
+          },
           "kind": "speech"
         }
       ],
@@ -392,6 +561,19 @@
         {
           "speaker_id": "lead_pohovor_deepseek",
           "text": "Řekli jsme, že jsme impressed. Ale hledáme někoho, kdo nejdřív pochopí, pak staví. Vy jste stavěl první.",
+          "i18n": {
+            "de": "Wir haben gesagt, wir sind impressed. Aber wir suchen jemanden, der erst versteht und dann baut. Sie haben zuerst gebaut.",
+            "en": "We said we're impressed. But we're looking for someone who understands first, then builds. You built first.",
+            "fr": "On a dit qu'on était impressed. Mais on cherche quelqu'un qui comprend d'abord, puis construit. Vous, vous avez construit d'abord.",
+            "it": "Abbiamo detto che siamo impressed. Ma cerchiamo qualcuno che prima capisce, poi costruisce. Lei ha costruito prima.",
+            "ja": "感心したとは言いました。でも探しているのは、まず理解してから作る人です。あなたは先に作った。",
+            "ko": "인상 깊었다고는 했죠. 하지만 저희는 먼저 이해하고 그다음에 만드는 사람을 찾아요. 당신은 먼저 만들었고요.",
+            "pl": "Powiedzieliśmy, że jesteśmy impressed. Ale szukamy kogoś, kto najpierw rozumie, potem buduje. Pan najpierw budował.",
+            "pt-BR": "A gente disse que ficou impressed. Mas procuramos alguém que primeiro entende, depois constrói. Você construiu primeiro.",
+            "ru": "Мы сказали, что мы impressed. Но ищем того, кто сначала поймёт, а потом строит. Вы начали со стройки.",
+            "uk": "Ми сказали, що ми impressed. Але шукаємо того, хто спершу зрозуміє, а потім будує. Ви почали з будівництва.",
+            "vi": "Chúng tôi đã nói là rất impressed. Nhưng chúng tôi tìm người hiểu trước rồi mới xây. Anh thì xây trước."
+          },
           "kind": "speech"
         }
       ],
@@ -449,6 +631,19 @@
         {
           "speaker_id": "architekt_pohovor_deepseek",
           "text": "Vaše demo bylo menší než jeho. Proč?",
+          "i18n": {
+            "de": "Ihre Demo war kleiner als seine. Warum?",
+            "en": "Your demo was smaller than his. Why?",
+            "fr": "Votre démo était plus petite que la sienne. Pourquoi ?",
+            "it": "La sua demo era più piccola di quella dell'altro. Perché?",
+            "ja": "あなたのデモは彼のより小さかった。なぜです?",
+            "ko": "당신 데모는 그 사람 것보다 작았어요. 왜죠?",
+            "pl": "Pana demo było mniejsze niż jego. Dlaczego?",
+            "pt-BR": "Sua demo foi menor que a dele. Por quê?",
+            "ru": "Ваше демо было меньше, чем у него. Почему?",
+            "uk": "Ваше демо було меншим, ніж у нього. Чому?",
+            "vi": "Demo của anh nhỏ hơn của người kia. Vì sao?"
+          },
           "kind": "speech"
         }
       ],
@@ -475,11 +670,37 @@
         {
           "speaker_id": "ido_pohovor_deepseek",
           "text": "Protože jsem chtěl ukázat myšlení, ne produkt. A protože jsem si nebyl jistý vaším kontextem, tak jsem radši nechal prostor na to, co mi řeknete.",
+          "i18n": {
+            "de": "Weil ich Denken zeigen wollte, kein Produkt. Und weil ich mir Ihres Kontexts nicht sicher war, habe ich lieber Raum gelassen für das, was Sie mir sagen.",
+            "en": "Because I wanted to show thinking, not a product. And since I wasn't sure of your context, I'd rather leave room for what you'd tell me.",
+            "fr": "Parce que je voulais montrer une façon de penser, pas un produit. Et comme je n'étais pas sûr de votre contexte, j'ai préféré laisser de la place à ce que vous me diriez.",
+            "it": "Perché volevo mostrare un modo di pensare, non un prodotto. E non essendo sicuro del vostro contesto, ho preferito lasciare spazio a quello che mi avreste detto.",
+            "ja": "製品ではなく、考え方を見せたかったからです。それに御社の状況に確信がなかったので、皆さんの話を聞く余地を残しておきました。",
+            "ko": "제품이 아니라 사고방식을 보여드리고 싶었거든요. 그리고 여러분의 맥락을 확신할 수 없어서, 말씀해 주실 내용을 위해 여지를 남겨뒀습니다.",
+            "pl": "Bo chciałem pokazać sposób myślenia, nie produkt. A że nie byłem pewien waszego kontekstu, wolałem zostawić miejsce na to, co mi powiecie.",
+            "pt-BR": "Porque eu queria mostrar raciocínio, não produto. E como eu não tinha certeza do contexto de vocês, preferi deixar espaço para o que vocês me dissessem.",
+            "ru": "Потому что я хотел показать мышление, а не продукт. И раз я не был уверен в вашем контексте, то лучше оставил место для того, что вы мне скажете.",
+            "uk": "Бо я хотів показати мислення, а не продукт. І оскільки я не був певен вашого контексту, то краще залишив місце для того, що ви мені скажете.",
+            "vi": "Vì tôi muốn cho thấy cách tư duy, không phải sản phẩm. Và vì chưa chắc về bối cảnh của các anh chị, tôi để dành chỗ cho những gì các anh chị sẽ nói."
+          },
           "kind": "speech"
         },
         {
           "speaker_id": "ido_pohovor_deepseek",
           "text": "Ten prototyp je záměrně úzký – a proto ho můžu rozšířit podle vás.",
+          "i18n": {
+            "de": "Der Prototyp ist bewusst schmal – und genau deshalb kann ich ihn nach Ihren Wünschen erweitern.",
+            "en": "The prototype is deliberately narrow – which is why I can extend it your way.",
+            "fr": "Le prototype est volontairement étroit – c'est pour ça que je peux l'étendre selon vos besoins.",
+            "it": "Il prototipo è volutamente stretto – ed è per questo che posso estenderlo secondo voi.",
+            "ja": "プロトタイプはわざと絞ってあります。だから皆さんに合わせて広げられるんです。",
+            "ko": "프로토타입은 일부러 좁게 만들었어요. 그래서 여러분에 맞춰 넓힐 수 있죠.",
+            "pl": "Ten prototyp jest celowo wąski – i dlatego mogę go rozszerzyć pod was.",
+            "pt-BR": "O protótipo é estreito de propósito – e por isso posso expandi-lo do jeito de vocês.",
+            "ru": "Прототип нарочно узкий – и поэтому я могу расширить его под вас.",
+            "uk": "Прототип навмисно вузький – і тому я можу розширити його під вас.",
+            "vi": "Nguyên mẫu cố tình làm hẹp – nên tôi có thể mở rộng nó theo các anh chị."
+          },
           "kind": "speech"
         }
       ],
@@ -505,6 +726,19 @@
         {
           "speaker_id": "lead_pohovor_deepseek",
           "text": "Co kdybychom vám řekli, že to, co jste postavil, se k nám nehodí?",
+          "i18n": {
+            "de": "Und wenn wir Ihnen sagen, dass das, was Sie gebaut haben, nicht zu uns passt?",
+            "en": "What if we told you that what you built doesn't fit us?",
+            "fr": "Et si on vous disait que ce que vous avez construit ne nous convient pas ?",
+            "it": "E se le dicessimo che quello che ha costruito non fa per noi?",
+            "ja": "もし、あなたが作ったものはうちに合わないと言ったら?",
+            "ko": "만약 만드신 게 저희한테 안 맞는다고 하면요?",
+            "pl": "A gdybyśmy panu powiedzieli, że to, co pan zbudował, do nas nie pasuje?",
+            "pt-BR": "E se a gente dissesse que o que você construiu não serve pra nós?",
+            "ru": "А если мы скажем, что то, что вы построили, нам не подходит?",
+            "uk": "А якщо ми скажемо, що те, що ви побудували, нам не підходить?",
+            "vi": "Nếu chúng tôi nói thứ anh xây không hợp với chúng tôi thì sao?"
+          },
           "kind": "speech"
         }
       ],
@@ -530,6 +764,19 @@
         {
           "speaker_id": "ido_pohovor_deepseek",
           "text": "Pak bych se zeptal proč. A pak bych to předělal. Nejde o můj prototyp, jde o váš problém. Já jsem jen nástroj.",
+          "i18n": {
+            "de": "Dann würde ich fragen, warum. Und es dann umbauen. Es geht nicht um meinen Prototyp, sondern um Ihr Problem. Ich bin nur das Werkzeug.",
+            "en": "Then I'd ask why. And then I'd rework it. It's not about my prototype, it's about your problem. I'm just the tool.",
+            "fr": "Alors je demanderais pourquoi. Puis je le referais. Il ne s'agit pas de mon prototype, mais de votre problème. Je ne suis qu'un outil.",
+            "it": "Allora chiederei perché. E poi lo rifarei. Non si tratta del mio prototipo, ma del vostro problema. Io sono solo lo strumento.",
+            "ja": "なら、理由を聞きます。そして作り直します。大事なのは僕のプロトタイプじゃなく、皆さんの課題です。僕はただの道具です。",
+            "ko": "그럼 왜인지 묻겠습니다. 그리고 다시 만들겠죠. 중요한 건 제 프로토타입이 아니라 여러분의 문제예요. 저는 도구일 뿐입니다.",
+            "pl": "To zapytałbym dlaczego. A potem bym to przerobił. Nie chodzi o mój prototyp, tylko o wasz problem. Ja jestem tylko narzędziem.",
+            "pt-BR": "Aí eu perguntaria por quê. E depois refaria. Não se trata do meu protótipo, e sim do problema de vocês. Eu sou só a ferramenta.",
+            "ru": "Тогда я спросил бы почему. А потом переделал бы. Дело не в моём прототипе, а в вашей проблеме. Я всего лишь инструмент.",
+            "uk": "Тоді я спитав би чому. А потім переробив би. Ідеться не про мій прототип, а про вашу проблему. Я лише інструмент.",
+            "vi": "Thì tôi sẽ hỏi tại sao. Rồi làm lại. Vấn đề không phải nguyên mẫu của tôi, mà là bài toán của các anh chị. Tôi chỉ là công cụ."
+          },
           "kind": "speech"
         }
       ],
@@ -555,6 +802,19 @@
         {
           "speaker_id": "architekt_pohovor_deepseek",
           "text": "A co když vám řekneme, že jste toho na prezentaci měl moc?",
+          "i18n": {
+            "de": "Und wenn wir sagen, dass in Ihrer Präsentation zu viel drin war?",
+            "en": "And what if we say you packed too much into the presentation?",
+            "fr": "Et si on vous dit que vous en aviez trop mis dans la présentation ?",
+            "it": "E se le diciamo che nella presentazione ha messo troppa roba?",
+            "ja": "では、プレゼンの内容が多すぎたと言ったら?",
+            "ko": "그럼 발표에 너무 많이 넣으셨다고 하면요?",
+            "pl": "A jeśli powiemy, że miał pan w prezentacji za dużo?",
+            "pt-BR": "E se a gente disser que você colocou coisa demais na apresentação?",
+            "ru": "А если мы скажем, что в презентации у вас было слишком много?",
+            "uk": "А якщо ми скажемо, що в презентації у вас було забагато?",
+            "vi": "Còn nếu chúng tôi nói bài thuyết trình của anh quá nhiều thứ?"
+          },
           "kind": "speech"
         }
       ],
@@ -580,6 +840,19 @@
         {
           "speaker_id": "ido_pohovor_deepseek",
           "text": "Pak se omlouvám – to je moje chyba. Můžete mi říct, které téma bylo zbytečné? Chci to příště udělat líp.",
+          "i18n": {
+            "de": "Dann entschuldige ich mich – mein Fehler. Können Sie mir sagen, welches Thema überflüssig war? Ich will es nächstes Mal besser machen.",
+            "en": "Then I apologize – that's on me. Can you tell me which topic was unnecessary? I want to do better next time.",
+            "fr": "Alors je m'excuse – c'est ma faute. Vous pouvez me dire quel thème était de trop ? Je veux faire mieux la prochaine fois.",
+            "it": "Allora mi scuso – è colpa mia. Può dirmi quale tema era superfluo? Voglio fare meglio la prossima volta.",
+            "ja": "それなら申し訳ありません、僕のミスです。どのテーマが不要だったか教えてもらえますか?次はもっと良くしたいので。",
+            "ko": "그럼 죄송합니다, 제 실수예요. 어떤 주제가 불필요했는지 알려주실 수 있나요? 다음엔 더 잘하고 싶어서요.",
+            "pl": "To przepraszam – to mój błąd. Może mi pan powiedzieć, który temat był zbędny? Chcę następnym razem zrobić to lepiej.",
+            "pt-BR": "Então peço desculpas – foi erro meu. Podem me dizer qual tema estava sobrando? Quero fazer melhor da próxima vez.",
+            "ru": "Тогда прошу прощения – это моя ошибка. Можете сказать, какая тема была лишней? Хочу в следующий раз сделать лучше.",
+            "uk": "Тоді перепрошую – це моя помилка. Можете сказати, яка тема була зайвою? Хочу наступного разу зробити краще.",
+            "vi": "Vậy tôi xin lỗi – lỗi của tôi. Anh chị cho tôi biết chủ đề nào là thừa được không? Lần sau tôi muốn làm tốt hơn."
+          },
           "kind": "speech"
         }
       ],
@@ -638,6 +911,19 @@
         {
           "speaker_id": "architekt_pohovor_deepseek",
           "text": "Dobře. Myslím, že to je ono.",
+          "i18n": {
+            "de": "Gut. Ich glaube, das ist es.",
+            "en": "All right. I think this is it.",
+            "fr": "Bien. Je crois que c'est ça.",
+            "it": "Bene. Credo che ci siamo.",
+            "ja": "分かりました。これだと思います。",
+            "ko": "좋아요. 이거다 싶네요.",
+            "pl": "Dobrze. Myślę, że to jest to.",
+            "pt-BR": "Certo. Acho que é isso.",
+            "ru": "Хорошо. Думаю, это оно.",
+            "uk": "Добре. Думаю, це воно.",
+            "vi": "Được. Tôi nghĩ đúng là nó rồi."
+          },
           "kind": "speech"
         }
       ],

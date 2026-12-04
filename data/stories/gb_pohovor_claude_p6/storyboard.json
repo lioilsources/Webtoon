@@ -1,5 +1,18 @@
 {
   "title": "Obraz šestý: Konec",
+  "title_i18n": {
+    "de": "Sechstes Bild: Schluss",
+    "en": "Scene Six: The End",
+    "fr": "Sixième tableau : La fin",
+    "it": "Sesto quadro: La fine",
+    "ja": "第六場:終わり",
+    "ko": "제6장: 끝",
+    "pl": "Odsłona szósta: Koniec",
+    "pt-BR": "Sexto quadro: O fim",
+    "ru": "Картина шестая: Конец",
+    "uk": "Картина шоста: Кінець",
+    "vi": "Cảnh sáu: Kết thúc"
+  },
   "panels": [
     {
       "shot": "establishing",
@@ -19,7 +32,20 @@
         {
           "speaker_id": "",
           "text": "Hraje Vševěd",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Vševěd ist dran",
+            "en": "Vševěd's turn",
+            "fr": "Au tour de Vševěd",
+            "it": "Tocca a Vševěd",
+            "ja": "フシェヴィエトの番",
+            "ko": "프셰비에트 차례",
+            "pl": "Gra Vševěd",
+            "pt-BR": "Vez de Vševěd",
+            "ru": "Играет Вшевед",
+            "uk": "Грає Вшевед",
+            "vi": "Lượt của Vševěd"
+          }
         }
       ],
       "sfx": [],
@@ -44,7 +70,20 @@
         {
           "speaker_id": "predsedkyne_pohovor_claude",
           "text": "Musíme končit.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Wir müssen zum Ende kommen.",
+            "en": "We need to wrap up.",
+            "fr": "Nous devons conclure.",
+            "it": "Dobbiamo chiudere.",
+            "ja": "そろそろ終わりです。",
+            "ko": "마무리해야 해요.",
+            "pl": "Musimy kończyć.",
+            "pt-BR": "Precisamos encerrar.",
+            "ru": "Нам пора заканчивать.",
+            "uk": "Нам час закінчувати.",
+            "vi": "Chúng ta phải kết thúc rồi."
+          }
         }
       ],
       "sfx": [],
@@ -70,7 +109,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Jasně. Dalo by se o tom bavit ještě hodinu! A poslední věc: komunikace v týmu musí být otevřená. Lidi se nesmí bát zeptat, když něco nejde.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Klar. Darüber könnte man noch eine Stunde reden! Und noch etwas: Die Kommunikation im Team muss offen sein. Die Leute dürfen keine Angst haben zu fragen, wenn etwas nicht klappt.",
+            "en": "Sure. We could talk about this for another hour! And one last thing: team communication has to be open. People mustn't be afraid to ask when something isn't working.",
+            "fr": "Bien sûr. On pourrait en parler encore une heure ! Et une dernière chose : la communication dans l’équipe doit être ouverte. Les gens ne doivent pas avoir peur de demander quand quelque chose coince.",
+            "it": "Certo. Se ne potrebbe parlare per un’altra ora! E un’ultima cosa: la comunicazione nel team deve essere aperta. Le persone non devono aver paura di chiedere quando qualcosa non va.",
+            "ja": "もちろん。この話ならあと1時間はできますよ!最後にひとつ、チームのコミュニケーションはオープンでなきゃいけない。うまくいかない時に、聞くのを怖がっちゃだめなんです。",
+            "ko": "물론이죠. 이 얘기라면 한 시간은 더 할 수 있어요! 마지막으로 하나: 팀 내 소통은 열려 있어야 합니다. 뭔가 안 될 때 묻는 걸 두려워하면 안 돼요.",
+            "pl": "Jasne. Można by o tym gadać jeszcze godzinę! I ostatnia rzecz: komunikacja w zespole musi być otwarta. Ludzie nie mogą się bać zapytać, kiedy coś nie działa.",
+            "pt-BR": "Claro. Dava para falar disso por mais uma hora! E uma última coisa: a comunicação no time tem que ser aberta. As pessoas não podem ter medo de perguntar quando algo não funciona.",
+            "ru": "Конечно. Об этом можно говорить ещё час! И последнее: коммуникация в команде должна быть открытой. Люди не должны бояться спросить, когда что-то не получается.",
+            "uk": "Звісно. Про це можна говорити ще годину! І останнє: комунікація в команді має бути відкритою. Люди не повинні боятися спитати, коли щось не виходить.",
+            "vi": "Vâng. Chuyện này nói thêm một tiếng cũng được! Và điều cuối: giao tiếp trong team phải cởi mở. Mọi người không được ngại hỏi khi có gì không ổn."
+          }
         }
       ],
       "sfx": [],
@@ -112,7 +164,20 @@
         {
           "speaker_id": "personalistka_pohovor_claude",
           "text": "Děkujeme, bylo to působivé. Upřímně si ale myslíme, že by vás to u nás asi nebavilo.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Danke, das war beeindruckend. Ehrlich gesagt glauben wir aber, dass es Ihnen bei uns wohl keinen Spaß machen würde.",
+            "en": "Thank you, that was impressive. But honestly, we think you'd probably get bored here.",
+            "fr": "Merci, c’était impressionnant. Mais honnêtement, on pense que vous vous ennuieriez sans doute chez nous.",
+            "it": "Grazie, è stato notevole. Ma sinceramente pensiamo che da noi probabilmente si annoierebbe.",
+            "ja": "ありがとうございました、見事でした。でも正直、うちではたぶん退屈されると思います。",
+            "ko": "감사합니다, 인상적이었어요. 그런데 솔직히, 저희 회사에선 아마 지루해하실 것 같아요.",
+            "pl": "Dziękujemy, to było imponujące. Ale szczerze mówiąc, myślimy, że u nas chyba by się pan nudził.",
+            "pt-BR": "Obrigada, foi impressionante. Mas, sinceramente, achamos que o senhor provavelmente ia se entediar aqui.",
+            "ru": "Спасибо, это было впечатляюще. Но, честно говоря, нам кажется, что вам у нас, пожалуй, было бы скучно.",
+            "uk": "Дякуємо, це було вражаюче. Але, чесно кажучи, нам здається, що вам у нас, мабуть, було б нудно.",
+            "vi": "Cảm ơn anh, rất ấn tượng. Nhưng thật lòng, chúng tôi nghĩ có lẽ anh sẽ thấy chán ở đây."
+          }
         }
       ],
       "sfx": [],
@@ -132,17 +197,56 @@
         {
           "speaker_id": "",
           "text": "Nápověda: Mluvil o tom, že se lidé nesmí bát zeptat, a sám se jich na jejich Firmu nezeptal ani jednou.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Souffleur: Er sprach davon, dass Leute keine Angst vorm Fragen haben dürfen, und hat sie selbst kein einziges Mal nach ihrer Firma gefragt.",
+            "en": "Prompter: He talked about people not being afraid to ask, and he himself didn't ask them a single thing about their Firm.",
+            "fr": "Souffleur : Il a parlé de ne pas avoir peur de demander, et lui-même ne leur a pas posé une seule question sur leur Firme.",
+            "it": "Suggeritore: Ha parlato di non aver paura di chiedere, e lui stesso non ha chiesto loro una sola volta della loro Azienda.",
+            "ja": "プロンプター:人は聞くのを怖がるなと語りながら、彼自身は彼らの会社について一度も尋ねなかった。",
+            "ko": "프롬프터: 사람들이 묻는 걸 두려워하면 안 된다고 말하면서, 정작 그는 그들의 회사에 대해 한 번도 묻지 않았다.",
+            "pl": "Sufler: Mówił o tym, że ludzie nie mogą się bać pytać, a sam nie zapytał ich o ich Firmę ani razu.",
+            "pt-BR": "Ponto: Falou que as pessoas não podem ter medo de perguntar, e ele mesmo não perguntou nada sobre a Empresa deles nem uma vez.",
+            "ru": "Суфлёр: Он говорил, что люди не должны бояться спрашивать, а сам ни разу не спросил их об их Фирме.",
+            "uk": "Суфлер: Він говорив, що люди не повинні боятися питати, а сам жодного разу не спитав їх про їхню Фірму.",
+            "vi": "Người nhắc vở: Anh ta nói mọi người không được ngại hỏi, vậy mà chính anh chưa hỏi họ lấy một câu về Công ty của họ."
+          }
         },
         {
           "speaker_id": "",
           "text": "Komise udělala totéž co on u kódu: nevěřila tvrzení, dívala se na chování.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Die Kommission tat dasselbe wie er beim Code: Sie glaubte den Behauptungen nicht, sie sah aufs Verhalten.",
+            "en": "The panel did what he does with code: it didn't trust the claims, it watched the behavior.",
+            "fr": "Le jury a fait comme lui avec le code : il n’a pas cru les affirmations, il a regardé le comportement.",
+            "it": "La commissione ha fatto come lui col codice: non si è fidata delle affermazioni, ha guardato il comportamento.",
+            "ja": "面接官は、彼がコードにすることと同じことをした。主張は信じず、振る舞いを見た。",
+            "ko": "면접관들은 그가 코드에 하는 것과 똑같이 했다. 주장을 믿지 않고, 동작을 봤다.",
+            "pl": "Komisja zrobiła to samo co on z kodem: nie uwierzyła deklaracjom, patrzyła na zachowanie.",
+            "pt-BR": "A banca fez o mesmo que ele faz com código: não acreditou nas alegações, olhou o comportamento.",
+            "ru": "Комиссия сделала то же, что он с кодом: не поверила заявлениям, смотрела на поведение.",
+            "uk": "Комісія зробила те саме, що він із кодом: не повірила заявам, дивилася на поведінку.",
+            "vi": "Hội đồng làm đúng như anh ta làm với code: không tin lời tuyên bố, chỉ nhìn hành vi."
+          }
         },
         {
           "speaker_id": "",
           "text": "A to „nebavilo by vás to u nás“ čtu z budky takhle: jejich svět ho dnes nezajímal, tak proč by ho zajímal od pondělí.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Und dieses „es würde Ihnen bei uns keinen Spaß machen“ lese ich aus meinem Kasten so: Ihre Welt hat ihn heute nicht interessiert, warum also ab Montag?",
+            "en": "And from my booth I read that “you'd get bored here” like this: their world didn't interest him today, so why would it from Monday on?",
+            "fr": "Et ce « vous vous ennuieriez chez nous », depuis mon trou, je le lis ainsi : leur monde ne l’intéressait pas aujourd’hui, alors pourquoi à partir de lundi ?",
+            "it": "E quel «da noi si annoierebbe», dalla mia buca lo leggo così: il loro mondo oggi non gli interessava, perché dovrebbe interessargli da lunedì?",
+            "ja": "あの「うちでは退屈される」を、私はボックスからこう読む。今日、彼らの世界に興味がなかった人が、月曜から興味を持つはずがない。",
+            "ko": "그리고 그 “저희 회사에선 지루해하실 것”을 나는 박스에서 이렇게 읽는다. 오늘 그들의 세계에 관심이 없었는데, 월요일부터라고 생길 리가.",
+            "pl": "A to „u nas by się pan nudził” czytam z budki tak: ich świat nie interesował go dziś, to czemu miałby od poniedziałku?",
+            "pt-BR": "E esse “ia se entediar aqui”, eu leio da caixa do ponto assim: o mundo deles não o interessou hoje, então por que interessaria a partir de segunda?",
+            "ru": "А это «вам у нас было бы скучно» я из будки читаю так: их мир не интересовал его сегодня, так с чего бы ему интересовать его с понедельника?",
+            "uk": "А це «вам у нас було б нудно» я з будки читаю так: їхній світ не цікавив його сьогодні, то чого б він цікавив його з понеділка?",
+            "vi": "Còn câu “ở đây anh sẽ chán”, từ hộp nhắc tôi hiểu thế này: hôm nay anh ta chẳng quan tâm thế giới của họ, thì sao từ thứ Hai lại quan tâm?"
+          }
         }
       ],
       "sfx": [],
@@ -164,7 +268,20 @@
         {
           "speaker_id": "",
           "text": "Hraje Zeptal",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Zeptal ist dran",
+            "en": "Zeptal's turn",
+            "fr": "Au tour de Zeptal",
+            "it": "Tocca a Zeptal",
+            "ja": "ゼプタルの番",
+            "ko": "제프탈 차례",
+            "pl": "Gra Zeptal",
+            "pt-BR": "Vez de Zeptal",
+            "ru": "Играет Зептал",
+            "uk": "Грає Зептал",
+            "vi": "Lượt của Zeptal"
+          }
         }
       ],
       "sfx": [],
@@ -189,7 +306,20 @@
         {
           "speaker_id": "predsedkyne_pohovor_claude",
           "text": "Musíme končit.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Wir müssen zum Ende kommen.",
+            "en": "We need to wrap up.",
+            "fr": "Nous devons conclure.",
+            "it": "Dobbiamo chiudere.",
+            "ja": "そろそろ終わりです。",
+            "ko": "마무리해야 해요.",
+            "pl": "Musimy kończyć.",
+            "pt-BR": "Precisamos encerrar.",
+            "ru": "Нам пора заканчивать.",
+            "uk": "Нам час закінчувати.",
+            "vi": "Chúng ta phải kết thúc rồi."
+          }
         }
       ],
       "sfx": [],
@@ -215,12 +345,38 @@
         {
           "speaker_id": "zeptal_pohovor_claude",
           "text": "Stihnu to: jedno doporučení a jedna otázka. Začněte bránou u jednoho týmu a jedné služby, váš agent zůstane, jak je.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Das schaffe ich: eine Empfehlung und eine Frage. Starten Sie mit dem Gate bei einem Team und einem Service, Ihr Agent bleibt, wie er ist.",
+            "en": "I'll make it quick: one recommendation and one question. Start with the gate for one team and one service; your agent stays as it is.",
+            "fr": "J’ai le temps : une recommandation et une question. Commencez par le gate pour une équipe et un service, votre agent reste tel quel.",
+            "it": "Ce la faccio: una raccomandazione e una domanda. Iniziate col gate per un team e un servizio, il vostro agente resta com’è.",
+            "ja": "間に合います。提言を1つと質問を1つ。まず1チーム・1サービスでゲートから始めてください。エージェントはそのままで。",
+            "ko": "금방 됩니다. 권고 하나와 질문 하나. 팀 하나, 서비스 하나에 게이트부터 시작하세요. 에이전트는 그대로 두고요.",
+            "pl": "Zdążę: jedna rekomendacja i jedno pytanie. Zacznijcie od bramki w jednym zespole i jednej usłudze, wasz agent zostaje, jak jest.",
+            "pt-BR": "Dá tempo: uma recomendação e uma pergunta. Comecem pelo gate em uma equipe e um serviço; o agente de vocês fica como está.",
+            "ru": "Успею: одна рекомендация и один вопрос. Начните с гейта для одной команды и одного сервиса, ваш агент остаётся как есть.",
+            "uk": "Встигну: одна рекомендація і одне питання. Почніть із гейта для однієї команди й одного сервісу, ваш агент лишається як є.",
+            "vi": "Kịp thôi: một khuyến nghị và một câu hỏi. Hãy bắt đầu bằng gate ở một team và một service, agent của anh chị giữ nguyên."
+          }
         },
         {
           "speaker_id": "zeptal_pohovor_claude",
           "text": "Za třicet dní budete vědět, kolik změn projde bez člověka, kolik jich brána vrátí a jestli se fronta před schválením zkrátila.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "In dreißig Tagen wissen Sie, wie viele Änderungen ohne Menschen durchgehen, wie viele das Gate zurückschickt und ob die Warteschlange vor Freigabe kürzer geworden ist.",
+            "en": "In thirty days you'll know how many changes pass without a human, how many the gate sends back, and whether the queue before approval got shorter.",
+            "fr": "Dans trente jours, vous saurez combien de changements passent sans humain, combien le gate en renvoie, et si la file d’attente avant validation a raccourci.",
+            "it": "Tra trenta giorni saprete quante modifiche passano senza una persona, quante ne rimanda indietro il gate e se la coda prima dell’approvazione si è accorciata.",
+            "ja": "30日後には、人を介さず通る変更の数、ゲートが差し戻す数、そして承認待ちの列が短くなったかがわかります。",
+            "ko": "30일 뒤면 사람 없이 통과하는 변경이 몇 개인지, 게이트가 몇 개를 돌려보내는지, 승인 전 대기열이 줄었는지 알게 됩니다.",
+            "pl": "Za trzydzieści dni będziecie wiedzieć, ile zmian przejdzie bez człowieka, ile bramka zawróci i czy kolejka przed zatwierdzeniem się skróciła.",
+            "pt-BR": "Em trinta dias vocês vão saber quantas mudanças passam sem um humano, quantas o gate devolve e se a fila antes da aprovação diminuiu.",
+            "ru": "Через тридцать дней вы будете знать, сколько изменений проходит без человека, сколько гейт возвращает и сократилась ли очередь до утверждения.",
+            "uk": "За тридцять днів ви знатимете, скільки змін проходить без людини, скільки гейт повертає і чи скоротилася черга до затвердження.",
+            "vi": "Sau ba mươi ngày, anh chị sẽ biết bao nhiêu thay đổi qua mà không cần người, gate trả lại bao nhiêu, và hàng chờ duyệt có ngắn đi không."
+          }
         }
       ],
       "sfx": [],
@@ -240,7 +396,20 @@
         {
           "speaker_id": "",
           "text": "„1 tým, 1 služba, 30 dní“",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "„1 Team, 1 Service, 30 Tage“",
+            "en": "“1 team, 1 service, 30 days”",
+            "fr": "« 1 équipe, 1 service, 30 jours »",
+            "it": "«1 team, 1 servizio, 30 giorni»",
+            "ja": "「1チーム、1サービス、30日」",
+            "ko": "“팀 1개, 서비스 1개, 30일”",
+            "pl": "„1 zespół, 1 usługa, 30 dni”",
+            "pt-BR": "“1 equipe, 1 serviço, 30 dias”",
+            "ru": "«1 команда, 1 сервис, 30 дней»",
+            "uk": "«1 команда, 1 сервіс, 30 днів»",
+            "vi": "“1 team, 1 service, 30 ngày”"
+          }
         }
       ],
       "sfx": [],
@@ -266,7 +435,20 @@
         {
           "speaker_id": "zeptal_pohovor_claude",
           "text": "A otázka: co z toho, co jsem dnes řekl, na vaši Firmu nesedí?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Und die Frage: Was von dem, was ich heute gesagt habe, passt nicht zu Ihrer Firma?",
+            "en": "And the question: what of what I said today doesn't fit your Firm?",
+            "fr": "Et la question : qu’est-ce qui, dans ce que j’ai dit aujourd’hui, ne colle pas à votre Firme ?",
+            "it": "E la domanda: cosa di quello che ho detto oggi non si adatta alla vostra Azienda?",
+            "ja": "そして質問です。今日私が話したことで、御社に合わないのはどこですか?",
+            "ko": "그리고 질문입니다. 오늘 제가 한 말 중에 귀사에 맞지 않는 건 뭔가요?",
+            "pl": "I pytanie: co z tego, co dziś powiedziałem, nie pasuje do waszej Firmy?",
+            "pt-BR": "E a pergunta: o que, do que eu disse hoje, não se encaixa na Empresa de vocês?",
+            "ru": "И вопрос: что из сказанного мной сегодня не подходит вашей Фирме?",
+            "uk": "І питання: що з того, що я сьогодні сказав, не пасує вашій Фірмі?",
+            "vi": "Và câu hỏi: trong những gì tôi nói hôm nay, điều gì không hợp với Công ty của anh chị?"
+          }
         }
       ],
       "sfx": [],
@@ -291,7 +473,20 @@
         {
           "speaker_id": "architekt_pohovor_claude",
           "text": "Rozpočet na změnu u nás nikdo neumí spočítat.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Ein Budget pro Änderung kann bei uns keiner berechnen.",
+            "en": "Nobody here can calculate a budget per change.",
+            "fr": "Chez nous, personne ne sait calculer un budget par changement.",
+            "it": "Da noi nessuno sa calcolare un budget per modifica.",
+            "ja": "変更ごとの予算は、うちでは誰も計算できません。",
+            "ko": "변경당 예산은 저희 중 아무도 계산 못 해요.",
+            "pl": "Budżetu na zmianę nikt u nas nie umie policzyć.",
+            "pt-BR": "Aqui ninguém sabe calcular o orçamento por mudança.",
+            "ru": "Бюджет на изменение у нас никто не умеет посчитать.",
+            "uk": "Бюджет на зміну в нас ніхто не вміє порахувати.",
+            "vi": "Ở đây không ai tính được ngân sách cho mỗi thay đổi."
+          }
         }
       ],
       "sfx": [],
@@ -317,7 +512,20 @@
         {
           "speaker_id": "zeptal_pohovor_claude",
           "text": "To jsem nevěděl. Pak bych rozpočet první měsíc jen měřil a hlídat ho začal až potom. Díky, tohle bych bez vás neodhadl.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Das wusste ich nicht. Dann würde ich das Budget im ersten Monat nur messen und erst danach überwachen. Danke, das hätte ich ohne Sie nicht eingeschätzt.",
+            "en": "I didn't know that. Then I'd only measure the budget the first month and start enforcing it after. Thanks, I wouldn't have guessed that without you.",
+            "fr": "Je l’ignorais. Alors le premier mois, je me contenterais de mesurer le budget, et je ne le contrôlerais qu’ensuite. Merci, je ne l’aurais pas deviné sans vous.",
+            "it": "Non lo sapevo. Allora il primo mese misurerei solo il budget e inizierei a controllarlo dopo. Grazie, senza di voi non l’avrei capito.",
+            "ja": "それは知りませんでした。なら最初の1か月は予算を測るだけにして、管理はその後から。ありがとうございます、これは皆さんなしでは読めませんでした。",
+            "ko": "그건 몰랐네요. 그럼 첫 달은 예산을 측정만 하고, 관리는 그 뒤에 시작하겠습니다. 감사합니다, 여러분 아니었으면 몰랐을 거예요.",
+            "pl": "Tego nie wiedziałem. To w pierwszym miesiącu budżet bym tylko mierzył, a pilnować zaczął dopiero potem. Dzięki, bez was bym tego nie przewidział.",
+            "pt-BR": "Eu não sabia. Então no primeiro mês eu só mediria o orçamento e passaria a controlá-lo depois. Obrigado, sem vocês eu não teria adivinhado.",
+            "ru": "Этого я не знал. Тогда в первый месяц я бы бюджет только измерял, а следить за ним начал бы потом. Спасибо, без вас я бы этого не угадал.",
+            "uk": "Цього я не знав. Тоді першого місяця я б бюджет лише вимірював, а стежити за ним почав би потім. Дякую, без вас я б цього не вгадав.",
+            "vi": "Tôi không biết điều đó. Vậy tháng đầu tôi chỉ đo ngân sách, sau đó mới bắt đầu kiểm soát. Cảm ơn, không có anh chị tôi đã không đoán ra."
+          }
         }
       ],
       "sfx": [],
@@ -338,7 +546,20 @@
         {
           "speaker_id": "",
           "text": "Nápověda: O otevřené komunikaci neřekl ani slovo. Čtyřicet minut ji předváděl.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Souffleur: Über offene Kommunikation sagte er kein Wort. Vierzig Minuten lang führte er sie vor.",
+            "en": "Prompter: He didn't say a word about open communication. For forty minutes he demonstrated it.",
+            "fr": "Souffleur : Il n’a pas dit un mot sur la communication ouverte. Pendant quarante minutes, il l’a pratiquée.",
+            "it": "Suggeritore: Della comunicazione aperta non ha detto una parola. Per quaranta minuti l’ha messa in scena.",
+            "ja": "プロンプター:彼はオープンなコミュニケーションについて一言も語らなかった。40分間、それを実演していた。",
+            "ko": "프롬프터: 그는 열린 소통에 대해 한마디도 하지 않았다. 40분 내내 그것을 보여주었다.",
+            "pl": "Sufler: O otwartej komunikacji nie powiedział ani słowa. Przez czterdzieści minut ją pokazywał.",
+            "pt-BR": "Ponto: Não disse uma palavra sobre comunicação aberta. Passou quarenta minutos demonstrando-a.",
+            "ru": "Суфлёр: Об открытой коммуникации он не сказал ни слова. Сорок минут он её демонстрировал.",
+            "uk": "Суфлер: Про відкриту комунікацію він не сказав ані слова. Сорок хвилин він її демонстрував.",
+            "vi": "Người nhắc vở: Anh ấy không nói một lời nào về giao tiếp cởi mở. Suốt bốn mươi phút, anh thể hiện nó."
+          }
         }
       ],
       "sfx": [],

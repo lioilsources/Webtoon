@@ -1,5 +1,18 @@
 {
   "title": "IV. dějství: Prototyp",
+  "title_i18n": {
+    "de": "4. Akt: Prototyp",
+    "en": "Act IV: The Prototype",
+    "fr": "Acte IV : Le prototype",
+    "it": "Atto IV: Il prototipo",
+    "ja": "第四幕:プロトタイプ",
+    "ko": "제4막: 프로토타입",
+    "pl": "Akt IV: Prototyp",
+    "pt-BR": "Ato IV: O protótipo",
+    "ru": "Действие IV: Прототип",
+    "uk": "Дія IV: Прототип",
+    "vi": "Hồi IV: Nguyên mẫu"
+  },
   "panels": [
     {
       "shot": "establishing",
@@ -37,6 +50,19 @@
         {
           "speaker_id": "moderator_pohovor_chatgpt",
           "text": "Přejdeme k prototypu. Ukažte nám, co jste vytvořili.",
+          "i18n": {
+            "de": "Kommen wir zum Prototyp. Zeigen Sie uns, was Sie gebaut haben.",
+            "en": "Let's move to the prototype. Show us what you've built.",
+            "fr": "Passons au prototype. Montrez-nous ce que vous avez créé.",
+            "it": "Passiamo al prototipo. Ci mostri cosa ha creato.",
+            "ja": "プロトタイプに移りましょう。作ったものを見せてください。",
+            "ko": "프로토타입으로 넘어가죠. 만든 걸 보여 주세요.",
+            "pl": "Przejdźmy do prototypu. Proszę nam pokazać, co pan stworzył.",
+            "pt-BR": "Vamos ao protótipo. Mostre o que você criou.",
+            "ru": "Перейдём к прототипу. Покажите, что вы создали.",
+            "uk": "Перейдімо до прототипу. Покажіть, що ви створили.",
+            "vi": "Chuyển sang nguyên mẫu nhé. Cho chúng tôi xem anh đã làm gì."
+          },
           "kind": "speech"
         }
       ],
@@ -79,6 +105,19 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Tady mám kompletní workflow. Planner rozdělí úlohu, implementer vytvoří kód, reviewer provede kontrolu.",
+          "i18n": {
+            "de": "Hier habe ich den kompletten Workflow. Der Planner zerlegt die Aufgabe, der Implementer schreibt den Code, der Reviewer prüft.",
+            "en": "Here's the complete workflow. The planner splits the task, the implementer writes the code, the reviewer checks it.",
+            "fr": "Voici le workflow complet. Le planner découpe la tâche, l'implementer écrit le code, le reviewer contrôle.",
+            "it": "Ecco il workflow completo. Il planner suddivide il task, l'implementer scrive il codice, il reviewer controlla.",
+            "ja": "これが完全なワークフローです。プランナーがタスクを分割し、インプリメンターがコードを書き、レビュアーがチェックします。",
+            "ko": "여기 전체 워크플로가 있습니다. 플래너가 작업을 나누고, 임플리멘터가 코드를 만들고, 리뷰어가 검토하죠.",
+            "pl": "Tu mam kompletny workflow. Planner dzieli zadanie, implementer pisze kod, reviewer robi kontrolę.",
+            "pt-BR": "Aqui está o workflow completo. O planner divide a tarefa, o implementer escreve o código, o reviewer revisa.",
+            "ru": "Вот полный workflow. Planner делит задачу, implementer пишет код, reviewer проверяет.",
+            "uk": "Ось повний workflow. Planner ділить задачу, implementer пише код, reviewer перевіряє.",
+            "vi": "Đây là workflow hoàn chỉnh. Planner chia nhỏ tác vụ, implementer viết code, reviewer kiểm tra."
+          },
           "kind": "speech"
         }
       ],
@@ -104,6 +143,19 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Je tu persistentní kontext, evaluace, konfigurace modelů. Všechno jsem postavil pomocí Claude.",
+          "i18n": {
+            "de": "Es gibt persistenten Kontext, Evaluation, Modellkonfiguration. Alles habe ich mit Claude gebaut.",
+            "en": "There's persistent context, evaluation, model configuration. I built it all with Claude.",
+            "fr": "Il y a du contexte persistant, de l'évaluation, la configuration des modèles. J'ai tout construit avec Claude.",
+            "it": "C'è contesto persistente, valutazione, configurazione dei modelli. Ho costruito tutto con Claude.",
+            "ja": "永続コンテキスト、評価、モデル設定もあります。全部Claudeで作りました。",
+            "ko": "영구 컨텍스트, 평가, 모델 설정도 있습니다. 전부 Claude로 만들었어요.",
+            "pl": "Jest trwały kontekst, ewaluacja, konfiguracja modeli. Wszystko zbudowałem z pomocą Claude.",
+            "pt-BR": "Tem contexto persistente, avaliação, configuração de modelos. Construí tudo com o Claude.",
+            "ru": "Здесь есть постоянный контекст, оценка, конфигурация моделей. Всё я построил с помощью Claude.",
+            "uk": "Тут є постійний контекст, оцінювання, конфігурація моделей. Усе я збудував за допомогою Claude.",
+            "vi": "Có ngữ cảnh lưu bền, đánh giá, cấu hình model. Tất cả tôi đều xây bằng Claude."
+          },
           "kind": "speech"
         }
       ],
@@ -129,6 +181,19 @@
         {
           "speaker_id": "architekt_pohovor_chatgpt",
           "text": "Jak jste ověřoval kvalitu výstupu?",
+          "i18n": {
+            "de": "Wie haben Sie die Qualität des Outputs geprüft?",
+            "en": "How did you verify the quality of the output?",
+            "fr": "Comment avez-vous vérifié la qualité du résultat ?",
+            "it": "Come ha verificato la qualità dell'output?",
+            "ja": "出力の品質はどう検証しましたか?",
+            "ko": "결과물의 품질은 어떻게 검증하셨나요?",
+            "pl": "Jak sprawdzał pan jakość wyniku?",
+            "pt-BR": "Como você verificou a qualidade da saída?",
+            "ru": "Как вы проверяли качество результата?",
+            "uk": "Як ви перевіряли якість результату?",
+            "vi": "Anh đã kiểm chứng chất lượng đầu ra thế nào?"
+          },
           "kind": "speech"
         }
       ],
@@ -154,6 +219,19 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Máme testy, review agenta, kontrolu výsledků.",
+          "i18n": {
+            "de": "Wir haben Tests, einen Review-Agenten, Ergebniskontrolle.",
+            "en": "We have tests, a review agent, result checks.",
+            "fr": "On a des tests, un agent de review, un contrôle des résultats.",
+            "it": "Abbiamo test, un agente di review, il controllo dei risultati.",
+            "ja": "テスト、レビューエージェント、結果チェックがあります。",
+            "ko": "테스트, 리뷰 에이전트, 결과 확인이 있습니다.",
+            "pl": "Mamy testy, agenta do review, kontrolę wyników.",
+            "pt-BR": "Temos testes, um agente de review, checagem dos resultados.",
+            "ru": "У нас есть тесты, review-агент, проверка результатов.",
+            "uk": "У нас є тести, review-агент, перевірка результатів.",
+            "vi": "Chúng ta có test, agent review, kiểm tra kết quả."
+          },
           "kind": "speech"
         }
       ],
@@ -179,6 +257,19 @@
         {
           "speaker_id": "architekt_pohovor_chatgpt",
           "text": "A reviewer je nezávislý na implementerovi?",
+          "i18n": {
+            "de": "Und ist der Reviewer unabhängig vom Implementer?",
+            "en": "And is the reviewer independent of the implementer?",
+            "fr": "Et le reviewer est-il indépendant de l'implementer ?",
+            "it": "E il reviewer è indipendente dall'implementer?",
+            "ja": "レビュアーはインプリメンターから独立していますか?",
+            "ko": "리뷰어는 임플리멘터와 독립적인가요?",
+            "pl": "A reviewer jest niezależny od implementera?",
+            "pt-BR": "E o reviewer é independente do implementer?",
+            "ru": "А reviewer независим от implementer?",
+            "uk": "А reviewer незалежний від implementer?",
+            "vi": "Reviewer có độc lập với implementer không?"
+          },
           "kind": "speech"
         }
       ],
@@ -203,6 +294,19 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Ano, je to jiná role.",
+          "i18n": {
+            "de": "Ja, das ist eine andere Rolle.",
+            "en": "Yes, it's a different role.",
+            "fr": "Oui, c'est un autre rôle.",
+            "it": "Sì, è un ruolo diverso.",
+            "ja": "はい、別のロールです。",
+            "ko": "네, 다른 역할입니다.",
+            "pl": "Tak, to inna rola.",
+            "pt-BR": "Sim, é outro papel.",
+            "ru": "Да, это другая роль.",
+            "uk": "Так, це інша роль.",
+            "vi": "Có, đó là một vai khác."
+          },
           "kind": "speech"
         }
       ],
@@ -228,6 +332,19 @@
         {
           "speaker_id": "architekt_pohovor_chatgpt",
           "text": "Ale používá stejný model a stejné instrukce?",
+          "i18n": {
+            "de": "Aber er nutzt dasselbe Modell und dieselben Anweisungen?",
+            "en": "But it uses the same model and the same instructions?",
+            "fr": "Mais il utilise le même modèle et les mêmes instructions ?",
+            "it": "Ma usa lo stesso modello e le stesse istruzioni?",
+            "ja": "でも、同じモデルと同じ指示を使っている?",
+            "ko": "그런데 같은 모델에 같은 지시문을 쓰죠?",
+            "pl": "Ale używa tego samego modelu i tych samych instrukcji?",
+            "pt-BR": "Mas usa o mesmo modelo e as mesmas instruções?",
+            "ru": "Но он использует ту же модель и те же инструкции?",
+            "uk": "Але він використовує ту саму модель і ті самі інструкції?",
+            "vi": "Nhưng nó dùng cùng model và cùng chỉ dẫn?"
+          },
           "kind": "speech"
         }
       ],
@@ -253,6 +370,19 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "To můžeme upravit.",
+          "i18n": {
+            "de": "Das können wir anpassen.",
+            "en": "We can adjust that.",
+            "fr": "Ça, on peut l'ajuster.",
+            "it": "Possiamo modificarlo.",
+            "ja": "それは調整できます。",
+            "ko": "그건 조정할 수 있습니다.",
+            "pl": "To możemy poprawić.",
+            "pt-BR": "Isso dá para ajustar.",
+            "ru": "Это можно поправить.",
+            "uk": "Це можна підправити.",
+            "vi": "Cái đó chỉnh được."
+          },
           "kind": "speech"
         }
       ],
@@ -278,6 +408,19 @@
         {
           "speaker_id": "cto_pohovor_chatgpt",
           "text": "Co byste v prvních devadesáti dnech nasadil?",
+          "i18n": {
+            "de": "Was würden Sie in den ersten neunzig Tagen einführen?",
+            "en": "What would you roll out in the first ninety days?",
+            "fr": "Que déploieriez-vous dans les quatre-vingt-dix premiers jours ?",
+            "it": "Cosa metterebbe in campo nei primi novanta giorni?",
+            "ja": "最初の九十日で何を導入しますか?",
+            "ko": "처음 90일 동안 무엇을 도입하시겠어요?",
+            "pl": "Co wdrożyłby pan w pierwszych dziewięćdziesięciu dniach?",
+            "pt-BR": "O que você implantaria nos primeiros noventa dias?",
+            "ru": "Что бы вы внедрили за первые девяносто дней?",
+            "uk": "Що б ви впровадили за перші дев'яносто днів?",
+            "vi": "Trong chín mươi ngày đầu anh sẽ triển khai gì?"
+          },
           "kind": "speech"
         }
       ],
@@ -303,6 +446,19 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "V podstatě celý systém bych postupně rozšířil…",
+          "i18n": {
+            "de": "Im Grunde würde ich das ganze System schrittweise ausrollen…",
+            "en": "Basically, I'd gradually expand the whole system…",
+            "fr": "En gros, j'étendrais progressivement tout le système…",
+            "it": "In sostanza estenderei gradualmente l'intero sistema…",
+            "ja": "基本的には、システム全体を段階的に広げて…",
+            "ko": "기본적으로 시스템 전체를 단계적으로 확장해서…",
+            "pl": "W zasadzie stopniowo rozszerzyłbym cały system…",
+            "pt-BR": "Basicamente, eu expandiria o sistema inteiro aos poucos…",
+            "ru": "В общем, я бы постепенно развернул всю систему…",
+            "uk": "Загалом я б поступово розгорнув усю систему…",
+            "vi": "Về cơ bản, tôi sẽ mở rộng dần toàn bộ hệ thống…"
+          },
           "kind": "speech"
         }
       ],
@@ -328,6 +484,19 @@
         {
           "speaker_id": "cto_pohovor_chatgpt",
           "text": "A co byste zatím nedělal?",
+          "i18n": {
+            "de": "Und was würden Sie vorerst nicht machen?",
+            "en": "And what would you hold off on?",
+            "fr": "Et que ne feriez-vous pas pour l'instant ?",
+            "it": "E cosa per ora non farebbe?",
+            "ja": "では、当面やらないことは?",
+            "ko": "그럼 당분간 하지 않을 건요?",
+            "pl": "A czego na razie by pan nie robił?",
+            "pt-BR": "E o que você não faria por enquanto?",
+            "ru": "А чего бы вы пока не делали?",
+            "uk": "А чого б ви поки не робили?",
+            "vi": "Còn điều gì anh tạm thời chưa làm?"
+          },
           "kind": "speech"
         }
       ],
@@ -353,6 +522,19 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "To je těžké říct. Všechno má nějakou hodnotu.",
+          "i18n": {
+            "de": "Schwer zu sagen. Alles hat einen gewissen Wert.",
+            "en": "Hard to say. Everything has some value.",
+            "fr": "Difficile à dire. Tout a une certaine valeur.",
+            "it": "Difficile dirlo. Tutto ha un certo valore.",
+            "ja": "難しいですね。どれにも何かしらの価値がありますから。",
+            "ko": "말하기 어렵네요. 다 나름의 가치가 있으니까요.",
+            "pl": "Trudno powiedzieć. Wszystko ma jakąś wartość.",
+            "pt-BR": "Difícil dizer. Tudo tem algum valor.",
+            "ru": "Трудно сказать. У всего есть какая-то ценность.",
+            "uk": "Важко сказати. Усе має якусь цінність.",
+            "vi": "Khó nói lắm. Cái gì cũng có giá trị nhất định."
+          },
           "kind": "speech"
         }
       ],
@@ -408,11 +590,37 @@
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "Já jsem záměrně postavil jen jednu úzkou část.",
+          "i18n": {
+            "de": "Ich habe bewusst nur einen schmalen Teil gebaut.",
+            "en": "I deliberately built just one narrow slice.",
+            "fr": "J'ai volontairement construit une seule partie, étroite.",
+            "it": "Ho volutamente costruito solo una parte ristretta.",
+            "ja": "私は意図的に、狭い一部分だけを作りました。",
+            "ko": "저는 일부러 좁은 한 부분만 만들었습니다.",
+            "pl": "Ja celowo zbudowałem tylko jedną wąską część.",
+            "pt-BR": "Eu construí de propósito só uma parte estreita.",
+            "ru": "Я намеренно построил только одну узкую часть.",
+            "uk": "Я навмисно збудував лише одну вузьку частину.",
+            "vi": "Tôi cố ý chỉ xây một phần hẹp."
+          },
           "kind": "speech"
         },
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "Workflow, které vezme úlohu, provede změnu v testovacím repozitáři a připraví pull request s doloženými výsledky.",
+          "i18n": {
+            "de": "Einen Workflow, der eine Aufgabe nimmt, die Änderung in einem Test-Repository umsetzt und einen Pull Request mit belegten Ergebnissen vorbereitet.",
+            "en": "A workflow that takes a task, makes the change in a test repository and prepares a pull request with documented results.",
+            "fr": "Un workflow qui prend une tâche, applique le changement dans un dépôt de test et prépare une pull request avec des résultats documentés.",
+            "it": "Un workflow che prende un task, applica la modifica in un repository di test e prepara una pull request con risultati documentati.",
+            "ja": "タスクを受け取り、テスト用リポジトリで変更を行い、裏付けのある結果つきのプルリクエストを用意するワークフローです。",
+            "ko": "작업을 받아 테스트 저장소에서 변경을 수행하고, 근거가 담긴 결과와 함께 풀 리퀘스트를 준비하는 워크플로입니다.",
+            "pl": "Workflow, który bierze zadanie, wprowadza zmianę w testowym repozytorium i przygotowuje pull request z udokumentowanymi wynikami.",
+            "pt-BR": "Um workflow que pega uma tarefa, faz a mudança num repositório de teste e prepara um pull request com resultados documentados.",
+            "ru": "Workflow, который берёт задачу, вносит изменение в тестовый репозиторий и готовит pull request с подтверждёнными результатами.",
+            "uk": "Workflow, який бере задачу, вносить зміну в тестовий репозиторій і готує pull request із підтвердженими результатами.",
+            "vi": "Một workflow nhận tác vụ, thực hiện thay đổi trong repo thử nghiệm và chuẩn bị pull request kèm kết quả có chứng cứ."
+          },
           "kind": "speech"
         }
       ],
@@ -438,6 +646,19 @@
         {
           "speaker_id": "architekt_pohovor_chatgpt",
           "text": "Proč tak malý rozsah?",
+          "i18n": {
+            "de": "Warum so ein kleiner Umfang?",
+            "en": "Why such a small scope?",
+            "fr": "Pourquoi un périmètre si réduit ?",
+            "it": "Perché un perimetro così piccolo?",
+            "ja": "なぜそんなに小さな範囲に?",
+            "ko": "왜 그렇게 범위가 작죠?",
+            "pl": "Dlaczego tak mały zakres?",
+            "pt-BR": "Por que um escopo tão pequeno?",
+            "ru": "Почему такой маленький объём?",
+            "uk": "Чому такий малий обсяг?",
+            "vi": "Sao phạm vi nhỏ vậy?"
+          },
           "kind": "speech"
         }
       ],
@@ -463,6 +684,19 @@
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "Protože jsem chtěl ověřit jednu konkrétní hypotézu: zda dokážeme agentovi svěřit implementaci a přitom neztratit kontrolu nad výsledkem.",
+          "i18n": {
+            "de": "Weil ich eine konkrete Hypothese prüfen wollte: ob wir einem Agenten die Implementierung anvertrauen können, ohne die Kontrolle über das Ergebnis zu verlieren.",
+            "en": "Because I wanted to test one specific hypothesis: whether we can trust an agent with implementation without losing control over the result.",
+            "fr": "Parce que je voulais vérifier une hypothèse précise : peut-on confier l'implémentation à un agent sans perdre le contrôle du résultat ?",
+            "it": "Perché volevo verificare un'ipotesi precisa: se possiamo affidare l'implementazione a un agente senza perdere il controllo sul risultato.",
+            "ja": "一つの具体的な仮説を検証したかったからです。実装をエージェントに任せても、結果のコントロールを失わずにいられるか。",
+            "ko": "구체적인 가설 하나를 검증하고 싶었기 때문입니다. 구현을 에이전트에게 맡기면서도 결과에 대한 통제를 잃지 않을 수 있는지요.",
+            "pl": "Bo chciałem sprawdzić jedną konkretną hipotezę: czy możemy powierzyć agentowi implementację i nie stracić przy tym kontroli nad wynikiem.",
+            "pt-BR": "Porque eu queria testar uma hipótese concreta: se conseguimos confiar a implementação a um agente sem perder o controle sobre o resultado.",
+            "ru": "Потому что я хотел проверить одну конкретную гипотезу: можно ли доверить агенту реализацию и при этом не потерять контроль над результатом.",
+            "uk": "Бо я хотів перевірити одну конкретну гіпотезу: чи можемо ми довірити агентові реалізацію і при цьому не втратити контроль над результатом.",
+            "vi": "Vì tôi muốn kiểm chứng một giả thuyết cụ thể: liệu ta có thể giao phần triển khai cho agent mà vẫn không mất kiểm soát kết quả."
+          },
           "kind": "speech"
         }
       ],
@@ -488,6 +722,19 @@
         {
           "speaker_id": "architekt_pohovor_chatgpt",
           "text": "Co je na tom nejrizikovější?",
+          "i18n": {
+            "de": "Was ist daran das Riskanteste?",
+            "en": "What's the riskiest part?",
+            "fr": "Qu'est-ce qui est le plus risqué là-dedans ?",
+            "it": "Qual è la parte più rischiosa?",
+            "ja": "そこで一番リスクが高いのは?",
+            "ko": "그중 가장 위험한 건 뭡니까?",
+            "pl": "Co jest w tym najbardziej ryzykowne?",
+            "pt-BR": "O que é mais arriscado nisso?",
+            "ru": "Что здесь самое рискованное?",
+            "uk": "Що тут найризикованіше?",
+            "vi": "Điều gì rủi ro nhất ở đây?"
+          },
           "kind": "speech"
         }
       ],
@@ -513,6 +760,19 @@
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "To, že agent může vytvořit přesvědčivý výsledek, který je chybný. Proto mám nezávislé testy, omezené oprávnění a lidské schválení.",
+          "i18n": {
+            "de": "Dass ein Agent ein überzeugendes Ergebnis liefern kann, das falsch ist. Deshalb habe ich unabhängige Tests, eingeschränkte Rechte und menschliche Freigabe.",
+            "en": "That an agent can produce a convincing result that's wrong. That's why I have independent tests, limited permissions and human approval.",
+            "fr": "Qu'un agent produise un résultat convaincant mais faux. D'où les tests indépendants, les droits limités et la validation humaine.",
+            "it": "Che un agente possa produrre un risultato convincente ma sbagliato. Per questo ho test indipendenti, permessi limitati e approvazione umana.",
+            "ja": "エージェントが、もっともらしいのに間違った結果を出しうることです。だから独立したテスト、制限された権限、人間による承認を入れています。",
+            "ko": "에이전트가 그럴듯하지만 틀린 결과를 만들 수 있다는 점이죠. 그래서 독립 테스트, 제한된 권한, 사람의 승인을 둡니다.",
+            "pl": "To, że agent może stworzyć przekonujący wynik, który jest błędny. Dlatego mam niezależne testy, ograniczone uprawnienia i ludzkie zatwierdzenie.",
+            "pt-BR": "Que o agente pode gerar um resultado convincente e errado. Por isso tenho testes independentes, permissões limitadas e aprovação humana.",
+            "ru": "То, что агент может выдать убедительный, но ошибочный результат. Поэтому у меня независимые тесты, ограниченные права и одобрение человеком.",
+            "uk": "Те, що агент може видати переконливий, але хибний результат. Тому в мене незалежні тести, обмежені права й схвалення людиною.",
+            "vi": "Là agent có thể tạo ra kết quả thuyết phục nhưng sai. Vì thế tôi có test độc lập, quyền hạn giới hạn và con người phê duyệt."
+          },
           "kind": "speech"
         }
       ],
@@ -538,6 +798,19 @@
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "A samozřejmě zatím žádné automatické nasazení do produkce.",
+          "i18n": {
+            "de": "Und natürlich vorerst kein automatisches Deployment in die Produktion.",
+            "en": "And of course, no automatic deployment to production for now.",
+            "fr": "Et bien sûr, pour l'instant, aucun déploiement automatique en production.",
+            "it": "E ovviamente, per ora, nessun deploy automatico in produzione.",
+            "ja": "もちろん、当面は本番への自動デプロイはなしです。",
+            "ko": "그리고 물론 당분간 프로덕션 자동 배포는 없습니다.",
+            "pl": "I oczywiście na razie żadnego automatycznego wdrożenia na produkcję.",
+            "pt-BR": "E, claro, por enquanto nada de deploy automático em produção.",
+            "ru": "И, конечно, пока никакого автоматического деплоя в продакшен.",
+            "uk": "І, звісно, поки жодного автоматичного деплою в продакшен.",
+            "vi": "Và tất nhiên, tạm thời chưa có deploy tự động lên production."
+          },
           "kind": "speech"
         }
       ],
@@ -563,6 +836,19 @@
         {
           "speaker_id": "cto_pohovor_chatgpt",
           "text": "Co jste nechal mimo?",
+          "i18n": {
+            "de": "Was haben Sie weggelassen?",
+            "en": "What did you leave out?",
+            "fr": "Qu'avez-vous laissé de côté ?",
+            "it": "Cosa ha lasciato fuori?",
+            "ja": "何を対象外にしましたか?",
+            "ko": "무엇을 뺐나요?",
+            "pl": "Co pan pominął?",
+            "pt-BR": "O que você deixou de fora?",
+            "ru": "Что вы оставили за бортом?",
+            "uk": "Що ви залишили поза рамками?",
+            "vi": "Anh đã bỏ ra ngoài những gì?"
+          },
           "kind": "speech"
         }
       ],
@@ -588,6 +874,19 @@
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "Automatickou orchestraci více týmů, univerzální agentický framework a přístup k produkčním datům. Pro první experiment to není nutné.",
+          "i18n": {
+            "de": "Automatische Orchestrierung mehrerer Teams, ein universelles Agenten-Framework und Zugriff auf Produktionsdaten. Für das erste Experiment ist das nicht nötig.",
+            "en": "Automatic orchestration across teams, a universal agentic framework, and access to production data. None of it is needed for a first experiment.",
+            "fr": "L'orchestration automatique de plusieurs équipes, un framework agentique universel et l'accès aux données de production. Pas nécessaire pour une première expérience.",
+            "it": "L'orchestrazione automatica di più team, un framework agentico universale e l'accesso ai dati di produzione. Per un primo esperimento non serve.",
+            "ja": "複数チームの自動オーケストレーション、汎用エージェントフレームワーク、本番データへのアクセス。最初の実験には不要です。",
+            "ko": "여러 팀의 자동 오케스트레이션, 범용 에이전트 프레임워크, 프로덕션 데이터 접근이요. 첫 실험엔 필요 없습니다.",
+            "pl": "Automatyczną orkiestrację wielu zespołów, uniwersalny framework agentowy i dostęp do danych produkcyjnych. Do pierwszego eksperymentu to niepotrzebne.",
+            "pt-BR": "Orquestração automática de vários times, um framework agêntico universal e acesso a dados de produção. Para um primeiro experimento, não é necessário.",
+            "ru": "Автоматическую оркестрацию нескольких команд, универсальный агентный фреймворк и доступ к продакшен-данным. Для первого эксперимента это не нужно.",
+            "uk": "Автоматичну оркестрацію кількох команд, універсальний агентний фреймворк і доступ до продакшен-даних. Для першого експерименту це не потрібно.",
+            "vi": "Điều phối tự động nhiều đội, framework agent vạn năng và quyền truy cập dữ liệu production. Thử nghiệm đầu tiên không cần những thứ đó."
+          },
           "kind": "speech"
         }
       ],
@@ -613,6 +912,19 @@
         {
           "speaker_id": "architekt_pohovor_chatgpt",
           "text": "A co jste se naučil?",
+          "i18n": {
+            "de": "Und was haben Sie gelernt?",
+            "en": "And what did you learn?",
+            "fr": "Et qu'avez-vous appris ?",
+            "it": "E cosa ha imparato?",
+            "ja": "それで、何を学びましたか?",
+            "ko": "그럼 무엇을 배우셨나요?",
+            "pl": "A czego się pan nauczył?",
+            "pt-BR": "E o que você aprendeu?",
+            "ru": "И чему вы научились?",
+            "uk": "І чого ви навчилися?",
+            "vi": "Vậy anh đã học được gì?"
+          },
           "kind": "speech"
         }
       ],
@@ -639,6 +951,19 @@
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "Že největší problém nebylo napsat kód. Bylo obtížnější určit, jak ověřit, že výsledek skutečně splňuje zadání, a jak předat odpovědnost člověku.",
+          "i18n": {
+            "de": "Dass das größte Problem nicht das Schreiben des Codes war. Schwieriger war festzulegen, wie man prüft, dass das Ergebnis die Anforderung wirklich erfüllt, und wie man die Verantwortung an einen Menschen übergibt.",
+            "en": "That writing the code wasn't the biggest problem. The harder part was deciding how to verify the result actually meets the brief, and how to hand responsibility to a human.",
+            "fr": "Que le plus dur n'était pas d'écrire le code. Le plus difficile, c'était de définir comment vérifier que le résultat répond vraiment à la demande, et comment confier la responsabilité à un humain.",
+            "it": "Che il problema più grande non era scrivere il codice. Era più difficile stabilire come verificare che il risultato soddisfi davvero la richiesta, e come passare la responsabilità a una persona.",
+            "ja": "一番の問題はコードを書くことではなかった、ということです。難しかったのは、結果が本当に要件を満たすとどう検証するか、そして責任をどう人間に渡すかを決めることでした。",
+            "ko": "가장 큰 문제는 코드 작성이 아니었다는 겁니다. 결과가 정말 요구사항을 충족하는지 어떻게 검증할지, 책임을 어떻게 사람에게 넘길지 정하는 게 더 어려웠어요.",
+            "pl": "Że największym problemem nie było napisanie kodu. Trudniej było ustalić, jak sprawdzić, że wynik naprawdę spełnia zadanie, i jak przekazać odpowiedzialność człowiekowi.",
+            "pt-BR": "Que o maior problema não foi escrever o código. Mais difícil foi definir como verificar que o resultado realmente atende ao pedido e como passar a responsabilidade para uma pessoa.",
+            "ru": "Что главной проблемой было не написать код. Труднее было определить, как проверить, что результат действительно соответствует заданию, и как передать ответственность человеку.",
+            "uk": "Що найбільшою проблемою було не написати код. Важче було визначити, як перевірити, що результат справді відповідає завданню, і як передати відповідальність людині.",
+            "vi": "Rằng vấn đề lớn nhất không phải là viết code. Khó hơn là xác định cách kiểm chứng kết quả thực sự đáp ứng yêu cầu, và cách trao trách nhiệm cho con người."
+          },
           "kind": "speech"
         }
       ],
@@ -664,6 +989,19 @@
         {
           "speaker_id": "cto_pohovor_chatgpt",
           "text": "Dobře.",
+          "i18n": {
+            "de": "Gut.",
+            "en": "Good.",
+            "fr": "Bien.",
+            "it": "Bene.",
+            "ja": "結構です。",
+            "ko": "좋습니다.",
+            "pl": "Dobrze.",
+            "pt-BR": "Certo.",
+            "ru": "Хорошо.",
+            "uk": "Добре.",
+            "vi": "Được."
+          },
           "kind": "speech"
         }
       ],
@@ -685,6 +1023,19 @@
         {
           "speaker_id": "",
           "text": "OLINOVA CHYBA č. 4: Šíře místo průkaznosti.",
+          "i18n": {
+            "de": "OLINS FEHLER NR. 4: Breite statt Beweiskraft.",
+            "en": "OLIN'S MISTAKE NO. 4: Breadth instead of proof.",
+            "fr": "ERREUR D'OLIN N° 4 : L'étendue plutôt que la preuve.",
+            "it": "ERRORE DI OLIN N. 4: Ampiezza invece di prove.",
+            "ja": "オリンの失敗その4:立証より幅広さ。",
+            "ko": "올린의 실수 4: 입증 대신 폭넓음.",
+            "pl": "BŁĄD OLINA NR 4: Szerokość zamiast dowodu.",
+            "pt-BR": "ERRO DO OLIN Nº 4: Amplitude em vez de comprovação.",
+            "ru": "ОШИБКА ОЛИНА № 4: Широта вместо доказательности.",
+            "uk": "ПОМИЛКА ОЛІНА № 4: Широта замість доказовості.",
+            "vi": "SAI LẦM CỦA OLIN SỐ 4: Dàn trải thay vì chứng minh được."
+          },
           "kind": "narration"
         }
       ],
@@ -705,11 +1056,37 @@
         {
           "speaker_id": "",
           "text": "Zadání výslovně říká: úzká funkční věc je lepší než široká nedokončená. Olin se snaží demonstrovat schopnosti systému jako celku.",
+          "i18n": {
+            "de": "Die Aufgabe sagt ausdrücklich: Etwas Schmales, das funktioniert, ist besser als etwas Breites, Unfertiges. Olin versucht, die Fähigkeiten des Systems als Ganzes zu demonstrieren.",
+            "en": "The brief says it explicitly: a narrow working thing beats a broad unfinished one. Olin tries to demonstrate the system's capabilities as a whole.",
+            "fr": "Le sujet le dit explicitement : une chose étroite qui marche vaut mieux qu'une chose large inachevée. Olin cherche à démontrer les capacités du système dans son ensemble.",
+            "it": "Il compito lo dice esplicitamente: una cosa ristretta e funzionante è meglio di una ampia e incompiuta. Olin cerca di dimostrare le capacità del sistema nel suo insieme.",
+            "ja": "課題ははっきり言っている。狭くても動くものは、広くて未完成なものに勝る。オリンはシステム全体の能力を示そうとする。",
+            "ko": "과제는 분명히 말한다. 좁지만 작동하는 것이 넓지만 미완성인 것보다 낫다고. 올린은 시스템 전체의 역량을 보여 주려 한다.",
+            "pl": "Zadanie mówi wprost: wąska działająca rzecz jest lepsza niż szeroka niedokończona. Olin próbuje pokazać możliwości systemu jako całości.",
+            "pt-BR": "A tarefa diz explicitamente: algo estreito e funcional é melhor do que algo amplo e inacabado. Olin tenta demonstrar as capacidades do sistema como um todo.",
+            "ru": "В задании прямо сказано: узкая рабочая вещь лучше широкой недоделанной. Олин пытается продемонстрировать возможности системы в целом.",
+            "uk": "У завданні прямо сказано: вузька робоча річ краща за широку недороблену. Олін намагається продемонструвати можливості системи загалом.",
+            "vi": "Đề bài nói rõ: một thứ hẹp mà chạy được tốt hơn một thứ rộng mà dở dang. Olin cố trình diễn năng lực của cả hệ thống."
+          },
           "kind": "narration"
         },
         {
           "speaker_id": "",
           "text": "Adam demonstruje jednu ověřitelnou hodnotu.",
+          "i18n": {
+            "de": "Adam demonstriert einen überprüfbaren Wert.",
+            "en": "Adam demonstrates one verifiable value.",
+            "fr": "Adam démontre une seule valeur vérifiable.",
+            "it": "Adam dimostra un unico valore verificabile.",
+            "ja": "アダムは検証可能な一つの価値を示す。",
+            "ko": "아담은 검증 가능한 가치 하나를 보여 준다.",
+            "pl": "Adam pokazuje jedną weryfikowalną wartość.",
+            "pt-BR": "Adam demonstra um único valor verificável.",
+            "ru": "Адам демонстрирует одну проверяемую ценность.",
+            "uk": "Адам демонструє одну перевірювану цінність.",
+            "vi": "Adam trình diễn một giá trị kiểm chứng được."
+          },
           "kind": "narration"
         }
       ],

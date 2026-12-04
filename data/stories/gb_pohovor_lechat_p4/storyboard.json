@@ -1,5 +1,18 @@
 {
   "title": "Čas",
+  "title_i18n": {
+    "de": "Zeit",
+    "en": "Time",
+    "fr": "Le temps",
+    "it": "Il tempo",
+    "ja": "時間",
+    "ko": "시간",
+    "pl": "Czas",
+    "pt-BR": "O tempo",
+    "ru": "Время",
+    "uk": "Час",
+    "vi": "Thời gian"
+  },
   "panels": [
     {
       "shot": "establishing",
@@ -53,7 +66,20 @@
         {
           "speaker_id": "vera_pohovor_lechat",
           "text": "Pane Maröne, času je bohužel už málo.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Herr Marön, die Zeit wird leider knapp.",
+            "en": "Mr. Marön, I'm afraid time is running short.",
+            "fr": "Monsieur Marön, il ne reste malheureusement plus beaucoup de temps.",
+            "it": "Signor Marön, purtroppo il tempo stringe.",
+            "ja": "マレーンさん、残念ながらもう時間があまりありません。",
+            "ko": "마뢴 씨, 안타깝지만 시간이 얼마 남지 않았습니다.",
+            "pl": "Panie Marönie, niestety zostało już mało czasu.",
+            "pt-BR": "Sr. Marön, infelizmente o tempo está acabando.",
+            "ru": "Господин Марён, к сожалению, времени уже мало.",
+            "uk": "Пане Марене, на жаль, часу вже мало.",
+            "vi": "Anh Marön, tiếc là không còn nhiều thời gian nữa."
+          }
         }
       ],
       "sfx": [],
@@ -78,7 +104,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Rozumím, dokončím myšlenku.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Verstehe, ich führe nur den Gedanken zu Ende.",
+            "en": "Understood, I'll just finish my thought.",
+            "fr": "Compris, je termine mon idée.",
+            "it": "Capisco, finisco il ragionamento.",
+            "ja": "わかりました、この話だけ最後まで。",
+            "ko": "알겠습니다, 이 생각만 마무리하겠습니다.",
+            "pl": "Rozumiem, dokończę myśl.",
+            "pt-BR": "Entendido, só vou terminar o raciocínio.",
+            "ru": "Понимаю, закончу мысль.",
+            "uk": "Розумію, закінчу думку.",
+            "vi": "Tôi hiểu, để tôi nói nốt ý này."
+          }
         }
       ],
       "sfx": [],
@@ -104,7 +143,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Takže jak říkám, adopce prochází i ne engineering, legal, HR, takže…",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Also, wie gesagt, die Adoption geht auch durch Non-Engineering, Legal, HR, also…",
+            "en": "So, as I was saying, adoption also runs through non-engineering, legal, HR, so…",
+            "fr": "Donc, comme je disais, l'adoption passe aussi par le non-engineering, le juridique, les RH, donc…",
+            "it": "Quindi, come dicevo, l'adozione passa anche per il non-engineering, legal, HR, quindi…",
+            "ja": "つまり、先ほど言ったように、導入は非エンジニアリング、法務、人事にも及ぶので…",
+            "ko": "그러니까 말씀드린 대로, 도입은 비엔지니어링, 법무, 인사까지 거치니까…",
+            "pl": "Więc jak mówię, adopcja przechodzi też przez non-engineering, legal, HR, więc…",
+            "pt-BR": "Então, como eu dizia, a adoção passa também por não engenharia, jurídico, RH, então…",
+            "ru": "Так вот, как я говорю, внедрение проходит и через не-engineering, legal, HR, так что…",
+            "uk": "Тож, як я кажу, впровадження проходить і через не-engineering, legal, HR, тож…",
+            "vi": "Vậy như tôi nói, việc áp dụng còn đi qua cả khối phi kỹ thuật, pháp chế, nhân sự, nên…"
+          }
         }
       ],
       "sfx": [],
@@ -123,7 +175,20 @@
         {
           "speaker_id": "",
           "text": "Minuta uplyne.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Eine Minute vergeht.",
+            "en": "A minute passes.",
+            "fr": "Une minute s'écoule.",
+            "it": "Passa un minuto.",
+            "ja": "一分が過ぎる。",
+            "ko": "1분이 흐른다.",
+            "pl": "Mija minuta.",
+            "pt-BR": "Passa um minuto.",
+            "ru": "Проходит минута.",
+            "uk": "Минає хвилина.",
+            "vi": "Một phút trôi qua."
+          }
         }
       ],
       "sfx": [],
@@ -149,7 +214,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "…a to je v podstatě všechno. Co mám říct dál?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "…und das ist im Grunde alles. Was soll ich als Nächstes sagen?",
+            "en": "…and that's basically it. What should I say next?",
+            "fr": "…et c'est à peu près tout. Qu'est-ce que je dois dire ensuite ?",
+            "it": "…e questo è più o meno tutto. Cosa devo dire adesso?",
+            "ja": "…と、まあこれで全部です。次は何を話せばいいですか?",
+            "ko": "…그리고 사실상 이게 전부입니다. 다음엔 뭘 말씀드릴까요?",
+            "pl": "…i to w zasadzie wszystko. Co mam powiedzieć dalej?",
+            "pt-BR": "…e basicamente é isso. O que eu falo agora?",
+            "ru": "…и это, в общем-то, всё. Что мне говорить дальше?",
+            "uk": "…і це, власне, все. Що мені казати далі?",
+            "vi": "…và về cơ bản là vậy. Tiếp theo tôi nên nói gì?"
+          }
         }
       ],
       "sfx": [],
@@ -173,12 +251,38 @@
         {
           "speaker_id": "",
           "text": "Podívejte se na to v pomalém záběru. Komise dvakrát signalizovala, že nechce slyšet víc.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Sehen Sie sich das in Zeitlupe an. Die Kommission hat zweimal signalisiert, dass sie nicht mehr hören will.",
+            "en": "Watch it in slow motion. The panel signaled twice that it didn't want to hear more.",
+            "fr": "Regardez ça au ralenti. Le jury a signalé deux fois qu'il ne voulait pas en entendre davantage.",
+            "it": "Guardatelo al rallentatore. La commissione ha segnalato due volte di non voler sentire altro.",
+            "ja": "スローモーションで見てみましょう。審査団は二度、もう聞きたくないと合図を出した。",
+            "ko": "슬로모션으로 보시죠. 면접관들은 두 번이나 더 듣고 싶지 않다는 신호를 보냈습니다.",
+            "pl": "Zobaczcie to w zwolnionym tempie. Komisja dwa razy dała znać, że nie chce słuchać więcej.",
+            "pt-BR": "Vejam em câmera lenta. A banca sinalizou duas vezes que não queria ouvir mais.",
+            "ru": "Посмотрите на это в замедленной съёмке. Комиссия дважды дала понять, что больше слушать не хочет.",
+            "uk": "Подивіться на це в уповільненій зйомці. Комісія двічі дала зрозуміти, що більше слухати не хоче.",
+            "vi": "Hãy xem lại bằng quay chậm. Hội đồng đã hai lần ra hiệu rằng họ không muốn nghe thêm."
+          }
         },
         {
           "speaker_id": "",
           "text": "Kandidát dokončil myšlenku, o kterou nikdo nestál, a pak se zeptal, co má říct dál — jako by program měla komise.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Der Kandidat führte einen Gedanken zu Ende, den niemand hören wollte, und fragte dann, was er als Nächstes sagen solle — als hätte die Kommission die Agenda.",
+            "en": "The candidate finished a thought nobody wanted, then asked what he should say next — as if the panel owned the agenda.",
+            "fr": "Le candidat a terminé une idée dont personne ne voulait, puis a demandé quoi dire ensuite — comme si l'ordre du jour appartenait au jury.",
+            "it": "Il candidato ha finito un ragionamento che nessuno voleva, poi ha chiesto cosa dire dopo — come se l'agenda ce l'avesse la commissione.",
+            "ja": "候補者は誰も望んでいない話を最後までやり切り、それから次に何を話すべきかと訊いた——まるで議題を握っているのが審査団であるかのように。",
+            "ko": "지원자는 아무도 원치 않은 생각을 끝까지 마무리하고는, 다음에 뭘 말해야 하냐고 물었습니다 — 마치 의제를 면접관이 쥐고 있다는 듯이.",
+            "pl": "Kandydat dokończył myśl, której nikt nie chciał, a potem zapytał, co ma mówić dalej — jakby program należał do komisji.",
+            "pt-BR": "O candidato terminou um raciocínio que ninguém queria e depois perguntou o que deveria dizer — como se a pauta fosse da banca.",
+            "ru": "Кандидат закончил мысль, которая никому не была нужна, а потом спросил, что говорить дальше, — будто повестку держала комиссия.",
+            "uk": "Кандидат закінчив думку, яка нікому не була потрібна, а потім спитав, що казати далі, — ніби порядок денний тримала комісія.",
+            "vi": "Ứng viên nói nốt một ý chẳng ai cần, rồi hỏi tiếp theo nên nói gì — như thể chương trình là của hội đồng."
+          }
         }
       ],
       "sfx": [],
@@ -197,7 +301,20 @@
         {
           "speaker_id": "",
           "text": "Program měl mít on. Tenhle střih mu stál posledních deset minut, tedy diskusi o jejich skutečných problémech.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Die Agenda hätte er haben sollen. Dieser Schnitt kostete ihn die letzten zehn Minuten — also die Diskussion über ihre echten Probleme.",
+            "en": "The agenda should have been his. That cut cost him the last ten minutes — the discussion of their real problems.",
+            "fr": "C'est lui qui aurait dû tenir l'ordre du jour. Ce montage lui a coûté les dix dernières minutes, c'est-à-dire la discussion sur leurs vrais problèmes.",
+            "it": "L'agenda doveva averla lui. Questo taglio gli è costato gli ultimi dieci minuti, cioè la discussione sui loro problemi reali.",
+            "ja": "議題を握るべきは彼だった。このカットが彼から最後の十分を奪った——つまり、彼らの本当の問題を話し合う時間を。",
+            "ko": "의제는 그가 쥐고 있어야 했습니다. 이 장면이 그에게서 마지막 10분을 앗아 갔죠. 즉, 그들의 진짜 문제를 논의할 시간을.",
+            "pl": "To on miał mieć program. To cięcie kosztowało go ostatnie dziesięć minut, czyli dyskusję o ich prawdziwych problemach.",
+            "pt-BR": "A pauta deveria ser dele. Esse corte lhe custou os últimos dez minutos, ou seja, a discussão sobre os problemas reais deles.",
+            "ru": "Повестку должен был держать он. Этот момент стоил ему последних десяти минут — то есть обсуждения их настоящих проблем.",
+            "uk": "Порядок денний мав тримати він. Цей момент коштував йому останніх десяти хвилин — тобто обговорення їхніх справжніх проблем.",
+            "vi": "Lẽ ra chương trình phải do anh ta nắm. Khúc cắt này đã khiến anh ta mất mười phút cuối — tức là cuộc thảo luận về những vấn đề thật của họ."
+          }
         }
       ],
       "sfx": [],
@@ -240,7 +357,20 @@
         {
           "speaker_id": "vera_pohovor_lechat",
           "text": "Času je málo.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Die Zeit wird knapp.",
+            "en": "Time is running short.",
+            "fr": "Il reste peu de temps.",
+            "it": "Il tempo stringe.",
+            "ja": "時間がありません。",
+            "ko": "시간이 얼마 없습니다.",
+            "pl": "Zostało mało czasu.",
+            "pt-BR": "O tempo está acabando.",
+            "ru": "Времени мало.",
+            "uk": "Часу мало.",
+            "vi": "Không còn nhiều thời gian."
+          }
         }
       ],
       "sfx": [],
@@ -265,7 +395,20 @@
         {
           "speaker_id": "jan_pohovor_lechat",
           "text": "Tak zastavím. Co z toho, co jste viděli, chcete probrat? Nebo mám raději přeskočit rovnou k cestě pro neinženýra?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Dann höre ich hier auf. Was von dem, was Sie gesehen haben, wollen Sie besprechen? Oder soll ich lieber direkt zum Weg für Nicht-Engineers springen?",
+            "en": "Then I'll stop. What of what you've seen would you like to discuss? Or should I skip straight to the non-engineer path?",
+            "fr": "Alors je m'arrête. De ce que vous avez vu, qu'aimeriez-vous discuter ? Ou je passe directement au parcours du non-ingénieur ?",
+            "it": "Allora mi fermo. Di quello che avete visto, cosa volete discutere? O preferite che salti direttamente al percorso per il non ingegnere?",
+            "ja": "では止めます。ここまでで、どこを議論したいですか?それとも非エンジニア向けの道筋に飛びましょうか?",
+            "ko": "그럼 멈추겠습니다. 보신 것 중에 뭘 논의하고 싶으세요? 아니면 바로 비엔지니어 경로로 넘어갈까요?",
+            "pl": "To się zatrzymam. Co z tego, co widzieliście, chcecie omówić? A może lepiej przeskoczę od razu do ścieżki dla nie-inżyniera?",
+            "pt-BR": "Então eu paro. Do que vocês viram, o que querem discutir? Ou é melhor eu pular direto para o caminho de quem não é engenheiro?",
+            "ru": "Тогда остановлюсь. Что из увиденного вы хотите обсудить? Или мне лучше сразу перейти к пути для не-инженера?",
+            "uk": "Тоді зупинюся. Що з побаченого ви хочете обговорити? Чи мені краще одразу перейти до шляху для не-інженера?",
+            "vi": "Vậy tôi dừng ở đây. Trong những gì đã xem, các anh chị muốn bàn phần nào? Hay tôi nhảy thẳng tới lộ trình cho người không phải kỹ sư?"
+          }
         }
       ],
       "sfx": [],
@@ -290,7 +433,20 @@
         {
           "speaker_id": "milos_pohovor_lechat",
           "text": "K analytikovi. Ten mě zajímá.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Zum Analysten. Der interessiert mich.",
+            "en": "The analyst. He's the one I'm interested in.",
+            "fr": "À l'analyste. C'est lui qui m'intéresse.",
+            "it": "All'analista. Mi interessa lui.",
+            "ja": "アナリストのところへ。そこが気になります。",
+            "ko": "분석가 쪽으로요. 그게 궁금합니다.",
+            "pl": "Do analityka. On mnie interesuje.",
+            "pt-BR": "O analista. É ele que me interessa.",
+            "ru": "К аналитику. Он меня интересует.",
+            "uk": "До аналітика. Він мене цікавить.",
+            "vi": "Phần nhà phân tích. Tôi quan tâm đến người đó."
+          }
         }
       ],
       "sfx": [],
@@ -315,7 +471,20 @@
         {
           "speaker_id": "jan_pohovor_lechat",
           "text": "Skáču tam. Zbývajících pět slidů nechám písemně.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Ich springe hin. Die restlichen fünf Folien lasse ich Ihnen schriftlich da.",
+            "en": "Jumping there. I'll leave the remaining five slides in writing.",
+            "fr": "J'y saute. Je vous laisse les cinq slides restantes par écrit.",
+            "it": "Ci salto. Le cinque slide rimanenti ve le lascio per iscritto.",
+            "ja": "飛びます。残りの五枚は資料として置いていきます。",
+            "ko": "넘어가겠습니다. 남은 슬라이드 다섯 장은 자료로 남겨 두죠.",
+            "pl": "Przeskakuję. Pozostałe pięć slajdów zostawię na piśmie.",
+            "pt-BR": "Pulando para lá. Os cinco slides restantes eu deixo por escrito.",
+            "ru": "Перехожу. Оставшиеся пять слайдов оставлю в письменном виде.",
+            "uk": "Переходжу. Решту п'ять слайдів залишу письмово.",
+            "vi": "Tôi chuyển sang đó. Năm slide còn lại tôi để lại dạng văn bản."
+          }
         }
       ],
       "sfx": [],
@@ -339,12 +508,38 @@
         {
           "speaker_id": "",
           "text": "JAN složil zbraň dřív, než ho vyzvali, a nabídl komisi řízení. Nikdo mu nevděčil nahlas.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "JAN legte die Waffen nieder, bevor man ihn dazu aufforderte, und bot der Kommission das Steuer an. Niemand dankte ihm laut.",
+            "en": "JAN laid down his weapon before anyone asked and handed the panel the wheel. Nobody thanked him out loud.",
+            "fr": "JAN a déposé les armes avant qu'on le lui demande et a offert la barre au jury. Personne ne l'a remercié à voix haute.",
+            "it": "JAN ha deposto le armi prima che glielo chiedessero e ha offerto il timone alla commissione. Nessuno l'ha ringraziato ad alta voce.",
+            "ja": "ヤンは求められる前に武器を下ろし、舵を審査団に差し出した。声に出して礼を言う者はいなかった。",
+            "ko": "얀은 요청받기 전에 무기를 내려놓고 면접관에게 운전대를 넘겼습니다. 소리 내어 고맙다고 한 사람은 없었습니다.",
+            "pl": "JAN złożył broń, zanim go wezwano, i oddał komisji ster. Nikt mu głośno nie podziękował.",
+            "pt-BR": "JAN baixou as armas antes que pedissem e ofereceu o leme à banca. Ninguém lhe agradeceu em voz alta.",
+            "ru": "ЯН сложил оружие раньше, чем его попросили, и передал комиссии руль. Никто не поблагодарил его вслух.",
+            "uk": "ЯН склав зброю раніше, ніж його попросили, і передав комісії кермо. Ніхто не подякував йому вголос.",
+            "vi": "JAN hạ vũ khí trước cả khi được yêu cầu và trao tay lái cho hội đồng. Không ai cảm ơn anh thành tiếng."
+          }
         },
         {
           "speaker_id": "",
           "text": "Oba si ale zapsali: „umí si řídit čas“ — a to je u člověka, který má stavět továrnu na šedesáti lidech, známka zralosti.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Aber beide notierten: „kann seine Zeit steuern“ — und bei jemandem, der eine Fabrik für sechzig Leute bauen soll, ist das ein Zeichen von Reife.",
+            "en": "But both of them wrote down: “manages his own time” — and in a man who's meant to build a factory for sixty people, that's a sign of maturity.",
+            "fr": "Mais tous deux ont noté : « sait gérer son temps » — et chez quelqu'un qui doit bâtir une usine pour soixante personnes, c'est un signe de maturité.",
+            "it": "Ma entrambi hanno annotato: «sa gestire il tempo» — e in chi deve costruire una fabbrica per sessanta persone è un segno di maturità.",
+            "ja": "だが二人ともメモした。「時間を自分で管理できる」——六十人のための工場を築く人間にとって、それは成熟の証だ。",
+            "ko": "하지만 둘 다 적었습니다. ‘시간을 스스로 관리할 줄 안다’ — 예순 명을 위한 공장을 지어야 할 사람에게 그건 성숙함의 표시죠.",
+            "pl": "Ale oboje zapisali: „umie zarządzać czasem” — a u kogoś, kto ma zbudować fabrykę dla sześćdziesięciu ludzi, to oznaka dojrzałości.",
+            "pt-BR": "Mas os dois anotaram: “sabe administrar o tempo” — e, em quem vai construir uma fábrica para sessenta pessoas, isso é sinal de maturidade.",
+            "ru": "Но оба записали: «умеет управлять временем» — а у человека, которому строить фабрику на шестьдесят человек, это признак зрелости.",
+            "uk": "Але обоє записали: «уміє керувати часом» — а в людини, яка має будувати фабрику на шістдесят осіб, це ознака зрілості.",
+            "vi": "Nhưng cả hai đều ghi lại: “biết tự quản thời gian” — và với người sắp xây một nhà máy cho sáu mươi người, đó là dấu hiệu của sự chín chắn."
+          }
         }
       ],
       "sfx": [],

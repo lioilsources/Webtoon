@@ -1,5 +1,18 @@
 {
   "title": "Konec",
+  "title_i18n": {
+    "de": "Ende",
+    "en": "The End",
+    "fr": "Fin",
+    "it": "Fine",
+    "ja": "終幕",
+    "ko": "끝",
+    "pl": "Koniec",
+    "pt-BR": "Fim",
+    "ru": "Конец",
+    "uk": "Кінець",
+    "vi": "Kết thúc"
+  },
   "panels": [
     {
       "shot": "establishing",
@@ -38,7 +51,20 @@
         {
           "speaker_id": "ailead_pohovor_grok",
           "text": "Čas. Děkujeme oběma.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Die Zeit ist um. Danke euch beiden.",
+            "en": "Time. Thank you both.",
+            "fr": "C'est l'heure. Merci à tous les deux.",
+            "it": "Tempo. Grazie a entrambi.",
+            "ja": "時間だ。二人ともありがとう。",
+            "ko": "시간 됐습니다. 두 분 모두 감사합니다.",
+            "pl": "Czas. Dziękujemy wam obu.",
+            "pt-BR": "Tempo. Obrigado aos dois.",
+            "ru": "Время. Спасибо обоим.",
+            "uk": "Час. Дякуємо обом.",
+            "vi": "Hết giờ. Cảm ơn cả hai."
+          }
         }
       ],
       "sfx": [],
@@ -96,7 +122,20 @@
         {
           "speaker_id": "ailead_pohovor_grok",
           "text": "Máme rozhodnutí.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Wir haben eine Entscheidung.",
+            "en": "We have a decision.",
+            "fr": "Nous avons pris une décision.",
+            "it": "Abbiamo una decisione.",
+            "ja": "結論が出た。",
+            "ko": "결정했습니다.",
+            "pl": "Mamy decyzję.",
+            "pt-BR": "Temos uma decisão.",
+            "ru": "У нас есть решение.",
+            "uk": "У нас є рішення.",
+            "vi": "Chúng tôi đã có quyết định."
+          }
         }
       ],
       "sfx": [],
@@ -122,7 +161,20 @@
         {
           "speaker_id": "ailead_pohovor_grok",
           "text": "Marek – jsi technicky silný, máš vizi, umíš stavět. Ale dnes jsi k nám přišel s hotovou odpovědí.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Marek – du bist technisch stark, hast eine Vision, kannst bauen. Aber heute bist du mit einer fertigen Antwort zu uns gekommen.",
+            "en": "Marek – you're technically strong, you have vision, you can build. But today you came to us with a ready-made answer.",
+            "fr": "Marek – tu es solide techniquement, tu as une vision, tu sais construire. Mais aujourd'hui, tu es venu avec une réponse toute faite.",
+            "it": "Marek – sei forte tecnicamente, hai una visione, sai costruire. Ma oggi sei venuto da noi con una risposta già pronta.",
+            "ja": "マレク――君は技術的に強いし、ビジョンもあり、作る力もある。だが今日は、出来上がった答えを持って来た。",
+            "ko": "마렉 – 기술적으로 강하고, 비전도 있고, 만들 줄도 압니다. 하지만 오늘은 이미 정해진 답을 들고 왔어요.",
+            "pl": "Marek – jesteś technicznie mocny, masz wizję, umiesz budować. Ale dziś przyszedłeś do nas z gotową odpowiedzią.",
+            "pt-BR": "Marek – você é tecnicamente forte, tem visão, sabe construir. Mas hoje você veio com uma resposta pronta.",
+            "ru": "Марек – ты технически силён, у тебя есть видение, ты умеешь строить. Но сегодня ты пришёл к нам с готовым ответом.",
+            "uk": "Марек – ти технічно сильний, маєш бачення, вмієш будувати. Але сьогодні ти прийшов до нас із готовою відповіддю.",
+            "vi": "Marek – anh vững về kỹ thuật, có tầm nhìn, biết xây dựng. Nhưng hôm nay anh đến với một câu trả lời soạn sẵn."
+          }
         }
       ],
       "sfx": [],
@@ -148,7 +200,20 @@
         {
           "speaker_id": "ailead_pohovor_grok",
           "text": "My jsme ti dali case study, abychom viděli, jak přemýšlíš s námi, ne za nás.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Wir haben dir die Case Study gegeben, um zu sehen, wie du mit uns denkst – nicht für uns.",
+            "en": "We gave you the case study to see how you think with us, not for us.",
+            "fr": "On t'a donné la case study pour voir comment tu réfléchis avec nous, pas à notre place.",
+            "it": "Ti abbiamo dato il case study per vedere come ragioni con noi, non al posto nostro.",
+            "ja": "ケーススタディを渡したのは、君が僕らと一緒にどう考えるかを見るためだ。僕らの代わりに考えるのではなく。",
+            "ko": "케이스 스터디를 드린 건, 우리 대신이 아니라 우리와 함께 어떻게 생각하는지 보려던 거였어요.",
+            "pl": "Daliśmy ci case study, żeby zobaczyć, jak myślisz z nami, a nie za nas.",
+            "pt-BR": "Demos o case study pra ver como você pensa com a gente, não pela gente.",
+            "ru": "Мы дали тебе кейс, чтобы увидеть, как ты думаешь вместе с нами, а не за нас.",
+            "uk": "Ми дали тобі кейс, щоб побачити, як ти думаєш разом із нами, а не за нас.",
+            "vi": "Chúng tôi đưa anh case study để xem anh suy nghĩ cùng chúng tôi, chứ không phải thay chúng tôi."
+          }
         }
       ],
       "sfx": [],
@@ -191,7 +256,20 @@
         {
           "speaker_id": "ailead_pohovor_grok",
           "text": "Tomáši – ty jsi nejdřív přišel o mapu. Pak jsi navrhl malou věc, která bolí právě teď. A pořád jsi nechával prostor, abychom tě mohli opravit.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Tomáš – du hast zuerst nach der Karte gefragt. Dann hast du eine kleine Sache vorgeschlagen, für das, was gerade wehtut. Und du hast uns immer Raum gelassen, dich zu korrigieren.",
+            "en": "Tomáš – you asked for the map first. Then you proposed one small thing for what hurts right now. And you kept leaving room for us to correct you.",
+            "fr": "Tomáš – toi, tu as d'abord demandé la carte. Puis tu as proposé une petite chose pour ce qui fait mal en ce moment. Et tu nous as toujours laissé la place pour te corriger.",
+            "it": "Tomáš – tu prima hai chiesto la mappa. Poi hai proposto una piccola cosa per ciò che fa male adesso. E ci hai sempre lasciato spazio per correggerti.",
+            "ja": "トマーシュ――君はまず地図を求めた。次に、今まさに痛むところへ小さな一手を提案した。そしてずっと、僕らが君を正せる余地を残していた。",
+            "ko": "토마시 – 먼저 지도를 달라고 했죠. 그다음 지금 당장 아픈 곳에 맞는 작은 걸 제안했고요. 그리고 우리가 바로잡을 여지를 계속 남겨 뒀어요.",
+            "pl": "Tomáš – ty najpierw poprosiłeś o mapę. Potem zaproponowałeś małą rzecz na to, co boli właśnie teraz. I cały czas zostawiałeś nam miejsce, żebyśmy mogli cię poprawić.",
+            "pt-BR": "Tomáš – você primeiro pediu o mapa. Depois propôs uma coisa pequena pro que dói agora. E sempre deixou espaço pra gente te corrigir.",
+            "ru": "Томаш – ты сначала попросил карту. Потом предложил маленькую вещь под то, что болит прямо сейчас. И всё время оставлял нам место, чтобы мы могли тебя поправить.",
+            "uk": "Томаше – ти спершу попросив мапу. Потім запропонував маленьку річ під те, що болить саме зараз. І весь час залишав нам простір, щоб ми могли тебе виправити.",
+            "vi": "Tomáš – anh hỏi xin bản đồ trước. Rồi đề xuất một thứ nhỏ cho đúng chỗ đang đau. Và anh luôn chừa chỗ để chúng tôi có thể sửa anh."
+          }
         }
       ],
       "sfx": [],
@@ -217,7 +295,20 @@
         {
           "speaker_id": "ailead_pohovor_grok",
           "text": "Vítěz je Tomáš.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Der Gewinner ist Tomáš.",
+            "en": "The winner is Tomáš.",
+            "fr": "Le gagnant est Tomáš.",
+            "it": "Il vincitore è Tomáš.",
+            "ja": "勝者はトマーシュだ。",
+            "ko": "승자는 토마시입니다.",
+            "pl": "Zwycięzcą jest Tomáš.",
+            "pt-BR": "O vencedor é o Tomáš.",
+            "ru": "Победитель — Томаш.",
+            "uk": "Переможець — Томаш.",
+            "vi": "Người thắng là Tomáš."
+          }
         }
       ],
       "sfx": [],

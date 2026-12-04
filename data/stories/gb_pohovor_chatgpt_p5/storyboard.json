@@ -1,5 +1,18 @@
 {
   "title": "V. dějství: Diskuse a naslouchání",
+  "title_i18n": {
+    "de": "5. Akt: Diskussion und Zuhören",
+    "en": "Act V: Discussion and Listening",
+    "fr": "Acte V : Débattre et écouter",
+    "it": "Atto V: Discutere e ascoltare",
+    "ja": "第五幕:議論と傾聴",
+    "ko": "제5막: 토론과 경청",
+    "pl": "Akt V: Dyskusja i słuchanie",
+    "pt-BR": "Ato V: Discussão e escuta",
+    "ru": "Действие V: Дискуссия и умение слушать",
+    "uk": "Дія V: Дискусія і вміння слухати",
+    "vi": "Hồi V: Thảo luận và lắng nghe"
+  },
   "panels": [
     {
       "shot": "establishing",
@@ -54,6 +67,19 @@
         {
           "speaker_id": "moderator_pohovor_chatgpt",
           "text": "Zbývá nám deset minut.",
+          "i18n": {
+            "de": "Wir haben noch zehn Minuten.",
+            "en": "We have ten minutes left.",
+            "fr": "Il nous reste dix minutes.",
+            "it": "Ci restano dieci minuti.",
+            "ja": "残り十分です。",
+            "ko": "10분 남았습니다.",
+            "pl": "Zostało nam dziesięć minut.",
+            "pt-BR": "Restam dez minutos.",
+            "ru": "У нас осталось десять минут.",
+            "uk": "У нас лишилося десять хвилин.",
+            "vi": "Chúng ta còn mười phút."
+          },
           "kind": "speech"
         }
       ],
@@ -79,6 +105,19 @@
         {
           "speaker_id": "cto_pohovor_chatgpt",
           "text": "Olíne, jak byste měřil úspěch adopce?",
+          "i18n": {
+            "de": "Olin, wie würden Sie den Erfolg der Adoption messen?",
+            "en": "Olin, how would you measure adoption success?",
+            "fr": "Olin, comment mesureriez-vous le succès de l'adoption ?",
+            "it": "Olin, come misurerebbe il successo dell'adozione?",
+            "ja": "オリンさん、導入の成功をどう測りますか?",
+            "ko": "올린 씨, 도입의 성공을 어떻게 측정하시겠어요?",
+            "pl": "Panie Olinie, jak mierzyłby pan sukces adopcji?",
+            "pt-BR": "Olin, como você mediria o sucesso da adoção?",
+            "ru": "Олин, как бы вы измеряли успех внедрения?",
+            "uk": "Оліне, як би ви вимірювали успіх впровадження?",
+            "vi": "Anh Olin, anh sẽ đo mức thành công của việc áp dụng thế nào?"
+          },
           "kind": "speech"
         }
       ],
@@ -104,6 +143,19 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Počet uživatelů, počet PR, počet úloh, které agenti dokončí, úspora času, spokojenost…",
+          "i18n": {
+            "de": "Anzahl der Nutzer, Anzahl der PRs, Anzahl der Aufgaben, die Agenten abschließen, Zeitersparnis, Zufriedenheit…",
+            "en": "Number of users, number of PRs, number of tasks the agents complete, time saved, satisfaction…",
+            "fr": "Le nombre d'utilisateurs, de PR, de tâches terminées par les agents, le temps gagné, la satisfaction…",
+            "it": "Numero di utenti, numero di PR, numero di task completati dagli agenti, tempo risparmiato, soddisfazione…",
+            "ja": "ユーザー数、PR数、エージェントが完了したタスク数、時間の節約、満足度…",
+            "ko": "사용자 수, PR 수, 에이전트가 완료한 작업 수, 시간 절감, 만족도…",
+            "pl": "Liczba użytkowników, liczba PR, liczba zadań ukończonych przez agentów, oszczędność czasu, zadowolenie…",
+            "pt-BR": "Número de usuários, número de PRs, número de tarefas que os agentes concluem, tempo economizado, satisfação…",
+            "ru": "Число пользователей, число PR, число задач, которые закрыли агенты, экономия времени, удовлетворённость…",
+            "uk": "Кількість користувачів, кількість PR, кількість задач, які завершили агенти, економія часу, задоволеність…",
+            "vi": "Số người dùng, số PR, số tác vụ agent hoàn thành, thời gian tiết kiệm, mức hài lòng…"
+          },
           "kind": "speech"
         }
       ],
@@ -129,6 +181,19 @@
         {
           "speaker_id": "cto_pohovor_chatgpt",
           "text": "To je hodně metrik. Která je nejdůležitější?",
+          "i18n": {
+            "de": "Das sind viele Metriken. Welche ist die wichtigste?",
+            "en": "That's a lot of metrics. Which one matters most?",
+            "fr": "Ça fait beaucoup de métriques. Laquelle est la plus importante ?",
+            "it": "Sono tante metriche. Qual è la più importante?",
+            "ja": "指標が多いですね。一番重要なのは?",
+            "ko": "지표가 많네요. 가장 중요한 건 뭡니까?",
+            "pl": "To dużo metryk. Która jest najważniejsza?",
+            "pt-BR": "São muitas métricas. Qual é a mais importante?",
+            "ru": "Много метрик. Какая самая важная?",
+            "uk": "Багато метрик. Яка найважливіша?",
+            "vi": "Nhiều chỉ số quá. Cái nào quan trọng nhất?"
+          },
           "kind": "speech"
         }
       ],
@@ -154,6 +219,19 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Záleží na kontextu. Musíme sledovat celý ekosystém.",
+          "i18n": {
+            "de": "Kommt auf den Kontext an. Wir müssen das ganze Ökosystem beobachten.",
+            "en": "Depends on the context. We have to watch the whole ecosystem.",
+            "fr": "Ça dépend du contexte. Il faut suivre tout l'écosystème.",
+            "it": "Dipende dal contesto. Dobbiamo monitorare l'intero ecosistema.",
+            "ja": "文脈次第です。エコシステム全体を見ないと。",
+            "ko": "맥락에 따라 다릅니다. 생태계 전체를 봐야 해요.",
+            "pl": "To zależy od kontekstu. Musimy obserwować cały ekosystem.",
+            "pt-BR": "Depende do contexto. Precisamos acompanhar todo o ecossistema.",
+            "ru": "Зависит от контекста. Нужно следить за всей экосистемой.",
+            "uk": "Залежить від контексту. Треба стежити за всією екосистемою.",
+            "vi": "Tùy ngữ cảnh. Chúng ta phải theo dõi cả hệ sinh thái."
+          },
           "kind": "speech"
         }
       ],
@@ -179,6 +257,19 @@
         {
           "speaker_id": "architekt_pohovor_chatgpt",
           "text": "Ale jak zjistíte, jestli se skutečně zlepšila kvalita?",
+          "i18n": {
+            "de": "Aber wie stellen Sie fest, ob sich die Qualität wirklich verbessert hat?",
+            "en": "But how will you tell whether quality has actually improved?",
+            "fr": "Mais comment saurez-vous si la qualité s'est vraiment améliorée ?",
+            "it": "Ma come capirà se la qualità è davvero migliorata?",
+            "ja": "でも、品質が本当に上がったかどうか、どうやって分かるんです?",
+            "ko": "그런데 품질이 정말 좋아졌는지는 어떻게 알죠?",
+            "pl": "Ale jak pan sprawdzi, czy jakość naprawdę się poprawiła?",
+            "pt-BR": "Mas como você vai saber se a qualidade realmente melhorou?",
+            "ru": "Но как вы узнаете, действительно ли улучшилось качество?",
+            "uk": "Але як ви дізнаєтеся, чи справді покращилася якість?",
+            "vi": "Nhưng làm sao anh biết chất lượng có thật sự tốt lên?"
+          },
           "kind": "speech"
         }
       ],
@@ -204,6 +295,19 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "To je právě kombinace metrik. Můžeme dělat evaluace, sledovat incidenty, review…",
+          "i18n": {
+            "de": "Genau das ist ja die Kombination von Metriken. Wir können Evaluationen machen, Incidents verfolgen, Reviews…",
+            "en": "That's exactly the combination of metrics. We can run evaluations, track incidents, review…",
+            "fr": "C'est justement la combinaison des métriques. On peut faire des évaluations, suivre les incidents, la review…",
+            "it": "È proprio la combinazione di metriche. Possiamo fare valutazioni, monitorare gli incidenti, le review…",
+            "ja": "それがまさに指標の組み合わせです。評価をしたり、インシデントやレビューを追ったり…",
+            "ko": "그게 바로 지표의 조합이죠. 평가도 하고, 인시던트도 추적하고, 리뷰도…",
+            "pl": "No właśnie, to kombinacja metryk. Możemy robić ewaluacje, śledzić incydenty, review…",
+            "pt-BR": "É justamente a combinação de métricas. Podemos fazer avaliações, acompanhar incidentes, review…",
+            "ru": "Это как раз комбинация метрик. Можно делать оценки, отслеживать инциденты, review…",
+            "uk": "Це якраз комбінація метрик. Можна робити оцінювання, відстежувати інциденти, review…",
+            "vi": "Chính là kết hợp các chỉ số. Ta có thể đánh giá, theo dõi sự cố, review…"
+          },
           "kind": "speech"
         }
       ],
@@ -229,6 +333,19 @@
         {
           "speaker_id": "architekt_pohovor_chatgpt",
           "text": "A jak poznáte, že review nezanedbává kvalitu?",
+          "i18n": {
+            "de": "Und woran erkennen Sie, dass das Review die Qualität nicht vernachlässigt?",
+            "en": "And how will you know the review isn't neglecting quality?",
+            "fr": "Et comment saurez-vous que la review ne néglige pas la qualité ?",
+            "it": "E come capirà che la review non trascura la qualità?",
+            "ja": "では、レビューが品質をおろそかにしていないと、どう分かりますか?",
+            "ko": "그럼 리뷰가 품질을 소홀히 하지 않는다는 건 어떻게 알죠?",
+            "pl": "A jak pan pozna, że review nie zaniedbuje jakości?",
+            "pt-BR": "E como você vai saber que o review não está descuidando da qualidade?",
+            "ru": "А как вы поймёте, что review не пренебрегает качеством?",
+            "uk": "А як ви зрозумієте, що review не нехтує якістю?",
+            "vi": "Còn làm sao anh biết review không bỏ bê chất lượng?"
+          },
           "kind": "speech"
         }
       ],
@@ -254,6 +371,19 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "To musí být součást procesu. Jak říkám, tým se musí nebát komunikovat.",
+          "i18n": {
+            "de": "Das muss Teil des Prozesses sein. Wie gesagt, das Team darf keine Angst vor Kommunikation haben.",
+            "en": "That has to be part of the process. Like I said, the team mustn't be afraid to communicate.",
+            "fr": "Ça doit faire partie du processus. Comme je le dis, l'équipe ne doit pas avoir peur de communiquer.",
+            "it": "Deve far parte del processo. Come dicevo, il team non deve aver paura di comunicare.",
+            "ja": "それはプロセスの一部でなければ。言ったように、チームはコミュニケーションを恐れてはいけません。",
+            "ko": "그건 프로세스의 일부여야죠. 말씀드렸듯이 팀이 소통을 두려워하면 안 됩니다.",
+            "pl": "To musi być częścią procesu. Jak mówię, zespół nie może bać się komunikować.",
+            "pt-BR": "Isso tem que fazer parte do processo. Como eu disse, o time não pode ter medo de se comunicar.",
+            "ru": "Это должно быть частью процесса. Как я и говорю, команда не должна бояться коммуницировать.",
+            "uk": "Це має бути частиною процесу. Як я кажу, команда не має боятися комунікувати.",
+            "vi": "Cái đó phải là một phần của quy trình. Như tôi nói, đội ngũ không được ngại giao tiếp."
+          },
           "kind": "speech"
         }
       ],
@@ -279,6 +409,19 @@
         {
           "speaker_id": "cto_pohovor_chatgpt",
           "text": "Dobře. Děkujeme.",
+          "i18n": {
+            "de": "Gut. Danke.",
+            "en": "All right. Thank you.",
+            "fr": "Bien. Merci.",
+            "it": "Bene. Grazie.",
+            "ja": "分かりました。ありがとうございました。",
+            "ko": "좋습니다. 감사합니다.",
+            "pl": "Dobrze. Dziękujemy.",
+            "pt-BR": "Certo. Obrigado.",
+            "ru": "Хорошо. Спасибо.",
+            "uk": "Добре. Дякуємо.",
+            "vi": "Được rồi. Cảm ơn anh."
+          },
           "kind": "speech"
         }
       ],
@@ -334,6 +477,19 @@
         {
           "speaker_id": "cto_pohovor_chatgpt",
           "text": "Jak byste měřil úspěch adopce?",
+          "i18n": {
+            "de": "Wie würden Sie den Erfolg der Adoption messen?",
+            "en": "How would you measure adoption success?",
+            "fr": "Comment mesureriez-vous le succès de l'adoption ?",
+            "it": "Come misurerebbe il successo dell'adozione?",
+            "ja": "導入の成功をどう測りますか?",
+            "ko": "도입의 성공을 어떻게 측정하시겠어요?",
+            "pl": "Jak mierzyłby pan sukces adopcji?",
+            "pt-BR": "Como você mediria o sucesso da adoção?",
+            "ru": "Как бы вы измеряли успех внедрения?",
+            "uk": "Як би ви вимірювали успіх впровадження?",
+            "vi": "Anh sẽ đo mức thành công của việc áp dụng thế nào?"
+          },
           "kind": "speech"
         }
       ],
@@ -359,6 +515,19 @@
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "Nezačal bych počtem uživatelů. To může být zavádějící.",
+          "i18n": {
+            "de": "Ich würde nicht mit der Nutzerzahl anfangen. Die kann irreführend sein.",
+            "en": "I wouldn't start with the number of users. That can be misleading.",
+            "fr": "Je ne commencerais pas par le nombre d'utilisateurs. Ça peut être trompeur.",
+            "it": "Non partirei dal numero di utenti. Può essere fuorviante.",
+            "ja": "ユーザー数からは始めません。誤解を招きかねないので。",
+            "ko": "사용자 수부터 보진 않겠습니다. 오해를 낳을 수 있거든요.",
+            "pl": "Nie zacząłbym od liczby użytkowników. To może być mylące.",
+            "pt-BR": "Eu não começaria pelo número de usuários. Isso pode enganar.",
+            "ru": "Я бы не начинал с числа пользователей. Это может вводить в заблуждение.",
+            "uk": "Я б не починав із кількості користувачів. Це може вводити в оману.",
+            "vi": "Tôi sẽ không bắt đầu bằng số người dùng. Con số đó dễ gây hiểu lầm."
+          },
           "kind": "speech"
         }
       ],
@@ -384,6 +553,19 @@
         {
           "speaker_id": "cto_pohovor_chatgpt",
           "text": "Co tedy?",
+          "i18n": {
+            "de": "Womit dann?",
+            "en": "Then what?",
+            "fr": "Alors quoi ?",
+            "it": "E allora?",
+            "ja": "では何を?",
+            "ko": "그럼 뭘로요?",
+            "pl": "To co w takim razie?",
+            "pt-BR": "Então o quê?",
+            "ru": "Тогда что?",
+            "uk": "Тоді що?",
+            "vi": "Vậy thì sao?"
+          },
           "kind": "speech"
         }
       ],
@@ -409,6 +591,19 @@
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "Tři věci. Zaprvé, zda lidé skutečně dodávají změny rychleji. Zadruhé, zda se nezhoršuje kvalita, bezpečnost a náklady na review.",
+          "i18n": {
+            "de": "Drei Dinge. Erstens, ob die Leute Änderungen wirklich schneller liefern. Zweitens, ob sich Qualität, Sicherheit und Review-Kosten nicht verschlechtern.",
+            "en": "Three things. First, whether people actually ship changes faster. Second, whether quality, security and review costs aren't getting worse.",
+            "fr": "Trois choses. Un : est-ce que les gens livrent vraiment leurs changements plus vite. Deux : est-ce que la qualité, la sécurité et le coût de la review ne se dégradent pas.",
+            "it": "Tre cose. Primo, se le persone consegnano davvero le modifiche più in fretta. Secondo, se qualità, sicurezza e costi di review non peggiorano.",
+            "ja": "三つです。第一に、本当に変更を早く届けられているか。第二に、品質、セキュリティ、レビューコストが悪化していないか。",
+            "ko": "세 가지입니다. 첫째, 사람들이 실제로 변경을 더 빨리 내보내는지. 둘째, 품질, 보안, 리뷰 비용이 나빠지지 않는지.",
+            "pl": "Trzy rzeczy. Po pierwsze, czy ludzie naprawdę dostarczają zmiany szybciej. Po drugie, czy nie pogarsza się jakość, bezpieczeństwo i koszty review.",
+            "pt-BR": "Três coisas. Primeiro, se as pessoas realmente entregam mudanças mais rápido. Segundo, se qualidade, segurança e custo de review não pioram.",
+            "ru": "Три вещи. Во-первых, действительно ли люди поставляют изменения быстрее. Во-вторых, не ухудшаются ли качество, безопасность и затраты на review.",
+            "uk": "Три речі. По-перше, чи люди справді постачають зміни швидше. По-друге, чи не погіршуються якість, безпека й витрати на review.",
+            "vi": "Ba điều. Thứ nhất, mọi người có thực sự đưa thay đổi ra nhanh hơn không. Thứ hai, chất lượng, bảo mật và chi phí review có xấu đi không."
+          },
           "kind": "speech"
         }
       ],
@@ -434,6 +629,19 @@
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "Zatřetí, zda se zlepšuje zkušenost lidí, kteří s tím pracují.",
+          "i18n": {
+            "de": "Drittens, ob sich die Erfahrung der Leute verbessert, die damit arbeiten.",
+            "en": "Third, whether the experience of the people working with it is improving.",
+            "fr": "Trois : est-ce que l'expérience des gens qui travaillent avec s'améliore.",
+            "it": "Terzo, se migliora l'esperienza delle persone che ci lavorano.",
+            "ja": "第三に、それを使って働く人たちの体験が良くなっているか。",
+            "ko": "셋째, 그걸로 일하는 사람들의 경험이 좋아지는지.",
+            "pl": "Po trzecie, czy poprawia się doświadczenie ludzi, którzy z tym pracują.",
+            "pt-BR": "Terceiro, se a experiência de quem trabalha com isso está melhorando.",
+            "ru": "В-третьих, улучшается ли опыт людей, которые с этим работают.",
+            "uk": "По-третє, чи покращується досвід людей, які з цим працюють.",
+            "vi": "Thứ ba, trải nghiệm của những người làm việc với nó có tốt lên không."
+          },
           "kind": "speech"
         }
       ],
@@ -459,6 +667,19 @@
         {
           "speaker_id": "architekt_pohovor_chatgpt",
           "text": "Co když budou výsledky negativní?",
+          "i18n": {
+            "de": "Und wenn die Ergebnisse negativ sind?",
+            "en": "What if the results are negative?",
+            "fr": "Et si les résultats sont négatifs ?",
+            "it": "E se i risultati fossero negativi?",
+            "ja": "結果が悪かったら?",
+            "ko": "결과가 부정적이면요?",
+            "pl": "A jeśli wyniki będą negatywne?",
+            "pt-BR": "E se os resultados forem negativos?",
+            "ru": "А если результаты будут отрицательными?",
+            "uk": "А якщо результати будуть негативними?",
+            "vi": "Nếu kết quả tiêu cực thì sao?"
+          },
           "kind": "speech"
         }
       ],
@@ -484,6 +705,19 @@
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "Pak změním hypotézu. Nechci adopci vykazovat jako úspěch jen proto, že lidé používají nový nástroj.",
+          "i18n": {
+            "de": "Dann ändere ich die Hypothese. Ich will Adoption nicht als Erfolg verbuchen, nur weil Leute ein neues Tool benutzen.",
+            "en": "Then I change the hypothesis. I don't want to report adoption as a success just because people are using a new tool.",
+            "fr": "Alors je change d'hypothèse. Je ne veux pas présenter l'adoption comme un succès juste parce que les gens utilisent un nouvel outil.",
+            "it": "Allora cambio ipotesi. Non voglio spacciare l'adozione per un successo solo perché la gente usa un nuovo strumento.",
+            "ja": "そのときは仮説を変えます。新しいツールが使われているというだけで、導入を成功として報告したくはありません。",
+            "ko": "그럼 가설을 바꾸겠습니다. 사람들이 새 도구를 쓴다는 이유만으로 도입을 성공이라고 보고하고 싶진 않아요.",
+            "pl": "Wtedy zmienię hipotezę. Nie chcę wykazywać adopcji jako sukcesu tylko dlatego, że ludzie używają nowego narzędzia.",
+            "pt-BR": "Aí eu mudo a hipótese. Não quero apresentar a adoção como sucesso só porque as pessoas usam uma ferramenta nova.",
+            "ru": "Тогда я поменяю гипотезу. Не хочу выдавать внедрение за успех только потому, что люди пользуются новым инструментом.",
+            "uk": "Тоді я зміню гіпотезу. Не хочу видавати впровадження за успіх лише тому, що люди користуються новим інструментом.",
+            "vi": "Thì tôi sẽ đổi giả thuyết. Tôi không muốn báo cáo việc áp dụng là thành công chỉ vì mọi người đang dùng một công cụ mới."
+          },
           "kind": "speech"
         }
       ],
@@ -509,6 +743,19 @@
         {
           "speaker_id": "hr_pohovor_chatgpt",
           "text": "A co když budou inženýři proti?",
+          "i18n": {
+            "de": "Und wenn die Engineers dagegen sind?",
+            "en": "And what if the engineers are against it?",
+            "fr": "Et si les ingénieurs sont contre ?",
+            "it": "E se gli ingegneri fossero contrari?",
+            "ja": "では、エンジニアたちが反対したら?",
+            "ko": "그럼 엔지니어들이 반대하면요?",
+            "pl": "A jeśli inżynierowie będą przeciw?",
+            "pt-BR": "E se os engenheiros forem contra?",
+            "ru": "А если инженеры будут против?",
+            "uk": "А якщо інженери будуть проти?",
+            "vi": "Còn nếu các kỹ sư phản đối thì sao?"
+          },
           "kind": "speech"
         }
       ],
@@ -534,6 +781,19 @@
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "Pak se vrátím k jejich problémům. Možná jim nabízíme špatnou věc. Nechci vyhrát debatu. Chci, aby se zlepšila jejich práce.",
+          "i18n": {
+            "de": "Dann gehe ich zurück zu ihren Problemen. Vielleicht bieten wir ihnen das Falsche an. Ich will keine Debatte gewinnen. Ich will, dass ihre Arbeit besser wird.",
+            "en": "Then I go back to their problems. Maybe we're offering them the wrong thing. I don't want to win a debate. I want their work to get better.",
+            "fr": "Alors je reviens à leurs problèmes. Peut-être qu'on leur propose la mauvaise chose. Je ne veux pas gagner un débat. Je veux que leur travail s'améliore.",
+            "it": "Allora torno ai loro problemi. Forse stiamo offrendo la cosa sbagliata. Non voglio vincere un dibattito. Voglio che il loro lavoro migliori.",
+            "ja": "そのときは彼らの課題に立ち返ります。間違ったものを提供しているのかもしれない。議論に勝ちたいのではありません。彼らの仕事を良くしたいんです。",
+            "ko": "그럼 그들의 문제로 돌아가겠습니다. 어쩌면 잘못된 걸 제안하고 있는지도 모르죠. 논쟁에서 이기고 싶은 게 아닙니다. 그들의 일이 나아지길 바랄 뿐이에요.",
+            "pl": "Wtedy wrócę do ich problemów. Może oferujemy im złą rzecz. Nie chcę wygrać debaty. Chcę, żeby ich praca się poprawiła.",
+            "pt-BR": "Aí eu volto aos problemas deles. Talvez estejamos oferecendo a coisa errada. Não quero ganhar um debate. Quero que o trabalho deles melhore.",
+            "ru": "Тогда я вернусь к их проблемам. Может, мы предлагаем им не то. Я не хочу выиграть спор. Я хочу, чтобы их работа стала лучше.",
+            "uk": "Тоді я повернуся до їхніх проблем. Може, ми пропонуємо їм не те. Я не хочу виграти суперечку. Я хочу, щоб їхня робота стала кращою.",
+            "vi": "Thì tôi quay lại với vấn đề của họ. Có lẽ ta đang đưa cho họ sai thứ. Tôi không muốn thắng tranh luận. Tôi muốn công việc của họ tốt lên."
+          },
           "kind": "speech"
         }
       ],
@@ -559,6 +819,19 @@
         {
           "speaker_id": "cto_pohovor_chatgpt",
           "text": "To je dobrá odpověď.",
+          "i18n": {
+            "de": "Das ist eine gute Antwort.",
+            "en": "That's a good answer.",
+            "fr": "C'est une bonne réponse.",
+            "it": "È una buona risposta.",
+            "ja": "いい答えですね。",
+            "ko": "좋은 대답이네요.",
+            "pl": "To dobra odpowiedź.",
+            "pt-BR": "É uma boa resposta.",
+            "ru": "Хороший ответ.",
+            "uk": "Добра відповідь.",
+            "vi": "Câu trả lời hay đấy."
+          },
           "kind": "speech"
         }
       ],
@@ -584,6 +857,19 @@
         {
           "speaker_id": "architekt_pohovor_chatgpt",
           "text": "Ještě jedna věc. Co když vám řeknu, že váš návrh je příliš komplikovaný?",
+          "i18n": {
+            "de": "Noch eine Sache. Was, wenn ich Ihnen sage, dass Ihr Entwurf zu kompliziert ist?",
+            "en": "One more thing. What if I tell you your design is too complicated?",
+            "fr": "Encore une chose. Et si je vous disais que votre proposition est trop compliquée ?",
+            "it": "Un'ultima cosa. E se le dicessi che la sua proposta è troppo complicata?",
+            "ja": "もう一つ。あなたの設計は複雑すぎると言ったら?",
+            "ko": "하나 더요. 당신 설계가 너무 복잡하다고 하면요?",
+            "pl": "Jeszcze jedno. A jeśli powiem panu, że pański projekt jest zbyt skomplikowany?",
+            "pt-BR": "Mais uma coisa. E se eu disser que a sua proposta é complicada demais?",
+            "ru": "Ещё одно. А если я скажу, что ваш проект слишком сложный?",
+            "uk": "Ще одне. А якщо я скажу, що ваш проєкт надто складний?",
+            "vi": "Còn một điều. Nếu tôi nói thiết kế của anh quá phức tạp thì sao?"
+          },
           "kind": "speech"
         }
       ],
@@ -609,6 +895,19 @@
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "Zeptám se, která část vám připadá komplikovaná a proč. Pokud je to skutečně zbytečná komplexita, odstraním ji.",
+          "i18n": {
+            "de": "Ich frage, welcher Teil Ihnen kompliziert vorkommt und warum. Wenn es wirklich unnötige Komplexität ist, entferne ich sie.",
+            "en": "I'll ask which part seems complicated to you and why. If it really is unnecessary complexity, I'll remove it.",
+            "fr": "Je vous demanderai quelle partie vous paraît compliquée et pourquoi. Si c'est vraiment de la complexité inutile, je la supprime.",
+            "it": "Le chiederò quale parte le sembra complicata e perché. Se è davvero complessità inutile, la tolgo.",
+            "ja": "どの部分がなぜ複雑に見えるのかを伺います。本当に不要な複雑さなら、取り除きます。",
+            "ko": "어떤 부분이 왜 복잡해 보이는지 여쭤보겠습니다. 정말 불필요한 복잡성이라면 없애겠습니다.",
+            "pl": "Zapytam, która część wydaje się panu skomplikowana i dlaczego. Jeśli to naprawdę zbędna złożoność, usunę ją.",
+            "pt-BR": "Vou perguntar qual parte parece complicada e por quê. Se for mesmo complexidade desnecessária, eu tiro.",
+            "ru": "Я спрошу, какая часть кажется вам сложной и почему. Если это действительно лишняя сложность, я её уберу.",
+            "uk": "Я спитаю, яка частина здається вам складною і чому. Якщо це справді зайва складність, я її приберу.",
+            "vi": "Tôi sẽ hỏi phần nào anh thấy phức tạp và vì sao. Nếu đúng là phức tạp thừa, tôi sẽ bỏ nó đi."
+          },
           "kind": "speech"
         }
       ],
@@ -634,6 +933,19 @@
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "Pokud řeší konkrétní riziko, vysvětlím, proč ji tam mám. Ale rád si nechám návrh rozporovat.",
+          "i18n": {
+            "de": "Wenn sie ein konkretes Risiko abdeckt, erkläre ich, warum sie drin ist. Aber ich lasse meinen Entwurf gern hinterfragen.",
+            "en": "If it addresses a specific risk, I'll explain why it's there. But I'm happy to have the design challenged.",
+            "fr": "Si elle répond à un risque précis, j'expliquerai pourquoi elle est là. Mais j'accepte volontiers qu'on conteste ma proposition.",
+            "it": "Se risolve un rischio concreto, spiegherò perché c'è. Ma accetto volentieri che la proposta venga messa in discussione.",
+            "ja": "具体的なリスクに対処しているなら、なぜ入れたのかを説明します。でも、設計に異論をもらうのは歓迎です。",
+            "ko": "구체적인 위험을 다루는 거라면 왜 넣었는지 설명하겠습니다. 하지만 설계에 대한 반론은 기꺼이 받겠습니다.",
+            "pl": "Jeśli rozwiązuje konkretne ryzyko, wyjaśnię, dlaczego tam jest. Ale chętnie pozwolę podważyć swój projekt.",
+            "pt-BR": "Se ela resolve um risco concreto, explico por que está ali. Mas aceito de bom grado que contestem a proposta.",
+            "ru": "Если она закрывает конкретный риск, объясню, зачем она там. Но я охотно дам оспорить свой проект.",
+            "uk": "Якщо вона закриває конкретний ризик, поясню, навіщо вона там. Але я охоче дам заперечити свій проєкт.",
+            "vi": "Nếu nó xử lý một rủi ro cụ thể, tôi sẽ giải thích vì sao nó ở đó. Nhưng tôi sẵn lòng để thiết kế bị phản biện."
+          },
           "kind": "speech"
         }
       ],
@@ -674,6 +986,19 @@
         {
           "speaker_id": "architekt_pohovor_chatgpt",
           "text": "Dobře. Děkujeme.",
+          "i18n": {
+            "de": "Gut. Danke.",
+            "en": "All right. Thank you.",
+            "fr": "Bien. Merci.",
+            "it": "Bene. Grazie.",
+            "ja": "分かりました。ありがとうございました。",
+            "ko": "좋습니다. 감사합니다.",
+            "pl": "Dobrze. Dziękujemy.",
+            "pt-BR": "Certo. Obrigado.",
+            "ru": "Хорошо. Спасибо.",
+            "uk": "Добре. Дякуємо.",
+            "vi": "Được rồi. Cảm ơn anh."
+          },
           "kind": "speech"
         }
       ],
@@ -695,6 +1020,19 @@
         {
           "speaker_id": "",
           "text": "OLINOVA CHYBA č. 5: Považovat diskusi za prostor pro dokončení vlastní argumentace.",
+          "i18n": {
+            "de": "OLINS FEHLER NR. 5: Die Diskussion als Bühne sehen, um die eigene Argumentation zu Ende zu führen.",
+            "en": "OLIN'S MISTAKE NO. 5: Treating the discussion as room to finish his own argument.",
+            "fr": "ERREUR D'OLIN N° 5 : Voir la discussion comme l'occasion de finir sa propre argumentation.",
+            "it": "ERRORE DI OLIN N. 5: Vedere la discussione come spazio per completare la propria argomentazione.",
+            "ja": "オリンの失敗その5:議論を自分の主張を言い切る場だと思う。",
+            "ko": "올린의 실수 5: 토론을 자기 논리를 끝맺는 자리로 여기기.",
+            "pl": "BŁĄD OLINA NR 5: Traktować dyskusję jako miejsce na dokończenie własnej argumentacji.",
+            "pt-BR": "ERRO DO OLIN Nº 5: Tratar a discussão como espaço para concluir a própria argumentação.",
+            "ru": "ОШИБКА ОЛИНА № 5: Считать дискуссию местом, чтобы довести до конца свою аргументацию.",
+            "uk": "ПОМИЛКА ОЛІНА № 5: Вважати дискусію нагодою довести до кінця власну аргументацію.",
+            "vi": "SAI LẦM CỦA OLIN SỐ 5: Coi thảo luận là chỗ để nói nốt lập luận của mình."
+          },
           "kind": "narration"
         }
       ],
@@ -715,6 +1053,19 @@
         {
           "speaker_id": "",
           "text": "Adam dokáže přijmout, že se jeho původní představa může změnit. Olin se snaží vysvětlit, proč jeho původní představa dává smysl.",
+          "i18n": {
+            "de": "Adam kann akzeptieren, dass sich seine ursprüngliche Vorstellung ändern kann. Olin versucht zu erklären, warum seine ursprüngliche Vorstellung Sinn ergibt.",
+            "en": "Adam can accept that his original idea may change. Olin tries to explain why his original idea makes sense.",
+            "fr": "Adam sait accepter que son idée de départ puisse changer. Olin s'efforce d'expliquer pourquoi son idée de départ tient debout.",
+            "it": "Adam sa accettare che la sua idea iniziale possa cambiare. Olin cerca di spiegare perché la sua idea iniziale ha senso.",
+            "ja": "アダムは最初の考えが変わりうることを受け入れられる。オリンは最初の考えがなぜ正しいかを説明しようとする。",
+            "ko": "아담은 처음 생각이 바뀔 수 있음을 받아들인다. 올린은 처음 생각이 왜 말이 되는지 설명하려 애쓴다.",
+            "pl": "Adam potrafi przyjąć, że jego pierwotny pomysł może się zmienić. Olin próbuje wyjaśnić, dlaczego jego pierwotny pomysł ma sens.",
+            "pt-BR": "Adam consegue aceitar que sua ideia original pode mudar. Olin tenta explicar por que sua ideia original faz sentido.",
+            "ru": "Адам способен принять, что его исходное представление может измениться. Олин пытается объяснить, почему его исходное представление имеет смысл.",
+            "uk": "Адам здатен прийняти, що його початкове уявлення може змінитися. Олін намагається пояснити, чому його початкове уявлення має сенс.",
+            "vi": "Adam chấp nhận được rằng ý tưởng ban đầu của mình có thể thay đổi. Olin thì cố giải thích vì sao ý tưởng ban đầu của mình hợp lý."
+          },
           "kind": "narration"
         }
       ],

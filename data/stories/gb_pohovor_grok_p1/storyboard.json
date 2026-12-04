@@ -1,5 +1,18 @@
 {
   "title": "Vstup",
+  "title_i18n": {
+    "de": "Auftritt",
+    "en": "Entrance",
+    "fr": "L'entrée",
+    "it": "L'ingresso",
+    "ja": "入場",
+    "ko": "입장",
+    "pl": "Wejście",
+    "pt-BR": "A entrada",
+    "ru": "Выход",
+    "uk": "Вихід",
+    "vi": "Bước vào"
+  },
   "panels": [
     {
       "shot": "establishing",
@@ -34,7 +47,20 @@
         {
           "speaker_id": "",
           "text": "Když mluví jeden, druhý stojí v polostínu a jen naslouchá. Střídají se.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Wenn einer spricht, steht der andere im Halbschatten und hört nur zu. Sie wechseln sich ab.",
+            "en": "When one speaks, the other stands in half-shadow and just listens. They take turns.",
+            "fr": "Quand l'un parle, l'autre reste dans la pénombre et écoute. Ils alternent.",
+            "it": "Quando uno parla, l'altro resta in penombra e ascolta soltanto. Si alternano.",
+            "ja": "一人が話す間、もう一人は薄暗がりに立ち、ただ聞いている。交互に。",
+            "ko": "한 명이 말할 때 다른 한 명은 어스름 속에 서서 듣기만 한다. 번갈아 가며.",
+            "pl": "Gdy jeden mówi, drugi stoi w półcieniu i tylko słucha. Zmieniają się.",
+            "pt-BR": "Quando um fala, o outro fica na penumbra e só escuta. Eles se revezam.",
+            "ru": "Когда говорит один, другой стоит в полутени и только слушает. Они сменяют друг друга.",
+            "uk": "Коли говорить один, інший стоїть у напівтіні й лише слухає. Вони чергуються.",
+            "vi": "Khi một người nói, người kia đứng trong bóng mờ và chỉ lắng nghe. Họ thay phiên nhau."
+          }
         }
       ],
       "sfx": [],
@@ -60,7 +86,20 @@
         {
           "speaker_id": "ailead_pohovor_grok",
           "text": "Máme 40 minut. Case study jste oba dostali. Chceme vidět, jak přemýšlíte. Kdo začne?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Wir haben 40 Minuten. Die Case Study habt ihr beide bekommen. Wir wollen sehen, wie ihr denkt. Wer fängt an?",
+            "en": "We have 40 minutes. You both got the case study. We want to see how you think. Who's first?",
+            "fr": "On a 40 minutes. Vous avez tous les deux reçu la case study. On veut voir comment vous réfléchissez. Qui commence ?",
+            "it": "Abbiamo 40 minuti. Il case study l'avete ricevuto entrambi. Vogliamo vedere come ragionate. Chi comincia?",
+            "ja": "時間は40分。ケーススタディは二人とも受け取っているね。君たちの考え方を見たい。誰から始める?",
+            "ko": "40분 있습니다. 케이스 스터디는 두 분 다 받으셨죠. 어떻게 생각하는지 보고 싶습니다. 누가 먼저 하죠?",
+            "pl": "Mamy 40 minut. Case study obaj dostaliście. Chcemy zobaczyć, jak myślicie. Kto zaczyna?",
+            "pt-BR": "Temos 40 minutos. Vocês dois receberam o case study. Queremos ver como vocês pensam. Quem começa?",
+            "ru": "У нас 40 минут. Кейс вы оба получили. Хотим увидеть, как вы думаете. Кто начнёт?",
+            "uk": "У нас 40 хвилин. Кейс ви обидва отримали. Хочемо побачити, як ви мислите. Хто почне?",
+            "vi": "Chúng ta có 40 phút. Cả hai đều đã nhận case study. Chúng tôi muốn xem các anh suy nghĩ thế nào. Ai bắt đầu?"
+          }
         }
       ],
       "sfx": [],
@@ -87,7 +126,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Já. Mám připravenou prezentaci.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Ich. Ich habe eine Präsentation vorbereitet.",
+            "en": "Me. I've prepared a presentation.",
+            "fr": "Moi. J'ai préparé une présentation.",
+            "it": "Io. Ho preparato una presentazione.",
+            "ja": "僕が。プレゼンを用意してきました。",
+            "ko": "제가요. 프레젠테이션을 준비해 왔습니다.",
+            "pl": "Ja. Mam przygotowaną prezentację.",
+            "pt-BR": "Eu. Preparei uma apresentação.",
+            "ru": "Я. У меня готова презентация.",
+            "uk": "Я. У мене готова презентація.",
+            "vi": "Tôi. Tôi đã chuẩn bị sẵn bài thuyết trình."
+          }
         }
       ],
       "sfx": [],
@@ -113,7 +165,20 @@
         {
           "speaker_id": "tomas_pohovor_grok",
           "text": "Já bych nejdřív rád pochopil, kde jste teď. Ale klidně ať začne Marek.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Ich würde zuerst gern verstehen, wo Sie gerade stehen. Aber Marek kann gern anfangen.",
+            "en": "I'd first like to understand where you are right now. But Marek can go first, no problem.",
+            "fr": "J'aimerais d'abord comprendre où vous en êtes. Mais Marek peut commencer, pas de souci.",
+            "it": "Prima vorrei capire a che punto siete. Ma inizi pure Marek.",
+            "ja": "まずは皆さんの現状を理解したいです。でも、マレクからどうぞ。",
+            "ko": "저는 먼저 지금 어디까지 와 계신지 알고 싶습니다. 하지만 마렉 씨가 먼저 하셔도 됩니다.",
+            "pl": "Ja najpierw chciałbym zrozumieć, gdzie państwo teraz są. Ale niech śmiało zacznie Marek.",
+            "pt-BR": "Eu queria primeiro entender onde vocês estão hoje. Mas pode deixar o Marek começar.",
+            "ru": "Я бы сначала хотел понять, где вы сейчас. Но пусть Марек начинает.",
+            "uk": "Я б спершу хотів зрозуміти, де ви зараз. Але нехай Марек починає.",
+            "vi": "Tôi muốn hiểu trước hiện giờ các anh chị đang ở đâu. Nhưng cứ để Marek bắt đầu."
+          }
         }
       ],
       "sfx": [],

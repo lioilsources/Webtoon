@@ -1,5 +1,18 @@
 {
   "title": "Neengineering a močál",
+  "title_i18n": {
+    "de": "Non-Engineering und der Sumpf",
+    "en": "Non-Engineering and the Swamp",
+    "fr": "Le non-engineering et le marécage",
+    "it": "Il non-engineering e la palude",
+    "ja": "非エンジニアリングと泥沼",
+    "ko": "비엔지니어링과 늪",
+    "pl": "Non-engineering i bagno",
+    "pt-BR": "Não engenharia e o pântano",
+    "ru": "Не-engineering и трясина",
+    "uk": "Не-engineering і трясовина",
+    "vi": "Phi kỹ thuật và vũng lầy"
+  },
   "panels": [
     {
       "shot": "establishing",
@@ -36,7 +49,20 @@
         {
           "speaker_id": "vera_pohovor_lechat",
           "text": "Přes továrnu budou chtít stavět i právníci a HR. Jak na to?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Über die Fabrik werden auch Juristen und HR bauen wollen. Wie gehen Sie das an?",
+            "en": "Lawyers and HR will want to build through the factory too. How do you handle that?",
+            "fr": "Les juristes et les RH voudront aussi construire via l'usine. Comment vous y prenez-vous ?",
+            "it": "Anche i legali e le HR vorranno costruire tramite la fabbrica. Come si fa?",
+            "ja": "法務や人事も、この工場を通して何かを作りたがるでしょう。どうしますか?",
+            "ko": "법무팀과 인사팀도 공장을 통해 뭔가 만들고 싶어 할 겁니다. 어떻게 하시겠어요?",
+            "pl": "Przez fabrykę będą chcieli budować też prawnicy i HR. Jak do tego podejść?",
+            "pt-BR": "Advogados e o RH também vão querer construir pela fábrica. Como fazer isso?",
+            "ru": "Через фабрику захотят строить и юристы, и HR. Как к этому подойти?",
+            "uk": "Через фабрику захочуть будувати і юристи, і HR. Як до цього підійти?",
+            "vi": "Cả pháp chế lẫn nhân sự cũng sẽ muốn xây dựng qua nhà máy. Anh xử lý thế nào?"
+          }
         }
       ],
       "sfx": [],
@@ -61,7 +87,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "No, právě. To je spíš mocenská hra, ne. Někdo si chce ukázat, že AI architekturu má pod palcem…",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Na eben. Das ist eher ein Machtspiel, oder? Jemand will zeigen, dass er die KI-Architektur im Griff hat…",
+            "en": "Well, exactly. That's more of a power game, right? Someone wants to show they've got AI architecture under their thumb…",
+            "fr": "Ben justement. C'est plutôt un jeu de pouvoir, non ? Quelqu'un veut montrer qu'il tient l'architecture IA…",
+            "it": "Ecco, appunto. È più un gioco di potere, no? Qualcuno vuole far vedere che ha l'architettura AI in pugno…",
+            "ja": "ええ、まさにそこです。それはむしろ権力ゲームでしょう。誰かがAIアーキテクチャを握っていると見せたいだけで…",
+            "ko": "네, 바로 그거죠. 그건 오히려 권력 게임이잖아요. 누군가 AI 아키텍처를 쥐고 있다는 걸 보여 주고 싶은 거죠…",
+            "pl": "No właśnie. To raczej gra o władzę, nie? Ktoś chce pokazać, że ma architekturę AI pod kontrolą…",
+            "pt-BR": "Pois é, justamente. Isso é mais um jogo de poder, né? Alguém quer mostrar que tem a arquitetura de IA na mão…",
+            "ru": "Ну вот именно. Это скорее игра во власть, нет? Кто-то хочет показать, что держит AI-архитектуру под контролем…",
+            "uk": "Ну от саме. Це радше гра у владу, ні? Хтось хоче показати, що тримає AI-архітектуру під контролем…",
+            "vi": "Đấy, chính thế. Đó là trò chơi quyền lực thôi, nhỉ. Ai đó muốn chứng tỏ mình nắm kiến trúc AI trong tay…"
+          }
         }
       ],
       "sfx": [],
@@ -87,7 +126,20 @@
         {
           "speaker_id": "milos_pohovor_lechat",
           "text": "…myslel jsem to technicky.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "…ich meinte das technisch.",
+            "en": "…I meant technically.",
+            "fr": "…je voulais dire techniquement.",
+            "it": "…intendevo tecnicamente.",
+            "ja": "…技術的な意味で聞いたんですが。",
+            "ko": "…기술적으로 물은 건데요.",
+            "pl": "…miałem na myśli technicznie.",
+            "pt-BR": "…eu quis dizer tecnicamente.",
+            "ru": "…я имел в виду технически.",
+            "uk": "…я мав на увазі технічно.",
+            "vi": "…ý tôi là về mặt kỹ thuật."
+          }
         }
       ],
       "sfx": [],
@@ -112,7 +164,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Vím, ale je to tak. Nakonec to stejně bude řídit ten, kdo má mandát.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Weiß ich, aber so ist es. Am Ende steuert es sowieso der, der das Mandat hat.",
+            "en": "I know, but that's how it is. In the end it'll be run by whoever has the mandate anyway.",
+            "fr": "Je sais, mais c'est comme ça. Au final, ce sera de toute façon piloté par celui qui a le mandat.",
+            "it": "Lo so, ma è così. Alla fine lo guiderà comunque chi ha il mandato.",
+            "ja": "わかっています、でも実際そうなんです。結局は権限を持っている人が仕切ることになる。",
+            "ko": "압니다, 하지만 현실이 그래요. 결국 권한 가진 사람이 좌지우지하게 됩니다.",
+            "pl": "Wiem, ale tak jest. Koniec końców i tak będzie tym rządził ten, kto ma mandat.",
+            "pt-BR": "Eu sei, mas é assim. No fim, quem vai mandar é quem tem o mandato.",
+            "ru": "Знаю, но так и есть. В конце концов всем всё равно будет рулить тот, у кого мандат.",
+            "uk": "Знаю, але так і є. Зрештою всім однаково керуватиме той, хто має мандат.",
+            "vi": "Tôi biết, nhưng sự thật là vậy. Rốt cuộc người có quyền vẫn sẽ điều khiển thôi."
+          }
         }
       ],
       "sfx": [],
@@ -136,12 +201,38 @@
         {
           "speaker_id": "",
           "text": "A tady to prasklo. MARÖN nazval problém komise „mocenskou hrou“.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Und hier ist es gerissen. MARÖN nannte das Problem der Kommission ein „Machtspiel“.",
+            "en": "And here it snapped. MARÖN called the panel's problem a “power game.”",
+            "fr": "Et là, ça a cassé. MARÖN a qualifié le problème du jury de « jeu de pouvoir ».",
+            "it": "Ed ecco che si è rotto. MARÖN ha chiamato il problema della commissione «un gioco di potere».",
+            "ja": "そして、ここで決裂した。マレーンは審査団の問題を「権力ゲーム」と呼んだのだ。",
+            "ko": "그리고 여기서 금이 갔습니다. 마뢴이 면접관들의 문제를 ‘권력 게임’이라고 불렀거든요.",
+            "pl": "I tu pękło. MARÖN nazwał problem komisji „grą o władzę”.",
+            "pt-BR": "E aqui rachou. MARÖN chamou o problema da banca de “jogo de poder”.",
+            "ru": "И вот здесь треснуло. МАРЁН назвал проблему комиссии «игрой во власть».",
+            "uk": "І ось тут тріснуло. МАРЕН назвав проблему комісії «грою у владу».",
+            "vi": "Và ở đây mọi thứ vỡ vụn. MARÖN gọi vấn đề của hội đồng là “trò chơi quyền lực”."
+          }
         },
         {
           "speaker_id": "",
           "text": "Komise je tým, který má změnit chování stovek inženýrů bez mandátu — jejich denní realita je přesvědčování.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Die Kommission ist ein Team, das das Verhalten von Hunderten Ingenieuren ohne Mandat ändern soll — ihr Alltag ist Überzeugungsarbeit.",
+            "en": "The panel is a team that has to change the behavior of hundreds of engineers without a mandate — their daily reality is persuasion.",
+            "fr": "Le jury est une équipe qui doit changer le comportement de centaines d'ingénieurs sans mandat — leur quotidien, c'est convaincre.",
+            "it": "La commissione è un team che deve cambiare il comportamento di centinaia di ingegneri senza mandato — la loro realtà quotidiana è convincere.",
+            "ja": "審査団は、権限なしに何百人ものエンジニアの行動を変えなければならないチームだ——彼らの日常は説得なのだ。",
+            "ko": "면접관들은 권한 없이 수백 명 엔지니어의 행동을 바꿔야 하는 팀입니다 — 그들의 일상은 설득이에요.",
+            "pl": "Komisja to zespół, który ma zmienić zachowanie setek inżynierów bez mandatu — ich codzienność to przekonywanie.",
+            "pt-BR": "A banca é um time que precisa mudar o comportamento de centenas de engenheiros sem mandato — o dia a dia deles é convencer.",
+            "ru": "Комиссия — это команда, которой нужно изменить поведение сотен инженеров без мандата: их ежедневная реальность — убеждать.",
+            "uk": "Комісія — це команда, яка має змінити поведінку сотень інженерів без мандата: їхня щоденна реальність — переконувати.",
+            "vi": "Hội đồng là một nhóm phải thay đổi hành vi của hàng trăm kỹ sư mà không có quyền hạn — thực tế hằng ngày của họ là thuyết phục."
+          }
         }
       ],
       "sfx": [],
@@ -161,7 +252,20 @@
         {
           "speaker_id": "",
           "text": "Když to nazvete mocenskou hrou, neříkáte pravdu o nich. Říkáte pravdu o sobě.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Wenn Sie das ein Machtspiel nennen, sagen Sie nicht die Wahrheit über sie. Sie sagen die Wahrheit über sich.",
+            "en": "When you call it a power game, you're not telling the truth about them. You're telling the truth about yourself.",
+            "fr": "Quand vous appelez ça un jeu de pouvoir, vous ne dites pas la vérité sur eux. Vous la dites sur vous.",
+            "it": "Quando lo chiamate gioco di potere, non dite la verità su di loro. Dite la verità su di voi.",
+            "ja": "それを権力ゲームと呼ぶとき、あなたが語っているのは彼らの真実ではない。あなた自身の真実だ。",
+            "ko": "그걸 권력 게임이라고 부르면, 그들에 대한 진실을 말하는 게 아닙니다. 자기 자신에 대한 진실을 말하는 거죠.",
+            "pl": "Kiedy nazywacie to grą o władzę, nie mówicie prawdy o nich. Mówicie prawdę o sobie.",
+            "pt-BR": "Quando você chama isso de jogo de poder, não está dizendo a verdade sobre eles. Está dizendo a verdade sobre si mesmo.",
+            "ru": "Называя это игрой во власть, вы говорите правду не о них. Вы говорите правду о себе.",
+            "uk": "Називаючи це грою у владу, ви кажете правду не про них. Ви кажете правду про себе.",
+            "vi": "Khi bạn gọi đó là trò chơi quyền lực, bạn không nói sự thật về họ. Bạn đang nói sự thật về chính mình."
+          }
         }
       ],
       "sfx": [],
@@ -204,12 +308,38 @@
         {
           "speaker_id": "jan_pohovor_lechat",
           "text": "Analytik už jeden nástroj postavil sám, na notebooku, proti produkčnímu exportu.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Der Analyst hat schon ein Tool selbst gebaut, auf seinem Laptop, gegen einen Produktions-Export.",
+            "en": "The analyst has already built one tool himself, on his laptop, against a production export.",
+            "fr": "L'analyste a déjà construit un outil tout seul, sur son portable, branché sur un export de production.",
+            "it": "L'analista ha già costruito da solo uno strumento, sul portatile, su un export di produzione.",
+            "ja": "アナリストはすでに一つ、自分でツールを作っています。ノートPCで、本番のエクスポートを相手に。",
+            "ko": "분석가는 이미 혼자 도구 하나를 만들었습니다. 노트북에서, 프로덕션 익스포트를 대상으로요.",
+            "pl": "Analityk już sam zbudował jedno narzędzie, na laptopie, na eksporcie produkcyjnym.",
+            "pt-BR": "O analista já construiu uma ferramenta sozinho, no notebook, em cima de um export de produção.",
+            "ru": "Аналитик уже сам построил один инструмент — на ноутбуке, поверх продакшн-выгрузки.",
+            "uk": "Аналітик уже сам збудував один інструмент — на ноутбуці, поверх продакшн-вивантаження.",
+            "vi": "Nhà phân tích đã tự xây một công cụ, trên laptop, chạy trên dữ liệu xuất từ production."
+          }
         },
         {
           "speaker_id": "jan_pohovor_lechat",
           "text": "To je nejnebezpečnější postava v celém zadání — a největší příležitost.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Das ist die gefährlichste Figur in der ganzen Aufgabe — und die größte Chance.",
+            "en": "That's the most dangerous character in the whole brief — and the biggest opportunity.",
+            "fr": "C'est le personnage le plus dangereux de tout le sujet — et la plus grande opportunité.",
+            "it": "È il personaggio più pericoloso di tutto il compito — e la più grande opportunità.",
+            "ja": "課題全体で一番危険な人物です——そして最大のチャンスでもある。",
+            "ko": "과제 전체에서 가장 위험한 인물이죠 — 그리고 가장 큰 기회이기도 하고요.",
+            "pl": "To najniebezpieczniejsza postać w całym zadaniu — i największa szansa.",
+            "pt-BR": "É o personagem mais perigoso de toda a tarefa — e a maior oportunidade.",
+            "ru": "Это самый опасный персонаж во всём задании — и самая большая возможность.",
+            "uk": "Це найнебезпечніший персонаж у всьому завданні — і найбільша можливість.",
+            "vi": "Đó là nhân vật nguy hiểm nhất trong cả đề bài — và cũng là cơ hội lớn nhất."
+          }
         }
       ],
       "sfx": [],
@@ -234,7 +364,20 @@
         {
           "speaker_id": "jan_pohovor_lechat",
           "text": "Navrhnu hlídanou cestu: šablona, sandbox, revize před nasazením. Bez toho mu zakážu počítač, s tím dostane zábradlí.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Ich schlage einen bewachten Weg vor: Template, Sandbox, Review vor dem Deployment. Ohne das müsste ich ihm den Rechner verbieten, damit bekommt er ein Geländer.",
+            "en": "I'll propose a guarded path: template, sandbox, review before deployment. Without it, I'd have to ban his computer; with it, he gets guardrails.",
+            "fr": "Je propose un parcours surveillé : template, sandbox, review avant déploiement. Sans ça, je devrais lui confisquer son ordinateur ; avec ça, il a des garde-fous.",
+            "it": "Propongo un percorso sorvegliato: template, sandbox, revisione prima del deploy. Senza, dovrei vietargli il computer; con questo, ha un parapetto.",
+            "ja": "見守り付きの道筋を提案します。テンプレート、sandbox、デプロイ前のレビュー。これがなければ彼のPCを取り上げるしかない。これがあれば、手すりが付く。",
+            "ko": "감시되는 경로를 제안하겠습니다. 템플릿, sandbox, 배포 전 리뷰. 이게 없으면 그의 컴퓨터를 금지해야 하고, 이게 있으면 난간이 생깁니다.",
+            "pl": "Zaproponuję strzeżoną ścieżkę: szablon, sandbox, review przed wdrożeniem. Bez tego musiałbym mu zabronić komputera, z tym dostaje barierki.",
+            "pt-BR": "Vou propor um caminho vigiado: template, sandbox, revisão antes do deploy. Sem isso, eu teria que proibir o computador dele; com isso, ele ganha um corrimão.",
+            "ru": "Предложу охраняемый путь: шаблон, sandbox, ревью перед деплоем. Без этого мне пришлось бы отобрать у него компьютер, а так он получит перила.",
+            "uk": "Запропоную захищений шлях: шаблон, sandbox, рев'ю перед деплоєм. Без цього довелося б забрати в нього комп'ютер, а так він отримає поручні.",
+            "vi": "Tôi đề xuất một lộ trình có giám sát: template, sandbox, review trước khi triển khai. Không có nó, tôi phải cấm anh ta dùng máy tính; có nó, anh ta có lan can."
+          }
         }
       ],
       "sfx": [],
@@ -259,7 +402,20 @@
         {
           "speaker_id": "jan_pohovor_lechat",
           "text": "A přiznám se: nevím, jak moc otevřít. To bych se vás v první měsíci zeptal.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Und ich gebe zu: Ich weiß nicht, wie weit man öffnen soll. Das würde ich Sie im ersten Monat fragen.",
+            "en": "And I'll admit it: I don't know how far to open it up. That's what I'd ask you in the first month.",
+            "fr": "Et je l'avoue : je ne sais pas jusqu'où ouvrir. C'est ce que je vous demanderais le premier mois.",
+            "it": "E lo ammetto: non so quanto aprire. È quello che vi chiederei nel primo mese.",
+            "ja": "それと、正直に言います。どこまで開放すべきかは分かりません。それは最初の一か月で皆さんに伺いたい。",
+            "ko": "그리고 솔직히 말씀드리면, 얼마나 열어야 할지 모르겠습니다. 그건 첫 달에 여러분께 여쭤보겠습니다.",
+            "pl": "I przyznam się: nie wiem, jak bardzo otworzyć. O to zapytałbym was w pierwszym miesiącu.",
+            "pt-BR": "E confesso: não sei o quanto abrir. Isso eu perguntaria a vocês no primeiro mês.",
+            "ru": "И признаюсь: я не знаю, насколько открывать. Об этом я спросил бы вас в первый месяц.",
+            "uk": "І зізнаюся: я не знаю, наскільки відкривати. Про це я спитав би вас у перший місяць.",
+            "vi": "Và tôi thừa nhận: tôi không biết nên mở đến mức nào. Đó là điều tôi sẽ hỏi các anh chị trong tháng đầu."
+          }
         }
       ],
       "sfx": [],
@@ -284,7 +440,20 @@
         {
           "speaker_id": "vera_pohovor_lechat",
           "text": "To by mě zajímalo taky.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Das würde mich auch interessieren.",
+            "en": "I'd like to know that too.",
+            "fr": "Ça m'intéresserait aussi.",
+            "it": "Interesserebbe anche a me.",
+            "ja": "それは私も知りたいですね。",
+            "ko": "저도 그게 궁금하네요.",
+            "pl": "To też by mnie interesowało.",
+            "pt-BR": "Isso também me interessaria.",
+            "ru": "Мне бы тоже было интересно.",
+            "uk": "Мені б теж було цікаво.",
+            "vi": "Tôi cũng muốn biết điều đó."
+          }
         }
       ],
       "sfx": [],
@@ -308,7 +477,20 @@
         {
           "speaker_id": "",
           "text": "JAN přiznal nevědomost a proměnil ji v plán. V regulované firmě není „nevím“ slabost. Slabostí je „vím“ bez záruk.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "JAN gab Unwissen zu und machte daraus einen Plan. In einer regulierten Firma ist „Ich weiß nicht“ keine Schwäche. Schwäche ist „Ich weiß“ ohne Garantien.",
+            "en": "JAN admitted ignorance and turned it into a plan. In a regulated company, “I don't know” isn't weakness. Weakness is “I know” without guarantees.",
+            "fr": "JAN a avoué son ignorance et en a fait un plan. Dans une entreprise régulée, « je ne sais pas » n'est pas une faiblesse. La faiblesse, c'est « je sais » sans garanties.",
+            "it": "JAN ha ammesso di non sapere e l'ha trasformato in un piano. In un'azienda regolamentata «non lo so» non è debolezza. Debolezza è «lo so» senza garanzie.",
+            "ja": "ヤンは無知を認め、それを計画に変えた。規制の厳しい会社では「分かりません」は弱さではない。弱さとは、保証のない「分かっています」だ。",
+            "ko": "얀은 모른다는 걸 인정하고 그걸 계획으로 바꿨습니다. 규제받는 회사에서 ‘모르겠습니다’는 약점이 아닙니다. 약점은 보증 없는 ‘압니다’죠.",
+            "pl": "JAN przyznał się do niewiedzy i zamienił ją w plan. W regulowanej firmie „nie wiem” to nie słabość. Słabością jest „wiem” bez gwarancji.",
+            "pt-BR": "JAN admitiu não saber e transformou isso num plano. Numa empresa regulada, “não sei” não é fraqueza. Fraqueza é “eu sei” sem garantias.",
+            "ru": "ЯН признал незнание и превратил его в план. В регулируемой компании «не знаю» — не слабость. Слабость — это «знаю» без гарантий.",
+            "uk": "ЯН визнав незнання і перетворив його на план. У регульованій компанії «не знаю» — не слабкість. Слабкість — це «знаю» без гарантій.",
+            "vi": "JAN thừa nhận mình không biết và biến nó thành kế hoạch. Ở một công ty bị quản lý chặt, “tôi không biết” không phải là điểm yếu. Điểm yếu là “tôi biết” mà không có bảo đảm."
+          }
         }
       ],
       "sfx": [],

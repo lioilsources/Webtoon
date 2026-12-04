@@ -1,5 +1,18 @@
 {
   "title": "Střídání",
+  "title_i18n": {
+    "de": "Wechsel",
+    "en": "Taking Turns",
+    "fr": "L'alternance",
+    "it": "Il cambio",
+    "ja": "交代",
+    "ko": "교대",
+    "pl": "Zmiana",
+    "pt-BR": "O revezamento",
+    "ru": "Смена",
+    "uk": "Зміна",
+    "vi": "Đổi lượt"
+  },
   "panels": [
     {
       "shot": "establishing",
@@ -73,7 +86,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Já bych to stejně postavil šíř. Protože adopce musí jít napříč…",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Ich würde es trotzdem breiter aufstellen. Weil Adoption quer durch alles gehen muss…",
+            "en": "I'd still build it broader. Because adoption has to cut across…",
+            "fr": "Moi, je le construirais quand même plus large. Parce que l'adoption doit être transversale…",
+            "it": "Io comunque lo costruirei più ampio. Perché l'adozione deve essere trasversale…",
+            "ja": "僕はそれでも、もっと広く作ります。導入は横断的じゃないと…",
+            "ko": "저는 그래도 더 넓게 만들겠습니다. 도입은 전사적으로 가야 하니까요…",
+            "pl": "Ja i tak zbudowałbym to szerzej. Bo adopcja musi iść w poprzek…",
+            "pt-BR": "Eu ainda construiria mais amplo. Porque a adoção tem que ser transversal…",
+            "ru": "Я бы всё равно строил шире. Потому что внедрение должно быть сквозным…",
+            "uk": "Я б однаково будував ширше. Бо впровадження має бути наскрізним…",
+            "vi": "Tôi vẫn sẽ xây rộng hơn. Vì việc áp dụng phải xuyên suốt…"
+          }
         }
       ],
       "sfx": [],
@@ -99,7 +125,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Když jste zmínili legal a HR, tak já mám příklad ze své firmy – servisák si teď sám generuje skripty a…",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Sie haben Legal und HR erwähnt – ich habe ein Beispiel aus meiner Firma: Unser Servicetechniker generiert sich jetzt selbst Skripte und…",
+            "en": "Since you mentioned legal and HR, I've got an example from my company – our service tech now generates his own scripts and…",
+            "fr": "Vous avez parlé du juridique et des RH – j'ai un exemple dans ma boîte : notre technicien SAV se génère maintenant ses propres scripts et…",
+            "it": "Visto che avete citato legal e HR, ho un esempio dalla mia azienda – il nostro tecnico dell'assistenza ora si genera da solo gli script e…",
+            "ja": "リーガルと人事の話が出たので、うちの会社の例を――保守担当が今、自分でスクリプトを生成していて…",
+            "ko": "법무랑 HR 얘기가 나와서 말인데, 저희 회사 사례가 있습니다 – 서비스 기사가 이제 직접 스크립트를 생성하고…",
+            "pl": "Skoro państwo wspomnieli o legal i HR, mam przykład z mojej firmy – serwisant sam sobie teraz generuje skrypty i…",
+            "pt-BR": "Já que vocês mencionaram jurídico e RH, tenho um exemplo da minha empresa – o técnico de suporte agora gera os próprios scripts e…",
+            "ru": "Раз вы упомянули legal и HR, у меня есть пример из моей фирмы – наш сервисник теперь сам генерирует скрипты и…",
+            "uk": "Раз ви згадали legal і HR, у мене є приклад з моєї фірми – наш сервісник тепер сам генерує скрипти і…",
+            "vi": "Các anh chị nhắc đến legal và HR, tôi có ví dụ ở công ty mình – anh thợ kỹ thuật giờ tự sinh script và…"
+          }
         }
       ],
       "sfx": [],
@@ -126,7 +165,20 @@
         {
           "speaker_id": "ailead_pohovor_grok",
           "text": "A jak to řešíte u vás s compliance?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Und wie handhabt ihr das bei euch mit Compliance?",
+            "en": "And how do you handle compliance there?",
+            "fr": "Et vous gérez ça comment, côté compliance, chez vous ?",
+            "it": "E come gestite la compliance da voi?",
+            "ja": "で、そちらではコンプライアンスはどう対処してる?",
+            "ko": "그럼 그쪽에선 컴플라이언스는 어떻게 처리하죠?",
+            "pl": "A jak u was rozwiązujecie compliance?",
+            "pt-BR": "E como vocês lidam com compliance aí?",
+            "ru": "А как у вас там с compliance?",
+            "uk": "А як у вас там із compliance?",
+            "vi": "Thế bên các anh xử lý compliance ra sao?"
+          }
         }
       ],
       "sfx": [],
@@ -152,7 +204,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "No… zatím nijak oficiálně, ale ten princip je stejný…",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Na ja… bisher nicht offiziell, aber das Prinzip ist dasselbe…",
+            "en": "Well… nothing official yet, but the principle is the same…",
+            "fr": "Euh… rien d'officiel pour l'instant, mais le principe est le même…",
+            "it": "Beh… per ora niente di ufficiale, ma il principio è lo stesso…",
+            "ja": "えっと… 今のところ公式には何も。でも原理は同じで…",
+            "ko": "음… 아직 공식적으로는 없지만, 원리는 같습니다…",
+            "pl": "No… na razie nic oficjalnie, ale zasada jest ta sama…",
+            "pt-BR": "Bom… por enquanto nada oficial, mas o princípio é o mesmo…",
+            "ru": "Ну… пока никак официально, но принцип тот же…",
+            "uk": "Ну… поки ніяк офіційно, але принцип той самий…",
+            "vi": "À… hiện chưa có gì chính thức, nhưng nguyên tắc thì giống…"
+          }
         }
       ],
       "sfx": [],
@@ -195,7 +260,20 @@
         {
           "speaker_id": "tomas_pohovor_grok",
           "text": "Když jste zmínili legal a HR – jak to teď u vás vypadá? Mají už nějaké AI nástroje, nebo je to zatím divoký západ?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Sie haben Legal und HR erwähnt – wie sieht es da gerade aus? Haben die schon AI-Tools, oder ist es noch der Wilde Westen?",
+            "en": "You mentioned legal and HR – what does it look like there now? Do they have any AI tools yet, or is it still the Wild West?",
+            "fr": "Vous avez parlé du juridique et des RH – ça ressemble à quoi chez vous en ce moment ? Ils ont déjà des outils d'IA, ou c'est encore le Far West ?",
+            "it": "Avete citato legal e HR – com'è la situazione adesso? Hanno già qualche strumento di AI, o è ancora il Far West?",
+            "ja": "リーガルと人事の話が出ましたが――今そちらはどうなっていますか? もうAIツールはあるのか、それともまだ無法地帯ですか?",
+            "ko": "법무랑 HR 말씀하셨는데 – 지금 그쪽은 어떤 상황인가요? AI 도구가 좀 있나요, 아니면 아직 무법지대인가요?",
+            "pl": "Wspomnieli państwo o legal i HR – jak to teraz u państwa wygląda? Mają już jakieś narzędzia AI, czy to na razie Dziki Zachód?",
+            "pt-BR": "Vocês mencionaram jurídico e RH – como está isso hoje aí? Eles já têm alguma ferramenta de IA, ou ainda é terra sem lei?",
+            "ru": "Вы упомянули legal и HR – как у вас там сейчас? У них уже есть какие-то AI-инструменты, или пока Дикий Запад?",
+            "uk": "Ви згадали legal і HR – як у вас там зараз? Вони вже мають якісь AI-інструменти, чи поки Дикий Захід?",
+            "vi": "Các anh chị nhắc đến legal và HR – hiện bên đó thế nào? Họ đã có công cụ AI nào chưa, hay vẫn là miền Tây hoang dã?"
+          }
         }
       ],
       "sfx": [],
@@ -221,7 +299,20 @@
         {
           "speaker_id": "tomas_pohovor_grok",
           "text": "A kdo je u vás ten člověk, který by musel říct „ano, tohle smí jít do produkce“?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Und wer ist bei Ihnen die Person, die sagen müsste: „Ja, das darf in Produktion“?",
+            "en": "And who's the person here who'd have to say, “Yes, this can go to production”?",
+            "fr": "Et qui est, chez vous, la personne qui devrait dire « oui, ça peut partir en production » ?",
+            "it": "E chi è da voi la persona che dovrebbe dire «sì, questo può andare in produzione»?",
+            "ja": "それと、そちらで「よし、これは本番に出していい」と言うべき人は誰ですか?",
+            "ko": "그리고 그쪽에서 “좋아요, 이건 프로덕션에 가도 됩니다”라고 말해야 하는 사람은 누구죠?",
+            "pl": "A kto u państwa jest tą osobą, która musiałaby powiedzieć „tak, to może iść na produkcję”?",
+            "pt-BR": "E quem é a pessoa aí que teria que dizer “sim, isso pode ir pra produção”?",
+            "ru": "И кто у вас тот человек, который должен сказать: «да, это можно в продакшн»?",
+            "uk": "І хто у вас та людина, яка мала б сказати: «так, це можна в продакшн»?",
+            "vi": "Và ai bên anh chị là người phải nói “được, cái này được lên production”?"
+          }
         }
       ],
       "sfx": [],

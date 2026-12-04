@@ -1,5 +1,18 @@
 {
   "title": "Obraz sedmý: Porada a vyhlášení",
+  "title_i18n": {
+    "de": "Siebtes Bild: Beratung und Verkündung",
+    "en": "Scene Seven: Deliberation and Verdict",
+    "fr": "Septième tableau : Délibération et verdict",
+    "it": "Settimo quadro: Consiglio e verdetto",
+    "ja": "第七場:協議と発表",
+    "ko": "제7장: 회의와 발표",
+    "pl": "Odsłona siódma: Narada i ogłoszenie",
+    "pt-BR": "Sétimo quadro: Deliberação e anúncio",
+    "ru": "Картина седьмая: Совещание и объявление",
+    "uk": "Картина сьома: Нарада й оголошення",
+    "vi": "Cảnh bảy: Hội ý và công bố"
+  },
   "panels": [
     {
       "shot": "establishing",
@@ -38,7 +51,20 @@
         {
           "speaker_id": "architekt_pohovor_claude",
           "text": "Tenhle toho umí víc. Vlastní inferenční stack, broker, evaly. Byl jsem ohromený.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Der hier kann mehr. Eigener Inference-Stack, Broker, Evals. Ich war beeindruckt.",
+            "en": "This one knows more. His own inference stack, a broker, evals. I was blown away.",
+            "fr": "Celui-ci en sait plus. Sa propre stack d’inférence, un broker, des evals. J’étais impressionné.",
+            "it": "Questo sa fare di più. Uno stack di inferenza suo, un broker, gli eval. Ero colpito.",
+            "ja": "こっちのほうができる。自前の推論スタック、ブローカー、eval。圧倒されたよ。",
+            "ko": "이쪽이 더 많이 알아요. 자체 추론 스택, 브로커, eval. 압도됐어요.",
+            "pl": "Ten umie więcej. Własny stack inferencyjny, broker, evale. Byłem pod wrażeniem.",
+            "pt-BR": "Este sabe mais. Stack de inferência próprio, broker, evals. Fiquei impressionado.",
+            "ru": "Этот умеет больше. Свой стек инференса, брокер, эвалы. Я был впечатлён.",
+            "uk": "Цей уміє більше. Власний стек інференсу, брокер, евали. Я був вражений.",
+            "vi": "Người này giỏi hơn. Inference stack riêng, broker, eval. Tôi đã rất ấn tượng."
+          }
         }
       ],
       "sfx": [],
@@ -64,7 +90,20 @@
         {
           "speaker_id": "predsedkyne_pohovor_claude",
           "text": "Já taky. A co ví on o nás?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Ich auch. Und was weiß er über uns?",
+            "en": "Me too. And what does he know about us?",
+            "fr": "Moi aussi. Et que sait-il de nous ?",
+            "it": "Anch’io. E lui cosa sa di noi?",
+            "ja": "私も。で、彼は私たちについて何を知ってる?",
+            "ko": "저도요. 그런데 그는 우리에 대해 뭘 알죠?",
+            "pl": "Ja też. A co on wie o nas?",
+            "pt-BR": "Eu também. E o que ele sabe sobre nós?",
+            "ru": "Я тоже. А что он знает о нас?",
+            "uk": "Я теж. А що він знає про нас?",
+            "vi": "Tôi cũng vậy. Nhưng anh ta biết gì về chúng ta?"
+          }
         }
       ],
       "sfx": [],
@@ -103,7 +142,20 @@
         {
           "speaker_id": "personalistka_pohovor_claude",
           "text": "Tady jsou naše slova. „Fronta před schválením.“ „Kdo schválil.“ To jsem říkala já.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Hier stehen unsere Worte. „Warteschlange vor Freigabe.“ „Wer freigegeben hat.“ Das habe ich gesagt.",
+            "en": "Here are our words. “Queue before approval.” “Who approved.” I said that.",
+            "fr": "Voici nos mots. « File d’attente avant validation. » « Qui a validé. » C’est moi qui l’ai dit.",
+            "it": "Ecco le nostre parole. «Coda prima dell’approvazione.» «Chi ha approvato.» L’ho detto io.",
+            "ja": "ここに私たちの言葉がある。「承認待ちの列」「誰が承認したか」。私が言ったことよ。",
+            "ko": "여기 우리 말이 있네요. “승인 전 대기열.” “누가 승인했나.” 제가 한 말이에요.",
+            "pl": "Tu są nasze słowa. „Kolejka przed zatwierdzeniem.” „Kto zatwierdził.” To ja mówiłam.",
+            "pt-BR": "Aqui estão as nossas palavras. “Fila antes da aprovação.” “Quem aprovou.” Fui eu que disse.",
+            "ru": "Вот наши слова. «Очередь до утверждения». «Кто утвердил». Это говорила я.",
+            "uk": "Ось наші слова. «Черга до затвердження». «Хто затвердив». Це казала я.",
+            "vi": "Đây là lời của chúng ta. “Hàng chờ duyệt.” “Ai đã duyệt.” Là tôi nói đấy."
+          }
         }
       ],
       "sfx": [],
@@ -129,7 +181,20 @@
         {
           "speaker_id": "architekt_pohovor_claude",
           "text": "A tady je můj agent. Nechal ho tam.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Und hier ist mein Agent. Er hat ihn drin gelassen.",
+            "en": "And here's my agent. He left it there.",
+            "fr": "Et voici mon agent. Il l’a laissé là.",
+            "it": "E qui c’è il mio agente. L’ha lasciato lì.",
+            "ja": "そしてここに俺のエージェント。彼は残してくれた。",
+            "ko": "그리고 여기 제 에이전트가 있어요. 그대로 남겨 뒀네요.",
+            "pl": "A tu jest mój agent. Zostawił go tam.",
+            "pt-BR": "E aqui está o meu agente. Ele o deixou lá.",
+            "ru": "А вот мой агент. Он его оставил.",
+            "uk": "А ось мій агент. Він його залишив.",
+            "vi": "Còn đây là agent của tôi. Anh ta giữ nó lại."
+          }
         }
       ],
       "sfx": [],
@@ -154,7 +219,20 @@
         {
           "speaker_id": "predsedkyne_pohovor_claude",
           "text": "S kým z nich chcete v pondělí ráno řešit incident?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Mit wem von beiden wollen Sie am Montagmorgen einen Incident lösen?",
+            "en": "Which of them do you want to handle an incident with on Monday morning?",
+            "fr": "Avec lequel des deux voulez-vous gérer un incident lundi matin ?",
+            "it": "Con quale dei due volete gestire un incidente lunedì mattina?",
+            "ja": "月曜の朝、障害対応を一緒にしたいのはどっち?",
+            "ko": "월요일 아침에 장애를 누구랑 같이 처리하고 싶어요?",
+            "pl": "Z którym z nich chcecie w poniedziałek rano gasić incydent?",
+            "pt-BR": "Com qual deles vocês querem resolver um incidente na segunda de manhã?",
+            "ru": "С кем из них вы хотите разбирать инцидент в понедельник утром?",
+            "uk": "З ким із них ви хочете розбирати інцидент у понеділок зранку?",
+            "vi": "Sáng thứ Hai có sự cố, anh chị muốn xử lý cùng ai trong hai người?"
+          }
         }
       ],
       "sfx": [],
@@ -209,7 +287,20 @@
         {
           "speaker_id": "predsedkyne_pohovor_claude",
           "text": "Pane Vševěde, byli jsme z vás ohromeni. Do týmu vás ale nevezmeme. Vítězem dnešního kola je pan Zeptal.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Herr Vševěd, wir waren beeindruckt von Ihnen. Ins Team nehmen wir Sie aber nicht. Sieger der heutigen Runde ist Herr Zeptal.",
+            "en": "Mr. Vševěd, we were impressed by you. But we won't be taking you onto the team. Today's round goes to Mr. Zeptal.",
+            "fr": "Monsieur Vševěd, vous nous avez impressionnés. Mais nous ne vous prendrons pas dans l’équipe. Le vainqueur de ce tour est M. Zeptal.",
+            "it": "Signor Vševěd, ci ha colpiti. Ma non la prenderemo in squadra. Il vincitore del round di oggi è il signor Zeptal.",
+            "ja": "フシェヴィエトさん、あなたには圧倒されました。ですがチームには迎えません。本日の勝者はゼプタルさんです。",
+            "ko": "프셰비에트 씨, 정말 인상적이었습니다. 하지만 팀에 모시지는 않겠습니다. 오늘 라운드의 승자는 제프탈 씨입니다.",
+            "pl": "Panie Vševěd, zrobił pan na nas wrażenie. Ale do zespołu pana nie weźmiemy. Zwycięzcą dzisiejszej rundy jest pan Zeptal.",
+            "pt-BR": "Senhor Vševěd, ficamos impressionados com o senhor. Mas não vamos contratá-lo para o time. O vencedor da rodada de hoje é o senhor Zeptal.",
+            "ru": "Господин Вшевед, вы нас впечатлили. Но в команду мы вас не возьмём. Победитель сегодняшнего раунда — господин Зептал.",
+            "uk": "Пане Вшеведе, ви нас вразили. Але до команди ми вас не візьмемо. Переможець сьогоднішнього раунду — пан Зептал.",
+            "vi": "Anh Vševěd, chúng tôi rất ấn tượng về anh. Nhưng chúng tôi sẽ không nhận anh vào team. Người thắng vòng hôm nay là anh Zeptal."
+          }
         }
       ],
       "sfx": [],
@@ -235,7 +326,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Mocenská hra. Ten architekt je žába na prameni.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Machtspiel. Dieser Architekt ist ein Frosch, der auf der Quelle hockt.",
+            "en": "Power play. That architect is a frog squatting on the spring.",
+            "fr": "Jeu de pouvoir. Cet architecte, c’est la grenouille assise sur la source.",
+            "it": "Giochi di potere. Quell’architetto è una rana seduta sulla sorgente.",
+            "ja": "権力ゲームだ。あのアーキテクトは泉に居座るカエルさ。",
+            "ko": "권력 게임이야. 저 아키텍트는 샘물을 깔고 앉은 개구리라고.",
+            "pl": "Gra o władzę. Ten architekt to żaba siedząca na źródle.",
+            "pt-BR": "Jogo de poder. Aquele arquiteto é um sapo sentado na nascente.",
+            "ru": "Игра во власть. Этот архитектор — лягушка, сидящая на роднике.",
+            "uk": "Гра у владу. Цей архітектор — жаба, що сидить на джерелі.",
+            "vi": "Trò quyền lực. Tay kiến trúc sư đó là con ếch ngồi chắn miệng suối."
+          }
         }
       ],
       "sfx": [],
@@ -254,12 +358,38 @@
         {
           "speaker_id": "",
           "text": "Nápověda: Možná. Z budky mu do hlavy nevidím. Vím jen, že Zeptal potkal stejnou žábu u stejného pramene.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Souffleur: Vielleicht. Aus meinem Kasten sehe ich ihm nicht in den Kopf. Ich weiß nur, dass Zeptal denselben Frosch an derselben Quelle getroffen hat.",
+            "en": "Prompter: Maybe. From my booth I can't see into his head. All I know is that Zeptal met the same frog at the same spring.",
+            "fr": "Souffleur : Peut-être. De mon trou, je ne vois pas dans sa tête. Je sais seulement que Zeptal a croisé la même grenouille à la même source.",
+            "it": "Suggeritore: Forse. Dalla buca non gli vedo dentro la testa. So solo che Zeptal ha incontrato la stessa rana alla stessa sorgente.",
+            "ja": "プロンプター:かもしれない。ボックスからでは彼の頭の中は見えない。わかるのは、ゼプタルが同じ泉で同じカエルに会ったことだけだ。",
+            "ko": "프롬프터: 그럴지도. 박스에서는 그의 머릿속이 보이지 않는다. 내가 아는 건, 제프탈도 같은 샘에서 같은 개구리를 만났다는 것뿐.",
+            "pl": "Sufler: Możliwe. Z budki nie widzę mu do głowy. Wiem tylko, że Zeptal spotkał tę samą żabę przy tym samym źródle.",
+            "pt-BR": "Ponto: Talvez. Da caixa não enxergo a cabeça dele. Só sei que Zeptal encontrou o mesmo sapo na mesma nascente.",
+            "ru": "Суфлёр: Возможно. Из будки мне не видно, что у него в голове. Я знаю только, что Зептал встретил ту же лягушку у того же родника.",
+            "uk": "Суфлер: Можливо. З будки мені не видно, що в нього в голові. Я знаю лише, що Зептал зустрів ту саму жабу біля того самого джерела.",
+            "vi": "Người nhắc vở: Có thể. Từ hộp nhắc tôi không nhìn được vào đầu anh ta. Tôi chỉ biết Zeptal đã gặp cùng con ếch ấy ở cùng con suối."
+          }
         },
         {
           "speaker_id": "",
           "text": "Zeptal se jí, jakou má vodu, a ona mu ji sama nabrala.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Er fragte den Frosch, wie sein Wasser ist, und der schöpfte es ihm selbst.",
+            "en": "He asked her what her water was like, and she drew some for him herself.",
+            "fr": "Il lui a demandé comment était son eau, et elle lui en a puisé elle-même.",
+            "it": "Le ha chiesto com’era la sua acqua, e lei gliel’ha attinta da sola.",
+            "ja": "彼はカエルに、どんな水かと尋ねた。するとカエルは自ら水を汲んでくれた。",
+            "ko": "그는 개구리에게 물이 어떠냐고 물었고, 개구리는 손수 물을 떠 주었다.",
+            "pl": "Zapytał ją, jaką ma wodę, a ona sama mu jej nabrała.",
+            "pt-BR": "Ele perguntou ao sapo como era a água, e o próprio sapo a tirou para ele.",
+            "ru": "Он спросил её, какая у неё вода, и она сама ему зачерпнула.",
+            "uk": "Він спитав її, яка в неї вода, і вона сама йому зачерпнула.",
+            "vi": "Anh hỏi con ếch nước ở đó thế nào, và nó tự múc nước cho anh."
+          }
         }
       ],
       "sfx": [],
@@ -280,7 +410,20 @@
         {
           "speaker_id": "",
           "text": "Epilog",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Epilog",
+            "en": "Epilogue",
+            "fr": "Épilogue",
+            "it": "Epilogo",
+            "ja": "エピローグ",
+            "ko": "에필로그",
+            "pl": "Epilog",
+            "pt-BR": "Epílogo",
+            "ru": "Эпилог",
+            "uk": "Епілог",
+            "vi": "Vĩ thanh"
+          }
         }
       ],
       "sfx": [],
@@ -334,7 +477,20 @@
         {
           "speaker_id": "",
           "text": "Co už máte postavené? Co z toho chcete zachovat? Kde vás to nejvíc bolí?",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Was haben Sie schon gebaut? Was davon wollen Sie behalten? Wo tut es am meisten weh?",
+            "en": "What have you already built? What of it do you want to keep? Where does it hurt most?",
+            "fr": "Qu’avez-vous déjà construit ? Que voulez-vous en garder ? Où ça fait le plus mal ?",
+            "it": "Cosa avete già costruito? Cosa volete tenere? Dove vi fa più male?",
+            "ja": "すでに何を作ってありますか?何を残したいですか?いちばん痛いのはどこですか?",
+            "ko": "이미 무엇을 만들어 두셨나요? 그중 무엇을 유지하고 싶나요? 어디가 가장 아픈가요?",
+            "pl": "Co już macie zbudowane? Co z tego chcecie zachować? Gdzie najbardziej boli?",
+            "pt-BR": "O que vocês já têm construído? O que querem manter? Onde dói mais?",
+            "ru": "Что у вас уже построено? Что из этого хотите сохранить? Где болит сильнее всего?",
+            "uk": "Що у вас уже збудовано? Що з цього хочете зберегти? Де болить найбільше?",
+            "vi": "Anh chị đã xây những gì? Muốn giữ lại gì? Đau nhất ở đâu?"
+          }
         }
       ],
       "sfx": [],
@@ -373,12 +529,38 @@
         {
           "speaker_id": "",
           "text": "Nápověda: Všechno, co umí, má dál v kapse.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Souffleur: Alles, was er kann, hat er weiter in der Tasche.",
+            "en": "Prompter: Everything he knows is still in his pocket.",
+            "fr": "Souffleur : Tout ce qu’il sait faire, il l’a toujours en poche.",
+            "it": "Suggeritore: Tutto quello che sa fare ce l’ha ancora in tasca.",
+            "ja": "プロンプター:彼にできることは、すべて今もポケットの中にある。",
+            "ko": "프롬프터: 그가 할 줄 아는 건 전부 아직 주머니 속에 있다.",
+            "pl": "Sufler: Wszystko, co umie, wciąż ma w kieszeni.",
+            "pt-BR": "Ponto: Tudo o que ele sabe continua no bolso.",
+            "ru": "Суфлёр: Всё, что он умеет, по-прежнему у него в кармане.",
+            "uk": "Суфлер: Усе, що він уміє, досі в нього в кишені.",
+            "vi": "Người nhắc vở: Mọi thứ anh ta biết vẫn nằm trong túi."
+          }
         },
         {
           "speaker_id": "",
           "text": "Od Zeptala ho nedělí nic, co by se musel roky učit: pět minut otázek na začátku, tři témata místo dvanácti a jedna podtržená věta na konci.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Von Zeptal trennt ihn nichts, wofür er jahrelang lernen müsste: fünf Minuten Fragen am Anfang, drei Themen statt zwölf und ein unterstrichener Satz am Ende.",
+            "en": "Nothing that would take years to learn separates him from Zeptal: five minutes of questions at the start, three topics instead of twelve, and one underlined sentence at the end.",
+            "fr": "Rien de ce qui le sépare de Zeptal ne demande des années d’apprentissage : cinq minutes de questions au début, trois sujets au lieu de douze et une phrase soulignée à la fin.",
+            "it": "Da Zeptal non lo separa niente che richieda anni di studio: cinque minuti di domande all’inizio, tre temi invece di dodici e una frase sottolineata alla fine.",
+            "ja": "ゼプタルとの差は、何年も学ぶ必要のあるものではない。最初の5分の質問、12ではなく3つのテーマ、そして最後に下線を引いた一文。",
+            "ko": "그와 제프탈을 가르는 건 몇 년씩 배워야 하는 게 아니다. 처음 5분의 질문, 열둘 대신 세 가지 주제, 그리고 끝에 밑줄 친 한 문장.",
+            "pl": "Od Zeptala nie dzieli go nic, czego musiałby się latami uczyć: pięć minut pytań na początku, trzy tematy zamiast dwunastu i jedno podkreślone zdanie na końcu.",
+            "pt-BR": "Nada que exija anos de estudo o separa de Zeptal: cinco minutos de perguntas no início, três temas em vez de doze e uma frase sublinhada no final.",
+            "ru": "От Зептала его не отделяет ничего, чему пришлось бы учиться годами: пять минут вопросов в начале, три темы вместо двенадцати и одна подчёркнутая фраза в конце.",
+            "uk": "Від Зептала його не відділяє нічого, чого довелося б учитися роками: п’ять хвилин питань на початку, три теми замість дванадцяти й одне підкреслене речення наприкінці.",
+            "vi": "Giữa anh ta và Zeptal không có gì phải học nhiều năm: năm phút đặt câu hỏi lúc đầu, ba chủ đề thay vì mười hai, và một câu gạch chân ở cuối."
+          }
         }
       ],
       "sfx": [],
@@ -413,7 +595,20 @@
         {
           "speaker_id": "",
           "text": "Oba uchazeči věděli v každém obraze totéž. Rozhodlo, co udělali s tím, co komise řekla.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Beide Bewerber wussten in jedem Bild dasselbe. Entschieden hat, was sie mit dem machten, was die Kommission sagte.",
+            "en": "Both candidates knew the same things in every scene. What decided it was what they did with what the panel said.",
+            "fr": "Les deux candidats savaient la même chose à chaque tableau. Ce qui a tranché, c’est ce qu’ils ont fait de ce que le jury a dit.",
+            "it": "I due candidati sapevano le stesse cose in ogni quadro. Ha deciso ciò che hanno fatto con quello che ha detto la commissione.",
+            "ja": "二人の候補者は、どの場面でも同じことを知っていた。決め手は、面接官の言葉をどう扱ったかだった。",
+            "ko": "두 지원자는 모든 장면에서 같은 것을 알고 있었다. 승부를 가른 건 면접관의 말을 어떻게 다뤘느냐였다.",
+            "pl": "Obaj kandydaci w każdej odsłonie wiedzieli to samo. Zdecydowało to, co zrobili z tym, co powiedziała komisja.",
+            "pt-BR": "Os dois candidatos sabiam a mesma coisa em cada quadro. O que decidiu foi o que fizeram com o que a banca disse.",
+            "ru": "Оба кандидата в каждой картине знали одно и то же. Решило то, что они сделали с тем, что сказала комиссия.",
+            "uk": "Обидва кандидати в кожній картині знали те саме. Вирішило те, що вони зробили з тим, що сказала комісія.",
+            "vi": "Cả hai ứng viên đều biết như nhau trong mọi cảnh. Điều quyết định là họ làm gì với những gì hội đồng nói."
+          }
         }
       ],
       "sfx": [],
@@ -433,7 +628,20 @@
         {
           "speaker_id": "",
           "text": "„Co už máte postavené, co chcete zachovat a kde to bolí?“ „Mám toho víc, dnes vám pomůžou tyhle tři věci.“ „Co přesně je tam těžší?“",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "„Was haben Sie gebaut, was wollen Sie behalten und wo tut es weh?“ „Ich habe mehr, heute helfen Ihnen diese drei Dinge.“ „Was genau ist dort schwieriger?“",
+            "en": "“What have you built, what do you want to keep, and where does it hurt?” “I have more, but these three things will help you today.” “What exactly is harder there?”",
+            "fr": "« Qu’avez-vous construit, que voulez-vous garder et où ça fait mal ? » « J’en ai plus, aujourd’hui ces trois choses vous aideront. » « Qu’est-ce qui est plus dur, exactement ? »",
+            "it": "«Cosa avete costruito, cosa volete tenere e dove fa male?» «Ho di più, oggi vi aiutano queste tre cose.» «Cosa è più difficile, esattamente?»",
+            "ja": "「何を作ってあって、何を残したくて、どこが痛いですか?」「もっとありますが、今日役立つのはこの3つです。」「具体的に何が難しいんですか?」",
+            "ko": "“무엇을 만들어 두셨고, 무엇을 유지하고 싶고, 어디가 아프신가요?” “더 있지만, 오늘은 이 세 가지가 도움이 될 겁니다.” “정확히 뭐가 더 어려운가요?”",
+            "pl": "„Co już macie zbudowane, co chcecie zachować i gdzie boli?” „Mam więcej, dziś pomogą wam te trzy rzeczy.” „Co dokładnie jest tam trudniejsze?”",
+            "pt-BR": "“O que vocês já construíram, o que querem manter e onde dói?” “Tenho mais, mas hoje estas três coisas vão ajudar.” “O que exatamente é mais difícil lá?”",
+            "ru": "«Что у вас уже построено, что хотите сохранить и где болит?» «У меня есть больше, но сегодня вам помогут эти три вещи». «Что именно там сложнее?»",
+            "uk": "«Що у вас уже збудовано, що хочете зберегти і де болить?» «У мене є більше, але сьогодні вам допоможуть ці три речі». «Що саме там складніше?»",
+            "vi": "“Anh chị đã xây gì, muốn giữ gì, và đau ở đâu?” “Tôi có nhiều hơn, nhưng hôm nay ba điều này sẽ giúp anh chị.” “Cụ thể ở đó khó hơn chỗ nào?”"
+          }
         }
       ],
       "sfx": [],
@@ -453,7 +661,20 @@
         {
           "speaker_id": "",
           "text": "„Mám A nebo B, volil bych B. Souhlasíte?“ „Dřív týdny, potom hodiny až dny.“ „Co z toho na vaši firmu nesedí?“",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "„Ich habe A oder B, ich würde B nehmen. Einverstanden?“ „Früher Wochen, danach Stunden bis Tage.“ „Was davon passt nicht zu Ihrer Firma?“",
+            "en": "“I have A or B; I'd go with B. Agreed?” “Weeks before, hours to days after.” “What of this doesn't fit your firm?”",
+            "fr": "« J’ai A ou B, je choisirais B. D’accord ? » « Avant des semaines, après des heures à quelques jours. » « Qu’est-ce qui ne colle pas à votre société ? »",
+            "it": "«Ho A o B, sceglierei B. D’accordo?» «Prima settimane, dopo da ore a giorni.» «Cosa di questo non si adatta alla vostra azienda?»",
+            "ja": "「AかBがあります、私ならB。いいですか?」「以前は数週間、その後は数時間から数日。」「御社に合わないのはどこですか?」",
+            "ko": "“A 아니면 B인데, 저라면 B를 고르겠습니다. 괜찮으신가요?” “예전엔 몇 주, 그 뒤엔 몇 시간에서 며칠.” “이 중 귀사에 맞지 않는 건 뭔가요?”",
+            "pl": "„Mam A albo B, wybrałbym B. Zgoda?” „Kiedyś tygodnie, potem godziny do dni.” „Co z tego nie pasuje do waszej firmy?”",
+            "pt-BR": "“Tenho A ou B, eu ficaria com B. Concordam?” “Antes semanas, depois de horas a dias.” “O que disso não se encaixa na empresa de vocês?”",
+            "ru": "«Есть A или B, я бы выбрал B. Согласны?» «Раньше недели, потом от часов до дней». «Что из этого не подходит вашей фирме?»",
+            "uk": "«Є A або B, я б обрав B. Згодні?» «Раніше тижні, потім від годин до днів». «Що з цього не пасує вашій фірмі?»",
+            "vi": "“Tôi có A hoặc B, tôi sẽ chọn B. Anh chị đồng ý chứ?” “Trước là hàng tuần, sau chỉ vài giờ đến vài ngày.” “Điều gì trong này không hợp với công ty anh chị?”"
+          }
         }
       ],
       "sfx": [],

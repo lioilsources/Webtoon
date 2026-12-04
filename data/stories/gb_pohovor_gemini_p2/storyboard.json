@@ -1,5 +1,18 @@
 {
   "title": "Jednání III: Verdikt",
+  "title_i18n": {
+    "de": "Akt III: Das Urteil",
+    "en": "Act III: The Verdict",
+    "fr": "Acte III : Le verdict",
+    "it": "Atto III: Il verdetto",
+    "ja": "第三幕:判定",
+    "ko": "제3막: 판정",
+    "pl": "Akt III: Werdykt",
+    "pt-BR": "Ato III: O veredito",
+    "ru": "Действие III: Вердикт",
+    "uk": "Дія III: Вердикт",
+    "vi": "Hồi III: Phán quyết"
+  },
   "panels": [
     {
       "shot": "establishing",
@@ -74,7 +87,20 @@
         {
           "speaker_id": "architekt_pohovor_gemini",
           "text": "Oba jste ukázali technický přehled a energii. Jenže u tohohle pohovoru nešlo jen o to postavit chytrý systém o samotě.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Sie haben beide technischen Überblick und Energie gezeigt. Aber bei diesem Gespräch ging es nicht nur darum, im Alleingang ein schlaues System zu bauen.",
+            "en": "You both showed technical breadth and energy. But this interview wasn't just about building a clever system on your own.",
+            "fr": "Vous avez tous les deux montré une vraie vision technique et de l'énergie. Mais cet entretien ne consistait pas seulement à bâtir un système malin tout seul.",
+            "it": "Avete mostrato entrambi visione tecnica ed energia. Ma questo colloquio non riguardava solo costruire un sistema intelligente da soli.",
+            "ja": "お二人とも技術的な見識とエネルギーを見せてくれました。ただ、この面接は一人で賢いシステムを作れるかだけの話ではなかったんです。",
+            "ko": "두 분 다 기술적 안목과 에너지를 보여 주셨어요. 하지만 이번 면접은 혼자서 똑똑한 시스템을 만드는 게 전부가 아니었어요.",
+            "pl": "Obaj pokazaliście techniczne rozeznanie i energię. Tyle że na tej rozmowie nie chodziło tylko o to, żeby w pojedynkę zbudować sprytny system.",
+            "pt-BR": "Vocês dois mostraram visão técnica e energia. Só que esta entrevista não era só sobre construir um sistema esperto sozinho.",
+            "ru": "Вы оба показали технический кругозор и энергию. Но на этом собеседовании речь шла не только о том, чтобы в одиночку построить умную систему.",
+            "uk": "Ви обидва показали технічний кругозір і енергію. Але на цій співбесіді йшлося не лише про те, щоб самотужки збудувати розумну систему.",
+            "vi": "Cả hai đều cho thấy tầm nhìn kỹ thuật và năng lượng. Nhưng buổi phỏng vấn này không chỉ là chuyện một mình xây một hệ thống thông minh."
+          }
         }
       ],
       "sfx": [],
@@ -100,12 +126,38 @@
         {
           "speaker_id": "compliance_pohovor_gemini",
           "text": "Oline, byl jsi místy fakt dobrý – spousta nápadů, tah na branku.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Olin, du warst stellenweise echt gut – jede Menge Ideen, Zug zum Tor.",
+            "en": "Olin, at times you were really good – lots of ideas, real drive.",
+            "fr": "Olin, par moments tu as été vraiment bon – plein d'idées, de la niaque.",
+            "it": "Olin, a tratti sei stato davvero bravo – tante idee, grinta.",
+            "ja": "オリンさん、ところどころ本当に良かったですよ――アイデアは豊富だし、推進力もある。",
+            "ko": "올린 씨, 군데군데 정말 좋았어요 – 아이디어도 많고, 추진력도 있고요.",
+            "pl": "Olin, momentami byłeś naprawdę dobry – mnóstwo pomysłów, parcie do przodu.",
+            "pt-BR": "Olin, em vários momentos você foi muito bem – um monte de ideias, garra.",
+            "ru": "Олин, местами ты был реально хорош – куча идей, напор.",
+            "uk": "Оліне, місцями ти був справді добрий – купа ідей, напористість.",
+            "vi": "Olin, có lúc anh thật sự rất tốt – nhiều ý tưởng, quyết liệt."
+          }
         },
         {
           "speaker_id": "compliance_pohovor_gemini",
           "text": "Jenže jsi jel hlavně svůj vlastní pořad, neptal ses, co reálně řešíme, a působilo to, že neposloucháš.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Aber du hast vor allem deine eigene Show abgezogen, nicht gefragt, was uns wirklich beschäftigt, und es wirkte, als würdest du nicht zuhören.",
+            "en": "But mostly you ran your own show, you didn't ask what we're actually dealing with, and it came across like you weren't listening.",
+            "fr": "Mais tu as surtout fait ton propre show, tu n'as pas demandé ce qu'on vit vraiment, et on a eu l'impression que tu n'écoutais pas.",
+            "it": "Però hai fatto soprattutto il tuo show, non hai chiesto cosa stiamo davvero affrontando, e sembrava che non ascoltassi.",
+            "ja": "でも、ほとんど自分のショーを進めていて、私たちが実際に何に困っているかは聞かなかった。話を聞いていないように見えました。",
+            "ko": "그런데 주로 자기 쇼만 진행했고, 우리가 실제로 뭘 고민하는지 묻지 않았어요. 듣지 않는 것처럼 보였어요.",
+            "pl": "Tyle że jechałeś głównie swój własny program, nie pytałeś, z czym naprawdę się mierzymy, i wyglądało to, jakbyś nie słuchał.",
+            "pt-BR": "Só que você tocou mais o seu próprio show, não perguntou o que a gente realmente enfrenta, e pareceu que você não estava ouvindo.",
+            "ru": "Но ты в основном гнал свою собственную программу, не спросил, что мы реально решаем, и казалось, что ты не слушаешь.",
+            "uk": "Але ти здебільшого гнав свою власну програму, не спитав, що ми насправді розв'язуємо, і здавалося, що ти не слухаєш.",
+            "vi": "Nhưng anh chủ yếu diễn chương trình của riêng mình, không hỏi chúng tôi thực sự đang giải quyết gì, và trông như anh không lắng nghe."
+          }
         }
       ],
       "sfx": [],
@@ -130,7 +182,20 @@
         {
           "speaker_id": "compliance_pohovor_gemini",
           "text": "Navíc otevřeně řekněme: v regulovaném prostředí s tolika vazbami by tě to asi po čase dost nebavilo.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Und mal ehrlich: In einem regulierten Umfeld mit so vielen Abhängigkeiten würde dir das nach einer Weile wohl ziemlich keinen Spaß mehr machen.",
+            "en": "And let's be frank: in a regulated environment with this many dependencies, you'd probably get pretty bored after a while.",
+            "fr": "Et soyons francs : dans un environnement régulé avec autant de dépendances, tu t'ennuierais sans doute pas mal au bout d'un moment.",
+            "it": "E diciamolo apertamente: in un ambiente regolamentato con così tanti vincoli, dopo un po' probabilmente ti annoieresti parecchio.",
+            "ja": "それに率直に言うと、これだけしがらみの多い規制環境だと、しばらくしたらかなり退屈になると思いますよ。",
+            "ko": "그리고 솔직히 말하면, 이렇게 얽힌 게 많은 규제 환경에선 시간이 좀 지나면 꽤 지루해했을 거예요.",
+            "pl": "Poza tym powiedzmy otwarcie: w regulowanym środowisku z tyloma zależnościami pewnie by cię to po czasie mocno nudziło.",
+            "pt-BR": "E vamos ser francos: num ambiente regulado, com tantas amarras, você provavelmente ia se entediar bastante depois de um tempo.",
+            "ru": "К тому же скажем прямо: в регулируемой среде с таким количеством связей тебе бы, наверное, со временем стало довольно скучно.",
+            "uk": "До того ж скажімо відверто: у регульованому середовищі з такою кількістю зв'язків тобі, мабуть, згодом стало б досить нудно.",
+            "vi": "Thêm nữa, nói thẳng nhé: trong môi trường có quản lý với từng ấy ràng buộc, chắc sau một thời gian anh sẽ khá chán."
+          }
         }
       ],
       "sfx": [],
@@ -173,7 +238,20 @@
         {
           "speaker_id": "karel_pohovor_gemini",
           "text": "Já to chápu. Já jsem se snažil napojit na vaše konkrétní bolesti, hlídat čas pro diskuzi a přiznat, kde musí zůstat lidská odpovědnost.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Ich verstehe das. Ich habe versucht, an Ihre konkreten Schmerzpunkte anzuknüpfen, Zeit für die Diskussion freizuhalten und zuzugeben, wo die menschliche Verantwortung bleiben muss.",
+            "en": "I understand. I tried to connect to your specific pain points, keep time for discussion, and admit where human responsibility has to stay.",
+            "fr": "Je comprends. J'ai essayé de me brancher sur vos douleurs concrètes, de garder du temps pour la discussion et d'admettre où la responsabilité humaine doit rester.",
+            "it": "Lo capisco. Ho cercato di agganciarmi ai vostri problemi concreti, tenere tempo per la discussione e ammettere dove deve restare la responsabilità umana.",
+            "ja": "わかります。僕は皆さんの具体的な痛みに寄り添い、議論の時間を確保し、人間の責任が残るべき所を認めるようにしました。",
+            "ko": "이해해요. 저는 여러분의 구체적인 고충에 맞추려 했고, 토론 시간을 지키고, 사람의 책임이 남아야 할 곳을 인정하려 했어요.",
+            "pl": "Rozumiem to. Starałem się podłączyć pod wasze konkretne bolączki, pilnować czasu na dyskusję i przyznać, gdzie musi zostać ludzka odpowiedzialność.",
+            "pt-BR": "Eu entendo. Tentei me conectar às dores concretas de vocês, guardar tempo para a discussão e admitir onde a responsabilidade humana tem que ficar.",
+            "ru": "Я понимаю. Я старался зацепиться за ваши конкретные боли, следить за временем для обсуждения и признать, где должна остаться человеческая ответственность.",
+            "uk": "Я розумію. Я намагався зачепитися за ваші конкретні болі, стежити за часом для обговорення й визнати, де має лишитися людська відповідальність.",
+            "vi": "Tôi hiểu. Tôi đã cố bám vào những điểm đau cụ thể của các anh chị, giữ thời gian cho thảo luận và thừa nhận chỗ nào trách nhiệm phải thuộc về con người."
+          }
         }
       ],
       "sfx": [],
@@ -199,7 +277,20 @@
         {
           "speaker_id": "architekt_pohovor_gemini",
           "text": "A právě proto dneska vyhrává Karel. Ne proto, že by měl všechny odpovědi na světě, ale protože stavěl pro naše lidi a náš kontext, ne jen pro sebe.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Und genau deshalb gewinnt heute Karel. Nicht, weil er alle Antworten der Welt hätte, sondern weil er für unsere Leute und unseren Kontext gebaut hat, nicht nur für sich.",
+            "en": "And that's exactly why Karel wins today. Not because he has every answer in the world, but because he built for our people and our context, not just for himself.",
+            "fr": "Et c'est précisément pour ça que Karel l'emporte aujourd'hui. Pas parce qu'il aurait toutes les réponses du monde, mais parce qu'il a construit pour nos gens et notre contexte, pas juste pour lui.",
+            "it": "Ed è proprio per questo che oggi vince Karel. Non perché abbia tutte le risposte del mondo, ma perché ha costruito per la nostra gente e il nostro contesto, non solo per sé.",
+            "ja": "だからこそ、今日はカレルさんの勝ちです。世界中の答えを持っているからじゃない。自分のためだけでなく、私たちの人と状況のために組み立てたからです。",
+            "ko": "바로 그래서 오늘은 카렐 씨가 이깁니다. 세상의 모든 답을 가져서가 아니라, 자기만이 아니라 우리 사람들과 우리 맥락을 위해 만들었기 때문이에요.",
+            "pl": "I właśnie dlatego dziś wygrywa Karel. Nie dlatego, że ma wszystkie odpowiedzi świata, ale dlatego, że budował dla naszych ludzi i naszego kontekstu, nie tylko dla siebie.",
+            "pt-BR": "E é exatamente por isso que hoje o Karel vence. Não porque tenha todas as respostas do mundo, mas porque construiu para o nosso pessoal e o nosso contexto, não só para si.",
+            "ru": "И именно поэтому сегодня побеждает Карел. Не потому, что у него есть все ответы на свете, а потому, что он строил для наших людей и нашего контекста, а не только для себя.",
+            "uk": "І саме тому сьогодні перемагає Карел. Не тому, що має всі відповіді на світі, а тому, що будував для наших людей і нашого контексту, а не лише для себе.",
+            "vi": "Và chính vì thế hôm nay Karel thắng. Không phải vì anh ấy có mọi câu trả lời trên đời, mà vì anh ấy xây cho con người và bối cảnh của chúng tôi, chứ không chỉ cho bản thân."
+          }
         }
       ],
       "sfx": [],

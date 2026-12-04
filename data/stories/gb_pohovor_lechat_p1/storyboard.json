@@ -1,5 +1,18 @@
 {
   "title": "Příchod",
+  "title_i18n": {
+    "de": "Ankunft",
+    "en": "Arrival",
+    "fr": "L'arrivée",
+    "it": "L'arrivo",
+    "ja": "到着",
+    "ko": "도착",
+    "pl": "Przybycie",
+    "pt-BR": "A chegada",
+    "ru": "Прибытие",
+    "uk": "Прибуття",
+    "vi": "Đến nơi"
+  },
   "panels": [
     {
       "shot": "establishing",
@@ -18,7 +31,20 @@
         {
           "speaker_id": "",
           "text": "Case Study: Design Your Software Factory",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Case Study: Design Your Software Factory",
+            "en": "Case Study: Design Your Software Factory",
+            "fr": "Case Study: Design Your Software Factory",
+            "it": "Case Study: Design Your Software Factory",
+            "ja": "Case Study: Design Your Software Factory",
+            "ko": "Case Study: Design Your Software Factory",
+            "pl": "Case Study: Design Your Software Factory",
+            "pt-BR": "Case Study: Design Your Software Factory",
+            "ru": "Case Study: Design Your Software Factory",
+            "uk": "Case Study: Design Your Software Factory",
+            "vi": "Case Study: Design Your Software Factory"
+          }
         }
       ],
       "sfx": [],
@@ -63,7 +89,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Dobrý den. Připravil jsem si prezentaci, mám ji promyšlenou do posledního slidu. Jdu na to rovnou?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Guten Tag. Ich habe eine Präsentation vorbereitet, bis zur letzten Folie durchdacht. Lege ich gleich los?",
+            "en": "Hello. I've prepared a presentation, thought through to the last slide. Shall I go straight into it?",
+            "fr": "Bonjour. J'ai préparé une présentation, réfléchie jusqu'à la dernière slide. Je me lance directement ?",
+            "it": "Buongiorno. Ho preparato una presentazione, pensata fino all'ultima slide. Comincio subito?",
+            "ja": "こんにちは。プレゼンを用意してきました。最後のスライドまで練り上げてあります。さっそく始めても?",
+            "ko": "안녕하세요. 프레젠테이션을 준비했습니다. 마지막 슬라이드까지 다 다듬어 왔어요. 바로 시작할까요?",
+            "pl": "Dzień dobry. Przygotowałem prezentację, przemyślaną do ostatniego slajdu. Mogę od razu zaczynać?",
+            "pt-BR": "Bom dia. Preparei uma apresentação, pensada até o último slide. Posso ir direto?",
+            "ru": "Здравствуйте. Я подготовил презентацию, продумал её до последнего слайда. Сразу начинаю?",
+            "uk": "Добрий день. Я підготував презентацію, продумав її до останнього слайда. Одразу починаю?",
+            "vi": "Xin chào. Tôi đã chuẩn bị bài thuyết trình, tính kỹ đến từng slide cuối. Tôi vào luôn nhé?"
+          }
         }
       ],
       "sfx": [],
@@ -88,7 +127,20 @@
         {
           "speaker_id": "vera_pohovor_lechat",
           "text": "Máte hodinu. Tak jako tak se dostaneme k vašim slidům.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Sie haben eine Stunde. So oder so kommen wir zu Ihren Folien.",
+            "en": "You have an hour. We'll get to your slides either way.",
+            "fr": "Vous avez une heure. De toute façon, on arrivera à vos slides.",
+            "it": "Ha un'ora. In un modo o nell'altro arriveremo alle sue slide.",
+            "ja": "時間は一時間あります。どのみちスライドには行き着きますから。",
+            "ko": "한 시간 있습니다. 어차피 슬라이드까지는 가게 될 거예요.",
+            "pl": "Ma pan godzinę. Tak czy inaczej dojdziemy do pańskich slajdów.",
+            "pt-BR": "O senhor tem uma hora. De um jeito ou de outro, vamos chegar aos seus slides.",
+            "ru": "У вас час. Так или иначе мы дойдём до ваших слайдов.",
+            "uk": "У вас година. Так чи інакше ми дійдемо до ваших слайдів.",
+            "vi": "Anh có một tiếng. Đằng nào chúng ta cũng sẽ tới các slide của anh."
+          }
         }
       ],
       "sfx": [],
@@ -113,7 +165,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Dobrá, ale upozorňuju předem, téma AI adopce je široké, takže se mi nevejde všechno.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Gut, aber ich warne vorab: Das Thema KI-Adoption ist breit, ich bekomme nicht alles unter.",
+            "en": "Fine, but I'm warning you up front: AI adoption is a broad topic, so I won't fit everything in.",
+            "fr": "D'accord, mais je préviens d'avance : l'adoption de l'IA est un sujet vaste, je ne pourrai pas tout caser.",
+            "it": "Va bene, ma avviso subito: l'adozione dell'AI è un tema ampio, non ci starà tutto.",
+            "ja": "わかりました。ただ先に言っておきますが、AI導入というテーマは幅広いので、全部は収まりません。",
+            "ko": "좋습니다. 다만 미리 말씀드리면, AI 도입은 범위가 넓은 주제라 다 담지는 못합니다.",
+            "pl": "Dobrze, ale uprzedzam: temat adopcji AI jest szeroki, więc wszystko się nie zmieści.",
+            "pt-BR": "Certo, mas já aviso: adoção de IA é um tema amplo, então não vai caber tudo.",
+            "ru": "Хорошо, но предупреждаю заранее: тема внедрения ИИ широкая, всё не поместится.",
+            "uk": "Добре, але попереджаю заздалегідь: тема впровадження ШІ широка, тож усе не вміститься.",
+            "vi": "Được, nhưng tôi báo trước: chủ đề áp dụng AI rất rộng, nên tôi không gói hết được đâu."
+          }
         }
       ],
       "sfx": [],
@@ -137,12 +202,38 @@
         {
           "speaker_id": "",
           "text": "Všimli jste si? První věta, kterou dnes MARÖN řekl, byla o něm. Druhá byla výhrada.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Haben Sie's bemerkt? Der erste Satz, den MARÖN heute sagte, handelte von ihm. Der zweite war ein Vorbehalt.",
+            "en": "Did you notice? The first sentence MARÖN said today was about himself. The second was a disclaimer.",
+            "fr": "Vous avez remarqué ? La première phrase de MARÖN aujourd'hui parlait de lui. La deuxième était une réserve.",
+            "it": "Ve ne siete accorti? La prima frase che MARÖN ha detto oggi parlava di lui. La seconda era una riserva.",
+            "ja": "気づきましたか?今日マレーンが最初に口にしたのは自分のこと。二言目は予防線でした。",
+            "ko": "눈치채셨나요? 오늘 마뢴이 한 첫 문장은 자기 이야기였습니다. 두 번째는 핑계였고요.",
+            "pl": "Zauważyliście? Pierwsze zdanie, które MARÖN dziś powiedział, było o nim. Drugie było zastrzeżeniem.",
+            "pt-BR": "Repararam? A primeira frase que MARÖN disse hoje foi sobre ele mesmo. A segunda foi uma ressalva.",
+            "ru": "Заметили? Первая фраза, которую МАРЁН сегодня произнёс, была о нём самом. Вторая — оговорка.",
+            "uk": "Помітили? Перше речення, яке МАРЕН сьогодні сказав, було про нього самого. Друге — застереження.",
+            "vi": "Các bạn có để ý không? Câu đầu tiên MARÖN nói hôm nay là về bản thân. Câu thứ hai là một lời rào đón."
+          }
         },
         {
           "speaker_id": "",
           "text": "Komise zatím neví nic o jeho návrhu, ale už ví, že přijde obhajovat, ne navrhovat.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Die Kommission weiß noch nichts über seinen Entwurf, aber schon, dass er zum Verteidigen gekommen ist, nicht zum Entwerfen.",
+            "en": "The panel knows nothing about his design yet, but it already knows he's come to defend, not to design.",
+            "fr": "Le jury ne sait encore rien de sa proposition, mais il sait déjà qu'il vient se défendre, pas proposer.",
+            "it": "La commissione non sa ancora nulla della sua proposta, ma sa già che è venuto a difendersi, non a progettare.",
+            "ja": "審査団はまだ彼の設計を何も知らない。だが、彼が設計しに来たのではなく、弁明しに来たことはもう分かっている。",
+            "ko": "면접관들은 아직 그의 설계를 전혀 모릅니다. 하지만 그가 설계하러 온 게 아니라 변호하러 왔다는 건 이미 압니다.",
+            "pl": "Komisja nic jeszcze nie wie o jego projekcie, ale już wie, że przyszedł się bronić, a nie projektować.",
+            "pt-BR": "A banca ainda não sabe nada da proposta dele, mas já sabe que ele veio para se defender, não para propor.",
+            "ru": "Комиссия пока ничего не знает о его проекте, но уже знает: он пришёл защищаться, а не проектировать.",
+            "uk": "Комісія ще нічого не знає про його проєкт, але вже знає: він прийшов захищатися, а не проєктувати.",
+            "vi": "Hội đồng chưa biết gì về thiết kế của anh ta, nhưng đã biết anh ta đến để biện hộ, không phải để thiết kế."
+          }
         }
       ],
       "sfx": [],
@@ -185,7 +276,20 @@
         {
           "speaker_id": "jan_pohovor_lechat",
           "text": "Dobrý den. Než začnu, mám tři otázky. Můžu je položit hned, nebo až po prezentaci?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Guten Tag. Bevor ich anfange, habe ich drei Fragen. Darf ich sie gleich stellen oder erst nach der Präsentation?",
+            "en": "Hello. Before I start, I have three questions. May I ask them now, or after the presentation?",
+            "fr": "Bonjour. Avant de commencer, j'ai trois questions. Je peux les poser tout de suite, ou après la présentation ?",
+            "it": "Buongiorno. Prima di cominciare ho tre domande. Posso farle subito o dopo la presentazione?",
+            "ja": "こんにちは。始める前に、質問が三つあります。今お聞きしても?それともプレゼンの後に?",
+            "ko": "안녕하세요. 시작하기 전에 질문이 세 가지 있습니다. 지금 여쭤도 될까요, 아니면 발표 후에 할까요?",
+            "pl": "Dzień dobry. Zanim zacznę, mam trzy pytania. Mogę je zadać od razu, czy dopiero po prezentacji?",
+            "pt-BR": "Bom dia. Antes de começar, tenho três perguntas. Posso fazê-las agora ou só depois da apresentação?",
+            "ru": "Здравствуйте. Прежде чем начать, у меня три вопроса. Можно задать их сейчас или после презентации?",
+            "uk": "Добрий день. Перш ніж почати, маю три запитання. Можна поставити їх зараз чи після презентації?",
+            "vi": "Xin chào. Trước khi bắt đầu, tôi có ba câu hỏi. Tôi hỏi luôn được không, hay để sau bài thuyết trình?"
+          }
         }
       ],
       "sfx": [],
@@ -210,7 +314,20 @@
         {
           "speaker_id": "milos_pohovor_lechat",
           "text": "Po. Ale líbí se mi, že je máte.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Danach. Aber mir gefällt, dass Sie welche haben.",
+            "en": "After. But I like that you have them.",
+            "fr": "Après. Mais j'aime bien que vous en ayez.",
+            "it": "Dopo. Ma mi piace che ne abbia.",
+            "ja": "後で。でも、質問があるのはいいですね。",
+            "ko": "나중에요. 그래도 질문이 있다는 건 마음에 드네요.",
+            "pl": "Po. Ale podoba mi się, że je pan ma.",
+            "pt-BR": "Depois. Mas gosto que o senhor tenha perguntas.",
+            "ru": "После. Но мне нравится, что они у вас есть.",
+            "uk": "Після. Але мені подобається, що вони у вас є.",
+            "vi": "Để sau. Nhưng tôi thích việc anh có câu hỏi."
+          }
         }
       ],
       "sfx": [],
@@ -235,7 +352,20 @@
         {
           "speaker_id": "jan_pohovor_lechat",
           "text": "Tak jen krátce, ať vím, kam mluvím. Co už u vás stojí? Kdo z těch sedmi lidí ze zadání vás trápí nejvíc? A jak byste poznali, že se to povedlo?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Dann nur kurz, damit ich weiß, zu wem ich spreche. Was steht bei Ihnen schon? Wer von den sieben Leuten aus der Aufgabe bereitet Ihnen die meisten Sorgen? Und woran würden Sie merken, dass es geklappt hat?",
+            "en": "Just briefly, then, so I know who I'm talking to. What's already in place here? Which of the seven people in the brief worries you most? And how would you know it worked?",
+            "fr": "Alors juste brièvement, pour savoir à qui je parle. Qu'est-ce qui existe déjà chez vous ? Lequel des sept profils du sujet vous préoccupe le plus ? Et comment sauriez-vous que c'est réussi ?",
+            "it": "Allora solo in breve, per sapere a chi parlo. Cosa c'è già in piedi da voi? Quale delle sette persone del compito vi preoccupa di più? E come capireste che ha funzionato?",
+            "ja": "では手短に。誰に向けて話すのか知りたいので。御社ではもう何が動いていますか?課題にある七人のうち、一番の悩みの種は誰ですか?そして、成功したとどう判断しますか?",
+            "ko": "그럼 짧게만요. 누구에게 말하는 건지 알고 싶어서요. 지금 이미 돌아가고 있는 건 뭔가요? 과제에 나온 일곱 사람 중 누가 제일 골치인가요? 그리고 성공했다는 건 어떻게 아실 건가요?",
+            "pl": "To tylko krótko, żebym wiedział, do kogo mówię. Co już u was działa? Która z siedmiu osób z zadania najbardziej spędza wam sen z powiek? I po czym poznalibyście, że się udało?",
+            "pt-BR": "Então só rapidinho, para eu saber com quem estou falando. O que já está de pé aqui? Qual das sete pessoas da tarefa mais preocupa vocês? E como vocês saberiam que deu certo?",
+            "ru": "Тогда коротко, чтобы понимать, к кому я обращаюсь. Что у вас уже работает? Кто из семи людей в задании беспокоит вас больше всего? И как вы поймёте, что всё получилось?",
+            "uk": "Тоді коротко, щоб розуміти, до кого я звертаюся. Що у вас уже працює? Хто із семи людей у завданні турбує вас найбільше? І як ви зрозумієте, що все вдалося?",
+            "vi": "Vậy tôi hỏi ngắn thôi, để biết mình đang nói với ai. Ở đây cái gì đã chạy rồi? Trong bảy người ở đề bài, ai khiến các anh chị đau đầu nhất? Và làm sao các anh chị biết là đã thành công?"
+          }
         }
       ],
       "sfx": [],
@@ -260,7 +390,20 @@
         {
           "speaker_id": "vera_pohovor_lechat",
           "text": "To jsou dobré otázky. Přijdou na řadu.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Das sind gute Fragen. Sie kommen noch dran.",
+            "en": "Those are good questions. We'll get to them.",
+            "fr": "Ce sont de bonnes questions. On y viendra.",
+            "it": "Sono buone domande. Ci arriveremo.",
+            "ja": "いい質問ですね。後で取り上げます。",
+            "ko": "좋은 질문이네요. 곧 다룰 겁니다.",
+            "pl": "To dobre pytania. Przyjdzie na nie kolej.",
+            "pt-BR": "São boas perguntas. Vamos chegar a elas.",
+            "ru": "Хорошие вопросы. До них дойдёт очередь.",
+            "uk": "Це добрі запитання. До них дійде черга.",
+            "vi": "Đó là những câu hỏi hay. Sẽ đến lượt chúng."
+          }
         }
       ],
       "sfx": [],
@@ -284,7 +427,20 @@
         {
           "speaker_id": "",
           "text": "JAN nečeká na odpovědi. Zajímá ho, komu navrhuje. Komise si ho hned zapsala jako „ptá se“. MARÖNA si zapsali jako „říká“.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "JAN wartet nicht auf Antworten. Ihn interessiert, für wen er entwirft. Die Kommission notierte ihn sofort als „fragt“. MARÖN notierten sie als „redet“.",
+            "en": "JAN doesn't wait for answers. He wants to know who he's designing for. The panel instantly wrote him down as “asks.” MARÖN they wrote down as “tells.”",
+            "fr": "JAN n'attend pas de réponses. Ce qui l'intéresse, c'est pour qui il conçoit. Le jury l'a aussitôt noté « pose des questions ». MARÖN, ils l'avaient noté « affirme ».",
+            "it": "JAN non aspetta risposte. Gli interessa per chi sta progettando. La commissione l'ha subito annotato come «chiede». MARÖN l'avevano annotato come «dice».",
+            "ja": "ヤンは答えを待たない。誰のために設計するのかを知りたいのだ。審査団はすぐに彼を「訊く人」とメモした。マレーンは「語る人」とメモされた。",
+            "ko": "얀은 답을 기다리지 않습니다. 누구를 위해 설계하는지가 궁금한 거죠. 면접관들은 곧바로 그를 ‘묻는 사람’이라고 적었습니다. 마뢴은 ‘말하는 사람’이라고 적었고요.",
+            "pl": "JAN nie czeka na odpowiedzi. Interesuje go, dla kogo projektuje. Komisja od razu zapisała go jako „pyta”. MARÖNA zapisali jako „mówi”.",
+            "pt-BR": "JAN não espera respostas. Quer saber para quem está projetando. A banca logo anotou: “pergunta”. Sobre MARÖN, anotaram: “afirma”.",
+            "ru": "ЯН не ждёт ответов. Ему важно, для кого он проектирует. Комиссия сразу записала его как «спрашивает». МАРЁНА записали как «вещает».",
+            "uk": "ЯН не чекає відповідей. Йому важливо, для кого він проєктує. Комісія одразу записала його як «питає». МАРЕНА записали як «розповідає».",
+            "vi": "JAN không chờ câu trả lời. Anh muốn biết mình thiết kế cho ai. Hội đồng lập tức ghi anh là “biết hỏi”. MARÖN thì được ghi là “nói”."
+          }
         }
       ],
       "sfx": [],

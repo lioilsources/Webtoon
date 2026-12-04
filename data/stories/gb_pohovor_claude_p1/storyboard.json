@@ -1,5 +1,18 @@
 {
   "title": "Obraz první: Máte slovo",
+  "title_i18n": {
+    "de": "Erstes Bild: Sie haben das Wort",
+    "en": "Scene One: The Floor Is Yours",
+    "fr": "Premier tableau : Vous avez la parole",
+    "it": "Primo quadro: A lei la parola",
+    "ja": "第一場:どうぞ",
+    "ko": "제1장: 말씀하시죠",
+    "pl": "Odsłona pierwsza: Oddaję panu głos",
+    "pt-BR": "Primeiro quadro: A palavra é sua",
+    "ru": "Картина первая: Вам слово",
+    "uk": "Картина перша: Вам слово",
+    "vi": "Cảnh một: Mời anh"
+  },
   "panels": [
     {
       "shot": "establishing",
@@ -16,7 +29,20 @@
         {
           "speaker_id": "",
           "text": "Na stěně visí zadání: „Navrhněte softwarovou továrnu pro regulovanou tradingovou firmu.“",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "An der Wand hängt die Aufgabe: „Entwerfen Sie eine Softwarefabrik für ein reguliertes Trading-Unternehmen.“",
+            "en": "The brief hangs on the wall: “Design a software factory for a regulated trading firm.”",
+            "fr": "Au mur, l’énoncé : « Concevez une usine logicielle pour une société de trading régulée. »",
+            "it": "Alla parete, il compito: «Progettate una software factory per una società di trading regolamentata.»",
+            "ja": "壁に課題が貼ってある:「規制下のトレーディング会社のためのソフトウェア工場を設計せよ。」",
+            "ko": "벽에 과제가 붙어 있다: “규제를 받는 트레이딩 회사를 위한 소프트웨어 공장을 설계하시오.”",
+            "pl": "Na ścianie wisi zadanie: „Zaprojektuj fabrykę oprogramowania dla regulowanej firmy tradingowej.”",
+            "pt-BR": "Na parede, o enunciado: “Projete uma fábrica de software para uma trading regulada.”",
+            "ru": "На стене висит задание: «Спроектируйте фабрику ПО для регулируемой трейдинговой компании».",
+            "uk": "На стіні висить завдання: «Спроєктуйте фабрику ПЗ для регульованої трейдингової компанії».",
+            "vi": "Trên tường treo đề bài: “Thiết kế một nhà máy phần mềm cho một công ty giao dịch chịu quản lý.”"
+          }
         }
       ],
       "sfx": [],
@@ -42,7 +68,20 @@
         {
           "speaker_id": "",
           "text": "Hraje Vševěd",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Vševěd ist dran",
+            "en": "Vševěd's turn",
+            "fr": "Au tour de Vševěd",
+            "it": "Tocca a Vševěd",
+            "ja": "フシェヴィエトの番",
+            "ko": "프셰비에트 차례",
+            "pl": "Gra Vševěd",
+            "pt-BR": "Vez de Vševěd",
+            "ru": "Играет Вшевед",
+            "uk": "Грає Вшевед",
+            "vi": "Lượt của Vševěd"
+          }
         }
       ],
       "sfx": [],
@@ -67,7 +106,20 @@
         {
           "speaker_id": "predsedkyne_pohovor_claude",
           "text": "Vítejte. Zadání znáte, tabule je vaše. Máte slovo.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Willkommen. Die Aufgabe kennen Sie, die Tafel gehört Ihnen. Sie haben das Wort.",
+            "en": "Welcome. You know the brief, and the board is yours. Over to you.",
+            "fr": "Bienvenue. Vous connaissez l’énoncé, le tableau est à vous. Vous avez la parole.",
+            "it": "Benvenuto. Il compito lo conosce, la lavagna è sua. A lei la parola.",
+            "ja": "ようこそ。課題はご存じですね、ボードはご自由に。どうぞ。",
+            "ko": "어서 오세요. 과제는 아시죠, 화이트보드는 마음대로 쓰세요. 말씀하시죠.",
+            "pl": "Witamy. Zadanie pan zna, tablica jest pana. Oddaję panu głos.",
+            "pt-BR": "Bem-vindo. O senhor conhece o enunciado, o quadro é seu. A palavra é sua.",
+            "ru": "Добро пожаловать. Задание вы знаете, доска ваша. Вам слово.",
+            "uk": "Вітаємо. Завдання ви знаєте, дошка ваша. Вам слово.",
+            "vi": "Chào anh. Đề bài anh biết rồi, bảng là của anh. Mời anh."
+          }
         }
       ],
       "sfx": [],
@@ -92,7 +144,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Děkuju. Mám toho hodně, tak rovnou začnu.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Danke. Ich habe viel mitgebracht, also lege ich gleich los.",
+            "en": "Thank you. I've got a lot, so I'll dive right in.",
+            "fr": "Merci. J’ai beaucoup de choses, alors je commence tout de suite.",
+            "it": "Grazie. Ho molto materiale, quindi parto subito.",
+            "ja": "ありがとうございます。話すことが多いので、早速始めます。",
+            "ko": "감사합니다. 할 얘기가 많아서 바로 시작하겠습니다.",
+            "pl": "Dziękuję. Mam tego dużo, więc od razu zaczynam.",
+            "pt-BR": "Obrigado. Tenho muita coisa, então vou começar direto.",
+            "ru": "Спасибо. У меня много материала, так что сразу начну.",
+            "uk": "Дякую. Матеріалу в мене багато, тож одразу почну.",
+            "vi": "Cảm ơn. Tôi có nhiều thứ lắm, nên xin vào thẳng luôn."
+          }
         }
       ],
       "sfx": [],
@@ -116,7 +181,20 @@
         {
           "speaker_id": "",
           "text": "„1. BRÁNA“",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "„1. GATE“",
+            "en": "“1. GATE”",
+            "fr": "« 1. GATE »",
+            "it": "«1. GATE»",
+            "ja": "「1. ゲート」",
+            "ko": "“1. 게이트”",
+            "pl": "„1. BRAMKA”",
+            "pt-BR": "“1. GATE”",
+            "ru": "«1. ГЕЙТ»",
+            "uk": "«1. ГЕЙТ»",
+            "vi": "“1. GATE”"
+          }
         }
       ],
       "sfx": [],
@@ -141,7 +219,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Softwarová továrna nevyrábí kód. Vyrábí změny, které přicházejí s důkazy.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Eine Softwarefabrik produziert keinen Code. Sie produziert Änderungen, die mit Belegen kommen.",
+            "en": "A software factory doesn't produce code. It produces changes that come with evidence.",
+            "fr": "Une usine logicielle ne produit pas du code. Elle produit des changements accompagnés de preuves.",
+            "it": "Una software factory non produce codice. Produce modifiche che arrivano con le prove.",
+            "ja": "ソフトウェア工場はコードを作るんじゃない。証拠付きの変更を作るんです。",
+            "ko": "소프트웨어 공장은 코드를 만드는 게 아닙니다. 증거가 딸린 변경을 만듭니다.",
+            "pl": "Fabryka oprogramowania nie produkuje kodu. Produkuje zmiany, które przychodzą z dowodami.",
+            "pt-BR": "Uma fábrica de software não produz código. Produz mudanças que chegam com evidências.",
+            "ru": "Фабрика ПО производит не код. Она производит изменения, к которым приложены доказательства.",
+            "uk": "Фабрика ПЗ виробляє не код. Вона виробляє зміни, до яких додано докази.",
+            "vi": "Nhà máy phần mềm không sản xuất code. Nó sản xuất những thay đổi đi kèm bằng chứng."
+          }
         }
       ],
       "sfx": [],
@@ -202,7 +293,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Ptát se, co už mají postavené? Ztráta času, stejně se to za měsíc změní. Tohle je předváděčka mého řešení.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Fragen, was sie schon gebaut haben? Zeitverschwendung, in einem Monat ist eh alles anders. Das hier ist die Vorführung meiner Lösung.",
+            "en": "Ask what they've already built? Waste of time, it'll change in a month anyway. This is a showcase of my solution.",
+            "fr": "Demander ce qu’ils ont déjà construit ? Perte de temps, ça changera dans un mois de toute façon. Ici, je présente ma solution.",
+            "it": "Chiedere cosa hanno già costruito? Tempo perso, tanto fra un mese cambia tutto. Questa è la vetrina della mia soluzione.",
+            "ja": "何を作ってあるか聞く?時間の無駄、どうせ一か月で変わる。これは僕の解決策のお披露目だ。",
+            "ko": "이미 뭘 만들어 놨는지 묻는다고? 시간 낭비지, 어차피 한 달이면 바뀌는데. 이건 내 솔루션 시연이야.",
+            "pl": "Pytać, co już zbudowali? Strata czasu, i tak za miesiąc się zmieni. To jest pokaz mojego rozwiązania.",
+            "pt-BR": "Perguntar o que eles já construíram? Perda de tempo, daqui a um mês muda tudo mesmo. Isto aqui é a vitrine da minha solução.",
+            "ru": "Спрашивать, что у них уже построено? Пустая трата времени, через месяц всё равно поменяется. Это презентация моего решения.",
+            "uk": "Питати, що в них уже збудовано? Марна трата часу, за місяць однаково все зміниться. Це презентація мого рішення.",
+            "vi": "Hỏi xem họ đã xây gì rồi à? Phí thời gian, đằng nào một tháng nữa cũng đổi. Đây là màn trình diễn giải pháp của tôi."
+          }
         }
       ],
       "sfx": [],
@@ -223,7 +327,20 @@
         {
           "speaker_id": "",
           "text": "Nápověda: Na stěně visí „pro regulovanou tradingovou firmu“. Ta firma sedí dva metry od něj. Řešení pro ni se bez ní posoudit nedá.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Souffleur: An der Wand steht „für ein reguliertes Trading-Unternehmen“. Dieses Unternehmen sitzt zwei Meter vor ihm. Eine Lösung dafür lässt sich ohne es nicht beurteilen.",
+            "en": "Prompter: The wall says “for a regulated trading firm.” That firm is sitting two meters away from him. A solution for it can't be judged without it.",
+            "fr": "Souffleur : Au mur, il est écrit « pour une société de trading régulée ». Cette société est assise à deux mètres de lui. Une solution pour elle ne se juge pas sans elle.",
+            "it": "Suggeritore: Alla parete c’è scritto «per una società di trading regolamentata». Quella società siede a due metri da lui. Una soluzione per lei non si valuta senza di lei.",
+            "ja": "プロンプター:壁には「規制下のトレーディング会社のための」とある。その会社は彼から2メートルの所に座っている。その会社抜きで、その会社向けの解決策は評価できない。",
+            "ko": "프롬프터: 벽에는 “규제를 받는 트레이딩 회사를 위한”이라고 적혀 있다. 그 회사는 그에게서 2미터 떨어진 곳에 앉아 있다. 그 회사를 빼고는 그 회사를 위한 해법을 판단할 수 없다.",
+            "pl": "Sufler: Na ścianie wisi „dla regulowanej firmy tradingowej”. Ta firma siedzi dwa metry od niego. Rozwiązania dla niej nie da się ocenić bez niej.",
+            "pt-BR": "Ponto: Na parede está escrito “para uma trading regulada”. Essa empresa está sentada a dois metros dele. Uma solução para ela não se avalia sem ela.",
+            "ru": "Суфлёр: На стене написано «для регулируемой трейдинговой компании». Эта компания сидит в двух метрах от него. Решение для неё нельзя оценить без неё.",
+            "uk": "Суфлер: На стіні написано «для регульованої трейдингової компанії». Ця компанія сидить за два метри від нього. Рішення для неї не оцінити без неї.",
+            "vi": "Người nhắc vở: Trên tường ghi “cho một công ty giao dịch chịu quản lý”. Công ty đó đang ngồi cách anh ta hai mét. Không thể đánh giá giải pháp cho họ mà thiếu họ."
+          }
         }
       ],
       "sfx": [],
@@ -247,7 +364,20 @@
         {
           "speaker_id": "",
           "text": "Hraje Zeptal",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Zeptal ist dran",
+            "en": "Zeptal's turn",
+            "fr": "Au tour de Zeptal",
+            "it": "Tocca a Zeptal",
+            "ja": "ゼプタルの番",
+            "ko": "제프탈 차례",
+            "pl": "Gra Zeptal",
+            "pt-BR": "Vez de Zeptal",
+            "ru": "Играет Зептал",
+            "uk": "Грає Зептал",
+            "vi": "Lượt của Zeptal"
+          }
         }
       ],
       "sfx": [],
@@ -272,7 +402,20 @@
         {
           "speaker_id": "predsedkyne_pohovor_claude",
           "text": "Vítejte. Zadání znáte, tabule je vaše. Máte slovo.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Willkommen. Die Aufgabe kennen Sie, die Tafel gehört Ihnen. Sie haben das Wort.",
+            "en": "Welcome. You know the brief, and the board is yours. Over to you.",
+            "fr": "Bienvenue. Vous connaissez l’énoncé, le tableau est à vous. Vous avez la parole.",
+            "it": "Benvenuto. Il compito lo conosce, la lavagna è sua. A lei la parola.",
+            "ja": "ようこそ。課題はご存じですね、ボードはご自由に。どうぞ。",
+            "ko": "어서 오세요. 과제는 아시죠, 화이트보드는 마음대로 쓰세요. 말씀하시죠.",
+            "pl": "Witamy. Zadanie pan zna, tablica jest pana. Oddaję panu głos.",
+            "pt-BR": "Bem-vindo. O senhor conhece o enunciado, o quadro é seu. A palavra é sua.",
+            "ru": "Добро пожаловать. Задание вы знаете, доска ваша. Вам слово.",
+            "uk": "Вітаємо. Завдання ви знаєте, дошка ваша. Вам слово.",
+            "vi": "Chào anh. Đề bài anh biết rồi, bảng là của anh. Mời anh."
+          }
         }
       ],
       "sfx": [],
@@ -298,7 +441,20 @@
         {
           "speaker_id": "zeptal_pohovor_claude",
           "text": "Děkuju. Než začnu, potřebuju od vás pár odpovědí. Kolik máme času a co chcete mít na konci v ruce?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Danke. Bevor ich anfange, brauche ich ein paar Antworten von Ihnen. Wie viel Zeit haben wir, und was wollen Sie am Ende in der Hand haben?",
+            "en": "Thank you. Before I start, I need a few answers from you. How much time do we have, and what do you want in hand at the end?",
+            "fr": "Merci. Avant de commencer, j’ai besoin de quelques réponses. Combien de temps avons-nous, et que voulez-vous avoir en main à la fin ?",
+            "it": "Grazie. Prima di iniziare mi servono un paio di risposte. Quanto tempo abbiamo e cosa volete avere in mano alla fine?",
+            "ja": "ありがとうございます。始める前に、いくつか教えてください。時間はどれくらいで、最後に何を手にしたいですか?",
+            "ko": "감사합니다. 시작하기 전에 몇 가지 여쭙겠습니다. 시간은 얼마나 있고, 끝났을 때 무엇을 손에 쥐고 싶으신가요?",
+            "pl": "Dziękuję. Zanim zacznę, potrzebuję od państwa kilku odpowiedzi. Ile mamy czasu i co chcecie mieć na koniec w ręku?",
+            "pt-BR": "Obrigado. Antes de começar, preciso de algumas respostas. Quanto tempo temos e o que vocês querem ter em mãos no final?",
+            "ru": "Спасибо. Прежде чем начать, мне нужно несколько ответов. Сколько у нас времени и что вы хотите получить в конце?",
+            "uk": "Дякую. Перш ніж почати, мені потрібні кілька відповідей. Скільки в нас часу і що ви хочете мати в руках наприкінці?",
+            "vi": "Cảm ơn. Trước khi bắt đầu, tôi cần vài câu trả lời. Ta có bao nhiêu thời gian, và cuối buổi anh chị muốn có gì trong tay?"
+          }
         }
       ],
       "sfx": [],
@@ -323,7 +479,20 @@
         {
           "speaker_id": "predsedkyne_pohovor_claude",
           "text": "Čtyřicet minut. Na konci chceme vědět, čím byste u nás začal.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Vierzig Minuten. Am Ende wollen wir wissen, womit Sie bei uns anfangen würden.",
+            "en": "Forty minutes. At the end we want to know what you'd start with here.",
+            "fr": "Quarante minutes. À la fin, nous voulons savoir par quoi vous commenceriez chez nous.",
+            "it": "Quaranta minuti. Alla fine vogliamo sapere da cosa partirebbe da noi.",
+            "ja": "40分です。最後に、うちで何から始めるかを知りたいです。",
+            "ko": "40분입니다. 끝에는 저희 회사에서 무엇부터 시작하실지 알고 싶어요.",
+            "pl": "Czterdzieści minut. Na koniec chcemy wiedzieć, od czego by pan u nas zaczął.",
+            "pt-BR": "Quarenta minutos. No final, queremos saber por onde o senhor começaria aqui.",
+            "ru": "Сорок минут. В конце мы хотим знать, с чего бы вы у нас начали.",
+            "uk": "Сорок хвилин. Наприкінці хочемо знати, з чого б ви в нас почали.",
+            "vi": "Bốn mươi phút. Cuối buổi chúng tôi muốn biết anh sẽ bắt đầu từ đâu ở chỗ chúng tôi."
+          }
         }
       ],
       "sfx": [],
@@ -348,7 +517,20 @@
         {
           "speaker_id": "zeptal_pohovor_claude",
           "text": "Dobře. A k věci: co už máte postavené, co z toho chcete zachovat a kde vás to dnes nejvíc bolí?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Gut. Und zur Sache: Was haben Sie schon gebaut, was davon wollen Sie behalten, und wo tut es heute am meisten weh?",
+            "en": "Good. And to the point: what have you already built, what of it do you want to keep, and where does it hurt most today?",
+            "fr": "Bien. Et sur le fond : qu’avez-vous déjà construit, que voulez-vous en garder, et où ça fait le plus mal aujourd’hui ?",
+            "it": "Bene. E nel merito: cosa avete già costruito, cosa volete tenere e dove vi fa più male oggi?",
+            "ja": "わかりました。では本題です。すでに何を作ってあって、何を残したくて、今いちばん痛いのはどこですか?",
+            "ko": "좋습니다. 본론으로, 이미 무엇을 만들어 두셨고, 그중 무엇을 유지하고 싶고, 지금 가장 아픈 곳은 어디인가요?",
+            "pl": "Dobrze. A do rzeczy: co już macie zbudowane, co z tego chcecie zachować i gdzie dziś najbardziej boli?",
+            "pt-BR": "Certo. E indo ao ponto: o que vocês já têm construído, o que querem manter e onde dói mais hoje?",
+            "ru": "Хорошо. И по делу: что у вас уже построено, что из этого хотите сохранить и где сегодня болит сильнее всего?",
+            "uk": "Добре. І по суті: що у вас уже збудовано, що з цього хочете зберегти і де сьогодні болить найбільше?",
+            "vi": "Được. Vào việc nhé: anh chị đã xây những gì, muốn giữ lại gì, và hôm nay đau nhất ở đâu?"
+          }
         }
       ],
       "sfx": [],
@@ -374,12 +556,38 @@
         {
           "speaker_id": "architekt_pohovor_claude",
           "text": "Máme interního agenta pro vývojáře a toho chceme zachovat. Bolí nás revize.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Wir haben einen internen Agenten für Entwickler, den wollen wir behalten. Weh tun uns die Reviews.",
+            "en": "We have an internal agent for developers, and we want to keep it. Reviews are what hurt.",
+            "fr": "Nous avons un agent interne pour les développeurs, et nous voulons le garder. Ce qui fait mal, ce sont les reviews.",
+            "it": "Abbiamo un agente interno per gli sviluppatori e vogliamo tenerlo. Ci fanno male le review.",
+            "ja": "開発者向けの社内エージェントがあって、それは残したい。痛いのはレビューです。",
+            "ko": "개발자용 사내 에이전트가 있고, 그건 유지하고 싶어요. 아픈 건 리뷰예요.",
+            "pl": "Mamy wewnętrznego agenta dla programistów i chcemy go zachować. Boli nas review.",
+            "pt-BR": "Temos um agente interno para os devs e queremos mantê-lo. O que dói são as reviews.",
+            "ru": "У нас есть внутренний агент для разработчиков, его мы хотим сохранить. Болит у нас ревью.",
+            "uk": "У нас є внутрішній агент для розробників, його хочемо зберегти. Болить нам рев’ю.",
+            "vi": "Chúng tôi có một agent nội bộ cho dev và muốn giữ nó. Cái đau là khâu review."
+          }
         },
         {
           "speaker_id": "architekt_pohovor_claude",
           "text": "Agenti píšou rychleji, než stíháme číst, a změny se před schválením hromadí.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Die Agenten schreiben schneller, als wir lesen können, und die Änderungen stauen sich vor der Freigabe.",
+            "en": "Agents write faster than we can read, and changes pile up waiting for approval.",
+            "fr": "Les agents écrivent plus vite qu’on ne lit, et les changements s’entassent avant validation.",
+            "it": "Gli agenti scrivono più in fretta di quanto riusciamo a leggere, e le modifiche si accumulano prima dell’approvazione.",
+            "ja": "エージェントは私たちが読むより速く書くので、変更が承認待ちで溜まっていくんです。",
+            "ko": "에이전트가 우리가 읽는 속도보다 빨리 써서, 변경이 승인 전에 쌓여요.",
+            "pl": "Agenci piszą szybciej, niż nadążamy czytać, i zmiany piętrzą się przed zatwierdzeniem.",
+            "pt-BR": "Os agentes escrevem mais rápido do que conseguimos ler, e as mudanças se acumulam antes da aprovação.",
+            "ru": "Агенты пишут быстрее, чем мы успеваем читать, и изменения копятся перед утверждением.",
+            "uk": "Агенти пишуть швидше, ніж ми встигаємо читати, і зміни накопичуються перед затвердженням.",
+            "vi": "Agent viết nhanh hơn chúng tôi kịp đọc, và các thay đổi dồn ứ trước khi được duyệt."
+          }
         }
       ],
       "sfx": [],
@@ -404,7 +612,20 @@
         {
           "speaker_id": "personalistka_pohovor_claude",
           "text": "A regulátor chce u každé změny vědět, kdo ji schválil.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Und der Regulator will bei jeder Änderung wissen, wer sie freigegeben hat.",
+            "en": "And the regulator wants to know who approved every change.",
+            "fr": "Et le régulateur veut savoir, pour chaque changement, qui l’a validé.",
+            "it": "E il regolatore vuole sapere, per ogni modifica, chi l’ha approvata.",
+            "ja": "それに規制当局は、変更ごとに誰が承認したかを知りたがるんです。",
+            "ko": "그리고 규제 당국은 변경마다 누가 승인했는지 알고 싶어 해요.",
+            "pl": "A regulator chce przy każdej zmianie wiedzieć, kto ją zatwierdził.",
+            "pt-BR": "E o regulador quer saber, em cada mudança, quem aprovou.",
+            "ru": "А регулятор хочет по каждому изменению знать, кто его утвердил.",
+            "uk": "А регулятор хоче щодо кожної зміни знати, хто її затвердив.",
+            "vi": "Và cơ quan quản lý muốn biết ai đã duyệt từng thay đổi."
+          }
         }
       ],
       "sfx": [],
@@ -428,7 +649,20 @@
         {
           "speaker_id": "",
           "text": "„agent zůstává“, „fronta před schválením“, „kdo schválil“",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "„Agent bleibt“, „Warteschlange vor Freigabe“, „wer freigegeben hat“",
+            "en": "“agent stays”, “queue before approval”, “who approved”",
+            "fr": "« l’agent reste », « file d’attente avant validation », « qui a validé »",
+            "it": "«l’agente resta», «coda prima dell’approvazione», «chi ha approvato»",
+            "ja": "「エージェントは残す」「承認待ちの列」「誰が承認したか」",
+            "ko": "“에이전트 유지”, “승인 전 대기열”, “누가 승인했나”",
+            "pl": "„agent zostaje”, „kolejka przed zatwierdzeniem”, „kto zatwierdził”",
+            "pt-BR": "“o agente fica”, “fila antes da aprovação”, “quem aprovou”",
+            "ru": "«агент остаётся», «очередь до утверждения», «кто утвердил»",
+            "uk": "«агент лишається», «черга до затвердження», «хто затвердив»",
+            "vi": "“giữ agent”, “hàng chờ duyệt”, “ai đã duyệt”"
+          }
         }
       ],
       "sfx": [],
@@ -454,7 +688,20 @@
         {
           "speaker_id": "zeptal_pohovor_claude",
           "text": "Pět minut otázek je za námi. Dvacet minut vám ukážu návrh, deset nechám na vaše námitky a posledních pět na doporučení. Sedí to tak?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Fünf Minuten Fragen liegen hinter uns. Zwanzig Minuten zeige ich Ihnen den Entwurf, zehn lasse ich für Ihre Einwände und die letzten fünf für eine Empfehlung. Passt das so?",
+            "en": "Five minutes of questions are behind us. I'll show you the design for twenty, leave ten for your objections and the last five for a recommendation. Does that work?",
+            "fr": "Cinq minutes de questions, c’est fait. Vingt minutes pour vous montrer la proposition, dix pour vos objections et les cinq dernières pour une recommandation. Ça vous va ?",
+            "it": "Cinque minuti di domande sono andati. Venti minuti vi mostro la proposta, dieci li lascio alle vostre obiezioni e gli ultimi cinque a una raccomandazione. Va bene così?",
+            "ja": "質問で5分使いました。20分で設計案をお見せし、10分は皆さんの反論に、最後の5分は提言に充てます。それでいいですか?",
+            "ko": "질문으로 5분 썼습니다. 20분은 설계안을 보여드리고, 10분은 반론에, 마지막 5분은 권고안에 쓰겠습니다. 괜찮으신가요?",
+            "pl": "Pięć minut pytań za nami. Dwadzieścia minut pokażę projekt, dziesięć zostawię na wasze zastrzeżenia, a ostatnie pięć na rekomendację. Pasuje?",
+            "pt-BR": "Cinco minutos de perguntas já foram. Vinte minutos mostro a proposta, dez deixo para as objeções de vocês e os últimos cinco para uma recomendação. Pode ser assim?",
+            "ru": "Пять минут вопросов позади. Двадцать минут покажу проект, десять оставлю на ваши возражения, последние пять — на рекомендацию. Так подходит?",
+            "uk": "П’ять хвилин питань позаду. Двадцять хвилин покажу проєкт, десять залишу на ваші заперечення, останні п’ять — на рекомендацію. Так підходить?",
+            "vi": "Năm phút hỏi đã xong. Hai mươi phút tôi trình bày thiết kế, mười phút để anh chị phản biện, năm phút cuối cho khuyến nghị. Như vậy được không?"
+          }
         }
       ],
       "sfx": [],
@@ -479,7 +726,20 @@
         {
           "speaker_id": "predsedkyne_pohovor_claude",
           "text": "Sedí.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Passt.",
+            "en": "Works for us.",
+            "fr": "Ça nous va.",
+            "it": "Va bene.",
+            "ja": "いいですよ。",
+            "ko": "좋아요.",
+            "pl": "Pasuje.",
+            "pt-BR": "Pode ser.",
+            "ru": "Подходит.",
+            "uk": "Підходить.",
+            "vi": "Được."
+          }
         }
       ],
       "sfx": [],
@@ -500,7 +760,20 @@
         {
           "speaker_id": "",
           "text": "Nápověda: Rozvrh nevisel ani jemu. Řekl si o něj a pověsil ho sám. A na tabuli zatím nenapsal jediné vlastní slovo.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Souffleur: Auch ihm hing kein Zeitplan. Er hat danach gefragt und ihn selbst aufgehängt. Und auf die Tafel hat er bisher kein einziges eigenes Wort geschrieben.",
+            "en": "Prompter: No schedule was posted for him either. He asked for one and put it up himself. And so far he hasn't written a single word of his own on the board.",
+            "fr": "Souffleur : Pour lui non plus, aucun horaire affiché. Il l’a demandé et l’a affiché lui-même. Et il n’a encore écrit au tableau aucun mot à lui.",
+            "it": "Suggeritore: Nemmeno per lui c’era un orario appeso. L’ha chiesto e l’ha appeso da solo. E alla lavagna non ha ancora scritto una sola parola sua.",
+            "ja": "プロンプター:彼にも時間割は貼られていなかった。自分で求めて、自分で貼った。そしてボードにはまだ、自分の言葉を一語も書いていない。",
+            "ko": "프롬프터: 그에게도 시간표는 붙어 있지 않았다. 직접 물어서 스스로 붙였다. 그리고 화이트보드에는 아직 자기 말을 한 마디도 쓰지 않았다.",
+            "pl": "Sufler: Jemu też nikt nie powiesił harmonogramu. Poprosił o niego i powiesił go sam. A na tablicy nie napisał jeszcze ani jednego własnego słowa.",
+            "pt-BR": "Ponto: Para ele também não havia cronograma na parede. Ele pediu e o pendurou sozinho. E no quadro ainda não escreveu uma única palavra sua.",
+            "ru": "Суфлёр: Расписания не висело и для него. Он попросил его и сам повесил. А на доске пока не написал ни одного своего слова.",
+            "uk": "Суфлер: Розкладу не висіло й для нього. Він попросив його і сам повісив. А на дошці поки не написав жодного власного слова.",
+            "vi": "Người nhắc vở: Với anh ấy cũng chẳng có lịch nào treo sẵn. Anh tự hỏi và tự treo lên. Và trên bảng, anh vẫn chưa viết một chữ nào của riêng mình."
+          }
         }
       ],
       "sfx": [],

@@ -1,5 +1,18 @@
 {
   "title": "Vyhlášení",
+  "title_i18n": {
+    "de": "Die Entscheidung",
+    "en": "The Verdict",
+    "fr": "Le verdict",
+    "it": "Il verdetto",
+    "ja": "発表",
+    "ko": "발표",
+    "pl": "Ogłoszenie",
+    "pt-BR": "O veredito",
+    "ru": "Объявление",
+    "uk": "Оголошення",
+    "vi": "Công bố"
+  },
   "panels": [
     {
       "shot": "establishing",
@@ -76,6 +89,19 @@
         {
           "speaker_id": "architekt_pohovor_deepseek",
           "text": "Oba jste technicky zdatní. Oba jste měli dobré nápady. Ale hledali jsme někoho, kdo do týmu přinese zvědavost vůči našemu světu, ne hotové řešení.",
+          "i18n": {
+            "de": "Sie sind beide technisch versiert. Sie hatten beide gute Ideen. Aber wir suchten jemanden, der Neugier auf unsere Welt ins Team bringt, keine fertige Lösung.",
+            "en": "You're both technically strong. You both had good ideas. But we were looking for someone who brings curiosity about our world to the team, not a ready-made solution.",
+            "fr": "Vous êtes tous les deux solides techniquement. Vous avez eu tous les deux de bonnes idées. Mais nous cherchions quelqu'un qui apporte à l'équipe de la curiosité pour notre monde, pas une solution toute faite.",
+            "it": "Siete entrambi tecnicamente validi. Avete avuto entrambi buone idee. Ma cercavamo qualcuno che portasse nel team curiosità per il nostro mondo, non una soluzione già pronta.",
+            "ja": "お二人とも技術力は十分です。どちらも良いアイデアを持っていました。でも私たちが求めていたのは、完成品の答えではなく、私たちの世界への好奇心をチームに持ち込む人です。",
+            "ko": "두 분 다 기술적으로 뛰어나세요. 둘 다 좋은 아이디어도 있었고요. 하지만 저희가 찾은 건 완성된 해답이 아니라, 우리 세계에 대한 호기심을 팀에 가져올 사람이었습니다.",
+            "pl": "Obaj jesteście technicznie mocni. Obaj mieliście dobre pomysły. Ale szukaliśmy kogoś, kto wniesie do zespołu ciekawość naszego świata, a nie gotowe rozwiązanie.",
+            "pt-BR": "Vocês dois são tecnicamente competentes. Os dois tiveram boas ideias. Mas procurávamos alguém que trouxesse ao time curiosidade pelo nosso mundo, não uma solução pronta.",
+            "ru": "Вы оба технически сильны. У обоих были хорошие идеи. Но мы искали того, кто принесёт в команду любопытство к нашему миру, а не готовое решение.",
+            "uk": "Ви обидва технічно сильні. В обох були гарні ідеї. Але ми шукали того, хто принесе в команду цікавість до нашого світу, а не готове рішення.",
+            "vi": "Cả hai anh đều giỏi kỹ thuật. Cả hai đều có ý tưởng hay. Nhưng chúng tôi tìm người mang đến cho team sự tò mò về thế giới của chúng tôi, chứ không phải một giải pháp làm sẵn."
+          },
           "kind": "speech"
         }
       ],
@@ -101,6 +127,19 @@
         {
           "speaker_id": "lead_pohovor_deepseek",
           "text": "NEDO – vy jste přišel s odpovědí na otázku, kterou jste si nepoložil. To je nejčastější důvod, proč lidé v této roli neuspějí.",
+          "i18n": {
+            "de": "NEDO – Sie kamen mit einer Antwort auf eine Frage, die Sie nie gestellt haben. Das ist der häufigste Grund, warum Leute in dieser Rolle scheitern.",
+            "en": "NEDO – you came with an answer to a question you never asked. That's the most common reason people fail in this role.",
+            "fr": "NEDO – vous êtes venu avec la réponse à une question que vous ne vous êtes jamais posée. C'est la raison la plus fréquente d'échec à ce poste.",
+            "it": "NEDO – lei è arrivato con la risposta a una domanda che non si è mai posto. È il motivo più comune per cui si fallisce in questo ruolo.",
+            "ja": "ネド――あなたは、自分で問いもしなかった質問への答えを持ってきた。この役割で人が失敗する一番多い理由です。",
+            "ko": "네도 씨 – 당신은 스스로 던지지도 않은 질문에 대한 답을 들고 왔어요. 이 역할에서 사람들이 실패하는 가장 흔한 이유죠.",
+            "pl": "NEDO – przyszedł pan z odpowiedzią na pytanie, którego pan sobie nie zadał. To najczęstszy powód, dla którego ludzie w tej roli zawodzą.",
+            "pt-BR": "NEDO – você chegou com a resposta para uma pergunta que nunca fez. É o motivo mais comum de as pessoas fracassarem nessa função.",
+            "ru": "НЕДО – вы пришли с ответом на вопрос, который себе не задали. Это самая частая причина, почему люди на этой роли проваливаются.",
+            "uk": "НЕДО – ви прийшли з відповіддю на запитання, якого собі не поставили. Це найчастіша причина, чому люди на цій ролі зазнають невдачі.",
+            "vi": "NEDO – anh đến với câu trả lời cho một câu hỏi anh chưa từng đặt ra. Đó là lý do phổ biến nhất khiến người ta thất bại ở vai trò này."
+          },
           "kind": "speech"
         }
       ],
@@ -126,6 +165,19 @@
         {
           "speaker_id": "architekt_pohovor_deepseek",
           "text": "IDO – vy jste přišel s otázkou. A to je důvod, proč vás bereme.",
+          "i18n": {
+            "de": "IDO – Sie kamen mit einer Frage. Und deshalb nehmen wir Sie.",
+            "en": "IDO – you came with a question. And that's why we're hiring you.",
+            "fr": "IDO – vous êtes venu avec une question. Et c'est pour ça qu'on vous prend.",
+            "it": "IDO – lei è arrivato con una domanda. Ed è per questo che la prendiamo.",
+            "ja": "イド――あなたは質問を持ってきた。だから、あなたを採用します。",
+            "ko": "이도 씨 – 당신은 질문을 들고 왔어요. 그래서 당신을 뽑는 겁니다.",
+            "pl": "IDO – pan przyszedł z pytaniem. I dlatego pana bierzemy.",
+            "pt-BR": "IDO – você chegou com uma pergunta. E é por isso que vamos contratar você.",
+            "ru": "ИДО – вы пришли с вопросом. И поэтому мы берём вас.",
+            "uk": "ІДО – ви прийшли із запитанням. І тому ми беремо вас.",
+            "vi": "IDO – anh đến với một câu hỏi. Và đó là lý do chúng tôi chọn anh."
+          },
           "kind": "speech"
         }
       ],
@@ -152,6 +204,19 @@
         {
           "speaker_id": "hr_pohovor_deepseek",
           "text": "Vítejte v týmu.",
+          "i18n": {
+            "de": "Willkommen im Team.",
+            "en": "Welcome to the team.",
+            "fr": "Bienvenue dans l'équipe.",
+            "it": "Benvenuto nel team.",
+            "ja": "チームへようこそ。",
+            "ko": "팀에 오신 걸 환영합니다.",
+            "pl": "Witamy w zespole.",
+            "pt-BR": "Bem-vindo ao time.",
+            "ru": "Добро пожаловать в команду.",
+            "uk": "Ласкаво просимо до команди.",
+            "vi": "Chào mừng anh vào team."
+          },
           "kind": "speech"
         }
       ],
@@ -214,6 +279,19 @@
         {
           "speaker_id": "ido_pohovor_deepseek",
           "text": "Nebyl jsem lepší inženýr. Byl jsem jen zvědavější. A to je celé.",
+          "i18n": {
+            "de": "Ich war kein besserer Ingenieur. Ich war nur neugieriger. Das ist alles.",
+            "en": "I wasn't the better engineer. I was just more curious. That's all there is to it.",
+            "fr": "Je n'étais pas un meilleur ingénieur. J'étais juste plus curieux. C'est tout.",
+            "it": "Non ero un ingegnere migliore. Ero solo più curioso. Tutto qui.",
+            "ja": "僕の方が優れたエンジニアだったわけじゃない。少し好奇心が強かっただけ。それだけです。",
+            "ko": "제가 더 나은 엔지니어였던 건 아니에요. 그저 더 궁금했을 뿐. 그게 전부예요.",
+            "pl": "Nie byłem lepszym inżynierem. Byłem tylko bardziej ciekawy. I tyle.",
+            "pt-BR": "Eu não era o melhor engenheiro. Só era mais curioso. É só isso.",
+            "ru": "Я не был инженером лучше. Я был просто любопытнее. Вот и всё.",
+            "uk": "Я не був кращим інженером. Я був просто допитливішим. От і все.",
+            "vi": "Tôi không phải kỹ sư giỏi hơn. Tôi chỉ tò mò hơn. Thế thôi."
+          },
           "kind": "speech"
         }
       ],
@@ -234,6 +312,19 @@
         {
           "speaker_id": "",
           "text": "Potlesk.",
+          "i18n": {
+            "de": "Applaus.",
+            "en": "Applause.",
+            "fr": "Applaudissements.",
+            "it": "Applausi.",
+            "ja": "拍手。",
+            "ko": "박수.",
+            "pl": "Oklaski.",
+            "pt-BR": "Aplausos.",
+            "ru": "Аплодисменты.",
+            "uk": "Оплески.",
+            "vi": "Vỗ tay."
+          },
           "kind": "narration"
         }
       ],

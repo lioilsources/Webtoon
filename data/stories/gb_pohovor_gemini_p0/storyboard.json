@@ -1,5 +1,18 @@
 {
   "title": "Jednání I: Rámec a zadání",
+  "title_i18n": {
+    "de": "Akt I: Rahmen und Auftrag",
+    "en": "Act I: Framing and the Brief",
+    "fr": "Acte I : Cadre et cahier des charges",
+    "it": "Atto I: Contesto e incarico",
+    "ja": "第一幕:枠組みと課題",
+    "ko": "제1막: 틀과 과제",
+    "pl": "Akt I: Ramy i zadanie",
+    "pt-BR": "Ato I: Contexto e briefing",
+    "ru": "Действие I: Рамки и задача",
+    "uk": "Дія I: Рамки й завдання",
+    "vi": "Hồi I: Khung và đề bài"
+  },
   "panels": [
     {
       "shot": "establishing",
@@ -36,7 +49,20 @@
         {
           "speaker_id": "",
           "text": "Olinův běh.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Olins Durchlauf.",
+            "en": "Olin's run.",
+            "fr": "La version d'Olin.",
+            "it": "La versione di Olin.",
+            "ja": "オリンの回。",
+            "ko": "올린의 회차.",
+            "pl": "Podejście Olina.",
+            "pt-BR": "A rodada do Olin.",
+            "ru": "Прогон Олина.",
+            "uk": "Прогін Оліна.",
+            "vi": "Lượt của Olin."
+          }
         }
       ],
       "sfx": [],
@@ -81,7 +107,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Takže já to vidím jednoduše – AI adopce je obrovský téma, nedá se to zúžit na jednu krabičku.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Also, ich seh das einfach – KI-Adoption ist ein Riesenthema, das kann man nicht in eine Schublade stecken.",
+            "en": "So the way I see it, it's simple – AI adoption is a huge topic, you can't squeeze it into one box.",
+            "fr": "Moi, je vois ça simplement – l'adoption de l'IA, c'est un sujet énorme, on ne peut pas le réduire à une seule case.",
+            "it": "Allora, io la vedo semplice – l'adozione dell'AI è un tema enorme, non si può ridurre a una scatoletta.",
+            "ja": "僕の見方はシンプルです――AI導入は巨大なテーマで、一つの箱には収まりません。",
+            "ko": "제가 보기엔 간단해요 – AI 도입은 엄청 큰 주제라서, 상자 하나로 좁힐 수가 없어요.",
+            "pl": "Ja to widzę prosto – adopcja AI to ogromny temat, nie da się go zamknąć w jednym pudełku.",
+            "pt-BR": "Então, eu vejo isso de forma simples – adoção de IA é um tema enorme, não dá pra reduzir a uma caixinha.",
+            "ru": "Короче, я вижу это просто – внедрение ИИ огромная тема, её не загонишь в одну коробочку.",
+            "uk": "Тож я бачу це просто – впровадження ШІ величезна тема, її не втиснеш в одну коробочку.",
+            "vi": "Tôi thấy chuyện này đơn giản thôi – áp dụng AI là chủ đề khổng lồ, không gói gọn vào một cái hộp được."
+          }
         }
       ],
       "sfx": [],
@@ -107,7 +146,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Tady mám svoji továrnu, funguje mi lokálně, stavím na tom celé věci a mám to promyšlené do šroubku.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Hier ist meine Fabrik, läuft bei mir lokal, ich baue ganze Sachen darauf und hab's bis zur letzten Schraube durchdacht.",
+            "en": "Here's my factory, it runs locally, I build whole things on it and I've thought it through down to the last screw.",
+            "fr": "Voilà mon usine, elle tourne en local, je construis des projets entiers dessus et j'ai tout pensé jusqu'au dernier boulon.",
+            "it": "Ecco la mia fabbrica, mi gira in locale, ci costruisco cose intere e l'ho pensata fino all'ultima vite.",
+            "ja": "これが僕の工場です。ローカルで動いてて、これで丸ごと作ってるし、ネジ一本まで考え抜いてます。",
+            "ko": "이게 제 공장이에요. 로컬에서 돌아가고, 이걸로 통째로 만들고 있고, 나사 하나까지 다 생각해 뒀어요.",
+            "pl": "Tu mam swoją fabrykę, działa mi lokalnie, buduję na niej całe rzeczy i mam to przemyślane co do śrubki.",
+            "pt-BR": "Aqui está minha fábrica, roda local, eu construo coisas inteiras nela e pensei em tudo até o último parafuso.",
+            "ru": "Вот моя фабрика, работает у меня локально, я строю на ней целые вещи и продумал всё до винтика.",
+            "uk": "Ось моя фабрика, працює в мене локально, я будую на ній цілі речі й продумав усе до гвинтика.",
+            "vi": "Đây là nhà máy của tôi, chạy local, tôi xây cả những thứ hoàn chỉnh trên đó và đã tính kỹ đến từng con ốc."
+          }
         }
       ],
       "sfx": [],
@@ -133,7 +185,20 @@
         {
           "speaker_id": "architekt_pohovor_gemini",
           "text": "Zajímavý. Ale připomeňme si kontext – regulovaný trading, reálné peníze, auditní stopa. Jak tohle sedí na to, co teď řeší naše týmy?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Interessant. Aber erinnern wir uns an den Kontext – regulierter Handel, echtes Geld, Audit-Trail. Wie passt das zu dem, was unsere Teams gerade beschäftigt?",
+            "en": "Interesting. But let's recall the context – regulated trading, real money, an audit trail. How does this fit what our teams are dealing with right now?",
+            "fr": "Intéressant. Mais rappelons le contexte – trading régulé, argent réel, piste d'audit. Comment ça colle à ce que nos équipes traitent en ce moment ?",
+            "it": "Interessante. Ma ricordiamo il contesto – trading regolamentato, soldi veri, audit trail. Come si lega a quello che i nostri team stanno affrontando adesso?",
+            "ja": "面白いですね。でも前提を思い出しましょう――規制下のトレーディング、本物のお金、監査証跡。今うちのチームが抱えている課題とどう噛み合いますか?",
+            "ko": "흥미롭네요. 그런데 맥락을 다시 짚어 보죠 – 규제받는 트레이딩, 진짜 돈, 감사 추적. 이게 지금 우리 팀들이 씨름하는 문제와 어떻게 맞물리죠?",
+            "pl": "Ciekawe. Ale przypomnijmy kontekst – regulowany trading, prawdziwe pieniądze, ślad audytowy. Jak to się ma do tego, z czym teraz mierzą się nasze zespoły?",
+            "pt-BR": "Interessante. Mas vamos lembrar o contexto – trading regulado, dinheiro de verdade, trilha de auditoria. Como isso se encaixa no que nossos times estão resolvendo agora?",
+            "ru": "Интересно. Но давайте вспомним контекст – регулируемый трейдинг, реальные деньги, аудиторский след. Как это ложится на то, чем сейчас заняты наши команды?",
+            "uk": "Цікаво. Але згадаймо контекст – регульований трейдинг, реальні гроші, аудиторський слід. Як це лягає на те, чим зараз переймаються наші команди?",
+            "vi": "Thú vị đấy. Nhưng hãy nhớ bối cảnh – trading có quản lý, tiền thật, dấu vết kiểm toán. Cái này khớp thế nào với những gì các team của chúng tôi đang giải quyết?"
+          }
         }
       ],
       "sfx": [],
@@ -159,7 +224,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "No já to beru jako svojí prezentaci a cross-team pozici, tak ukazuju, jak to má vypadat správně.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Na ja, ich seh das als meine Präsentation und eine Cross-Team-Position, also zeig ich, wie es richtig aussehen soll.",
+            "en": "Well, I treat this as my presentation and a cross-team role, so I'm showing how it should look done right.",
+            "fr": "Bah, je le prends comme ma présentation et un poste cross-team, donc je montre à quoi ça doit ressembler quand c'est bien fait.",
+            "it": "Beh, la prendo come la mia presentazione e una posizione cross-team, quindi mostro come dovrebbe essere fatto bene.",
+            "ja": "いや、これは僕のプレゼンで、チーム横断のポジションだと思ってるので、正しい形を見せてるんです。",
+            "ko": "음, 전 이걸 제 프레젠테이션이자 크로스팀 포지션으로 보거든요. 그래서 제대로 하면 어떤 모습인지 보여 드리는 거예요.",
+            "pl": "No ja to traktuję jako swoją prezentację i stanowisko cross-team, więc pokazuję, jak to powinno wyglądać porządnie.",
+            "pt-BR": "Bom, eu encaro isso como minha apresentação e uma posição cross-team, então tô mostrando como deve ser feito do jeito certo.",
+            "ru": "Ну, я воспринимаю это как свою презентацию и кросс-командную позицию, поэтому показываю, как это должно выглядеть правильно.",
+            "uk": "Ну, я сприймаю це як свою презентацію і кроскомандну позицію, тож показую, як це має виглядати правильно.",
+            "vi": "À, tôi coi đây là bài trình bày của mình và một vị trí cross-team, nên tôi cho thấy làm đúng thì trông thế nào."
+          }
         }
       ],
       "sfx": [],
@@ -184,7 +262,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Vlastně ani nevidím důvod se vracet k tomu, co už je, když chceme postavit továrnu.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Eigentlich seh ich gar keinen Grund, auf das Bestehende zurückzukommen, wenn wir eine Fabrik bauen wollen.",
+            "en": "Honestly, I don't even see a reason to go back to what already exists when we want to build a factory.",
+            "fr": "En fait, je ne vois même pas pourquoi revenir à l'existant si on veut construire une usine.",
+            "it": "In realtà non vedo nemmeno il motivo di tornare a quello che c'è già, se vogliamo costruire una fabbrica.",
+            "ja": "正直、工場を建てたいなら、既存のものに戻る理由すら見当たりません。",
+            "ko": "사실 공장을 지으려는 마당에 이미 있는 걸 다시 볼 이유도 모르겠어요.",
+            "pl": "Właściwie nie widzę nawet powodu, żeby wracać do tego, co już jest, skoro chcemy zbudować fabrykę.",
+            "pt-BR": "Na real, nem vejo motivo pra voltar ao que já existe, se a gente quer construir uma fábrica.",
+            "ru": "Вообще-то я даже не вижу смысла возвращаться к тому, что уже есть, если мы хотим построить фабрику.",
+            "uk": "Власне, я навіть не бачу сенсу повертатися до того, що вже є, коли ми хочемо збудувати фабрику.",
+            "vi": "Thật ra tôi chẳng thấy lý do gì phải quay lại cái đang có, khi mình muốn xây một nhà máy."
+          }
         }
       ],
       "sfx": [],
@@ -236,7 +327,20 @@
         {
           "speaker_id": "",
           "text": "Karlův běh.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Karels Durchlauf.",
+            "en": "Karel's run.",
+            "fr": "La version de Karel.",
+            "it": "La versione di Karel.",
+            "ja": "カレルの回。",
+            "ko": "카렐의 회차.",
+            "pl": "Podejście Karla.",
+            "pt-BR": "A rodada do Karel.",
+            "ru": "Прогон Карела.",
+            "uk": "Прогін Карела.",
+            "vi": "Lượt của Karel."
+          }
         }
       ],
       "sfx": [],
@@ -262,7 +366,20 @@
         {
           "speaker_id": "karel_pohovor_gemini",
           "text": "Díky. Než půjdu do detailu, chci si ověřit jednu věc: zadání mluví o tom, že jsem měsíc poslouchal lidi od tradingu přes compliance až po ops.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Danke. Bevor ich ins Detail gehe, will ich eins klären: Laut Aufgabe habe ich einen Monat lang Leuten zugehört – von Trading über Compliance bis Ops.",
+            "en": "Thanks. Before I go into detail, I want to check one thing: the brief says I spent a month listening to people from trading through compliance to ops.",
+            "fr": "Merci. Avant d'entrer dans le détail, je veux vérifier une chose : le brief dit que j'ai passé un mois à écouter les gens, du trading à la compliance jusqu'aux ops.",
+            "it": "Grazie. Prima di entrare nel dettaglio, voglio verificare una cosa: l'incarico dice che ho passato un mese ad ascoltare le persone, dal trading alla compliance fino agli ops.",
+            "ja": "ありがとうございます。詳細の前に一つ確認させてください。課題では、僕が一か月かけてトレーディングからコンプライアンス、opsまで皆さんの話を聞いたことになっていますね。",
+            "ko": "감사합니다. 자세히 들어가기 전에 하나 확인할게요. 과제에는 제가 한 달 동안 트레이딩부터 컴플라이언스, ops까지 사람들 얘기를 들었다고 돼 있죠.",
+            "pl": "Dzięki. Zanim wejdę w szczegóły, chcę sprawdzić jedną rzecz: zadanie mówi, że przez miesiąc słuchałem ludzi – od tradingu przez compliance po ops.",
+            "pt-BR": "Obrigado. Antes de entrar nos detalhes, quero checar uma coisa: o briefing diz que passei um mês ouvindo o pessoal, do trading ao compliance até ops.",
+            "ru": "Спасибо. Прежде чем вдаваться в детали, хочу уточнить одно: по заданию я месяц слушал людей – от трейдинга через комплаенс до ops.",
+            "uk": "Дякую. Перш ніж іти в деталі, хочу уточнити одне: за завданням я місяць слухав людей – від трейдингу через комплаєнс до ops.",
+            "vi": "Cảm ơn. Trước khi đi vào chi tiết, tôi muốn xác nhận một điều: đề bài nói tôi đã dành một tháng lắng nghe mọi người, từ trading, compliance đến ops."
+          }
         }
       ],
       "sfx": [],
@@ -288,7 +405,20 @@
         {
           "speaker_id": "karel_pohovor_gemini",
           "text": "Chci navrhnout továrnu, která jim pomůže, aniž by rozbila order handling nebo audit. Souhlasí tenhle fokus?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Ich will eine Fabrik entwerfen, die ihnen hilft, ohne Order-Handling oder Audit zu zerschießen. Passt dieser Fokus?",
+            "en": "I want to design a factory that helps them without breaking order handling or the audit. Is that the right focus?",
+            "fr": "Je veux concevoir une usine qui les aide sans casser l'order handling ni l'audit. Ce focus vous convient ?",
+            "it": "Voglio progettare una fabbrica che li aiuti senza rompere l'order handling o l'audit. Questo focus vi torna?",
+            "ja": "注文処理や監査を壊さずに、彼らの役に立つ工場を設計したいんです。この焦点で合っていますか?",
+            "ko": "주문 처리나 감사를 망가뜨리지 않으면서 그분들을 돕는 공장을 설계하고 싶어요. 이 초점이 맞을까요?",
+            "pl": "Chcę zaprojektować fabrykę, która im pomoże, nie psując order handlingu ani audytu. Czy ten fokus się zgadza?",
+            "pt-BR": "Quero projetar uma fábrica que ajude essa galera sem quebrar o order handling nem a auditoria. Esse foco faz sentido?",
+            "ru": "Я хочу спроектировать фабрику, которая им поможет и не сломает order handling или аудит. Этот фокус верный?",
+            "uk": "Я хочу спроєктувати фабрику, яка їм допоможе й не зламає order handling чи аудит. Цей фокус правильний?",
+            "vi": "Tôi muốn thiết kế một nhà máy giúp được họ mà không phá vỡ order handling hay audit. Trọng tâm này đúng chứ?"
+          }
         }
       ],
       "sfx": [],
@@ -314,7 +444,20 @@
         {
           "speaker_id": "compliance_pohovor_gemini",
           "text": "Přesně tak. Nejvíc nás pálí důvěra seniorů a bezpečnost změn.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Genau. Am dringendsten sind das Vertrauen der Seniors und sichere Änderungen.",
+            "en": "Exactly. What burns us most is trust from the seniors and the safety of changes.",
+            "fr": "Exactement. Ce qui nous brûle le plus, c'est la confiance des seniors et la sécurité des changements.",
+            "it": "Esatto. Quello che ci brucia di più è la fiducia dei senior e la sicurezza delle modifiche.",
+            "ja": "その通りです。一番の悩みはシニアの信頼と、変更の安全性です。",
+            "ko": "바로 그거예요. 가장 급한 건 시니어들의 신뢰와 변경의 안전성이에요.",
+            "pl": "Dokładnie. Najbardziej pali nas zaufanie seniorów i bezpieczeństwo zmian.",
+            "pt-BR": "Exatamente. O que mais pega pra gente é a confiança dos seniores e a segurança das mudanças.",
+            "ru": "Именно. Больнее всего для нас – доверие сеньоров и безопасность изменений.",
+            "uk": "Саме так. Найболючіше для нас – довіра сеньйорів і безпека змін.",
+            "vi": "Chính xác. Điều nóng nhất với chúng tôi là niềm tin của các senior và độ an toàn của thay đổi."
+          }
         }
       ],
       "sfx": [],
@@ -340,7 +483,20 @@
         {
           "speaker_id": "karel_pohovor_gemini",
           "text": "Super, tak ukážu jen dva pilíře do hloubky – bezpečné hranice a adopci – a zbytek nechám na diskuzi.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Super, dann zeige ich nur zwei Säulen in der Tiefe – sichere Grenzen und Adoption – und lasse den Rest für die Diskussion.",
+            "en": "Great, then I'll show just two pillars in depth – safe boundaries and adoption – and leave the rest for discussion.",
+            "fr": "Super, alors je ne montre que deux piliers en profondeur – des limites sûres et l'adoption – et je laisse le reste pour la discussion.",
+            "it": "Perfetto, allora mostro solo due pilastri in profondità – confini sicuri e adozione – e lascio il resto alla discussione.",
+            "ja": "いいですね。では二本の柱だけ深掘りします――安全な境界と導入です。残りは議論に回しましょう。",
+            "ko": "좋아요, 그럼 두 기둥만 깊이 보여 드릴게요 – 안전한 경계와 도입 – 나머지는 토론으로 남기고요.",
+            "pl": "Super, to pokażę tylko dwa filary w głąb – bezpieczne granice i adopcję – a resztę zostawię na dyskusję.",
+            "pt-BR": "Ótimo, então vou mostrar só dois pilares a fundo – limites seguros e adoção – e deixo o resto pra discussão.",
+            "ru": "Отлично, тогда покажу подробно только две опоры – безопасные границы и внедрение, – а остальное оставлю для обсуждения.",
+            "uk": "Чудово, тоді покажу глибоко лише дві опори – безпечні межі та впровадження, – а решту залишу для обговорення.",
+            "vi": "Tuyệt, vậy tôi chỉ đi sâu vào hai trụ cột – ranh giới an toàn và việc áp dụng – phần còn lại để thảo luận."
+          }
         }
       ],
       "sfx": [],

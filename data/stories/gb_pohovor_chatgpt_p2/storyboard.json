@@ -1,5 +1,18 @@
 {
   "title": "II. dějství: Lidé",
+  "title_i18n": {
+    "de": "2. Akt: Menschen",
+    "en": "Act II: People",
+    "fr": "Acte II : Les gens",
+    "it": "Atto II: Le persone",
+    "ja": "第二幕:人",
+    "ko": "제2막: 사람들",
+    "pl": "Akt II: Ludzie",
+    "pt-BR": "Ato II: Pessoas",
+    "ru": "Действие II: Люди",
+    "uk": "Дія II: Люди",
+    "vi": "Hồi II: Con người"
+  },
   "panels": [
     {
       "shot": "establishing",
@@ -37,11 +50,37 @@
         {
           "speaker_id": "hr_pohovor_chatgpt",
           "text": "V zadání máme sedm různých uživatelů. Skeptického seniorního inženýra, nadšeného early adoptera, team leada, platform inženýra, compliance a další.",
+          "i18n": {
+            "de": "In der Aufgabe gibt es sieben verschiedene Nutzer. Den skeptischen Senior Engineer, den begeisterten Early Adopter, den Team Lead, den Platform Engineer, Compliance und weitere.",
+            "en": "The brief has seven different users. A skeptical senior engineer, an enthusiastic early adopter, a team lead, a platform engineer, compliance and others.",
+            "fr": "Le sujet compte sept utilisateurs différents. Un ingénieur senior sceptique, un early adopter enthousiaste, un team lead, un platform engineer, la compliance, et d'autres.",
+            "it": "Nel compito ci sono sette utenti diversi. L'ingegnere senior scettico, l'early adopter entusiasta, il team lead, il platform engineer, la compliance e altri.",
+            "ja": "課題には七種類のユーザーがいます。懐疑的なシニアエンジニア、熱心なアーリーアダプター、チームリード、プラットフォームエンジニア、コンプライアンス、ほか。",
+            "ko": "과제에는 일곱 유형의 사용자가 있습니다. 회의적인 시니어 엔지니어, 열성적인 얼리 어답터, 팀 리드, 플랫폼 엔지니어, 컴플라이언스 등등.",
+            "pl": "W zadaniu mamy siedmiu różnych użytkowników. Sceptycznego seniora, entuzjastycznego early adoptera, team leada, platform engineera, compliance i innych.",
+            "pt-BR": "Na tarefa temos sete usuários diferentes. O engenheiro sênior cético, o early adopter empolgado, o team lead, o platform engineer, o compliance e outros.",
+            "ru": "В задании семь разных пользователей. Скептичный senior-инженер, восторженный early adopter, тимлид, platform-инженер, compliance и другие.",
+            "uk": "У завданні сім різних користувачів. Скептичний senior-інженер, захоплений early adopter, тимлід, platform-інженер, compliance та інші.",
+            "vi": "Đề bài có bảy kiểu người dùng. Kỹ sư senior hoài nghi, early adopter hăng hái, team lead, platform engineer, compliance và những người khác."
+          },
           "kind": "speech"
         },
         {
           "speaker_id": "hr_pohovor_chatgpt",
           "text": "Jak je získáte na svou stranu?",
+          "i18n": {
+            "de": "Wie gewinnen Sie sie für sich?",
+            "en": "How will you win them over?",
+            "fr": "Comment les rallierez-vous à votre cause ?",
+            "it": "Come li porterà dalla sua parte?",
+            "ja": "どうやって彼らを味方につけますか?",
+            "ko": "그들을 어떻게 당신 편으로 만들겠습니까?",
+            "pl": "Jak pan ich przekona do siebie?",
+            "pt-BR": "Como você vai conquistá-los?",
+            "ru": "Как вы привлечёте их на свою сторону?",
+            "uk": "Як ви переконаєте їх стати на ваш бік?",
+            "vi": "Anh sẽ kéo họ về phía mình thế nào?"
+          },
           "kind": "speech"
         }
       ],
@@ -67,6 +106,19 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "To je podle mě především otázka otevřené komunikace. Tým se nesmí bát zeptat, když něco nejde. Musí existovat sdílení know-how a transparentnost.",
+          "i18n": {
+            "de": "Das ist für mich vor allem eine Frage offener Kommunikation. Das Team darf keine Angst haben zu fragen, wenn etwas nicht klappt. Es braucht Know-how-Austausch und Transparenz.",
+            "en": "To me it's mainly a matter of open communication. The team mustn't be afraid to ask when something doesn't work. There has to be know-how sharing and transparency.",
+            "fr": "Pour moi, c'est avant tout une question de communication ouverte. L'équipe ne doit pas avoir peur de demander quand ça coince. Il faut du partage de savoir-faire et de la transparence.",
+            "it": "Per me è soprattutto una questione di comunicazione aperta. Il team non deve aver paura di chiedere quando qualcosa non va. Servono condivisione del know-how e trasparenza.",
+            "ja": "私の考えでは、それは何よりオープンなコミュニケーションの問題です。うまくいかないときにチームが聞くのを恐れてはいけない。ノウハウの共有と透明性が必要です。",
+            "ko": "제 생각엔 무엇보다 열린 소통의 문제입니다. 뭔가 안 될 때 팀이 묻기를 두려워하면 안 됩니다. 노하우 공유와 투명성이 있어야죠.",
+            "pl": "Moim zdaniem to przede wszystkim kwestia otwartej komunikacji. Zespół nie może bać się pytać, gdy coś nie działa. Musi być dzielenie się know-how i przejrzystość.",
+            "pt-BR": "Para mim, é antes de tudo uma questão de comunicação aberta. O time não pode ter medo de perguntar quando algo não funciona. Precisa haver troca de know-how e transparência.",
+            "ru": "По-моему, это прежде всего вопрос открытой коммуникации. Команда не должна бояться спросить, если что-то не получается. Нужен обмен know-how и прозрачность.",
+            "uk": "На мою думку, це насамперед питання відкритої комунікації. Команда не має боятися спитати, коли щось не виходить. Потрібні обмін know-how і прозорість.",
+            "vi": "Theo tôi, đó trước hết là chuyện giao tiếp cởi mở. Đội ngũ không được ngại hỏi khi có gì đó không chạy. Phải có chia sẻ know-how và minh bạch."
+          },
           "kind": "speech"
         }
       ],
@@ -92,6 +144,19 @@
         {
           "speaker_id": "hr_pohovor_chatgpt",
           "text": "A co když seniorní inženýr nechce AI používat?",
+          "i18n": {
+            "de": "Und wenn der Senior Engineer keine KI nutzen will?",
+            "en": "And what if the senior engineer doesn't want to use AI?",
+            "fr": "Et si l'ingénieur senior ne veut pas utiliser l'IA ?",
+            "it": "E se l'ingegnere senior non vuole usare l'IA?",
+            "ja": "では、シニアエンジニアがAIを使いたがらなかったら?",
+            "ko": "그럼 시니어 엔지니어가 AI를 쓰기 싫어하면요?",
+            "pl": "A jeśli senior nie chce używać AI?",
+            "pt-BR": "E se o engenheiro sênior não quiser usar IA?",
+            "ru": "А если senior-инженер не хочет пользоваться AI?",
+            "uk": "А якщо senior-інженер не хоче користуватися AI?",
+            "vi": "Thế nếu kỹ sư senior không muốn dùng AI thì sao?"
+          },
           "kind": "speech"
         }
       ],
@@ -117,6 +182,19 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Tak ho nemůžete nutit. Musí vidět přínos.",
+          "i18n": {
+            "de": "Dann kann man ihn nicht zwingen. Er muss den Nutzen sehen.",
+            "en": "Then you can't force him. He has to see the benefit.",
+            "fr": "Alors on ne peut pas le forcer. Il doit en voir l'intérêt.",
+            "it": "Allora non lo si può obbligare. Deve vederne il beneficio.",
+            "ja": "なら強制はできません。メリットを実感してもらわないと。",
+            "ko": "그럼 강요할 순 없죠. 이점을 직접 봐야 합니다.",
+            "pl": "To nie można go zmuszać. Musi zobaczyć korzyść.",
+            "pt-BR": "Então não dá para obrigá-lo. Ele precisa ver o benefício.",
+            "ru": "Тогда его нельзя заставлять. Он должен увидеть пользу.",
+            "uk": "Тоді його не можна змушувати. Він має побачити користь.",
+            "vi": "Thì không thể ép anh ta. Anh ta phải thấy được lợi ích."
+          },
           "kind": "speech"
         }
       ],
@@ -142,6 +220,19 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Já mám třeba servisáka, který teď sám vajbí. Není to programátor, ale s AI si dokáže vytvořit nástroje, které potřebuje.",
+          "i18n": {
+            "de": "Ich habe zum Beispiel einen Servicetechniker, der jetzt selbst vibe-codet. Er ist kein Programmierer, aber mit KI baut er sich die Tools, die er braucht.",
+            "en": "I've got a service tech, for example, who now vibe-codes on his own. He's not a programmer, but with AI he can build the tools he needs.",
+            "fr": "Moi, par exemple, j'ai un technicien de maintenance qui fait du vibe coding tout seul. Ce n'est pas un développeur, mais avec l'IA il se crée les outils dont il a besoin.",
+            "it": "Io, per esempio, ho un tecnico dell'assistenza che ora fa vibe coding da solo. Non è un programmatore, ma con l'IA si crea gli strumenti che gli servono.",
+            "ja": "たとえばうちには、今では自分でバイブコーディングしている修理担当がいます。プログラマーじゃないのに、AIで必要なツールを自分で作れるんです。",
+            "ko": "예를 들어 저희 수리 기사 한 명은 이제 혼자 바이브 코딩을 해요. 프로그래머가 아닌데도 AI로 필요한 도구를 직접 만들죠.",
+            "pl": "Ja na przykład mam serwisanta, który teraz sam vibe-koduje. Nie jest programistą, ale z AI potrafi zrobić sobie narzędzia, których potrzebuje.",
+            "pt-BR": "Eu, por exemplo, tenho um técnico de manutenção que agora faz vibe coding sozinho. Ele não é programador, mas com IA consegue criar as ferramentas de que precisa.",
+            "ru": "У меня вот есть сервисный техник, который теперь сам вайб-кодит. Он не программист, но с AI делает себе нужные инструменты.",
+            "uk": "У мене от є сервісний технік, який тепер сам вайб-кодить. Він не програміст, але з AI робить собі потрібні інструменти.",
+            "vi": "Tôi chẳng hạn có một anh thợ bảo trì giờ tự vibe code. Anh ấy không phải lập trình viên, nhưng với AI vẫn tự làm được công cụ mình cần."
+          },
           "kind": "speech"
         }
       ],
@@ -167,6 +258,19 @@
         {
           "speaker_id": "hr_pohovor_chatgpt",
           "text": "To je zajímavé. Jak byste podobnou zkušenost přenesl do prostředí legal nebo HR?",
+          "i18n": {
+            "de": "Interessant. Wie würden Sie so eine Erfahrung auf Legal oder HR übertragen?",
+            "en": "That's interesting. How would you carry that kind of experience over to legal or HR?",
+            "fr": "Intéressant. Comment transposeriez-vous ce genre d'expérience au juridique ou aux RH ?",
+            "it": "Interessante. Come trasferirebbe un'esperienza simile all'ufficio legale o all'HR?",
+            "ja": "興味深いですね。そうした経験を法務や人事にどう移しますか?",
+            "ko": "흥미롭네요. 그런 경험을 법무나 HR 쪽으로는 어떻게 옮기시겠어요?",
+            "pl": "Ciekawe. Jak przeniósłby pan takie doświadczenie do działu prawnego albo HR?",
+            "pt-BR": "Interessante. Como você levaria essa experiência para o jurídico ou o RH?",
+            "ru": "Интересно. Как бы вы перенесли такой опыт в legal или HR?",
+            "uk": "Цікаво. Як би ви перенесли такий досвід у legal чи HR?",
+            "vi": "Thú vị đấy. Anh sẽ đưa trải nghiệm như vậy sang bộ phận pháp chế hay nhân sự thế nào?"
+          },
           "kind": "speech"
         }
       ],
@@ -192,6 +296,19 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Právě tak, že jim umožníte používat AI. Nesmíte jim stavět překážky.",
+          "i18n": {
+            "de": "Genau so: indem man sie KI nutzen lässt. Man darf ihnen keine Steine in den Weg legen.",
+            "en": "Exactly that way: by letting them use AI. You mustn't put obstacles in their way.",
+            "fr": "Justement en leur permettant d'utiliser l'IA. Il ne faut pas leur mettre de bâtons dans les roues.",
+            "it": "Proprio permettendo loro di usare l'IA. Non bisogna metter loro i bastoni tra le ruote.",
+            "ja": "まさに、AIを使えるようにすることです。障害を作ってはいけません。",
+            "ko": "바로 AI를 쓸 수 있게 해 주는 거죠. 걸림돌을 만들면 안 됩니다.",
+            "pl": "Właśnie tak, że pozwoli im się używać AI. Nie można rzucać im kłód pod nogi.",
+            "pt-BR": "Justamente deixando eles usarem IA. Não se pode criar obstáculos para eles.",
+            "ru": "Именно так: дать им пользоваться AI. Нельзя ставить им препоны.",
+            "uk": "Саме так: дати їм користуватися AI. Не можна ставити їм перепон.",
+            "vi": "Chính là cho họ dùng AI. Không được dựng rào cản cho họ."
+          },
           "kind": "speech"
         }
       ],
@@ -217,6 +334,19 @@
         {
           "speaker_id": "hr_pohovor_chatgpt",
           "text": "A jak zajistíte, aby nevznikaly nekontrolované aplikace s přístupem k citlivým datům?",
+          "i18n": {
+            "de": "Und wie stellen Sie sicher, dass keine unkontrollierten Apps mit Zugriff auf sensible Daten entstehen?",
+            "en": "And how will you make sure no uncontrolled apps with access to sensitive data spring up?",
+            "fr": "Et comment éviterez-vous que naissent des applications incontrôlées ayant accès à des données sensibles ?",
+            "it": "E come eviterà che nascano applicazioni incontrollate con accesso a dati sensibili?",
+            "ja": "では、機密データにアクセスできる野良アプリが生まれないよう、どう担保しますか?",
+            "ko": "그럼 민감한 데이터에 접근하는 통제 안 된 앱이 생기지 않게 어떻게 하시겠어요?",
+            "pl": "A jak zapewni pan, żeby nie powstawały niekontrolowane aplikacje z dostępem do wrażliwych danych?",
+            "pt-BR": "E como você vai garantir que não surjam aplicativos sem controle com acesso a dados sensíveis?",
+            "ru": "А как вы обеспечите, чтобы не появлялись неконтролируемые приложения с доступом к чувствительным данным?",
+            "uk": "А як ви забезпечите, щоб не з'являлися неконтрольовані застосунки з доступом до чутливих даних?",
+            "vi": "Còn làm sao anh đảm bảo không mọc ra những ứng dụng mất kiểm soát truy cập dữ liệu nhạy cảm?"
+          },
           "kind": "speech"
         }
       ],
@@ -242,6 +372,19 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Tak samozřejmě bezpečnost. Ale nesmíme adopci zabít byrokracií.",
+          "i18n": {
+            "de": "Na ja, Sicherheit natürlich. Aber wir dürfen die Adoption nicht mit Bürokratie abwürgen.",
+            "en": "Well, security, of course. But we mustn't kill adoption with bureaucracy.",
+            "fr": "Eh bien, la sécurité, évidemment. Mais il ne faut pas tuer l'adoption sous la bureaucratie.",
+            "it": "Be', la sicurezza, ovviamente. Ma non dobbiamo uccidere l'adozione con la burocrazia.",
+            "ja": "それはもちろんセキュリティです。でも、官僚主義で導入を潰してはいけません。",
+            "ko": "그야 물론 보안이죠. 하지만 관료주의로 도입을 죽이면 안 됩니다.",
+            "pl": "No, oczywiście bezpieczeństwo. Ale nie możemy zabić adopcji biurokracją.",
+            "pt-BR": "Bom, segurança, claro. Mas não podemos matar a adoção com burocracia.",
+            "ru": "Ну, безопасность, конечно. Но нельзя убить внедрение бюрократией.",
+            "uk": "Ну, безпека, звісно. Але не можна вбити впровадження бюрократією.",
+            "vi": "Thì đương nhiên là bảo mật. Nhưng không được giết chết việc áp dụng bằng thủ tục giấy tờ."
+          },
           "kind": "speech"
         }
       ],
@@ -286,6 +429,19 @@
         {
           "speaker_id": "architekt_pohovor_chatgpt",
           "text": "Adame?",
+          "i18n": {
+            "de": "Adam?",
+            "en": "Adam?",
+            "fr": "Adam ?",
+            "it": "Adam?",
+            "ja": "アダムさん?",
+            "ko": "아담 씨?",
+            "pl": "Panie Adamie?",
+            "pt-BR": "Adam?",
+            "ru": "Адам?",
+            "uk": "Адаме?",
+            "vi": "Anh Adam?"
+          },
           "kind": "speech"
         }
       ],
@@ -311,6 +467,19 @@
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "Nezačal bych školením všech zaměstnanců. Nejdřív bych zjistil, co konkrétně potřebují dělat.",
+          "i18n": {
+            "de": "Ich würde nicht damit anfangen, alle Mitarbeitenden zu schulen. Zuerst würde ich herausfinden, was sie konkret tun müssen.",
+            "en": "I wouldn't start by training every employee. First I'd find out what exactly they need to do.",
+            "fr": "Je ne commencerais pas par former tous les employés. D'abord, je découvrirais ce qu'ils ont concrètement besoin de faire.",
+            "it": "Non comincerei formando tutti i dipendenti. Prima scoprirei cosa devono fare concretamente.",
+            "ja": "全社員の研修からは始めません。まず、具体的に何をする必要があるのかを調べます。",
+            "ko": "전 직원 교육부터 시작하진 않겠습니다. 먼저 구체적으로 무엇을 해야 하는지 알아보겠습니다.",
+            "pl": "Nie zacząłbym od szkolenia wszystkich pracowników. Najpierw sprawdziłbym, co konkretnie muszą robić.",
+            "pt-BR": "Eu não começaria treinando todos os funcionários. Primeiro descobriria o que exatamente eles precisam fazer.",
+            "ru": "Я бы не начинал с обучения всех сотрудников. Сначала выяснил бы, что конкретно им нужно делать.",
+            "uk": "Я б не починав із навчання всіх працівників. Спершу з'ясував би, що конкретно їм треба робити.",
+            "vi": "Tôi sẽ không bắt đầu bằng việc đào tạo toàn bộ nhân viên. Trước hết tôi sẽ tìm hiểu cụ thể họ cần làm gì."
+          },
           "kind": "speech"
         }
       ],
@@ -336,6 +505,19 @@
         {
           "speaker_id": "hr_pohovor_chatgpt",
           "text": "Jak?",
+          "i18n": {
+            "de": "Wie?",
+            "en": "How?",
+            "fr": "Comment ?",
+            "it": "Come?",
+            "ja": "どうやって?",
+            "ko": "어떻게요?",
+            "pl": "Jak?",
+            "pt-BR": "Como?",
+            "ru": "Как?",
+            "uk": "Як?",
+            "vi": "Bằng cách nào?"
+          },
           "kind": "speech"
         }
       ],
@@ -361,6 +543,19 @@
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "Udělal bych rozhovory s několika lidmi z engineeringu, legal a operations. U každého bych hledal konkrétní úlohu, její riziko a současný způsob práce.",
+          "i18n": {
+            "de": "Ich würde Gespräche mit ein paar Leuten aus Engineering, Legal und Operations führen. Bei jedem würde ich eine konkrete Aufgabe suchen, ihr Risiko und die heutige Arbeitsweise.",
+            "en": "I'd interview a few people from engineering, legal and operations. For each, I'd look for a concrete task, its risk, and how they work today.",
+            "fr": "Je mènerais des entretiens avec quelques personnes de l'engineering, du juridique et des opérations. Pour chacune, je chercherais une tâche concrète, son risque et la façon actuelle de travailler.",
+            "it": "Farei colloqui con alcune persone di engineering, legal e operations. Per ognuna cercherei un compito concreto, il suo rischio e l'attuale modo di lavorare.",
+            "ja": "エンジニアリング、法務、オペレーションの何人かに話を聞きます。それぞれ具体的な作業、そのリスク、今のやり方を探ります。",
+            "ko": "엔지니어링, 법무, 운영 쪽 몇 사람과 인터뷰를 하겠습니다. 각자에게서 구체적인 업무, 그 위험, 지금의 작업 방식을 찾아보겠습니다.",
+            "pl": "Porozmawiałbym z kilkoma osobami z engineeringu, działu prawnego i operations. U każdej szukałbym konkretnego zadania, jego ryzyka i obecnego sposobu pracy.",
+            "pt-BR": "Eu faria entrevistas com algumas pessoas de engenharia, jurídico e operações. Em cada uma, procuraria uma tarefa concreta, o risco dela e o jeito atual de trabalhar.",
+            "ru": "Я бы поговорил с несколькими людьми из engineering, legal и operations. У каждого искал бы конкретную задачу, её риск и нынешний способ работы.",
+            "uk": "Я б поговорив із кількома людьми з engineering, legal та operations. У кожного шукав би конкретне завдання, його ризик і теперішній спосіб роботи.",
+            "vi": "Tôi sẽ phỏng vấn vài người bên engineering, pháp chế và vận hành. Với mỗi người, tôi tìm một công việc cụ thể, rủi ro của nó và cách họ đang làm hiện nay."
+          },
           "kind": "speech"
         }
       ],
@@ -386,6 +581,19 @@
         {
           "speaker_id": "hr_pohovor_chatgpt",
           "text": "A co ten skeptický seniorní inženýr?",
+          "i18n": {
+            "de": "Und der skeptische Senior Engineer?",
+            "en": "And the skeptical senior engineer?",
+            "fr": "Et l'ingénieur senior sceptique ?",
+            "it": "E l'ingegnere senior scettico?",
+            "ja": "では、懐疑的なシニアエンジニアは?",
+            "ko": "그럼 그 회의적인 시니어 엔지니어는요?",
+            "pl": "A ten sceptyczny senior?",
+            "pt-BR": "E o engenheiro sênior cético?",
+            "ru": "А тот скептичный senior-инженер?",
+            "uk": "А той скептичний senior-інженер?",
+            "vi": "Còn anh kỹ sư senior hoài nghi kia?"
+          },
           "kind": "speech"
         }
       ],
@@ -411,6 +619,19 @@
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "Neříkal bych mu, že musí používat AI. Zeptal bych se ho, co mu na agentickém kódu vadí.",
+          "i18n": {
+            "de": "Ich würde ihm nicht sagen, dass er KI nutzen muss. Ich würde ihn fragen, was ihn an agentischem Code stört.",
+            "en": "I wouldn't tell him he has to use AI. I'd ask him what bothers him about agentic code.",
+            "fr": "Je ne lui dirais pas qu'il doit utiliser l'IA. Je lui demanderais ce qui le gêne dans le code agentique.",
+            "it": "Non gli direi che deve usare l'IA. Gli chiederei cosa non gli piace del codice agentico.",
+            "ja": "AIを使えとは言いません。エージェントが書くコードの何が気に入らないのかを聞きます。",
+            "ko": "AI를 써야 한다고 말하진 않겠습니다. 에이전트가 짠 코드의 뭐가 거슬리는지 물어보겠습니다.",
+            "pl": "Nie mówiłbym mu, że musi używać AI. Zapytałbym go, co mu przeszkadza w kodzie od agentów.",
+            "pt-BR": "Eu não diria a ele que precisa usar IA. Perguntaria o que o incomoda no código feito por agentes.",
+            "ru": "Я бы не говорил ему, что он обязан пользоваться AI. Спросил бы, что ему не нравится в агентном коде.",
+            "uk": "Я б не казав йому, що він мусить користуватися AI. Спитав би, що йому не подобається в агентному коді.",
+            "vi": "Tôi sẽ không bảo anh ta phải dùng AI. Tôi sẽ hỏi anh ta thấy khó chịu điều gì ở code do agent viết."
+          },
           "kind": "speech"
         }
       ],
@@ -436,11 +657,37 @@
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "Pokud je problém v tom, že review zabere víc času než napsání kódu, nabídnu mu experiment: nezávislé testy, menší PR, měření času review.",
+          "i18n": {
+            "de": "Wenn das Problem ist, dass das Review länger dauert als das Schreiben des Codes, biete ich ihm ein Experiment an: unabhängige Tests, kleinere PRs, Messung der Review-Zeit.",
+            "en": "If the problem is that review takes longer than writing the code, I'll offer him an experiment: independent tests, smaller PRs, measuring review time.",
+            "fr": "Si le problème, c'est que la review prend plus de temps que l'écriture du code, je lui propose une expérience : des tests indépendants, des PR plus petites, la mesure du temps de review.",
+            "it": "Se il problema è che la review richiede più tempo che scrivere il codice, gli propongo un esperimento: test indipendenti, PR più piccole, misurare il tempo di review.",
+            "ja": "レビューがコードを書くより時間がかかるのが問題なら、実験を提案します。独立したテスト、小さなPR、レビュー時間の計測です。",
+            "ko": "리뷰가 코드 작성보다 오래 걸리는 게 문제라면 실험을 제안하겠습니다. 독립적인 테스트, 더 작은 PR, 리뷰 시간 측정이요.",
+            "pl": "Jeśli problem w tym, że review zajmuje więcej czasu niż napisanie kodu, zaproponuję mu eksperyment: niezależne testy, mniejsze PR, pomiar czasu review.",
+            "pt-BR": "Se o problema for que o review leva mais tempo do que escrever o código, proponho um experimento: testes independentes, PRs menores, medir o tempo de review.",
+            "ru": "Если проблема в том, что review занимает больше времени, чем написание кода, я предложу ему эксперимент: независимые тесты, PR поменьше, замер времени review.",
+            "uk": "Якщо проблема в тому, що review забирає більше часу, ніж написання коду, я запропоную йому експеримент: незалежні тести, менші PR, вимірювання часу review.",
+            "vi": "Nếu vấn đề là review tốn thời gian hơn cả viết code, tôi sẽ đề xuất một thử nghiệm: test độc lập, PR nhỏ hơn, đo thời gian review."
+          },
           "kind": "speech"
         },
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "Když to nepomůže, nebudu tvrdit, že jsme uspěli.",
+          "i18n": {
+            "de": "Wenn das nicht hilft, werde ich nicht behaupten, dass wir Erfolg hatten.",
+            "en": "If that doesn't help, I won't claim we succeeded.",
+            "fr": "Si ça n'aide pas, je ne prétendrai pas qu'on a réussi.",
+            "it": "Se non aiuta, non dirò che ci siamo riusciti.",
+            "ja": "それで駄目なら、成功したとは言いません。",
+            "ko": "그래도 안 되면 성공했다고 주장하지 않겠습니다.",
+            "pl": "Jeśli to nie pomoże, nie będę twierdził, że nam się udało.",
+            "pt-BR": "Se não ajudar, não vou dizer que tivemos sucesso.",
+            "ru": "Если не поможет, я не стану утверждать, что у нас получилось.",
+            "uk": "Якщо не допоможе, я не стверджуватиму, що ми досягли успіху.",
+            "vi": "Nếu không ăn thua, tôi sẽ không nói là chúng ta đã thành công."
+          },
           "kind": "speech"
         }
       ],
@@ -466,6 +713,19 @@
         {
           "speaker_id": "hr_pohovor_chatgpt",
           "text": "A lidé mimo engineering?",
+          "i18n": {
+            "de": "Und die Leute außerhalb des Engineerings?",
+            "en": "And people outside engineering?",
+            "fr": "Et les gens hors de l'engineering ?",
+            "it": "E le persone fuori dall'engineering?",
+            "ja": "エンジニアリング以外の人たちは?",
+            "ko": "엔지니어링 밖의 사람들은요?",
+            "pl": "A ludzie spoza engineeringu?",
+            "pt-BR": "E as pessoas fora da engenharia?",
+            "ru": "А люди вне engineering?",
+            "uk": "А люди поза engineering?",
+            "vi": "Còn những người ngoài engineering?"
+          },
           "kind": "speech"
         }
       ],
@@ -491,6 +751,19 @@
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "Ti potřebují jinou vstupní cestu. Například schválené šablony, omezené datové zdroje, sandbox a jednoduché schvalování.",
+          "i18n": {
+            "de": "Die brauchen einen anderen Einstieg. Zum Beispiel freigegebene Vorlagen, begrenzte Datenquellen, eine Sandbox und einfache Freigaben.",
+            "en": "They need a different way in. For example approved templates, limited data sources, a sandbox and simple approvals.",
+            "fr": "Il leur faut une autre porte d'entrée. Par exemple des templates validés, des sources de données limitées, une sandbox et une validation simple.",
+            "it": "A loro serve un'altra porta d'ingresso. Per esempio template approvati, fonti dati limitate, una sandbox e approvazioni semplici.",
+            "ja": "彼らには別の入口が必要です。たとえば承認済みテンプレート、限定されたデータソース、サンドボックス、簡単な承認フロー。",
+            "ko": "그들에겐 다른 진입로가 필요합니다. 예를 들어 승인된 템플릿, 제한된 데이터 소스, 샌드박스, 간단한 승인 절차요.",
+            "pl": "Oni potrzebują innej ścieżki wejścia. Na przykład zatwierdzonych szablonów, ograniczonych źródeł danych, sandboxa i prostego zatwierdzania.",
+            "pt-BR": "Eles precisam de outra porta de entrada. Por exemplo, templates aprovados, fontes de dados limitadas, um sandbox e aprovação simples.",
+            "ru": "Им нужен другой вход. Например, утверждённые шаблоны, ограниченные источники данных, sandbox и простое согласование.",
+            "uk": "Їм потрібен інший вхід. Наприклад, затверджені шаблони, обмежені джерела даних, sandbox і просте погодження.",
+            "vi": "Họ cần một lối vào khác. Ví dụ mẫu đã được duyệt, nguồn dữ liệu giới hạn, sandbox và quy trình duyệt đơn giản."
+          },
           "kind": "speech"
         }
       ],
@@ -516,6 +789,19 @@
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "Nechci z každého analytika dělat programátora ani bezpečnostního experta.",
+          "i18n": {
+            "de": "Ich will nicht aus jedem Analysten einen Programmierer oder Sicherheitsexperten machen.",
+            "en": "I don't want to turn every analyst into a programmer or a security expert.",
+            "fr": "Je ne veux pas faire de chaque analyste un développeur ni un expert en sécurité.",
+            "it": "Non voglio trasformare ogni analista in un programmatore o in un esperto di sicurezza.",
+            "ja": "アナリスト全員をプログラマーやセキュリティ専門家にしたいわけではありません。",
+            "ko": "모든 분석가를 프로그래머나 보안 전문가로 만들 생각은 없습니다.",
+            "pl": "Nie chcę z każdego analityka robić programisty ani eksperta od bezpieczeństwa.",
+            "pt-BR": "Não quero transformar cada analista em programador nem em especialista em segurança.",
+            "ru": "Я не хочу делать из каждого аналитика программиста или эксперта по безопасности.",
+            "uk": "Я не хочу робити з кожного аналітика програміста чи експерта з безпеки.",
+            "vi": "Tôi không muốn biến mỗi chuyên viên phân tích thành lập trình viên hay chuyên gia bảo mật."
+          },
           "kind": "speech"
         }
       ],
@@ -541,6 +827,19 @@
         {
           "speaker_id": "hr_pohovor_chatgpt",
           "text": "To zní rozumně.",
+          "i18n": {
+            "de": "Das klingt vernünftig.",
+            "en": "That sounds reasonable.",
+            "fr": "Ça paraît raisonnable.",
+            "it": "Sembra ragionevole.",
+            "ja": "筋が通っていますね。",
+            "ko": "합리적으로 들리네요.",
+            "pl": "To brzmi rozsądnie.",
+            "pt-BR": "Parece sensato.",
+            "ru": "Звучит разумно.",
+            "uk": "Звучить розумно.",
+            "vi": "Nghe hợp lý đấy."
+          },
           "kind": "speech"
         }
       ],
@@ -566,6 +865,19 @@
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "A ještě bych se jich zeptal, co už si sami postavili. Nechci jim přinášet řešení problému, který už vyřešili lépe.",
+          "i18n": {
+            "de": "Und ich würde sie noch fragen, was sie sich schon selbst gebaut haben. Ich will ihnen keine Lösung für ein Problem bringen, das sie schon besser gelöst haben.",
+            "en": "And I'd also ask them what they've already built themselves. I don't want to bring them a solution to a problem they've already solved better.",
+            "fr": "Et je leur demanderais aussi ce qu'ils ont déjà construit eux-mêmes. Je ne veux pas leur apporter la solution à un problème qu'ils ont déjà mieux résolu.",
+            "it": "E chiederei anche cosa si sono già costruiti da soli. Non voglio portare loro la soluzione a un problema che hanno già risolto meglio.",
+            "ja": "それから、彼らがもう自分で何を作ったかも聞きます。もっと上手に解決済みの問題に、わざわざ解決策を持ち込みたくないので。",
+            "ko": "그리고 그들이 이미 직접 만든 게 뭔지도 물어보겠습니다. 그들이 이미 더 잘 푼 문제에 해결책을 들고 가고 싶진 않거든요.",
+            "pl": "I jeszcze zapytałbym ich, co już sami zbudowali. Nie chcę im przynosić rozwiązania problemu, który już rozwiązali lepiej.",
+            "pt-BR": "E ainda perguntaria o que eles mesmos já construíram. Não quero levar a solução de um problema que eles já resolveram melhor.",
+            "ru": "И ещё я бы спросил их, что они уже сами построили. Не хочу приносить им решение проблемы, которую они уже решили лучше.",
+            "uk": "І ще я б спитав їх, що вони вже самі збудували. Не хочу приносити їм рішення проблеми, яку вони вже розв'язали краще.",
+            "vi": "Và tôi cũng sẽ hỏi họ đã tự xây được gì rồi. Tôi không muốn mang tới lời giải cho một vấn đề mà họ đã giải tốt hơn."
+          },
           "kind": "speech"
         }
       ],
@@ -605,6 +917,19 @@
         {
           "speaker_id": "",
           "text": "OLINOVA CHYBA č. 2: Odpovídání argumentem místo zkoumání problému.",
+          "i18n": {
+            "de": "OLINS FEHLER NR. 2: Mit Argumenten antworten, statt das Problem zu untersuchen.",
+            "en": "OLIN'S MISTAKE NO. 2: Answering with arguments instead of exploring the problem.",
+            "fr": "ERREUR D'OLIN N° 2 : Répondre par des arguments au lieu d'explorer le problème.",
+            "it": "ERRORE DI OLIN N. 2: Rispondere con argomenti invece di indagare il problema.",
+            "ja": "オリンの失敗その2:問題を探る代わりに持論で答える。",
+            "ko": "올린의 실수 2: 문제를 파고드는 대신 논리로 답하기.",
+            "pl": "BŁĄD OLINA NR 2: Odpowiadanie argumentem zamiast badania problemu.",
+            "pt-BR": "ERRO DO OLIN Nº 2: Responder com argumentos em vez de investigar o problema.",
+            "ru": "ОШИБКА ОЛИНА № 2: Отвечать аргументом вместо изучения проблемы.",
+            "uk": "ПОМИЛКА ОЛІНА № 2: Відповідати аргументом замість дослідити проблему.",
+            "vi": "SAI LẦM CỦA OLIN SỐ 2: Đáp bằng lý lẽ thay vì tìm hiểu vấn đề."
+          },
           "kind": "narration"
         }
       ],
@@ -626,11 +951,37 @@
         {
           "speaker_id": "",
           "text": "Olin má pravdu, že adopce musí být dobrovolná. Ale přeskočí zjišťování konkrétních překážek.",
+          "i18n": {
+            "de": "Olin hat recht, dass Adoption freiwillig sein muss. Aber er überspringt die Suche nach den konkreten Hürden.",
+            "en": "Olin is right that adoption has to be voluntary. But he skips finding out the concrete obstacles.",
+            "fr": "Olin a raison : l'adoption doit être volontaire. Mais il saute l'étape où l'on identifie les obstacles concrets.",
+            "it": "Olin ha ragione che l'adozione deve essere volontaria. Ma salta la ricerca degli ostacoli concreti.",
+            "ja": "導入は自発的であるべきだというオリンの指摘は正しい。だが彼は具体的な障害を調べる段階を飛ばしている。",
+            "ko": "도입이 자발적이어야 한다는 올린의 말은 옳다. 하지만 그는 구체적인 장애물을 파악하는 단계를 건너뛴다.",
+            "pl": "Olin ma rację, że adopcja musi być dobrowolna. Ale pomija ustalenie konkretnych przeszkód.",
+            "pt-BR": "Olin tem razão: a adoção precisa ser voluntária. Mas ele pula a etapa de descobrir os obstáculos concretos.",
+            "ru": "Олин прав, что внедрение должно быть добровольным. Но он пропускает выяснение конкретных препятствий.",
+            "uk": "Олін має рацію, що впровадження має бути добровільним. Але він пропускає з'ясування конкретних перешкод.",
+            "vi": "Olin đúng khi nói việc áp dụng phải tự nguyện. Nhưng anh bỏ qua bước tìm ra những rào cản cụ thể."
+          },
           "kind": "narration"
         },
         {
           "speaker_id": "",
           "text": "Adam nejprve zjišťuje, co lidi brzdí, a teprve potom navrhuje intervenci.",
+          "i18n": {
+            "de": "Adam findet erst heraus, was die Leute bremst, und schlägt erst dann eine Maßnahme vor.",
+            "en": "Adam first finds out what's holding people back, and only then proposes an intervention.",
+            "fr": "Adam cherche d'abord ce qui freine les gens, et seulement ensuite propose une intervention.",
+            "it": "Adam prima scopre cosa frena le persone, e solo dopo propone un intervento.",
+            "ja": "アダムはまず人々を妨げているものを探り、それから初めて手を打つ提案をする。",
+            "ko": "아담은 먼저 사람들을 가로막는 것이 무엇인지 알아내고, 그다음에야 개입을 제안한다.",
+            "pl": "Adam najpierw ustala, co ludzi hamuje, a dopiero potem proponuje interwencję.",
+            "pt-BR": "Adam primeiro descobre o que trava as pessoas e só depois propõe uma intervenção.",
+            "ru": "Адам сначала выясняет, что тормозит людей, и лишь потом предлагает вмешательство.",
+            "uk": "Адам спершу з'ясовує, що гальмує людей, і лише потім пропонує втручання.",
+            "vi": "Adam trước hết tìm hiểu điều gì đang cản trở mọi người, rồi mới đề xuất can thiệp."
+          },
           "kind": "narration"
         }
       ],

@@ -1,5 +1,18 @@
 {
   "title": "Příchod a úvod",
+  "title_i18n": {
+    "de": "Ankunft und Einstieg",
+    "en": "Arrival and Opening",
+    "fr": "Arrivée et introduction",
+    "it": "Arrivo e introduzione",
+    "ja": "入室と導入",
+    "ko": "입장과 소개",
+    "pl": "Przybycie i wstęp",
+    "pt-BR": "Chegada e abertura",
+    "ru": "Приход и вступление",
+    "uk": "Прихід і вступ",
+    "vi": "Bước vào và mở đầu"
+  },
   "panels": [
     {
       "shot": "establishing",
@@ -72,6 +85,19 @@
         {
           "speaker_id": "architekt_pohovor_deepseek",
           "text": "Dobrý den, máte 35 minut na prezentaci a demo, pak 20 minut diskuse. Můžete začít.",
+          "i18n": {
+            "de": "Guten Tag, Sie haben 35 Minuten für Präsentation und Demo, dann 20 Minuten Diskussion. Bitte, fangen Sie an.",
+            "en": "Good afternoon. You have 35 minutes for the presentation and demo, then 20 minutes of discussion. You may begin.",
+            "fr": "Bonjour, vous avez 35 minutes pour la présentation et la démo, puis 20 minutes de discussion. Vous pouvez commencer.",
+            "it": "Buongiorno, ha 35 minuti per presentazione e demo, poi 20 minuti di discussione. Può cominciare.",
+            "ja": "こんにちは。プレゼンとデモに35分、その後ディスカッションが20分です。どうぞ始めてください。",
+            "ko": "안녕하세요. 발표와 데모에 35분, 그다음 토론 20분입니다. 시작하시죠.",
+            "pl": "Dzień dobry, ma pan 35 minut na prezentację i demo, potem 20 minut dyskusji. Może pan zaczynać.",
+            "pt-BR": "Bom dia. Você tem 35 minutos para a apresentação e a demo, depois 20 minutos de discussão. Pode começar.",
+            "ru": "Добрый день. У вас 35 минут на презентацию и демо, потом 20 минут обсуждения. Можете начинать.",
+            "uk": "Добрий день. У вас 35 хвилин на презентацію і демо, потім 20 хвилин обговорення. Можете починати.",
+            "vi": "Chào anh. Anh có 35 phút để thuyết trình và demo, sau đó 20 phút thảo luận. Mời anh bắt đầu."
+          },
           "kind": "speech"
         }
       ],
@@ -115,6 +141,19 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "No… takže já jsem si připravil prezentaci o tom, jak bych postavil software factory. Mám tam 9 témat, projdu je postupně.",
+          "i18n": {
+            "de": "Also… ich habe eine Präsentation vorbereitet, wie ich eine Software Factory aufbauen würde. Es sind 9 Themen, ich gehe sie der Reihe nach durch.",
+            "en": "Well… so I've prepared a presentation on how I'd build a software factory. I've got 9 topics, I'll go through them one by one.",
+            "fr": "Euh… alors, j'ai préparé une présentation sur la façon dont je construirais une software factory. J'ai 9 thèmes, je vais les passer un par un.",
+            "it": "Allora… ho preparato una presentazione su come costruirei una software factory. Ci sono 9 temi, li vedo uno per uno.",
+            "ja": "えっと…ソフトウェアファクトリーをどう作るか、プレゼンを用意してきました。テーマは9つ、順番に説明します。",
+            "ko": "음… 그러니까, 소프트웨어 팩토리를 어떻게 만들지 발표를 준비했습니다. 주제가 9개인데, 차례로 설명드리겠습니다.",
+            "pl": "No… więc przygotowałem prezentację o tym, jak zbudowałbym software factory. Mam 9 tematów, omówię je po kolei.",
+            "pt-BR": "Bom… então, eu preparei uma apresentação sobre como eu montaria uma software factory. São 9 temas, vou passar um por um.",
+            "ru": "Ну… в общем, я подготовил презентацию о том, как бы я построил software factory. Там 9 тем, пройду по порядку.",
+            "uk": "Ну… отже, я підготував презентацію про те, як би я побудував software factory. Там 9 тем, пройду по черзі.",
+            "vi": "À… tôi đã chuẩn bị bài thuyết trình về cách tôi sẽ xây một software factory. Có 9 chủ đề, tôi sẽ đi lần lượt."
+          },
           "kind": "speech"
         }
       ],
@@ -141,6 +180,19 @@
         {
           "speaker_id": "lead_pohovor_deepseek",
           "text": "Devět témat na 35 minut – to je dost. Nechcete něco vynechat?",
+          "i18n": {
+            "de": "Neun Themen in 35 Minuten – das ist viel. Wollen Sie nicht etwas weglassen?",
+            "en": "Nine topics in 35 minutes – that's a lot. Wouldn't you like to drop something?",
+            "fr": "Neuf thèmes en 35 minutes – c'est beaucoup. Vous ne voulez pas en laisser tomber un ?",
+            "it": "Nove temi in 35 minuti – sono tanti. Non vuole tralasciarne qualcuno?",
+            "ja": "35分で9テーマ…多いですね。何か省きませんか?",
+            "ko": "35분에 주제 아홉 개라… 많네요. 뭘 좀 빼시는 게 어떨까요?",
+            "pl": "Dziewięć tematów na 35 minut – to sporo. Nie chce pan czegoś pominąć?",
+            "pt-BR": "Nove temas em 35 minutos – é bastante. Não quer deixar algo de fora?",
+            "ru": "Девять тем за 35 минут – это много. Может, что-то пропустите?",
+            "uk": "Дев'ять тем за 35 хвилин – це багато. Може, щось пропустите?",
+            "vi": "Chín chủ đề trong 35 phút – nhiều đấy. Anh không muốn bỏ bớt gì sao?"
+          },
           "kind": "speech"
         }
       ],
@@ -167,6 +219,19 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Ne, všechno je důležité. AI adopce je široké téma.",
+          "i18n": {
+            "de": "Nein, alles ist wichtig. KI-Adoption ist ein breites Thema.",
+            "en": "No, it's all important. AI adoption is a broad topic.",
+            "fr": "Non, tout est important. L'adoption de l'IA, c'est un vaste sujet.",
+            "it": "No, è tutto importante. L'adozione dell'AI è un tema ampio.",
+            "ja": "いえ、全部重要です。AI導入は幅広いテーマなので。",
+            "ko": "아뇨, 다 중요합니다. AI 도입은 범위가 넓은 주제라서요.",
+            "pl": "Nie, wszystko jest ważne. Adopcja AI to szeroki temat.",
+            "pt-BR": "Não, tudo é importante. Adoção de IA é um tema amplo.",
+            "ru": "Нет, всё важно. Внедрение AI – широкая тема.",
+            "uk": "Ні, усе важливо. Впровадження AI – широка тема.",
+            "vi": "Không, cái gì cũng quan trọng. Áp dụng AI là chủ đề rộng."
+          },
           "kind": "speech"
         }
       ],
@@ -189,6 +254,19 @@
         {
           "speaker_id": "",
           "text": "slide 1 ze 47",
+          "i18n": {
+            "de": "Folie 1 von 47",
+            "en": "slide 1 of 47",
+            "fr": "diapo 1 sur 47",
+            "it": "slide 1 di 47",
+            "ja": "スライド 1/47",
+            "ko": "슬라이드 1/47",
+            "pl": "slajd 1 z 47",
+            "pt-BR": "slide 1 de 47",
+            "ru": "слайд 1 из 47",
+            "uk": "слайд 1 з 47",
+            "vi": "slide 1 trên 47"
+          },
           "kind": "narration"
         }
       ],
@@ -264,6 +342,19 @@
         {
           "speaker_id": "ido_pohovor_deepseek",
           "text": "Dobrý den. Než začnu – mám připravených pět bodů, ale chci se zeptat: co z toho je pro vás dnes nejdůležitější? Abych to netrefil vedle.",
+          "i18n": {
+            "de": "Guten Tag. Bevor ich anfange – ich habe fünf Punkte vorbereitet, möchte aber fragen: Was davon ist heute für Sie am wichtigsten? Damit ich nicht danebenliege.",
+            "en": "Good afternoon. Before I start – I've prepared five points, but let me ask: which of them matters most to you today? So I don't miss the mark.",
+            "fr": "Bonjour. Avant de commencer – j'ai préparé cinq points, mais j'aimerais vous demander : lequel compte le plus pour vous aujourd'hui ? Pour ne pas viser à côté.",
+            "it": "Buongiorno. Prima di iniziare – ho preparato cinque punti, ma vorrei chiedere: quale è più importante per voi oggi? Per non andare fuori bersaglio.",
+            "ja": "こんにちは。始める前に――5つのポイントを用意しましたが、お聞きしたいです。今日、皆さんにとって一番大事なのはどれですか?的外れにならないように。",
+            "ko": "안녕하세요. 시작하기 전에요 – 다섯 가지를 준비했는데, 여쭤보고 싶습니다. 오늘 여러분께 가장 중요한 게 뭔가요? 헛다리 짚지 않으려고요.",
+            "pl": "Dzień dobry. Zanim zacznę – mam przygotowane pięć punktów, ale chcę zapytać: co z tego jest dziś dla państwa najważniejsze? Żebym nie trafił obok.",
+            "pt-BR": "Bom dia. Antes de começar – preparei cinco pontos, mas quero perguntar: o que é mais importante para vocês hoje? Pra eu não errar o alvo.",
+            "ru": "Добрый день. Прежде чем начать – у меня пять пунктов, но хочу спросить: что из этого для вас сегодня важнее всего? Чтобы не промахнуться.",
+            "uk": "Добрий день. Перш ніж почати – у мене п'ять пунктів, але хочу спитати: що з цього для вас сьогодні найважливіше? Щоб не схибити.",
+            "vi": "Chào mọi người. Trước khi bắt đầu – tôi chuẩn bị năm ý, nhưng muốn hỏi: hôm nay điều gì quan trọng nhất với các anh chị? Để tôi khỏi nói trật trọng tâm."
+          },
           "kind": "speech"
         }
       ],
@@ -290,6 +381,19 @@
         {
           "speaker_id": "architekt_pohovor_deepseek",
           "text": "Zajímavý přístup. Pro nás je klíčové, jak řešíte lidi a adopci. Technický design je až druhý.",
+          "i18n": {
+            "de": "Interessanter Ansatz. Für uns ist entscheidend, wie Sie mit Menschen und Adoption umgehen. Das technische Design kommt erst danach.",
+            "en": "Interesting approach. For us the key is how you handle people and adoption. Technical design comes second.",
+            "fr": "Approche intéressante. Pour nous, l'essentiel, c'est comment vous gérez les gens et l'adoption. Le design technique vient après.",
+            "it": "Approccio interessante. Per noi conta soprattutto come gestisce le persone e l'adozione. Il design tecnico viene dopo.",
+            "ja": "面白いアプローチですね。私たちにとって鍵は、人と導入をどう扱うかです。技術設計はその次です。",
+            "ko": "흥미로운 접근이네요. 저희한테 핵심은 사람과 도입을 어떻게 다루시느냐예요. 기술 설계는 그다음이고요.",
+            "pl": "Ciekawe podejście. Dla nas kluczowe jest, jak podchodzi pan do ludzi i adopcji. Projekt techniczny jest na drugim miejscu.",
+            "pt-BR": "Abordagem interessante. Para nós o essencial é como você lida com as pessoas e a adoção. O design técnico vem depois.",
+            "ru": "Интересный подход. Для нас ключевое – как вы работаете с людьми и внедрением. Технический дизайн – уже потом.",
+            "uk": "Цікавий підхід. Для нас ключове – як ви працюєте з людьми та впровадженням. Технічний дизайн – уже потім.",
+            "vi": "Cách tiếp cận thú vị. Với chúng tôi, mấu chốt là anh xử lý con người và việc áp dụng ra sao. Thiết kế kỹ thuật tính sau."
+          },
           "kind": "speech"
         }
       ],
@@ -315,6 +419,19 @@
         {
           "speaker_id": "ido_pohovor_deepseek",
           "text": "Díky. Tak to udělám takto: pět minut na lidi a adopci, pak deset minut na design, zbytek na demo a otázky. Sedí to?",
+          "i18n": {
+            "de": "Danke. Dann mache ich es so: fünf Minuten Menschen und Adoption, dann zehn Minuten Design, der Rest für Demo und Fragen. Passt das?",
+            "en": "Thanks. Then here's the plan: five minutes on people and adoption, ten on design, the rest for the demo and questions. Does that work?",
+            "fr": "Merci. Alors je propose : cinq minutes sur les gens et l'adoption, dix minutes sur le design, le reste pour la démo et les questions. Ça vous va ?",
+            "it": "Grazie. Allora faccio così: cinque minuti su persone e adozione, dieci sul design, il resto per demo e domande. Va bene?",
+            "ja": "ありがとうございます。では、人と導入に5分、設計に10分、残りをデモと質問に。それでいいですか?",
+            "ko": "감사합니다. 그럼 이렇게 하죠. 사람과 도입에 5분, 설계에 10분, 나머지는 데모와 질문. 괜찮으세요?",
+            "pl": "Dzięki. To zrobię tak: pięć minut o ludziach i adopcji, potem dziesięć o designie, reszta na demo i pytania. Pasuje?",
+            "pt-BR": "Obrigado. Então vou fazer assim: cinco minutos sobre pessoas e adoção, dez sobre design, o resto para demo e perguntas. Pode ser?",
+            "ru": "Спасибо. Тогда так: пять минут о людях и внедрении, десять о дизайне, остальное – демо и вопросы. Подходит?",
+            "uk": "Дякую. Тоді так: п'ять хвилин про людей і впровадження, десять про дизайн, решта – демо й запитання. Підходить?",
+            "vi": "Cảm ơn. Vậy tôi làm thế này: năm phút về con người và áp dụng, mười phút thiết kế, còn lại cho demo và câu hỏi. Được không ạ?"
+          },
           "kind": "speech"
         }
       ],
@@ -340,6 +457,19 @@
         {
           "speaker_id": "lead_pohovor_deepseek",
           "text": "Sedí.",
+          "i18n": {
+            "de": "Passt.",
+            "en": "Works for us.",
+            "fr": "Ça nous va.",
+            "it": "Va bene.",
+            "ja": "結構です。",
+            "ko": "좋습니다.",
+            "pl": "Pasuje.",
+            "pt-BR": "Pode.",
+            "ru": "Подходит.",
+            "uk": "Підходить.",
+            "vi": "Được."
+          },
           "kind": "speech"
         }
       ],

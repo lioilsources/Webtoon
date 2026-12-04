@@ -1,5 +1,18 @@
 {
   "title": "Obraz pátý: Dvě otázky z komise",
+  "title_i18n": {
+    "de": "Fünftes Bild: Zwei Fragen der Kommission",
+    "en": "Scene Five: Two Questions from the Panel",
+    "fr": "Cinquième tableau : Deux questions du jury",
+    "it": "Quinto quadro: Due domande dalla commissione",
+    "ja": "第五場:面接官からの二つの質問",
+    "ko": "제5장: 면접관의 두 질문",
+    "pl": "Odsłona piąta: Dwa pytania komisji",
+    "pt-BR": "Quinto quadro: Duas perguntas da banca",
+    "ru": "Картина пятая: Два вопроса комиссии",
+    "uk": "Картина п’ята: Два питання комісії",
+    "vi": "Cảnh năm: Hai câu hỏi của hội đồng"
+  },
   "panels": [
     {
       "shot": "establishing",
@@ -16,7 +29,20 @@
         {
           "speaker_id": "",
           "text": "Hraje Vševěd",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Vševěd ist dran",
+            "en": "Vševěd's turn",
+            "fr": "Au tour de Vševěd",
+            "it": "Tocca a Vševěd",
+            "ja": "フシェヴィエトの番",
+            "ko": "프셰비에트 차례",
+            "pl": "Gra Vševěd",
+            "pt-BR": "Vez de Vševěd",
+            "ru": "Играет Вшевед",
+            "uk": "Грає Вшевед",
+            "vi": "Lượt của Vševěd"
+          }
         }
       ],
       "sfx": [],
@@ -60,7 +86,20 @@
         {
           "speaker_id": "architekt_pohovor_claude",
           "text": "V životopise máte práci napříč týmy. Kdo to používal a co se tím změnilo?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "In Ihrem Lebenslauf steht teamübergreifende Arbeit. Wer hat das genutzt, und was hat sich dadurch geändert?",
+            "en": "Your CV mentions cross-team work. Who used it, and what changed because of it?",
+            "fr": "Votre CV mentionne du travail transverse entre équipes. Qui l’a utilisé, et qu’est-ce que ça a changé ?",
+            "it": "Nel CV ha lavoro trasversale tra team. Chi lo usava e cosa è cambiato?",
+            "ja": "履歴書にチーム横断の仕事とありますね。誰が使って、何が変わりましたか?",
+            "ko": "이력서에 팀을 넘나드는 업무가 있네요. 누가 썼고, 그걸로 뭐가 바뀌었나요?",
+            "pl": "W CV ma pan pracę w poprzek zespołów. Kto z tego korzystał i co się dzięki temu zmieniło?",
+            "pt-BR": "No seu currículo há trabalho entre equipes. Quem usou isso e o que mudou com isso?",
+            "ru": "В резюме у вас работа на несколько команд. Кто этим пользовался и что от этого изменилось?",
+            "uk": "У резюме у вас робота на кілька команд. Хто цим користувався і що від цього змінилося?",
+            "vi": "Trong CV anh có làm việc liên nhóm. Ai đã dùng nó, và nhờ đó điều gì thay đổi?"
+          }
         }
       ],
       "sfx": [],
@@ -86,12 +125,38 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Dva roky v architektonické skupině. MCP server, který vývojáři používali denně. Generátory klientů.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Zwei Jahre in der Architekturgruppe. Ein MCP-Server, den die Entwickler täglich nutzten. Client-Generatoren.",
+            "en": "Two years in the architecture group. An MCP server developers used daily. Client generators.",
+            "fr": "Deux ans dans le groupe d’architecture. Un serveur MCP utilisé tous les jours par les devs. Des générateurs de clients.",
+            "it": "Due anni nel gruppo di architettura. Un server MCP che gli sviluppatori usavano ogni giorno. Generatori di client.",
+            "ja": "アーキテクチャグループで2年。開発者が毎日使っていたMCPサーバー。クライアントジェネレーター。",
+            "ko": "아키텍처 그룹에서 2년. 개발자들이 매일 쓰던 MCP 서버. 클라이언트 생성기.",
+            "pl": "Dwa lata w grupie architektonicznej. Serwer MCP, z którego programiści korzystali codziennie. Generatory klientów.",
+            "pt-BR": "Dois anos no grupo de arquitetura. Um servidor MCP que os devs usavam todo dia. Geradores de clientes.",
+            "ru": "Два года в архитектурной группе. MCP-сервер, которым разработчики пользовались каждый день. Генераторы клиентов.",
+            "uk": "Два роки в архітектурній групі. MCP-сервер, яким розробники користувалися щодня. Генератори клієнтів.",
+            "vi": "Hai năm ở nhóm kiến trúc. Một MCP server dev dùng hằng ngày. Các bộ sinh client."
+          }
         },
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Ze začátku to byl boj, nikdo to nechtěl a všichni ukazovali na chyby. Obcházel jsem týmy osobně, psal návody, tlačil to do Slacku.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Anfangs war es ein Kampf, keiner wollte es und alle zeigten auf die Fehler. Ich bin persönlich durch die Teams gegangen, habe Anleitungen geschrieben, es in Slack gepusht.",
+            "en": "At first it was a fight: nobody wanted it and everyone pointed at the bugs. I went round the teams in person, wrote guides, pushed it in Slack.",
+            "fr": "Au début, c’était un combat : personne n’en voulait et tout le monde pointait les bugs. J’ai fait le tour des équipes en personne, écrit des guides, poussé ça sur Slack.",
+            "it": "All’inizio è stata una battaglia, nessuno lo voleva e tutti indicavano i bug. Ho girato i team di persona, scritto guide, spinto la cosa su Slack.",
+            "ja": "最初は戦いでした。誰も欲しがらず、みんなバグを指摘してきた。自分でチームを回り、手順書を書き、Slackで推しました。",
+            "ko": "처음엔 전쟁이었어요. 아무도 원하지 않았고 다들 버그만 짚었죠. 직접 팀을 돌고, 가이드를 쓰고, Slack에서 밀어붙였습니다.",
+            "pl": "Na początku to była walka, nikt tego nie chciał i wszyscy wytykali błędy. Obchodziłem zespoły osobiście, pisałem instrukcje, wpychałem to na Slacka.",
+            "pt-BR": "No começo foi uma briga, ninguém queria e todo mundo apontava os bugs. Passei nas equipes pessoalmente, escrevi guias, empurrei no Slack.",
+            "ru": "Поначалу это была борьба, никто не хотел, все тыкали в баги. Я лично обходил команды, писал инструкции, продвигал это в Slack.",
+            "uk": "Спочатку це була боротьба, ніхто цього не хотів, усі тицяли в баги. Я особисто обходив команди, писав інструкції, просував це в Slack.",
+            "vi": "Ban đầu là cả một cuộc chiến, chẳng ai muốn và ai cũng chỉ ra lỗi. Tôi tự đi từng nhóm, viết hướng dẫn, đẩy nó lên Slack."
+          }
         }
       ],
       "sfx": [],
@@ -134,7 +199,20 @@
         {
           "speaker_id": "predsedkyne_pohovor_claude",
           "text": "A jak kontrolujete, co vám agent napíše?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Und wie kontrollieren Sie, was Ihnen der Agent schreibt?",
+            "en": "And how do you check what the agent writes for you?",
+            "fr": "Et comment vérifiez-vous ce que l’agent écrit pour vous ?",
+            "it": "E come controlla quello che le scrive l’agente?",
+            "ja": "では、エージェントが書いたものはどうチェックしていますか?",
+            "ko": "그럼 에이전트가 쓴 건 어떻게 확인하세요?",
+            "pl": "A jak pan kontroluje, co napisze panu agent?",
+            "pt-BR": "E como o senhor confere o que o agente escreve?",
+            "ru": "А как вы проверяете, что пишет вам агент?",
+            "uk": "А як ви перевіряєте, що пише вам агент?",
+            "vi": "Thế anh kiểm tra những gì agent viết ra bằng cách nào?"
+          }
         }
       ],
       "sfx": [],
@@ -159,7 +237,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Diffy nečtu. Pull request beru jako checkpoint.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Diffs lese ich nicht. Den Pull Request nehme ich als Checkpoint.",
+            "en": "I don't read diffs. I treat the pull request as a checkpoint.",
+            "fr": "Je ne lis pas les diffs. Je considère la pull request comme un checkpoint.",
+            "it": "I diff non li leggo. La pull request per me è un checkpoint.",
+            "ja": "diffは読みません。プルリクエストはチェックポイントとして扱っています。",
+            "ko": "diff는 안 읽습니다. 풀 리퀘스트는 체크포인트로 봅니다.",
+            "pl": "Diffów nie czytam. Pull request traktuję jako checkpoint.",
+            "pt-BR": "Não leio diffs. Trato o pull request como checkpoint.",
+            "ru": "Диффы не читаю. Pull request для меня — чекпойнт.",
+            "uk": "Дифи не читаю. Pull request для мене — чекпойнт.",
+            "vi": "Tôi không đọc diff. Tôi coi pull request như một checkpoint."
+          }
         }
       ],
       "sfx": [],
@@ -196,12 +287,38 @@
         {
           "speaker_id": "",
           "text": "Nápověda: Obojí je pravda a obojí zůstalo viset ve vzduchu. Příběh bez čísla zní jako dojem.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Souffleur: Beides stimmt, und beides blieb in der Luft hängen. Eine Geschichte ohne Zahl klingt wie ein Eindruck.",
+            "en": "Prompter: Both are true, and both were left hanging in the air. A story without a number sounds like an impression.",
+            "fr": "Souffleur : Les deux sont vrais, et les deux sont restés en suspens. Une histoire sans chiffre sonne comme une impression.",
+            "it": "Suggeritore: Entrambe le cose sono vere ed entrambe sono rimaste sospese. Una storia senza un numero suona come un’impressione.",
+            "ja": "プロンプター:どちらも本当で、どちらも宙に浮いたままだ。数字のない話は、ただの印象に聞こえる。",
+            "ko": "프롬프터: 둘 다 사실이고, 둘 다 허공에 떠 버렸다. 숫자 없는 이야기는 인상처럼 들린다.",
+            "pl": "Sufler: Jedno i drugie to prawda i jedno i drugie zawisło w powietrzu. Historia bez liczby brzmi jak wrażenie.",
+            "pt-BR": "Ponto: As duas coisas são verdade, e as duas ficaram no ar. Uma história sem número soa como impressão.",
+            "ru": "Суфлёр: И то и другое правда, и то и другое повисло в воздухе. История без цифры звучит как впечатление.",
+            "uk": "Суфлер: І те, і те правда, і те, і те повисло в повітрі. Історія без цифри звучить як враження.",
+            "vi": "Người nhắc vở: Cả hai đều đúng, và cả hai đều lơ lửng. Một câu chuyện không có con số nghe như cảm tưởng."
+          }
         },
         {
           "speaker_id": "",
           "text": "A „diffy nečtu“ bez druhé poloviny věty zní jako „nekontroluju“.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Und „Diffs lese ich nicht“ ohne die zweite Satzhälfte klingt wie „Ich kontrolliere nicht“.",
+            "en": "And “I don't read diffs” without the second half of the sentence sounds like “I don't check.”",
+            "fr": "Et « je ne lis pas les diffs » sans la seconde moitié de la phrase sonne comme « je ne vérifie pas ».",
+            "it": "E «i diff non li leggo» senza la seconda metà della frase suona come «non controllo».",
+            "ja": "そして「diffは読みません」は、文の後半がなければ「チェックしていません」に聞こえる。",
+            "ko": "그리고 “diff는 안 읽습니다”는 문장의 뒷부분이 없으면 “확인 안 합니다”로 들린다.",
+            "pl": "A „diffów nie czytam” bez drugiej połowy zdania brzmi jak „nie kontroluję”.",
+            "pt-BR": "E “não leio diffs” sem a segunda metade da frase soa como “não confiro”.",
+            "ru": "А «диффы не читаю» без второй половины фразы звучит как «не проверяю».",
+            "uk": "А «дифи не читаю» без другої половини речення звучить як «не перевіряю».",
+            "vi": "Và câu “tôi không đọc diff” mà thiếu nửa sau nghe như “tôi không kiểm tra”."
+          }
         }
       ],
       "sfx": [],
@@ -224,7 +341,20 @@
         {
           "speaker_id": "",
           "text": "Hraje Zeptal",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Zeptal ist dran",
+            "en": "Zeptal's turn",
+            "fr": "Au tour de Zeptal",
+            "it": "Tocca a Zeptal",
+            "ja": "ゼプタルの番",
+            "ko": "제프탈 차례",
+            "pl": "Gra Zeptal",
+            "pt-BR": "Vez de Zeptal",
+            "ru": "Играет Зептал",
+            "uk": "Грає Зептал",
+            "vi": "Lượt của Zeptal"
+          }
         }
       ],
       "sfx": [],
@@ -249,7 +379,20 @@
         {
           "speaker_id": "architekt_pohovor_claude",
           "text": "V životopise máte práci napříč týmy. Kdo to používal a co se tím změnilo?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "In Ihrem Lebenslauf steht teamübergreifende Arbeit. Wer hat das genutzt, und was hat sich dadurch geändert?",
+            "en": "Your CV mentions cross-team work. Who used it, and what changed because of it?",
+            "fr": "Votre CV mentionne du travail transverse entre équipes. Qui l’a utilisé, et qu’est-ce que ça a changé ?",
+            "it": "Nel CV ha lavoro trasversale tra team. Chi lo usava e cosa è cambiato?",
+            "ja": "履歴書にチーム横断の仕事とありますね。誰が使って、何が変わりましたか?",
+            "ko": "이력서에 팀을 넘나드는 업무가 있네요. 누가 썼고, 그걸로 뭐가 바뀌었나요?",
+            "pl": "W CV ma pan pracę w poprzek zespołów. Kto z tego korzystał i co się dzięki temu zmieniło?",
+            "pt-BR": "No seu currículo há trabalho entre equipes. Quem usou isso e o que mudou com isso?",
+            "ru": "В резюме у вас работа на несколько команд. Кто этим пользовался и что от этого изменилось?",
+            "uk": "У резюме у вас робота на кілька команд. Хто цим користувався і що від цього змінилося?",
+            "vi": "Trong CV anh có làm việc liên nhóm. Ai đã dùng nó, và nhờ đó điều gì thay đổi?"
+          }
         }
       ],
       "sfx": [],
@@ -275,22 +418,74 @@
         {
           "speaker_id": "zeptal_pohovor_claude",
           "text": "Dva příklady, krátce.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Zwei Beispiele, kurz.",
+            "en": "Two examples, briefly.",
+            "fr": "Deux exemples, en bref.",
+            "it": "Due esempi, in breve.",
+            "ja": "例を2つ、手短に。",
+            "ko": "예시 두 개, 짧게요.",
+            "pl": "Dwa przykłady, krótko.",
+            "pt-BR": "Dois exemplos, rapidinho.",
+            "ru": "Два примера, коротко.",
+            "uk": "Два приклади, коротко.",
+            "vi": "Hai ví dụ, ngắn gọn."
+          }
         },
         {
           "speaker_id": "zeptal_pohovor_claude",
           "text": "Dashboardy pro integraci s velkým partnerem: příčina incidentu u partnera se dřív hledala týdny a někdy se nenašla vůbec, potom hodiny až dny.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Dashboards für die Integration mit einem großen Partner: Die Ursache eines Incidents beim Partner suchte man früher wochenlang, manchmal fand man sie nie, danach Stunden bis Tage.",
+            "en": "Dashboards for an integration with a big partner: finding the cause of a partner incident used to take weeks, sometimes it was never found; afterwards, hours to days.",
+            "fr": "Des dashboards pour l’intégration avec un gros partenaire : la cause d’un incident chez le partenaire se cherchait des semaines, parfois sans jamais la trouver ; après, des heures à quelques jours.",
+            "it": "Dashboard per l’integrazione con un grande partner: la causa di un incidente dal partner prima si cercava per settimane, a volte senza trovarla, dopo da ore a giorni.",
+            "ja": "大手パートナーとの連携用ダッシュボード。パートナー側のインシデント原因は、以前は何週間も探して見つからないこともあった。その後は数時間から数日。",
+            "ko": "대형 파트너 연동용 대시보드: 파트너 쪽 장애 원인을 예전엔 몇 주씩 찾았고 못 찾을 때도 있었는데, 그 뒤엔 몇 시간에서 며칠.",
+            "pl": "Dashboardy do integracji z dużym partnerem: przyczyny incydentu u partnera szukało się kiedyś tygodniami, czasem wcale się nie znalazła, potem godziny do dni.",
+            "pt-BR": "Dashboards para a integração com um grande parceiro: a causa de um incidente no parceiro levava semanas para ser achada, às vezes nunca era achada; depois, de horas a dias.",
+            "ru": "Дашборды для интеграции с крупным партнёром: причину инцидента у партнёра раньше искали неделями, а иногда так и не находили, потом — от часов до дней.",
+            "uk": "Дашборди для інтеграції з великим партнером: причину інциденту в партнера раніше шукали тижнями, а іноді так і не знаходили, потім — від годин до днів.",
+            "vi": "Dashboard cho tích hợp với một đối tác lớn: trước đây tìm nguyên nhân sự cố bên đối tác mất hàng tuần, có khi không tìm ra, sau đó chỉ vài giờ đến vài ngày."
+          }
         },
         {
           "speaker_id": "zeptal_pohovor_claude",
           "text": "Generátory klientů z OpenAPI, ze kterých pak vznikl interní MCP server: přes pět týmů na třech kontinentech, nižší desítky služeb.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Client-Generatoren aus OpenAPI, aus denen später ein interner MCP-Server wurde: über fünf Teams auf drei Kontinenten, einige Dutzend Services.",
+            "en": "OpenAPI client generators that later grew into an internal MCP server: over five teams on three continents, a few dozen services.",
+            "fr": "Des générateurs de clients OpenAPI, devenus ensuite un serveur MCP interne : plus de cinq équipes sur trois continents, quelques dizaines de services.",
+            "it": "Generatori di client da OpenAPI, da cui poi è nato un server MCP interno: oltre cinque team su tre continenti, qualche decina di servizi.",
+            "ja": "OpenAPIからのクライアントジェネレーター。後に社内MCPサーバーになった。3大陸の5チーム以上、数十のサービス。",
+            "ko": "OpenAPI 클라이언트 생성기, 나중에 사내 MCP 서버가 됐죠. 세 대륙의 다섯 개 넘는 팀, 수십 개 서비스.",
+            "pl": "Generatory klientów z OpenAPI, z których potem powstał wewnętrzny serwer MCP: ponad pięć zespołów na trzech kontynentach, kilkadziesiąt usług.",
+            "pt-BR": "Geradores de clientes a partir de OpenAPI, que depois viraram um servidor MCP interno: mais de cinco equipes em três continentes, algumas dezenas de serviços.",
+            "ru": "Генераторы клиентов из OpenAPI, из которых потом вырос внутренний MCP-сервер: больше пяти команд на трёх континентах, несколько десятков сервисов.",
+            "uk": "Генератори клієнтів з OpenAPI, з яких потім виріс внутрішній MCP-сервер: понад п’ять команд на трьох континентах, кілька десятків сервісів.",
+            "vi": "Bộ sinh client từ OpenAPI, sau này thành một MCP server nội bộ: hơn năm nhóm trên ba châu lục, vài chục service."
+          }
         },
         {
           "speaker_id": "zeptal_pohovor_claude",
           "text": "Starší služby se většinou nepřidaly, nové ano.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Ältere Services sind meist nicht dazugekommen, neue schon.",
+            "en": "Older services mostly didn't join; new ones did.",
+            "fr": "Les anciens services n’ont en général pas suivi, les nouveaux si.",
+            "it": "I servizi più vecchi per lo più non hanno aderito, quelli nuovi sì.",
+            "ja": "古いサービスはほとんど加わらず、新しいものは加わりました。",
+            "ko": "오래된 서비스는 대부분 합류하지 않았고, 새 서비스는 합류했어요.",
+            "pl": "Starsze usługi w większości się nie przyłączyły, nowe tak.",
+            "pt-BR": "Os serviços antigos em geral não aderiram; os novos, sim.",
+            "ru": "Старые сервисы в основном не подключились, новые — да.",
+            "uk": "Старі сервіси здебільшого не долучилися, нові — так.",
+            "vi": "Các service cũ phần lớn không tham gia, service mới thì có."
+          }
         }
       ],
       "sfx": [],
@@ -315,7 +510,20 @@
         {
           "speaker_id": "predsedkyne_pohovor_claude",
           "text": "A jak kontrolujete, co vám agent napíše?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Und wie kontrollieren Sie, was Ihnen der Agent schreibt?",
+            "en": "And how do you check what the agent writes for you?",
+            "fr": "Et comment vérifiez-vous ce que l’agent écrit pour vous ?",
+            "it": "E come controlla quello che le scrive l’agente?",
+            "ja": "では、エージェントが書いたものはどうチェックしていますか?",
+            "ko": "그럼 에이전트가 쓴 건 어떻게 확인하세요?",
+            "pl": "A jak pan kontroluje, co napisze panu agent?",
+            "pt-BR": "E como o senhor confere o que o agente escreve?",
+            "ru": "А как вы проверяете, что пишет вам агент?",
+            "uk": "А як ви перевіряєте, що пише вам агент?",
+            "vi": "Thế anh kiểm tra những gì agent viết ra bằng cách nào?"
+          }
         }
       ],
       "sfx": [],
@@ -341,12 +549,38 @@
         {
           "speaker_id": "zeptal_pohovor_claude",
           "text": "Na vlastních produktech schvaluju plán předem a chování ověřují testy a CI. Diffy tam nečtu. V týmu dělám review tak, jak ho dělá tým.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Bei eigenen Produkten gebe ich den Plan vorab frei, das Verhalten prüfen Tests und CI. Diffs lese ich dort nicht. Im Team mache ich Review so, wie das Team es macht.",
+            "en": "On my own products I approve the plan up front, and tests and CI verify the behavior. I don't read the diffs there. On a team, I do review the way the team does it.",
+            "fr": "Sur mes propres produits, je valide le plan en amont, et les tests et la CI vérifient le comportement. Là, je ne lis pas les diffs. En équipe, je fais la review comme l’équipe la fait.",
+            "it": "Sui miei prodotti approvo il piano in anticipo e il comportamento lo verificano test e CI. Lì i diff non li leggo. In un team faccio la review come la fa il team.",
+            "ja": "自分のプロダクトでは計画を事前に承認し、振る舞いはテストとCIが検証します。そこではdiffは読みません。チームでは、チームのやり方でレビューします。",
+            "ko": "제 제품에서는 계획을 미리 승인하고, 동작은 테스트와 CI가 검증합니다. 거기선 diff를 안 읽죠. 팀에서는 팀이 하는 방식대로 리뷰합니다.",
+            "pl": "Przy własnych produktach zatwierdzam plan z góry, a zachowanie weryfikują testy i CI. Tam diffów nie czytam. W zespole robię review tak, jak robi je zespół.",
+            "pt-BR": "Nos meus próprios produtos, aprovo o plano antes, e testes e CI verificam o comportamento. Lá não leio diffs. Em equipe, faço review do jeito que a equipe faz.",
+            "ru": "В своих продуктах я заранее утверждаю план, а поведение проверяют тесты и CI. Там я диффы не читаю. В команде делаю ревью так, как его делает команда.",
+            "uk": "У власних продуктах я заздалегідь затверджую план, а поведінку перевіряють тести й CI. Там дифи не читаю. У команді роблю рев’ю так, як його робить команда.",
+            "vi": "Với sản phẩm của riêng mình, tôi duyệt kế hoạch trước, còn test và CI kiểm chứng hành vi. Ở đó tôi không đọc diff. Trong team, tôi review theo cách team làm."
+          }
         },
         {
           "speaker_id": "zeptal_pohovor_claude",
           "text": "Proto je v tom návrhu brána: změnu neschvaluje ten, kdo ji napsal.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Deshalb steckt im Entwurf das Gate: Eine Änderung gibt nicht frei, wer sie geschrieben hat.",
+            "en": "That's why the design has a gate: a change isn't approved by whoever wrote it.",
+            "fr": "C’est pour ça que la proposition a un gate : un changement n’est pas validé par celui qui l’a écrit.",
+            "it": "Per questo nella proposta c’è il gate: la modifica non la approva chi l’ha scritta.",
+            "ja": "だからこの設計にはゲートがある。変更を書いた本人は、それを承認しない。",
+            "ko": "그래서 이 설계에 게이트가 있는 겁니다. 변경을 쓴 사람은 그걸 승인하지 않아요.",
+            "pl": "Dlatego w tym projekcie jest bramka: zmiany nie zatwierdza ten, kto ją napisał.",
+            "pt-BR": "Por isso a proposta tem um gate: quem escreveu a mudança não é quem a aprova.",
+            "ru": "Поэтому в проекте есть гейт: изменение утверждает не тот, кто его написал.",
+            "uk": "Тому в проєкті є гейт: зміну затверджує не той, хто її написав.",
+            "vi": "Vì thế thiết kế này có gate: người viết thay đổi không phải người duyệt nó."
+          }
         }
       ],
       "sfx": [],
@@ -369,7 +603,20 @@
         {
           "speaker_id": "",
           "text": "Nápověda: Stejná praxe, stejná fakta. Přibylo číslo před a po, kdo to převzal a druhá polovina věty.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Souffleur: Dieselbe Praxis, dieselben Fakten. Dazu kamen eine Zahl vorher und nachher, wer es übernommen hat, und die zweite Satzhälfte.",
+            "en": "Prompter: Same experience, same facts. Added: a before-and-after number, who adopted it, and the second half of the sentence.",
+            "fr": "Souffleur : Même expérience, mêmes faits. En plus : un chiffre avant et après, qui l’a adopté, et la seconde moitié de la phrase.",
+            "it": "Suggeritore: Stessa esperienza, stessi fatti. In più: un numero prima e dopo, chi l’ha adottato e la seconda metà della frase.",
+            "ja": "プロンプター:同じ経歴、同じ事実。加わったのは、前後の数字、誰が採用したか、そして文の後半。",
+            "ko": "프롬프터: 같은 경력, 같은 사실. 더해진 건 전후의 숫자, 누가 받아들였는지, 그리고 문장의 뒷부분.",
+            "pl": "Sufler: Ta sama praktyka, te same fakty. Doszła liczba przed i po, kto to przejął, i druga połowa zdania.",
+            "pt-BR": "Ponto: Mesma experiência, mesmos fatos. Entraram um número de antes e depois, quem adotou e a segunda metade da frase.",
+            "ru": "Суфлёр: Тот же опыт, те же факты. Добавились цифра «до и после», кто это перенял, и вторая половина фразы.",
+            "uk": "Суфлер: Той самий досвід, ті самі факти. Додалися цифра «до і після», хто це перейняв, і друга половина речення.",
+            "vi": "Người nhắc vở: Cùng kinh nghiệm, cùng sự thật. Có thêm con số trước và sau, ai đã tiếp nhận, và nửa sau của câu."
+          }
         }
       ],
       "sfx": [],

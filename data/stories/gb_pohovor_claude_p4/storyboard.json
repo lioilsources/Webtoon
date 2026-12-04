@@ -1,5 +1,18 @@
 {
   "title": "Obraz čtvrtý: Času je málo",
+  "title_i18n": {
+    "de": "Viertes Bild: Die Zeit ist knapp",
+    "en": "Scene Four: Time Is Short",
+    "fr": "Quatrième tableau : Le temps presse",
+    "it": "Quarto quadro: Il tempo è poco",
+    "ja": "第四場:時間がない",
+    "ko": "제4장: 시간이 없다",
+    "pl": "Odsłona czwarta: Czasu jest mało",
+    "pt-BR": "Quarto quadro: O tempo é curto",
+    "ru": "Картина четвёртая: Времени мало",
+    "uk": "Картина четверта: Часу мало",
+    "vi": "Cảnh bốn: Không còn nhiều thời gian"
+  },
   "panels": [
     {
       "shot": "establishing",
@@ -16,7 +29,20 @@
         {
           "speaker_id": "",
           "text": "Hraje Vševěd",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Vševěd ist dran",
+            "en": "Vševěd's turn",
+            "fr": "Au tour de Vševěd",
+            "it": "Tocca a Vševěd",
+            "ja": "フシェヴィエトの番",
+            "ko": "프셰비에트 차례",
+            "pl": "Gra Vševěd",
+            "pt-BR": "Vez de Vševěd",
+            "ru": "Играет Вшевед",
+            "uk": "Грає Вшевед",
+            "vi": "Lượt của Vševěd"
+          }
         }
       ],
       "sfx": [],
@@ -60,7 +86,20 @@
         {
           "speaker_id": "predsedkyne_pohovor_claude",
           "text": "Času máme málo.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Wir haben wenig Zeit.",
+            "en": "We're short on time.",
+            "fr": "Il nous reste peu de temps.",
+            "it": "Abbiamo poco tempo.",
+            "ja": "時間があまりありません。",
+            "ko": "시간이 별로 없어요.",
+            "pl": "Mamy mało czasu.",
+            "pt-BR": "Temos pouco tempo.",
+            "ru": "Времени у нас мало.",
+            "uk": "Часу в нас мало.",
+            "vi": "Chúng ta không còn nhiều thời gian."
+          }
         }
       ],
       "sfx": [],
@@ -85,7 +124,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Jasně, jen dokončím myšlenku.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Klar, ich bringe nur noch den Gedanken zu Ende.",
+            "en": "Sure, let me just finish this thought.",
+            "fr": "Bien sûr, je termine juste mon idée.",
+            "it": "Certo, finisco solo il ragionamento.",
+            "ja": "もちろん、この話だけ終わらせます。",
+            "ko": "물론이죠, 이 생각만 마무리할게요.",
+            "pl": "Jasne, tylko dokończę myśl.",
+            "pt-BR": "Claro, só vou terminar o raciocínio.",
+            "ru": "Конечно, только закончу мысль.",
+            "uk": "Звісно, тільки закінчу думку.",
+            "vi": "Vâng, để tôi nói nốt ý này."
+          }
         }
       ],
       "sfx": [],
@@ -129,7 +181,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Tak. Co dál?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "So. Was noch?",
+            "en": "There. What next?",
+            "fr": "Voilà. Et ensuite ?",
+            "it": "Ecco. E adesso?",
+            "ja": "さて。次は何を?",
+            "ko": "자. 다음은 뭘 할까요?",
+            "pl": "No. Co dalej?",
+            "pt-BR": "Pronto. E agora?",
+            "ru": "Так. Что дальше?",
+            "uk": "Отже. Що далі?",
+            "vi": "Rồi. Tiếp theo là gì?"
+          }
         }
       ],
       "sfx": [],
@@ -171,7 +236,20 @@
         {
           "speaker_id": "architekt_pohovor_claude",
           "text": "Třeba… bezpečnost?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Vielleicht … Sicherheit?",
+            "en": "Maybe… security?",
+            "fr": "Peut-être… la sécurité ?",
+            "it": "Magari… la sicurezza?",
+            "ja": "たとえば……セキュリティ?",
+            "ko": "음… 보안?",
+            "pl": "Może… bezpieczeństwo?",
+            "pt-BR": "Talvez… segurança?",
+            "ru": "Может… безопасность?",
+            "uk": "Може… безпека?",
+            "vi": "Chẳng hạn… bảo mật?"
+          }
         }
       ],
       "sfx": [],
@@ -197,7 +275,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Výborně, to je deváté téma!",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Hervorragend, das ist Thema neun!",
+            "en": "Excellent, that's topic nine!",
+            "fr": "Parfait, c’est le neuvième sujet !",
+            "it": "Ottimo, è il nono tema!",
+            "ja": "いいですね、それが第九のテーマです!",
+            "ko": "좋습니다, 그게 아홉 번째 주제예요!",
+            "pl": "Świetnie, to temat dziewiąty!",
+            "pt-BR": "Ótimo, é o nono tema!",
+            "ru": "Отлично, это девятая тема!",
+            "uk": "Чудово, це дев’ята тема!",
+            "vi": "Tuyệt, đó là chủ đề chín!"
+          }
         }
       ],
       "sfx": [],
@@ -223,7 +314,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Vešel jsem se do limitu, nepřetahoval jsem. A žádný rozvrh nikde nevisel.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Ich bin im Limit geblieben, habe nicht überzogen. Und ein Zeitplan hing nirgends.",
+            "en": "I stayed within the limit, I didn't run over. And there was no schedule posted anywhere.",
+            "fr": "Je suis resté dans le temps, je n’ai pas débordé. Et aucun horaire n’était affiché nulle part.",
+            "it": "Sono rimasto nel limite, non ho sforato. E non c’era nessun orario appeso da nessuna parte.",
+            "ja": "時間内に収めた、オーバーはしていない。それに時間割なんてどこにも貼ってなかった。",
+            "ko": "시간 안에 맞췄고, 넘기지 않았어. 그리고 시간표는 어디에도 붙어 있지 않았다고.",
+            "pl": "Zmieściłem się w limicie, nie przeciągałem. I nigdzie nie wisiał żaden harmonogram.",
+            "pt-BR": "Fiquei dentro do limite, não estourei. E não havia cronograma pendurado em lugar nenhum.",
+            "ru": "Я уложился в лимит, не затягивал. И никакого расписания нигде не висело.",
+            "uk": "Я вклався в ліміт, не затягував. І жодного розкладу ніде не висіло.",
+            "vi": "Tôi gói gọn trong giới hạn, không lố giờ. Mà có ai treo lịch ở đâu đâu."
+          }
         }
       ],
       "sfx": [],
@@ -243,7 +347,20 @@
         {
           "speaker_id": "",
           "text": "Nápověda: O minuty nešlo. „Času je málo“ bývá prosba: vyberte za nás, co je nejdůležitější. On jim výběr vrátil otázkou „co dál?“ a oni sáhli naslepo.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Souffleur: Um die Minuten ging es nicht. „Die Zeit ist knapp“ ist oft eine Bitte: Wählen Sie für uns das Wichtigste aus. Er gab die Wahl mit „was noch?“ zurück, und sie griffen blind zu.",
+            "en": "Prompter: It wasn't about the minutes. “Time is short” is often a plea: pick for us what matters most. He handed the choice back with “what next?”, and they reached in blind.",
+            "fr": "Souffleur : Ce n’était pas une question de minutes. « Le temps presse », c’est souvent une prière : choisissez pour nous l’essentiel. Il leur a rendu le choix avec « et ensuite ? », et ils ont pioché à l’aveugle.",
+            "it": "Suggeritore: Non era questione di minuti. «Il tempo è poco» spesso è una preghiera: scegliete voi per noi la cosa più importante. Lui ha restituito la scelta con «e adesso?» e loro hanno pescato alla cieca.",
+            "ja": "プロンプター:分の問題じゃなかった。「時間がない」はたいてい頼みだ。一番大事なものを選んでくれ、と。彼は「次は何を?」で選択を突き返し、彼らは手探りで選んだ。",
+            "ko": "프롬프터: 분이 문제가 아니었다. “시간이 없다”는 대개 부탁이다. 가장 중요한 걸 대신 골라 달라는. 그는 “다음은 뭘 할까요?”로 선택을 되돌려 주었고, 그들은 아무거나 집었다.",
+            "pl": "Sufler: Nie chodziło o minuty. „Czasu jest mało” bywa prośbą: wybierzcie za nas, co najważniejsze. On oddał im wybór pytaniem „co dalej?”, a oni sięgnęli na ślepo.",
+            "pt-BR": "Ponto: Não eram os minutos. “O tempo é curto” costuma ser um pedido: escolha por nós o que é mais importante. Ele devolveu a escolha com “e agora?”, e eles tatearam no escuro.",
+            "ru": "Суфлёр: Дело было не в минутах. «Времени мало» — часто просьба: выберите за нас самое важное. Он вернул им выбор вопросом «что дальше?», и они ткнули наугад.",
+            "uk": "Суфлер: Ішлося не про хвилини. «Часу мало» — часто прохання: виберіть за нас найважливіше. Він повернув їм вибір питанням «що далі?», і вони вказали навмання.",
+            "vi": "Người nhắc vở: Không phải chuyện phút giây. “Không còn nhiều thời gian” thường là lời nhờ: hãy chọn giúp chúng tôi điều quan trọng nhất. Anh ta trả lại lựa chọn bằng câu “tiếp theo là gì?”, và họ chọn đại."
+          }
         }
       ],
       "sfx": [],
@@ -266,7 +383,20 @@
         {
           "speaker_id": "",
           "text": "Hraje Zeptal",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Zeptal ist dran",
+            "en": "Zeptal's turn",
+            "fr": "Au tour de Zeptal",
+            "it": "Tocca a Zeptal",
+            "ja": "ゼプタルの番",
+            "ko": "제프탈 차례",
+            "pl": "Gra Zeptal",
+            "pt-BR": "Vez de Zeptal",
+            "ru": "Играет Зептал",
+            "uk": "Грає Зептал",
+            "vi": "Lượt của Zeptal"
+          }
         }
       ],
       "sfx": [],
@@ -291,7 +421,20 @@
         {
           "speaker_id": "predsedkyne_pohovor_claude",
           "text": "Času máme málo.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Wir haben wenig Zeit.",
+            "en": "We're short on time.",
+            "fr": "Il nous reste peu de temps.",
+            "it": "Abbiamo poco tempo.",
+            "ja": "時間があまりありません。",
+            "ko": "시간이 별로 없어요.",
+            "pl": "Mamy mało czasu.",
+            "pt-BR": "Temos pouco tempo.",
+            "ru": "Времени у нас мало.",
+            "uk": "Часу в нас мало.",
+            "vi": "Chúng ta không còn nhiều thời gian."
+          }
         }
       ],
       "sfx": [],
@@ -317,12 +460,38 @@
         {
           "speaker_id": "zeptal_pohovor_claude",
           "text": "Rozumím. Mám ještě dvě věci a obě se nevejdou: ukázku brány naživo, nebo plán prvních třiceti dnů.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Verstanden. Ich habe noch zwei Dinge, und beide passen nicht rein: eine Live-Demo des Gates oder einen Plan für die ersten dreißig Tage.",
+            "en": "Understood. I have two things left and there's no room for both: a live demo of the gate, or a plan for the first thirty days.",
+            "fr": "Compris. Il me reste deux choses et les deux ne tiendront pas : une démo du gate en direct, ou un plan des trente premiers jours.",
+            "it": "Capito. Mi restano due cose e non ci stanno entrambe: una demo live del gate o un piano dei primi trenta giorni.",
+            "ja": "わかりました。残りは2つで、両方は入りません。ゲートのライブデモか、最初の30日の計画か。",
+            "ko": "알겠습니다. 두 가지가 남았는데 둘 다는 안 됩니다. 게이트 라이브 데모, 아니면 첫 30일 계획.",
+            "pl": "Rozumiem. Zostały mi dwie rzeczy i obie się nie zmieszczą: pokaz bramki na żywo albo plan pierwszych trzydziestu dni.",
+            "pt-BR": "Entendi. Tenho mais duas coisas e as duas não cabem: uma demo ao vivo do gate ou um plano dos primeiros trinta dias.",
+            "ru": "Понял. У меня ещё две вещи, и обе не влезут: живая демонстрация гейта или план на первые тридцать дней.",
+            "uk": "Зрозумів. У мене ще дві речі, і обидві не влізуть: жива демонстрація гейта або план на перші тридцять днів.",
+            "vi": "Tôi hiểu. Tôi còn hai thứ và không kịp cả hai: demo gate trực tiếp, hoặc kế hoạch ba mươi ngày đầu."
+          }
         },
         {
           "speaker_id": "zeptal_pohovor_claude",
           "text": "Kvůli té frontě před schválením bych volil plán a ukázku vám poslal odkazem. Souhlasíte?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Wegen der Warteschlange vor Freigabe würde ich den Plan nehmen und Ihnen die Demo als Link schicken. Einverstanden?",
+            "en": "Given that queue before approval, I'd go with the plan and send you the demo as a link. Agreed?",
+            "fr": "Vu la file d’attente avant validation, je choisirais le plan et vous enverrais la démo par lien. D’accord ?",
+            "it": "Per via di quella coda prima dell’approvazione sceglierei il piano e vi manderei la demo via link. D’accordo?",
+            "ja": "承認待ちの列のことを考えると、計画を選んで、デモはリンクでお送りしたい。いいですか?",
+            "ko": "그 승인 전 대기열을 생각하면 계획을 고르고 데모는 링크로 보내드리겠습니다. 괜찮으시죠?",
+            "pl": "Ze względu na tę kolejkę przed zatwierdzeniem wybrałbym plan, a pokaz wysłał linkiem. Zgoda?",
+            "pt-BR": "Por causa daquela fila antes da aprovação, eu ficaria com o plano e mandaria a demo por link. Concordam?",
+            "ru": "Из-за этой очереди до утверждения я бы выбрал план, а демо прислал ссылкой. Согласны?",
+            "uk": "Через цю чергу до затвердження я б обрав план, а демо надіслав посиланням. Згодні?",
+            "vi": "Vì hàng chờ duyệt đó, tôi sẽ chọn kế hoạch và gửi demo qua link. Anh chị đồng ý chứ?"
+          }
         }
       ],
       "sfx": [],
@@ -348,7 +517,20 @@
         {
           "speaker_id": "predsedkyne_pohovor_claude",
           "text": "Plán.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Der Plan.",
+            "en": "The plan.",
+            "fr": "Le plan.",
+            "it": "Il piano.",
+            "ja": "計画で。",
+            "ko": "계획으로요.",
+            "pl": "Plan.",
+            "pt-BR": "O plano.",
+            "ru": "План.",
+            "uk": "План.",
+            "vi": "Kế hoạch."
+          }
         }
       ],
       "sfx": [],
@@ -369,7 +551,20 @@
         {
           "speaker_id": "",
           "text": "Nápověda: Taky se zeptal, co dál. Přinesl k tomu ale dvě možnosti a řekl, kterou by vybral sám.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Souffleur: Auch er fragte, was als Nächstes kommt. Aber er brachte zwei Optionen mit und sagte, welche er selbst wählen würde.",
+            "en": "Prompter: He also asked what next. But he brought two options with it and said which one he'd pick himself.",
+            "fr": "Souffleur : Lui aussi a demandé la suite. Mais il a apporté deux options et dit laquelle il choisirait lui-même.",
+            "it": "Suggeritore: Anche lui ha chiesto come proseguire. Ma ha portato due opzioni e ha detto quale avrebbe scelto lui.",
+            "ja": "プロンプター:彼も次をどうするか尋ねた。だが二つの選択肢を添え、自分ならどちらを選ぶかも言った。",
+            "ko": "프롬프터: 그도 다음을 물었다. 하지만 선택지 두 개를 가져왔고, 자기라면 어느 쪽을 고를지 말했다.",
+            "pl": "Sufler: On też zapytał, co dalej. Ale przyniósł do tego dwie możliwości i powiedział, którą sam by wybrał.",
+            "pt-BR": "Ponto: Ele também perguntou o que vinha depois. Mas trouxe duas opções e disse qual ele mesmo escolheria.",
+            "ru": "Суфлёр: Он тоже спросил, что дальше. Но принёс к этому два варианта и сказал, какой выбрал бы сам.",
+            "uk": "Суфлер: Він теж спитав, що далі. Але приніс до цього два варіанти й сказав, який обрав би сам.",
+            "vi": "Người nhắc vở: Anh ấy cũng hỏi tiếp theo là gì. Nhưng kèm theo hai phương án và nói mình sẽ chọn cái nào."
+          }
         }
       ],
       "sfx": [],

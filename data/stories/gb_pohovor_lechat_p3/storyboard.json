@@ -1,5 +1,18 @@
 {
   "title": "Dotazy komise",
+  "title_i18n": {
+    "de": "Fragen der Kommission",
+    "en": "The Panel's Questions",
+    "fr": "Les questions du jury",
+    "it": "Le domande della commissione",
+    "ja": "審査団の質問",
+    "ko": "면접관의 질문",
+    "pl": "Pytania komisji",
+    "pt-BR": "As perguntas da banca",
+    "ru": "Вопросы комиссии",
+    "uk": "Запитання комісії",
+    "vi": "Câu hỏi của hội đồng"
+  },
   "panels": [
     {
       "shot": "establishing",
@@ -36,7 +49,20 @@
         {
           "speaker_id": "vera_pohovor_lechat",
           "text": "Jak byste řešili, že půlka týmu agenta používá a půlka ne?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Wie würden Sie damit umgehen, dass die Hälfte des Teams den Agenten nutzt und die andere nicht?",
+            "en": "How would you handle half the team using the agent and half not?",
+            "fr": "Comment géreriez-vous une équipe dont la moitié utilise l'agent et l'autre non ?",
+            "it": "Come gestirebbe il fatto che metà del team usa l'agente e metà no?",
+            "ja": "チームの半分がエージェントを使い、半分は使わない。これをどう解決しますか?",
+            "ko": "팀의 절반은 에이전트를 쓰고 절반은 안 쓴다면, 어떻게 하시겠습니까?",
+            "pl": "Jak rozwiązałby pan to, że połowa zespołu używa agenta, a połowa nie?",
+            "pt-BR": "Como o senhor lidaria com metade do time usando o agente e metade não?",
+            "ru": "Как бы вы решали ситуацию, когда половина команды пользуется агентом, а половина нет?",
+            "uk": "Як би ви розв'язували ситуацію, коли половина команди користується агентом, а половина ні?",
+            "vi": "Anh sẽ xử lý thế nào khi nửa đội dùng agent còn nửa kia thì không?"
+          }
         }
       ],
       "sfx": [],
@@ -61,7 +87,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Dobrá otázka. Já jsem to řešil u sebe, mám servisáka, který teď vyvíjí sám, úplně bez mě. To je důkaz, že to jde.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Gute Frage. Ich hatte das bei mir: Ich habe einen Servicetechniker, der jetzt selbst entwickelt, ganz ohne mich. Das beweist, dass es geht.",
+            "en": "Good question. I dealt with it myself — I've got a service tech who now develops on his own, completely without me. That's proof it works.",
+            "fr": "Bonne question. Je l'ai réglé chez moi : j'ai un technicien de maintenance qui développe maintenant tout seul, sans moi. C'est la preuve que c'est possible.",
+            "it": "Bella domanda. L'ho risolto da me: ho un tecnico dell'assistenza che ora sviluppa da solo, del tutto senza di me. È la prova che si può.",
+            "ja": "いい質問です。うちではもう解決しました。サービス担当の技術者が、今では私抜きで一人で開発しています。できるという証拠です。",
+            "ko": "좋은 질문입니다. 저는 제 쪽에서 해결했어요. 수리 기사가 하나 있는데, 이제 저 없이 혼자 개발합니다. 된다는 증거죠.",
+            "pl": "Dobre pytanie. U siebie to rozwiązałem: mam serwisanta, który teraz sam programuje, zupełnie beze mnie. To dowód, że się da.",
+            "pt-BR": "Boa pergunta. Eu resolvi isso no meu caso: tenho um técnico de manutenção que agora desenvolve sozinho, sem mim. É a prova de que dá certo.",
+            "ru": "Хороший вопрос. Я это у себя решил: у меня есть сервисник, который теперь сам разрабатывает, вообще без меня. Это доказательство, что так можно.",
+            "uk": "Гарне запитання. Я це в себе розв'язав: у мене є сервісник, який тепер сам розробляє, зовсім без мене. Це доказ, що так можна.",
+            "vi": "Câu hỏi hay. Tôi đã giải quyết ở chỗ mình: tôi có một anh thợ kỹ thuật giờ tự lập trình, hoàn toàn không cần tôi. Đó là bằng chứng là làm được."
+          }
         }
       ],
       "sfx": [],
@@ -86,7 +125,20 @@
         {
           "speaker_id": "milos_pohovor_lechat",
           "text": "Ale ptám se na *naše* týmy.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Aber ich frage nach *unseren* Teams.",
+            "en": "But I'm asking about *our* teams.",
+            "fr": "Mais je vous parle de *nos* équipes.",
+            "it": "Ma chiedo dei *nostri* team.",
+            "ja": "ですが、聞いているのは*うちの*チームのことです。",
+            "ko": "하지만 저는 *우리* 팀들에 대해 묻는 겁니다.",
+            "pl": "Ale pytam o *nasze* zespoły.",
+            "pt-BR": "Mas eu estou perguntando sobre os *nossos* times.",
+            "ru": "Но я спрашиваю о *наших* командах.",
+            "uk": "Але я питаю про *наші* команди.",
+            "vi": "Nhưng tôi đang hỏi về đội *của chúng tôi*."
+          }
         }
       ],
       "sfx": [],
@@ -111,7 +163,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "To je totéž, jen v jiném měřítku.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Das ist dasselbe, nur in einem anderen Maßstab.",
+            "en": "It's the same thing, just at a different scale.",
+            "fr": "C'est pareil, juste à une autre échelle.",
+            "it": "È lo stesso, solo su un'altra scala.",
+            "ja": "同じことですよ。規模が違うだけで。",
+            "ko": "똑같은 겁니다. 규모만 다를 뿐이죠.",
+            "pl": "To to samo, tylko w innej skali.",
+            "pt-BR": "É a mesma coisa, só que em outra escala.",
+            "ru": "Это то же самое, только в другом масштабе.",
+            "uk": "Це те саме, тільки в іншому масштабі.",
+            "vi": "Cũng vậy thôi, chỉ khác quy mô."
+          }
         }
       ],
       "sfx": [],
@@ -135,12 +200,38 @@
         {
           "speaker_id": "",
           "text": "MARÖN dostal otázku a odpověděl na jinou — svou. Dostal druhou šanci a řekl, že to je totéž. Komise se přestala ptát.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "MARÖN bekam eine Frage und beantwortete eine andere — seine eigene. Er bekam eine zweite Chance und sagte, das sei dasselbe. Die Kommission hörte auf zu fragen.",
+            "en": "MARÖN got a question and answered a different one — his own. He got a second chance and said it was the same thing. The panel stopped asking.",
+            "fr": "MARÖN a reçu une question et a répondu à une autre — la sienne. Il a eu une seconde chance et a dit que c'était pareil. Le jury a cessé de poser des questions.",
+            "it": "MARÖN ha ricevuto una domanda e ha risposto a un'altra — la sua. Ha avuto una seconda possibilità e ha detto che era lo stesso. La commissione ha smesso di chiedere.",
+            "ja": "マレーンは質問を受け、別の質問——自分の質問に答えた。二度目のチャンスでは「同じことだ」と言った。審査団は質問するのをやめた。",
+            "ko": "마뢴은 질문을 받고 다른 질문에 답했습니다 — 자기 질문에. 두 번째 기회에선 똑같은 거라고 했죠. 면접관들은 묻기를 멈췄습니다.",
+            "pl": "MARÖN dostał pytanie i odpowiedział na inne — swoje. Dostał drugą szansę i powiedział, że to to samo. Komisja przestała pytać.",
+            "pt-BR": "MARÖN recebeu uma pergunta e respondeu a outra — a dele. Ganhou uma segunda chance e disse que era a mesma coisa. A banca parou de perguntar.",
+            "ru": "МАРЁНУ задали вопрос, а он ответил на другой — на свой. Ему дали второй шанс, и он сказал, что это то же самое. Комиссия перестала спрашивать.",
+            "uk": "МАРЕНУ поставили запитання, а він відповів на інше — на своє. Йому дали другий шанс, і він сказав, що це те саме. Комісія перестала питати.",
+            "vi": "MARÖN nhận một câu hỏi và trả lời một câu khác — câu của chính mình. Được cơ hội thứ hai, anh ta bảo là như nhau. Hội đồng thôi không hỏi nữa."
+          }
         },
         {
           "speaker_id": "",
           "text": "Pozor: když komise přestane ptát, není to smír. Je to verdikt.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Achtung: Wenn eine Kommission aufhört zu fragen, ist das kein Frieden. Es ist ein Urteil.",
+            "en": "Careful: when a panel stops asking, that's not peace. It's a verdict.",
+            "fr": "Attention : quand un jury arrête de poser des questions, ce n'est pas la paix. C'est un verdict.",
+            "it": "Attenzione: quando una commissione smette di chiedere, non è pace. È un verdetto.",
+            "ja": "ご注意を。審査団が質問をやめたら、それは和解ではない。判決だ。",
+            "ko": "주의하세요. 면접관이 묻기를 멈추면, 그건 화해가 아닙니다. 판결입니다.",
+            "pl": "Uwaga: kiedy komisja przestaje pytać, to nie zgoda. To wyrok.",
+            "pt-BR": "Atenção: quando a banca para de perguntar, não é paz. É veredito.",
+            "ru": "Осторожно: когда комиссия перестаёт спрашивать, это не перемирие. Это приговор.",
+            "uk": "Увага: коли комісія перестає питати, це не примирення. Це вирок.",
+            "vi": "Cẩn thận: khi hội đồng thôi hỏi, đó không phải là hòa giải. Đó là phán quyết."
+          }
         }
       ],
       "sfx": [],
@@ -183,7 +274,20 @@
         {
           "speaker_id": "vera_pohovor_lechat",
           "text": "Týž dotaz, pane Jan.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Dieselbe Frage, Herr Jan.",
+            "en": "Same question, Mr. Jan.",
+            "fr": "Même question, monsieur Jan.",
+            "it": "Stessa domanda, signor Jan.",
+            "ja": "同じ質問です、ヤンさん。",
+            "ko": "같은 질문입니다, 얀 씨.",
+            "pl": "To samo pytanie, panie Janie.",
+            "pt-BR": "Mesma pergunta, sr. Jan.",
+            "ru": "Тот же вопрос, господин Ян.",
+            "uk": "Те саме запитання, пане Яне.",
+            "vi": "Cùng câu hỏi đó, anh Jan."
+          }
         }
       ],
       "sfx": [],
@@ -208,7 +312,20 @@
         {
           "speaker_id": "jan_pohovor_lechat",
           "text": "Mohu si dovolit proti-otázku? Vaše půlka s agentem — posílá velké pull requesty, které recenzent odsouhlasí bez čtení?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Darf ich mit einer Gegenfrage antworten? Ihre Hälfte mit Agent — schickt sie große Pull Requests, die der Reviewer ungelesen durchwinkt?",
+            "en": "May I ask a counter-question? Your half with the agent — do they send big pull requests that the reviewer approves without reading?",
+            "fr": "Puis-je me permettre une contre-question ? Votre moitié avec l'agent — elle envoie de grosses pull requests que le reviewer valide sans les lire ?",
+            "it": "Posso permettermi una contro-domanda? La vostra metà con l'agente — manda grosse pull request che il reviewer approva senza leggerle?",
+            "ja": "逆に質問してもいいですか?エージェントを使う半分は——レビュアーが読まずに承認するような巨大なpull requestを出していませんか?",
+            "ko": "역질문 하나 드려도 될까요? 에이전트를 쓰는 절반은 — 리뷰어가 읽지도 않고 승인하는 큰 pull request를 보내고 있나요?",
+            "pl": "Czy mogę zadać kontrpytanie? Wasza połowa z agentem — wysyła duże pull requesty, które recenzent zatwierdza bez czytania?",
+            "pt-BR": "Posso fazer uma contrapergunta? A metade de vocês com o agente — manda pull requests enormes que o revisor aprova sem ler?",
+            "ru": "Можно встречный вопрос? Ваша половина с агентом — шлёт большие pull request'ы, которые ревьюер одобряет не читая?",
+            "uk": "Можна зустрічне запитання? Ваша половина з агентом — надсилає великі pull request'и, які рев'юер схвалює не читаючи?",
+            "vi": "Tôi xin phép hỏi ngược lại được không? Nửa đội dùng agent — có gửi những pull request to tướng mà reviewer duyệt luôn không cần đọc không?"
+          }
         }
       ],
       "sfx": [],
@@ -233,7 +350,20 @@
         {
           "speaker_id": "vera_pohovor_lechat",
           "text": "Přesně tak.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Genau so.",
+            "en": "Exactly.",
+            "fr": "Exactement.",
+            "it": "Esatto.",
+            "ja": "その通りです。",
+            "ko": "바로 그겁니다.",
+            "pl": "Dokładnie tak.",
+            "pt-BR": "Exatamente.",
+            "ru": "Именно так.",
+            "uk": "Саме так.",
+            "vi": "Chính xác."
+          }
         }
       ],
       "sfx": [],
@@ -258,7 +388,20 @@
         {
           "speaker_id": "jan_pohovor_lechat",
           "text": "Pak problém není „používá nebo nepoužívá“, ale chybí záruka za výstup. Navrhnu review bránu, kterou popíšu na dalším slidu,",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Dann ist das Problem nicht „nutzt oder nutzt nicht“, sondern eine fehlende Garantie für den Output. Ich schlage ein Review-Gate vor, das ich auf der nächsten Folie beschreibe,",
+            "en": "Then the problem isn't “uses it or doesn't” — it's that nobody guarantees the output. I'll propose a review gate, which I'll describe on the next slide,",
+            "fr": "Alors le problème n'est pas « utilise ou n'utilise pas », c'est l'absence de garantie sur le résultat. Je propose une porte de review, que je décris sur la slide suivante,",
+            "it": "Allora il problema non è «lo usa o non lo usa», ma la mancanza di una garanzia sull'output. Propongo un review gate, che descrivo nella prossima slide,",
+            "ja": "なら問題は「使うか使わないか」ではなく、出力の保証がないことです。レビューゲートを提案します。次のスライドで説明しますが、",
+            "ko": "그렇다면 문제는 ‘쓰느냐 안 쓰느냐’가 아니라 결과물에 대한 보증이 없다는 겁니다. 리뷰 게이트를 제안하겠습니다. 다음 슬라이드에서 설명하고,",
+            "pl": "To problemem nie jest „używa czy nie używa”, tylko brak gwarancji za wynik. Zaproponuję bramkę review, którą opiszę na następnym slajdzie,",
+            "pt-BR": "Então o problema não é “usa ou não usa”, e sim a falta de garantia sobre o resultado. Vou propor um portão de review, que descrevo no próximo slide,",
+            "ru": "Тогда проблема не в том, «пользуется или нет», а в том, что нет гарантии за результат. Я предложу review-шлюз, опишу его на следующем слайде,",
+            "uk": "Тоді проблема не в тому, «користується чи ні», а в тому, що немає гарантії за результат. Я запропоную review-шлюз, опишу його на наступному слайді,",
+            "vi": "Vậy vấn đề không phải là “dùng hay không dùng”, mà là thiếu bảo đảm cho đầu ra. Tôi sẽ đề xuất một cổng review, sẽ mô tả ở slide sau,"
+          }
         }
       ],
       "sfx": [],
@@ -283,12 +426,38 @@
         {
           "speaker_id": "jan_pohovor_lechat",
           "text": "a pro nepoužívající polovinu nabídnu útěch: agent, který neprorazí invarianty, jim ušetří review čas.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "und der Hälfte, die ihn nicht nutzt, biete ich einen Trost: Ein Agent, der die Invarianten nicht durchbricht, spart ihnen Review-Zeit.",
+            "en": "and for the half that doesn't use it, I'll offer a consolation: an agent that can't break the invariants saves them review time.",
+            "fr": "et à la moitié qui ne l'utilise pas, j'offre une consolation : un agent qui ne casse pas les invariants leur fait gagner du temps de review.",
+            "it": "e alla metà che non lo usa offro una consolazione: un agente che non sfonda gli invarianti fa risparmiare loro tempo di review.",
+            "ja": "使わない半分には、ちょっとした慰めを。不変条件を破らないエージェントなら、彼らのレビュー時間が節約できます。",
+            "ko": "안 쓰는 절반에게는 위안을 드리죠. 불변 조건을 깨지 않는 에이전트는 그들의 리뷰 시간을 아껴 줍니다.",
+            "pl": "a niekorzystającej połowie zaproponuję pocieszenie: agent, który nie przebije niezmienników, oszczędzi im czas na review.",
+            "pt-BR": "e para a metade que não usa, ofereço um consolo: um agente que não rompe as invariantes economiza o tempo de review deles.",
+            "ru": "а неиспользующей половине предложу утешение: агент, который не ломает инварианты, сэкономит им время на review.",
+            "uk": "а половині, що не користується, запропоную втіху: агент, який не ламає інваріантів, заощадить їм час на review.",
+            "vi": "còn với nửa không dùng, tôi đưa ra một niềm an ủi: một agent không phá vỡ các bất biến sẽ tiết kiệm thời gian review cho họ."
+          }
         },
         {
           "speaker_id": "jan_pohovor_lechat",
           "text": "To je jediný argument, který na seniorního inženýra platí.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Das ist das einzige Argument, das bei einem Senior Engineer zieht.",
+            "en": "That's the only argument that works on a senior engineer.",
+            "fr": "C'est le seul argument qui marche sur un ingénieur senior.",
+            "it": "È l'unico argomento che funziona con un ingegnere senior.",
+            "ja": "シニアエンジニアに効く論拠は、それしかありません。",
+            "ko": "시니어 엔지니어에게 먹히는 논거는 그것 하나뿐입니다.",
+            "pl": "To jedyny argument, który działa na seniora.",
+            "pt-BR": "É o único argumento que funciona com um engenheiro sênior.",
+            "ru": "Это единственный аргумент, который действует на senior-инженера.",
+            "uk": "Це єдиний аргумент, який діє на senior-інженера.",
+            "vi": "Đó là lý lẽ duy nhất có tác dụng với một kỹ sư senior."
+          }
         }
       ],
       "sfx": [],
@@ -312,7 +481,20 @@
         {
           "speaker_id": "",
           "text": "JAN vzal otázku komise jako vstupní bod do svého návrhu. MARÖN vzal svůj návrh jako odpověď na jakoukoliv otázku.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "JAN nahm die Frage der Kommission als Einstieg in seinen Entwurf. MARÖN nahm seinen Entwurf als Antwort auf jede beliebige Frage.",
+            "en": "JAN took the panel's question as an entry point into his design. MARÖN took his design as the answer to any question.",
+            "fr": "JAN a pris la question du jury comme porte d'entrée dans sa proposition. MARÖN a pris sa proposition comme réponse à n'importe quelle question.",
+            "it": "JAN ha preso la domanda della commissione come punto d'ingresso nella sua proposta. MARÖN ha preso la sua proposta come risposta a qualunque domanda.",
+            "ja": "ヤンは審査団の質問を、自分の設計への入口にした。マレーンは自分の設計を、どんな質問への答えにもした。",
+            "ko": "얀은 면접관의 질문을 자기 설계로 들어가는 입구로 삼았습니다. 마뢴은 자기 설계를 어떤 질문에든 내놓는 답으로 삼았고요.",
+            "pl": "JAN potraktował pytanie komisji jako wejście do swojego projektu. MARÖN potraktował swój projekt jako odpowiedź na każde pytanie.",
+            "pt-BR": "JAN usou a pergunta da banca como porta de entrada para a sua proposta. MARÖN usou a sua proposta como resposta para qualquer pergunta.",
+            "ru": "ЯН взял вопрос комиссии как точку входа в свой проект. МАРЁН взял свой проект как ответ на любой вопрос.",
+            "uk": "ЯН узяв запитання комісії як точку входу у свій проєкт. МАРЕН узяв свій проєкт як відповідь на будь-яке запитання.",
+            "vi": "JAN lấy câu hỏi của hội đồng làm lối vào thiết kế của mình. MARÖN lấy thiết kế của mình làm câu trả lời cho bất kỳ câu hỏi nào."
+          }
         }
       ],
       "sfx": [],

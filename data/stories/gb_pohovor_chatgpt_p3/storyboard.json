@@ -1,5 +1,18 @@
 {
   "title": "III. dějství: Konfrontace s AI architektem",
+  "title_i18n": {
+    "de": "3. Akt: Konfrontation mit dem KI-Architekten",
+    "en": "Act III: Facing the AI Architect",
+    "fr": "Acte III : Face à l'architecte IA",
+    "it": "Atto III: Confronto con l'architetto IA",
+    "ja": "第三幕:AIアーキテクトとの対決",
+    "ko": "제3막: AI 아키텍트와의 대결",
+    "pl": "Akt III: Starcie z architektem AI",
+    "pt-BR": "Ato III: Confronto com o arquiteto de IA",
+    "ru": "Действие III: Стычка с AI-архитектором",
+    "uk": "Дія III: Сутичка з AI-архітектором",
+    "vi": "Hồi III: Đối đầu với kiến trúc sư AI"
+  },
   "panels": [
     {
       "shot": "establishing",
@@ -53,6 +66,19 @@
         {
           "speaker_id": "architekt_pohovor_chatgpt",
           "text": "My už máme nějaké vlastní experimenty. Máme několik agentických workflow a určitou představu o cílové architektuře.",
+          "i18n": {
+            "de": "Wir haben schon eigene Experimente. Ein paar agentische Workflows und eine gewisse Vorstellung von der Zielarchitektur.",
+            "en": "We already have some experiments of our own. A few agentic workflows and a certain idea of the target architecture.",
+            "fr": "Nous avons déjà nos propres expériences. Quelques workflows agentiques et une certaine idée de l'architecture cible.",
+            "it": "Abbiamo già qualche esperimento nostro. Alcuni workflow agentici e una certa idea dell'architettura di destinazione.",
+            "ja": "うちにはすでに独自の実験があります。エージェント型ワークフローがいくつかと、目標アーキテクチャの構想もある程度。",
+            "ko": "저희도 이미 자체 실험을 하고 있습니다. 에이전트 워크플로가 몇 개 있고, 목표 아키텍처에 대한 구상도 어느 정도 있죠.",
+            "pl": "My już mamy własne eksperymenty. Kilka agentowych workflow i pewne wyobrażenie o docelowej architekturze.",
+            "pt-BR": "Nós já temos alguns experimentos próprios. Alguns workflows agênticos e uma certa ideia da arquitetura-alvo.",
+            "ru": "У нас уже есть свои эксперименты. Несколько агентных workflow и определённое представление о целевой архитектуре.",
+            "uk": "У нас уже є власні експерименти. Кілька агентних workflow і певне уявлення про цільову архітектуру.",
+            "vi": "Chúng tôi đã có vài thử nghiệm riêng. Vài workflow dùng agent và một hình dung nhất định về kiến trúc đích."
+          },
           "kind": "speech"
         }
       ],
@@ -78,6 +104,19 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Jasně. Ale právě proto je důležité mít centrální orchestrace. Pokud každý tým používá něco jiného, vzniká chaos.",
+          "i18n": {
+            "de": "Klar. Aber genau deshalb braucht es eine zentrale Orchestrierung. Wenn jedes Team etwas anderes nutzt, entsteht Chaos.",
+            "en": "Sure. But that's exactly why a central orchestration matters. If every team uses something different, you get chaos.",
+            "fr": "Bien sûr. Mais c'est justement pour ça qu'il faut une orchestration centrale. Si chaque équipe utilise autre chose, c'est le chaos.",
+            "it": "Certo. Ma proprio per questo serve un'orchestrazione centrale. Se ogni team usa qualcosa di diverso, nasce il caos.",
+            "ja": "なるほど。でも、だからこそ中央のオーケストレーションが重要なんです。チームごとに違うものを使えば混乱します。",
+            "ko": "그렇죠. 하지만 바로 그래서 중앙 오케스트레이션이 중요합니다. 팀마다 다른 걸 쓰면 혼란이 생기거든요.",
+            "pl": "Jasne. Ale właśnie dlatego ważna jest centralna orkiestracja. Jeśli każdy zespół używa czegoś innego, powstaje chaos.",
+            "pt-BR": "Claro. Mas é justamente por isso que é importante ter uma orquestração central. Se cada time usa uma coisa diferente, vira o caos.",
+            "ru": "Конечно. Но именно поэтому важна централизованная оркестрация. Если каждая команда использует своё, возникает хаос.",
+            "uk": "Звісно. Але саме тому важлива централізована оркестрація. Якщо кожна команда використовує своє, виникає хаос.",
+            "vi": "Hiểu rồi. Nhưng chính vì thế mới cần điều phối tập trung. Nếu mỗi đội dùng một thứ khác nhau thì sẽ hỗn loạn."
+          },
           "kind": "speech"
         }
       ],
@@ -103,6 +142,19 @@
         {
           "speaker_id": "architekt_pohovor_chatgpt",
           "text": "To ale není úplně tak. My už jsme některé věci standardizovali.",
+          "i18n": {
+            "de": "So ist es aber nicht ganz. Wir haben manches schon standardisiert.",
+            "en": "That's not quite how it is, though. We've already standardized some things.",
+            "fr": "Ce n'est pas tout à fait ça. Nous avons déjà standardisé certaines choses.",
+            "it": "Non è proprio così. Alcune cose le abbiamo già standardizzate.",
+            "ja": "いや、そうとも限りません。うちはもういくつか標準化しています。",
+            "ko": "꼭 그렇진 않습니다. 저희는 이미 몇 가지를 표준화했어요.",
+            "pl": "Nie do końca tak jest. Niektóre rzeczy już ustandaryzowaliśmy.",
+            "pt-BR": "Não é bem assim. Nós já padronizamos algumas coisas.",
+            "ru": "Это не совсем так. Мы уже кое-что стандартизировали.",
+            "uk": "Це не зовсім так. Ми вже дещо стандартизували.",
+            "vi": "Không hẳn vậy đâu. Chúng tôi đã chuẩn hóa vài thứ rồi."
+          },
           "kind": "speech"
         }
       ],
@@ -128,6 +180,19 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Ano, ale standardizace sama o sobě neřeší problém. Potřebujete skutečně funkční systém.",
+          "i18n": {
+            "de": "Ja, aber Standardisierung allein löst das Problem nicht. Sie brauchen ein wirklich funktionierendes System.",
+            "en": "Yes, but standardization alone doesn't solve the problem. You need a system that actually works.",
+            "fr": "Oui, mais la standardisation seule ne règle pas le problème. Il vous faut un système qui fonctionne vraiment.",
+            "it": "Sì, ma la standardizzazione da sola non risolve il problema. Vi serve un sistema che funzioni davvero.",
+            "ja": "ええ、でも標準化だけでは問題は解決しません。本当に機能するシステムが必要です。",
+            "ko": "네, 하지만 표준화만으로는 문제가 해결되지 않습니다. 실제로 작동하는 시스템이 필요해요.",
+            "pl": "Tak, ale sama standaryzacja nie rozwiązuje problemu. Potrzebujecie naprawdę działającego systemu.",
+            "pt-BR": "Sim, mas padronização por si só não resolve o problema. Vocês precisam de um sistema que funcione de verdade.",
+            "ru": "Да, но стандартизация сама по себе проблему не решает. Вам нужна по-настоящему работающая система.",
+            "uk": "Так, але стандартизація сама по собі проблему не розв'язує. Вам потрібна справді робоча система.",
+            "vi": "Vâng, nhưng chỉ chuẩn hóa thì không giải quyết được vấn đề. Các vị cần một hệ thống thực sự chạy được."
+          },
           "kind": "speech"
         }
       ],
@@ -154,6 +219,19 @@
         {
           "speaker_id": "architekt_pohovor_chatgpt",
           "text": "A proč si myslíte, že to, co máme, nefunguje?",
+          "i18n": {
+            "de": "Und warum glauben Sie, dass das, was wir haben, nicht funktioniert?",
+            "en": "And why do you think what we have doesn't work?",
+            "fr": "Et pourquoi pensez-vous que ce que nous avons ne fonctionne pas ?",
+            "it": "E perché pensa che quello che abbiamo non funzioni?",
+            "ja": "なぜ、うちのものが機能していないと思うんです?",
+            "ko": "왜 저희가 가진 게 작동하지 않는다고 생각하시죠?",
+            "pl": "A dlaczego pan uważa, że to, co mamy, nie działa?",
+            "pt-BR": "E por que você acha que o que temos não funciona?",
+            "ru": "А почему вы думаете, что то, что у нас есть, не работает?",
+            "uk": "А чому ви вважаєте, що те, що в нас є, не працює?",
+            "vi": "Vì sao anh nghĩ thứ chúng tôi đang có không chạy?"
+          },
           "kind": "speech"
         }
       ],
@@ -179,6 +257,19 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "To neříkám. Jen říkám, že…",
+          "i18n": {
+            "de": "Das sage ich nicht. Ich sage nur, dass…",
+            "en": "I'm not saying that. I'm just saying that…",
+            "fr": "Je ne dis pas ça. Je dis juste que…",
+            "it": "Non dico questo. Dico solo che…",
+            "ja": "そうは言っていません。ただ…",
+            "ko": "그런 말이 아닙니다. 그냥 제 말은…",
+            "pl": "Tego nie mówię. Mówię tylko, że…",
+            "pt-BR": "Não estou dizendo isso. Só estou dizendo que…",
+            "ru": "Я этого не говорю. Я лишь говорю, что…",
+            "uk": "Я цього не кажу. Я лише кажу, що…",
+            "vi": "Tôi không nói vậy. Tôi chỉ nói là…"
+          },
           "kind": "speech"
         }
       ],
@@ -204,6 +295,19 @@
         {
           "speaker_id": "architekt_pohovor_chatgpt",
           "text": "Ale vy jste to ještě neviděl.",
+          "i18n": {
+            "de": "Aber Sie haben es noch gar nicht gesehen.",
+            "en": "But you haven't even seen it yet.",
+            "fr": "Mais vous ne l'avez même pas encore vu.",
+            "it": "Ma lei non l'ha ancora visto.",
+            "ja": "でも、まだご覧になっていませんよね。",
+            "ko": "하지만 아직 보지도 않으셨잖아요.",
+            "pl": "Ale pan tego jeszcze nie widział.",
+            "pt-BR": "Mas você ainda nem viu.",
+            "ru": "Но вы этого ещё не видели.",
+            "uk": "Але ви цього ще не бачили.",
+            "vi": "Nhưng anh còn chưa xem nó mà."
+          },
           "kind": "speech"
         }
       ],
@@ -230,6 +334,19 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "To je pravda, ale z principu…",
+          "i18n": {
+            "de": "Das stimmt, aber aus Prinzip…",
+            "en": "True, but on principle…",
+            "fr": "C'est vrai, mais par principe…",
+            "it": "È vero, ma per principio…",
+            "ja": "確かに。でも原理的に…",
+            "ko": "맞습니다, 하지만 원칙적으로…",
+            "pl": "To prawda, ale z zasady…",
+            "pt-BR": "É verdade, mas por princípio…",
+            "ru": "Это правда, но в принципе…",
+            "uk": "Це правда, але в принципі…",
+            "vi": "Đúng vậy, nhưng về nguyên tắc…"
+          },
           "kind": "speech"
         }
       ],
@@ -255,6 +372,19 @@
         {
           "speaker_id": "cto_pohovor_chatgpt",
           "text": "Pojďme dál.",
+          "i18n": {
+            "de": "Machen wir weiter.",
+            "en": "Let's move on.",
+            "fr": "Passons à la suite.",
+            "it": "Andiamo avanti.",
+            "ja": "先に進みましょう。",
+            "ko": "넘어가죠.",
+            "pl": "Idźmy dalej.",
+            "pt-BR": "Vamos adiante.",
+            "ru": "Давайте дальше.",
+            "uk": "Ходімо далі.",
+            "vi": "Ta qua phần tiếp."
+          },
           "kind": "speech"
         }
       ],
@@ -312,6 +442,19 @@
         {
           "speaker_id": "architekt_pohovor_chatgpt",
           "text": "My už máme nějaké vlastní experimenty. Máme několik agentických workflow a určitou představu o cílové architektuře.",
+          "i18n": {
+            "de": "Wir haben schon eigene Experimente. Ein paar agentische Workflows und eine gewisse Vorstellung von der Zielarchitektur.",
+            "en": "We already have some experiments of our own. A few agentic workflows and a certain idea of the target architecture.",
+            "fr": "Nous avons déjà nos propres expériences. Quelques workflows agentiques et une certaine idée de l'architecture cible.",
+            "it": "Abbiamo già qualche esperimento nostro. Alcuni workflow agentici e una certa idea dell'architettura di destinazione.",
+            "ja": "うちにはすでに独自の実験があります。エージェント型ワークフローがいくつかと、目標アーキテクチャの構想もある程度。",
+            "ko": "저희도 이미 자체 실험을 하고 있습니다. 에이전트 워크플로가 몇 개 있고, 목표 아키텍처에 대한 구상도 어느 정도 있죠.",
+            "pl": "My już mamy własne eksperymenty. Kilka agentowych workflow i pewne wyobrażenie o docelowej architekturze.",
+            "pt-BR": "Nós já temos alguns experimentos próprios. Alguns workflows agênticos e uma certa ideia da arquitetura-alvo.",
+            "ru": "У нас уже есть свои эксперименты. Несколько агентных workflow и определённое представление о целевой архитектуре.",
+            "uk": "У нас уже є власні експерименти. Кілька агентних workflow і певне уявлення про цільову архітектуру.",
+            "vi": "Chúng tôi đã có vài thử nghiệm riêng. Vài workflow dùng agent và một hình dung nhất định về kiến trúc đích."
+          },
           "kind": "speech"
         }
       ],
@@ -337,6 +480,19 @@
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "Výborně. Můžete mi ukázat, co už máte v produkci a co je zatím experiment?",
+          "i18n": {
+            "de": "Sehr gut. Können Sie mir zeigen, was schon in Produktion läuft und was noch Experiment ist?",
+            "en": "Great. Can you show me what's already in production and what's still an experiment?",
+            "fr": "Excellent. Pouvez-vous me montrer ce qui est déjà en production et ce qui reste expérimental ?",
+            "it": "Ottimo. Può mostrarmi cosa avete già in produzione e cosa è ancora un esperimento?",
+            "ja": "素晴らしい。何がすでに本番で、何がまだ実験段階か見せていただけますか?",
+            "ko": "훌륭하네요. 이미 프로덕션에 있는 것과 아직 실험 단계인 걸 보여 주실 수 있나요?",
+            "pl": "Świetnie. Może mi pan pokazać, co już macie na produkcji, a co jest na razie eksperymentem?",
+            "pt-BR": "Ótimo. Pode me mostrar o que já está em produção e o que ainda é experimento?",
+            "ru": "Отлично. Можете показать, что у вас уже в продакшене, а что пока эксперимент?",
+            "uk": "Чудово. Можете показати, що у вас уже в продакшені, а що поки експеримент?",
+            "vi": "Tuyệt. Anh cho tôi xem cái gì đã lên production và cái gì vẫn còn là thử nghiệm được không?"
+          },
           "kind": "speech"
         }
       ],
@@ -362,6 +518,19 @@
         {
           "speaker_id": "architekt_pohovor_chatgpt",
           "text": "Něco máme v CI, něco běží lokálně. Zkoušíme různé modely a nástroje.",
+          "i18n": {
+            "de": "Manches läuft in der CI, manches lokal. Wir probieren verschiedene Modelle und Tools aus.",
+            "en": "Some of it's in CI, some runs locally. We're trying out various models and tools.",
+            "fr": "Une partie est en CI, une partie tourne en local. On essaie différents modèles et outils.",
+            "it": "Qualcosa è in CI, qualcosa gira in locale. Proviamo diversi modelli e strumenti.",
+            "ja": "一部はCIに、一部はローカルで動いています。いろいろなモデルやツールを試しています。",
+            "ko": "일부는 CI에 있고, 일부는 로컬에서 돌아갑니다. 여러 모델과 도구를 시험 중이에요.",
+            "pl": "Coś mamy w CI, coś działa lokalnie. Testujemy różne modele i narzędzia.",
+            "pt-BR": "Uma parte está no CI, outra roda localmente. Estamos testando vários modelos e ferramentas.",
+            "ru": "Что-то у нас в CI, что-то работает локально. Пробуем разные модели и инструменты.",
+            "uk": "Щось у нас у CI, щось працює локально. Пробуємо різні моделі й інструменти.",
+            "vi": "Một phần nằm trong CI, một phần chạy local. Chúng tôi đang thử nhiều model và công cụ."
+          },
           "kind": "speech"
         }
       ],
@@ -387,6 +556,19 @@
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "A kde vidíte největší problém?",
+          "i18n": {
+            "de": "Und wo sehen Sie das größte Problem?",
+            "en": "And where do you see the biggest problem?",
+            "fr": "Et où voyez-vous le plus gros problème ?",
+            "it": "E dove vede il problema più grande?",
+            "ja": "一番の問題はどこだとお考えですか?",
+            "ko": "가장 큰 문제는 어디라고 보시나요?",
+            "pl": "A gdzie widzi pan największy problem?",
+            "pt-BR": "E onde você vê o maior problema?",
+            "ru": "А где вы видите главную проблему?",
+            "uk": "А де ви бачите найбільшу проблему?",
+            "vi": "Vậy anh thấy vấn đề lớn nhất nằm ở đâu?"
+          },
           "kind": "speech"
         }
       ],
@@ -412,6 +594,19 @@
         {
           "speaker_id": "architekt_pohovor_chatgpt",
           "text": "Konzistence. Každý si to dělá trochu jinak. A nemáme dostatečnou kontrolu nad tím, co agenti skutečně provedli.",
+          "i18n": {
+            "de": "Konsistenz. Jeder macht es ein bisschen anders. Und wir haben nicht genug Kontrolle darüber, was die Agenten tatsächlich getan haben.",
+            "en": "Consistency. Everyone does it a bit differently. And we don't have enough control over what the agents actually did.",
+            "fr": "La cohérence. Chacun fait un peu à sa façon. Et nous n'avons pas assez de contrôle sur ce que les agents ont réellement fait.",
+            "it": "La coerenza. Ognuno fa un po' a modo suo. E non abbiamo abbastanza controllo su ciò che gli agenti hanno davvero fatto.",
+            "ja": "一貫性です。皆が少しずつ違うやり方をしている。それに、エージェントが実際に何をしたかを十分に把握できていません。",
+            "ko": "일관성이요. 다들 조금씩 다르게 해요. 그리고 에이전트가 실제로 뭘 했는지 충분히 통제하지 못하고 있습니다.",
+            "pl": "Spójność. Każdy robi to trochę inaczej. I nie mamy wystarczającej kontroli nad tym, co agenci faktycznie zrobili.",
+            "pt-BR": "Consistência. Cada um faz de um jeito um pouco diferente. E não temos controle suficiente sobre o que os agentes realmente fizeram.",
+            "ru": "Согласованность. Каждый делает немного по-своему. И у нас нет достаточного контроля над тем, что агенты реально сделали.",
+            "uk": "Узгодженість. Кожен робить трохи по-своєму. І ми не маємо достатнього контролю над тим, що агенти насправді зробили.",
+            "vi": "Tính nhất quán. Mỗi người làm một kiểu. Và chúng tôi chưa kiểm soát đủ việc agent thực sự đã làm gì."
+          },
           "kind": "speech"
         }
       ],
@@ -437,6 +632,19 @@
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "Rozumím. Takže možná nepotřebujete další agentický framework, ale společnou provozní vrstvu a standardy pro audit a evaluaci?",
+          "i18n": {
+            "de": "Verstehe. Dann brauchen Sie vielleicht kein weiteres Agenten-Framework, sondern eine gemeinsame Betriebsschicht und Standards für Audit und Evaluation?",
+            "en": "I see. So maybe you don't need another agentic framework, but a shared operational layer and standards for audit and evaluation?",
+            "fr": "Je vois. Donc il vous faut peut-être non pas un énième framework agentique, mais une couche d'exploitation commune et des standards d'audit et d'évaluation ?",
+            "it": "Capisco. Quindi forse non vi serve un altro framework agentico, ma uno strato operativo comune e standard per audit e valutazione?",
+            "ja": "なるほど。では、新たなエージェントフレームワークではなく、共通の運用レイヤーと監査・評価の標準が必要なのでは?",
+            "ko": "알겠습니다. 그럼 또 다른 에이전트 프레임워크가 아니라, 공통 운영 레이어와 감사·평가 표준이 필요한 것 아닐까요?",
+            "pl": "Rozumiem. Czyli może nie potrzebujecie kolejnego frameworka agentowego, tylko wspólnej warstwy operacyjnej i standardów audytu i ewaluacji?",
+            "pt-BR": "Entendi. Então talvez vocês não precisem de mais um framework agêntico, e sim de uma camada operacional comum e padrões para auditoria e avaliação?",
+            "ru": "Понимаю. То есть, может, вам нужен не очередной агентный фреймворк, а общий операционный слой и стандарты для аудита и оценки?",
+            "uk": "Розумію. Тобто, може, вам потрібен не черговий агентний фреймворк, а спільний операційний шар і стандарти для аудиту та оцінювання?",
+            "vi": "Tôi hiểu. Vậy có lẽ các vị không cần thêm một framework agent nữa, mà cần một lớp vận hành chung và chuẩn cho audit và đánh giá?"
+          },
           "kind": "speech"
         }
       ],
@@ -462,6 +670,19 @@
         {
           "speaker_id": "architekt_pohovor_chatgpt",
           "text": "Přesně. To je jeden z našich směrů.",
+          "i18n": {
+            "de": "Genau. Das ist eine unserer Richtungen.",
+            "en": "Exactly. That's one of our directions.",
+            "fr": "Exactement. C'est une de nos pistes.",
+            "it": "Esatto. È una delle nostre direzioni.",
+            "ja": "その通り。それが私たちの方向性の一つです。",
+            "ko": "바로 그겁니다. 저희가 가는 방향 중 하나죠.",
+            "pl": "Dokładnie. To jeden z naszych kierunków.",
+            "pt-BR": "Exatamente. É uma das nossas direções.",
+            "ru": "Именно. Это одно из наших направлений.",
+            "uk": "Саме так. Це один із наших напрямів.",
+            "vi": "Chính xác. Đó là một trong các hướng của chúng tôi."
+          },
           "kind": "speech"
         }
       ],
@@ -487,6 +708,19 @@
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "To bych rád pochopil podrobněji. Které části už fungují a které byste chtěli změnit?",
+          "i18n": {
+            "de": "Das würde ich gern genauer verstehen. Welche Teile funktionieren schon, und welche würden Sie gern ändern?",
+            "en": "I'd like to understand that in more detail. Which parts already work and which would you like to change?",
+            "fr": "J'aimerais comprendre ça plus en détail. Quelles parties fonctionnent déjà et lesquelles voudriez-vous changer ?",
+            "it": "Vorrei capirlo più nel dettaglio. Quali parti funzionano già e quali vorreste cambiare?",
+            "ja": "そこをもっと詳しく理解したいです。どの部分がすでに機能していて、どこを変えたいですか?",
+            "ko": "그 부분을 더 자세히 이해하고 싶습니다. 어떤 부분은 이미 잘 돌아가고, 어떤 부분을 바꾸고 싶으세요?",
+            "pl": "Chciałbym to zrozumieć dokładniej. Które części już działają, a które chcielibyście zmienić?",
+            "pt-BR": "Gostaria de entender isso em mais detalhe. Quais partes já funcionam e quais vocês gostariam de mudar?",
+            "ru": "Хотел бы понять это подробнее. Какие части уже работают, а какие вы хотели бы изменить?",
+            "uk": "Хотів би зрозуміти це детальніше. Які частини вже працюють, а які ви хотіли б змінити?",
+            "vi": "Tôi muốn hiểu kỹ hơn. Phần nào đã chạy tốt và phần nào các vị muốn thay đổi?"
+          },
           "kind": "speech"
         }
       ],
@@ -512,6 +746,19 @@
         {
           "speaker_id": "architekt_pohovor_chatgpt",
           "text": "To vám můžeme ukázat.",
+          "i18n": {
+            "de": "Das können wir Ihnen zeigen.",
+            "en": "We can show you that.",
+            "fr": "Ça, on peut vous le montrer.",
+            "it": "Questo possiamo mostrarglielo.",
+            "ja": "それならお見せできます。",
+            "ko": "그건 보여 드릴 수 있습니다.",
+            "pl": "To możemy panu pokazać.",
+            "pt-BR": "Isso podemos mostrar.",
+            "ru": "Это мы можем вам показать.",
+            "uk": "Це ми можемо вам показати.",
+            "vi": "Cái đó chúng tôi cho anh xem được."
+          },
           "kind": "speech"
         }
       ],
@@ -537,6 +784,19 @@
         {
           "speaker_id": "adam_pohovor_chatgpt",
           "text": "Skvělé. Pak můžeme porovnat váš směr s mým prototypem a najít, kde se doplňujeme.",
+          "i18n": {
+            "de": "Super. Dann können wir Ihre Richtung mit meinem Prototyp vergleichen und schauen, wo wir uns ergänzen.",
+            "en": "Great. Then we can compare your direction with my prototype and find where we complement each other.",
+            "fr": "Parfait. On pourra alors comparer votre piste avec mon prototype et voir où nous nous complétons.",
+            "it": "Perfetto. Allora possiamo confrontare la vostra direzione con il mio prototipo e trovare dove ci completiamo.",
+            "ja": "いいですね。それなら、皆さんの方向性と私のプロトタイプを比べて、補い合える所を探せます。",
+            "ko": "좋습니다. 그럼 여러분의 방향과 제 프로토타입을 비교해서 서로 보완되는 지점을 찾을 수 있겠네요.",
+            "pl": "Świetnie. Wtedy możemy porównać wasz kierunek z moim prototypem i znaleźć, gdzie się uzupełniamy.",
+            "pt-BR": "Ótimo. Aí podemos comparar a direção de vocês com o meu protótipo e ver onde nos complementamos.",
+            "ru": "Отлично. Тогда сравним ваше направление с моим прототипом и найдём, где мы дополняем друг друга.",
+            "uk": "Чудово. Тоді порівняємо ваш напрям із моїм прототипом і знайдемо, де ми доповнюємо одне одного.",
+            "vi": "Tuyệt. Vậy ta có thể so hướng đi của các vị với nguyên mẫu của tôi và tìm chỗ bổ sung cho nhau."
+          },
           "kind": "speech"
         }
       ],
@@ -575,6 +835,19 @@
         {
           "speaker_id": "",
           "text": "OLINOVA CHYBA č. 3: Vstoupit do cizího prostředí jako jeho opravář.",
+          "i18n": {
+            "de": "OLINS FEHLER NR. 3: In ein fremdes Umfeld kommen und es gleich reparieren wollen.",
+            "en": "OLIN'S MISTAKE NO. 3: Walking into someone else's setup as its repairman.",
+            "fr": "ERREUR D'OLIN N° 3 : Entrer chez les autres en réparateur.",
+            "it": "ERRORE DI OLIN N. 3: Entrare in casa d'altri come il riparatore.",
+            "ja": "オリンの失敗その3:他人の現場に修理屋として乗り込む。",
+            "ko": "올린의 실수 3: 남의 환경에 수리공처럼 들어가기.",
+            "pl": "BŁĄD OLINA NR 3: Wejść w cudze środowisko jako jego naprawiacz.",
+            "pt-BR": "ERRO DO OLIN Nº 3: Entrar no ambiente alheio como se fosse o consertador.",
+            "ru": "ОШИБКА ОЛИНА № 3: Войти в чужую среду в роли ремонтника.",
+            "uk": "ПОМИЛКА ОЛІНА № 3: Увійти в чуже середовище як ремонтник.",
+            "vi": "SAI LẦM CỦA OLIN SỐ 3: Bước vào môi trường của người khác như thợ sửa chữa."
+          },
           "kind": "narration"
         }
       ],
@@ -596,6 +869,19 @@
         {
           "speaker_id": "",
           "text": "Olin předpokládá, co je potřeba, aniž zná existující řešení. Adam neustupuje ze své odbornosti. Ale nejprve uzná práci ostatních a zjistí její limity.",
+          "i18n": {
+            "de": "Olin setzt voraus, was nötig ist, ohne die bestehende Lösung zu kennen. Adam gibt seine Expertise nicht auf. Aber er erkennt zuerst die Arbeit der anderen an und findet ihre Grenzen heraus.",
+            "en": "Olin assumes what's needed without knowing the existing solution. Adam doesn't back down from his expertise. But he first acknowledges others' work and finds its limits.",
+            "fr": "Olin présume de ce qu'il faut sans connaître la solution existante. Adam ne renonce pas à son expertise. Mais il reconnaît d'abord le travail des autres et en cerne les limites.",
+            "it": "Olin dà per scontato cosa serve senza conoscere la soluzione esistente. Adam non rinuncia alla sua competenza. Ma prima riconosce il lavoro degli altri e ne scopre i limiti.",
+            "ja": "オリンは既存の解決策を知らないまま、何が必要かを決めつける。アダムも専門性は譲らない。だがまず他者の仕事を認め、その限界を確かめる。",
+            "ko": "올린은 기존 해법을 모른 채 무엇이 필요한지 단정한다. 아담도 자기 전문성에서 물러서지 않는다. 하지만 먼저 다른 이들의 작업을 인정하고 그 한계를 파악한다.",
+            "pl": "Olin zakłada, czego trzeba, nie znając istniejącego rozwiązania. Adam nie rezygnuje ze swojej fachowości. Ale najpierw docenia pracę innych i ustala jej granice.",
+            "pt-BR": "Olin supõe o que é necessário sem conhecer a solução existente. Adam não abre mão da sua expertise. Mas primeiro reconhece o trabalho dos outros e descobre seus limites.",
+            "ru": "Олин решает, что нужно, не зная существующего решения. Адам не отступает от своей экспертизы. Но сначала признаёт работу других и выясняет её пределы.",
+            "uk": "Олін вирішує, що потрібно, не знаючи наявного рішення. Адам не відступає від своєї експертизи. Але спершу визнає роботу інших і з'ясовує її межі.",
+            "vi": "Olin mặc định điều cần làm mà không biết giải pháp hiện có. Adam không lùi khỏi chuyên môn của mình. Nhưng trước hết anh ghi nhận công sức người khác và tìm ra giới hạn của nó."
+          },
           "kind": "narration"
         }
       ],

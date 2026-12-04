@@ -1,5 +1,18 @@
 {
   "title": "Tomáš",
+  "title_i18n": {
+    "de": "Tomáš",
+    "en": "Tomáš",
+    "fr": "Tomáš",
+    "it": "Tomáš",
+    "ja": "トマーシュ",
+    "ko": "토마시",
+    "pl": "Tomáš",
+    "pt-BR": "Tomáš",
+    "ru": "Томаш",
+    "uk": "Томаш",
+    "vi": "Tomáš"
+  },
   "panels": [
     {
       "shot": "establishing",
@@ -73,7 +86,20 @@
         {
           "speaker_id": "tomas_pohovor_grok",
           "text": "Než začnu cokoliv kreslit… můžu se vás na tři věci zeptat?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Bevor ich irgendwas zeichne… darf ich Ihnen drei Fragen stellen?",
+            "en": "Before I draw anything… may I ask you three things?",
+            "fr": "Avant de dessiner quoi que ce soit… je peux vous poser trois questions ?",
+            "it": "Prima di disegnare qualsiasi cosa… posso farvi tre domande?",
+            "ja": "何か描き始める前に… 三つ質問してもいいですか?",
+            "ko": "뭔가 그리기 전에… 세 가지만 여쭤봐도 될까요?",
+            "pl": "Zanim zacznę cokolwiek rysować… mogę zadać państwu trzy pytania?",
+            "pt-BR": "Antes de desenhar qualquer coisa… posso fazer três perguntas?",
+            "ru": "Прежде чем что-то рисовать… можно задать вам три вопроса?",
+            "uk": "Перш ніж щось малювати… можна поставити вам три запитання?",
+            "vi": "Trước khi vẽ bất cứ thứ gì… tôi có thể hỏi các anh chị ba điều không?"
+          }
         }
       ],
       "sfx": [],
@@ -98,7 +124,20 @@
         {
           "speaker_id": "ailead_pohovor_grok",
           "text": "Ano.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Ja.",
+            "en": "Yes.",
+            "fr": "Oui.",
+            "it": "Sì.",
+            "ja": "はい。",
+            "ko": "네.",
+            "pl": "Tak.",
+            "pt-BR": "Sim.",
+            "ru": "Да.",
+            "uk": "Так.",
+            "vi": "Được."
+          }
         }
       ],
       "sfx": [],
@@ -124,7 +163,20 @@
         {
           "speaker_id": "tomas_pohovor_grok",
           "text": "Co už z té „factory“ reálně běží? I když je to jen pár skriptů nebo interní bot.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Was von der „Factory“ läuft schon wirklich? Auch wenn es nur ein paar Skripte oder ein interner Bot sind.",
+            "en": "What part of that “factory” is actually running? Even if it's just a few scripts or an internal bot.",
+            "fr": "Qu'est-ce qui tourne vraiment de cette « factory » ? Même si ce n'est que quelques scripts ou un bot interne.",
+            "it": "Cosa gira davvero di quella «factory»? Anche se sono solo un paio di script o un bot interno.",
+            "ja": "その「ファクトリー」のうち、実際に動いているものは? スクリプト数本や社内botだけでも構いません。",
+            "ko": "그 “팩토리” 중에 실제로 돌아가는 건 뭔가요? 스크립트 몇 개나 사내 봇뿐이라도요.",
+            "pl": "Co z tej „factory” realnie już działa? Nawet jeśli to tylko kilka skryptów albo wewnętrzny bot.",
+            "pt-BR": "O que dessa “factory” já roda de verdade? Mesmo que sejam só uns scripts ou um bot interno.",
+            "ru": "Что из этой «factory» реально уже работает? Даже если это пара скриптов или внутренний бот.",
+            "uk": "Що з цієї «factory» реально вже працює? Навіть якщо це кілька скриптів чи внутрішній бот.",
+            "vi": "Phần nào của “factory” đó thực sự đang chạy? Kể cả chỉ là vài script hay một bot nội bộ."
+          }
         }
       ],
       "sfx": [],
@@ -150,7 +202,20 @@
         {
           "speaker_id": "tomas_pohovor_grok",
           "text": "Která z těch bolestí, co jste napsali v case study, vás teď bolí nejvíc?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Welcher der Schmerzpunkte aus Ihrer Case Study tut Ihnen gerade am meisten weh?",
+            "en": "Which of the pain points you wrote in the case study hurts you most right now?",
+            "fr": "Parmi les douleurs que vous avez listées dans la case study, laquelle vous fait le plus mal en ce moment ?",
+            "it": "Quale dei problemi che avete scritto nel case study vi fa più male adesso?",
+            "ja": "ケーススタディに書かれた痛みのうち、今いちばん痛いのはどれですか?",
+            "ko": "케이스 스터디에 쓰신 페인 포인트 중에 지금 제일 아픈 건 뭔가요?",
+            "pl": "Który z problemów opisanych w case study boli państwa teraz najbardziej?",
+            "pt-BR": "Qual das dores que vocês escreveram no case study dói mais agora?",
+            "ru": "Какая из болей, что вы описали в кейсе, сейчас болит сильнее всего?",
+            "uk": "Який із болів, що ви описали в кейсі, зараз болить найбільше?",
+            "vi": "Trong những nỗi đau các anh chị viết trong case study, cái nào đang nhức nhất lúc này?"
+          }
         }
       ],
       "sfx": [],
@@ -176,7 +241,20 @@
         {
           "speaker_id": "tomas_pohovor_grok",
           "text": "A co by se stalo, kdybychom za 90 dní nedodali skoro nic viditelného pro inženýry – jen infrastrukturu?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Und was würde passieren, wenn wir in 90 Tagen kaum etwas Sichtbares für die Engineers liefern – nur Infrastruktur?",
+            "en": "And what would happen if in 90 days we delivered almost nothing visible to engineers – just infrastructure?",
+            "fr": "Et que se passerait-il si, en 90 jours, on ne livrait presque rien de visible pour les ingénieurs – juste de l'infrastructure ?",
+            "it": "E cosa succederebbe se in 90 giorni non consegnassimo quasi nulla di visibile per gli ingegneri – solo infrastruttura?",
+            "ja": "もし90日でエンジニアの目に見えるものをほとんど出せず、インフラだけだったら、どうなりますか?",
+            "ko": "그리고 90일 동안 엔지니어 눈에 보이는 건 거의 못 내놓고 인프라만 깔았다면, 어떻게 될까요?",
+            "pl": "A co by się stało, gdybyśmy w 90 dni nie dostarczyli inżynierom prawie nic widocznego – tylko infrastrukturę?",
+            "pt-BR": "E o que aconteceria se em 90 dias a gente não entregasse quase nada visível pros engenheiros – só infraestrutura?",
+            "ru": "А что будет, если за 90 дней мы не дадим инженерам почти ничего видимого – только инфраструктуру?",
+            "uk": "А що буде, якщо за 90 днів ми не дамо інженерам майже нічого помітного – лише інфраструктуру?",
+            "vi": "Và chuyện gì sẽ xảy ra nếu trong 90 ngày chúng ta gần như không giao được gì mà kỹ sư nhìn thấy – chỉ có hạ tầng?"
+          }
         }
       ],
       "sfx": [],
@@ -220,7 +298,20 @@
         {
           "speaker_id": "ailead_pohovor_grok",
           "text": "Momentálně máme…",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Momentan haben wir…",
+            "en": "Right now we have…",
+            "fr": "Pour l'instant, on a…",
+            "it": "Al momento abbiamo…",
+            "ja": "現時点では…",
+            "ko": "현재로서는…",
+            "pl": "Obecnie mamy…",
+            "pt-BR": "No momento, temos…",
+            "ru": "Сейчас у нас…",
+            "uk": "Наразі в нас…",
+            "vi": "Hiện tại chúng tôi có…"
+          }
         }
       ],
       "sfx": [],
@@ -264,7 +355,20 @@
         {
           "speaker_id": "tomas_pohovor_grok",
           "text": "Díky. Takže největší bolest je teď ten senior na trading platformě a absence audit trailu. A non-engineering lidi už začínají stavět věci mimo dohled.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Danke. Der größte Schmerz ist also gerade der Senior auf der Trading-Plattform und der fehlende Audit Trail. Und Non-Engineering-Leute bauen schon Dinge ohne Aufsicht.",
+            "en": "Thanks. So the biggest pain right now is that senior on the trading platform and the missing audit trail. And non-engineering people are already building things out of sight.",
+            "fr": "Merci. Donc la plus grosse douleur, c'est ce senior sur la plateforme de trading et l'absence d'audit trail. Et les non-engineers commencent déjà à construire des choses hors de tout contrôle.",
+            "it": "Grazie. Quindi il dolore più grande ora è quel senior sulla piattaforma di trading e la mancanza di un audit trail. E i non-engineer stanno già costruendo cose fuori controllo.",
+            "ja": "ありがとうございます。つまり今いちばんの痛みは、トレーディング基盤のあのシニアと監査証跡の欠如。そして非エンジニアが目の届かない所で物を作り始めている。",
+            "ko": "감사합니다. 그러니까 지금 가장 큰 고통은 트레이딩 플랫폼의 그 시니어와 audit trail 부재군요. 그리고 비엔지니어들이 이미 감시 밖에서 뭔가를 만들기 시작했고요.",
+            "pl": "Dzięki. Czyli największy ból to teraz ten senior na platformie tradingowej i brak audit trailu. A ludzie spoza engineeringu już zaczynają budować rzeczy poza kontrolą.",
+            "pt-BR": "Valeu. Então a maior dor agora é aquele senior na plataforma de trading e a falta de audit trail. E o pessoal não-engineering já está construindo coisas fora do radar.",
+            "ru": "Спасибо. Значит, главная боль сейчас — тот senior на трейдинговой платформе и отсутствие audit trail. А non-engineering люди уже начинают строить что-то вне поля зрения.",
+            "uk": "Дякую. Отже, найбільший біль зараз — той senior на трейдинговій платформі й відсутність audit trail. А non-engineering люди вже починають будувати щось поза наглядом.",
+            "vi": "Cảm ơn. Vậy nỗi đau lớn nhất lúc này là anh senior trên nền tảng trading và việc thiếu audit trail. Còn người ngoài engineering đã bắt đầu tự xây đồ ngoài tầm kiểm soát."
+          }
         }
       ],
       "sfx": [],
@@ -304,7 +408,20 @@
         {
           "speaker_id": "tomas_pohovor_grok",
           "text": "Já bych první tři měsíce nepostavil „factory“. Postavil bych jen jednu úzkou věc:",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Ich würde in den ersten drei Monaten keine „Factory“ bauen. Ich würde nur eine schmale Sache bauen:",
+            "en": "For the first three months I wouldn't build a “factory.” I'd build just one narrow thing:",
+            "fr": "Les trois premiers mois, je ne construirais pas de « factory ». Je construirais une seule chose, très ciblée :",
+            "it": "Nei primi tre mesi non costruirei una «factory». Costruirei una sola cosa, molto mirata:",
+            "ja": "最初の三か月は「ファクトリー」は作りません。作るのは、たった一つの狭いものだけ:",
+            "ko": "저라면 첫 3개월 동안 “팩토리”는 안 만들겠습니다. 딱 하나, 좁은 것만 만들겠습니다:",
+            "pl": "Przez pierwsze trzy miesiące nie budowałbym „factory”. Zbudowałbym tylko jedną wąską rzecz:",
+            "pt-BR": "Nos três primeiros meses eu não construiria uma “factory”. Construiria só uma coisa bem estreita:",
+            "ru": "Первые три месяца я бы не строил «factory». Я бы построил только одну узкую вещь:",
+            "uk": "Перші три місяці я б не будував «factory». Я б побудував лише одну вузьку річ:",
+            "vi": "Ba tháng đầu tôi sẽ không xây “factory”. Tôi chỉ xây đúng một thứ hẹp:"
+          }
         }
       ],
       "sfx": [],
@@ -330,7 +447,20 @@
         {
           "speaker_id": "tomas_pohovor_grok",
           "text": "Sandboxovaný agent, který smí sahat jen na jeden konkrétní repozitář, všechno loguje, a výstup musí projít lidským review s explicitním „já jsem to četl“.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Ein Agent in der Sandbox, der nur ein bestimmtes Repository anfassen darf, alles loggt – und dessen Output durch ein menschliches Review mit explizitem „Ich habe es gelesen“ muss.",
+            "en": "A sandboxed agent that may touch only one specific repository, logs everything, and whose output must pass a human review with an explicit “I've read it.”",
+            "fr": "Un agent en sandbox, qui n'a le droit de toucher qu'à un seul repo précis, qui logue tout, et dont la sortie doit passer une review humaine avec un « je l'ai lu » explicite.",
+            "it": "Un agente in sandbox, che può toccare solo un repository specifico, logga tutto, e il cui output deve passare una review umana con un esplicito «l'ho letto».",
+            "ja": "サンドボックス化したエージェント。触れていいのは特定のリポジトリ一つだけ、すべてをログに残し、出力は人間のreviewで明示的な「私が読んだ」を通らなければならない。",
+            "ko": "샌드박스에 넣은 에이전트입니다. 특정 저장소 하나만 건드릴 수 있고, 모든 걸 로그로 남기고, 결과물은 사람의 review에서 명시적으로 “제가 읽었습니다”를 통과해야 합니다.",
+            "pl": "Agent w sandboksie, który może dotykać tylko jednego konkretnego repozytorium, wszystko loguje, a output musi przejść ludzkie review z wyraźnym „przeczytałem to”.",
+            "pt-BR": "Um agente em sandbox, que só pode mexer em um repositório específico, loga tudo, e cuja saída tem que passar por review humano com um “eu li” explícito.",
+            "ru": "Агент в sandbox, которому можно трогать только один конкретный репозиторий, который всё логирует, а результат обязан пройти человеческое review с явным «я это прочитал».",
+            "uk": "Агент у sandbox, якому можна торкатися лише одного конкретного репозиторію, який усе логує, а результат має пройти людське review з явним «я це прочитав».",
+            "vi": "Một agent trong sandbox, chỉ được đụng vào đúng một repository, ghi log mọi thứ, và output phải qua review của con người với một câu “tôi đã đọc” rõ ràng."
+          }
         }
       ],
       "sfx": [],
@@ -372,7 +502,20 @@
         {
           "speaker_id": "tomas_pohovor_grok",
           "text": "Tady je, proč to řeší ty dvě největší bolesti…",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Hier ist, warum das die zwei größten Schmerzen löst…",
+            "en": "Here's why this solves your two biggest pains…",
+            "fr": "Voici pourquoi ça règle vos deux plus grosses douleurs…",
+            "it": "Ecco perché questo risolve i vostri due dolori più grandi…",
+            "ja": "これが、その二大ペインを解決する理由です…",
+            "ko": "이게 가장 큰 두 가지 고통을 해결하는 이유는…",
+            "pl": "Oto dlaczego to rozwiązuje te dwa największe bóle…",
+            "pt-BR": "Eis por que isso resolve as duas maiores dores…",
+            "ru": "Вот почему это решает две главные боли…",
+            "uk": "Ось чому це розв'язує два найбільші болі…",
+            "vi": "Đây là lý do nó giải quyết hai nỗi đau lớn nhất…"
+          }
         }
       ],
       "sfx": [],
@@ -416,7 +559,20 @@
         {
           "speaker_id": "tomas_pohovor_grok",
           "text": "Chcete, abych šel hlouběji do evals, nebo do toho, jak bych přesvědčil toho seniora, nebo do non-engineer path?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Soll ich tiefer in die Evals gehen, in die Frage, wie ich den Senior überzeuge, oder in den Non-Engineer-Path?",
+            "en": "Want me to go deeper into evals, into how I'd win over that senior, or into the non-engineer path?",
+            "fr": "Vous voulez que j'approfondisse les evals, la façon dont je convaincrais ce senior, ou le non-engineer path ?",
+            "it": "Volete che approfondisca gli eval, come convincerei quel senior, o il non-engineer path?",
+            "ja": "evalsを深掘りしましょうか、あのシニアの説得方法か、それとも非エンジニアのpathか?",
+            "ko": "evals를 더 깊이 볼까요, 그 시니어를 어떻게 설득할지, 아니면 non-engineer path를 볼까요?",
+            "pl": "Mam wejść głębiej w evale, w to, jak przekonałbym tego seniora, czy w non-engineer path?",
+            "pt-BR": "Querem que eu aprofunde nos evals, em como eu convenceria aquele senior, ou no non-engineer path?",
+            "ru": "Хотите, чтобы я углубился в evals, в то, как убедить того senior, или в non-engineer path?",
+            "uk": "Хочете, щоб я заглибився в evals, у те, як переконати того senior, чи в non-engineer path?",
+            "vi": "Anh chị muốn tôi đi sâu vào evals, vào cách thuyết phục anh senior kia, hay vào non-engineer path?"
+          }
         }
       ],
       "sfx": [],
@@ -442,7 +598,20 @@
         {
           "speaker_id": "platform_pohovor_grok",
           "text": "Jak bys přesvědčil seniora, co nechce?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Wie würdest du einen Senior überzeugen, der nicht will?",
+            "en": "How would you convince a senior who doesn't want this?",
+            "fr": "Comment tu convaincrais un senior qui ne veut pas ?",
+            "it": "Come convinceresti un senior che non vuole?",
+            "ja": "やる気のないシニアをどう説得する?",
+            "ko": "하기 싫어하는 시니어를 어떻게 설득하겠어요?",
+            "pl": "Jak przekonałbyś seniora, który nie chce?",
+            "pt-BR": "Como você convenceria um senior que não quer?",
+            "ru": "Как бы ты убедил senior, который не хочет?",
+            "uk": "Як би ти переконав senior, який не хоче?",
+            "vi": "Anh sẽ thuyết phục một senior không muốn thế nào?"
+          }
         }
       ],
       "sfx": [],
@@ -468,7 +637,20 @@
         {
           "speaker_id": "tomas_pohovor_grok",
           "text": "Nejdřív bych s ním strávil dva dny. Nechal bych ho, ať mi ukáže tři místa, kde mu agenti naposledy rozbili invarianty.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Zuerst würde ich zwei Tage mit ihm verbringen. Er soll mir drei Stellen zeigen, wo ihm Agenten zuletzt Invarianten zerschossen haben.",
+            "en": "First I'd spend two days with him. I'd have him show me three places where agents last broke his invariants.",
+            "fr": "D'abord, je passerais deux jours avec lui. Je le laisserais me montrer trois endroits où des agents lui ont récemment cassé des invariants.",
+            "it": "Prima passerei due giorni con lui. Gli farei mostrare tre punti in cui gli agenti gli hanno rotto gli invarianti l'ultima volta.",
+            "ja": "まず彼と二日間過ごします。エージェントが最近不変条件を壊した箇所を三つ、見せてもらう。",
+            "ko": "먼저 그 사람과 이틀을 보내겠습니다. 최근에 에이전트가 불변 조건을 깨뜨린 곳 세 군데를 보여 달라고 하겠죠.",
+            "pl": "Najpierw spędziłbym z nim dwa dni. Niech mi pokaże trzy miejsca, gdzie agenci ostatnio rozwalili mu inwarianty.",
+            "pt-BR": "Primeiro eu passaria dois dias com ele. Deixaria ele me mostrar três lugares onde os agentes quebraram invariantes dele da última vez.",
+            "ru": "Сначала я бы провёл с ним два дня. Попросил бы показать три места, где агенты в последний раз сломали ему инварианты.",
+            "uk": "Спершу я б провів із ним два дні. Попросив би показати три місця, де агенти востаннє зламали йому інваріанти.",
+            "vi": "Trước tiên tôi sẽ dành hai ngày với anh ta. Để anh ta chỉ cho tôi ba chỗ mà gần đây agent đã phá vỡ invariant của anh ta."
+          }
         }
       ],
       "sfx": [],
@@ -494,12 +676,38 @@
         {
           "speaker_id": "tomas_pohovor_grok",
           "text": "Pak bych ty samé scénáře pustil přes můj sandbox a ukázal mu diff + eval score.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Dann würde ich genau diese Szenarien durch meine Sandbox jagen und ihm Diff + Eval Score zeigen.",
+            "en": "Then I'd run those same scenarios through my sandbox and show him the diff + eval score.",
+            "fr": "Puis je ferais passer ces mêmes scénarios dans ma sandbox et je lui montrerais le diff + l'eval score.",
+            "it": "Poi farei girare gli stessi scenari nella mia sandbox e gli mostrerei diff + eval score.",
+            "ja": "それから同じシナリオを僕のサンドボックスに通して、diff + eval scoreを見せる。",
+            "ko": "그다음 같은 시나리오를 제 샌드박스에 돌려서 diff + eval score를 보여주겠습니다.",
+            "pl": "Potem puściłbym te same scenariusze przez mój sandbox i pokazał mu diff + eval score.",
+            "pt-BR": "Depois rodaria esses mesmos cenários no meu sandbox e mostraria pra ele o diff + eval score.",
+            "ru": "Потом прогнал бы те же сценарии через мой sandbox и показал бы ему diff + eval score.",
+            "uk": "Потім прогнав би ті самі сценарії через мій sandbox і показав би йому diff + eval score.",
+            "vi": "Rồi tôi sẽ chạy chính những kịch bản đó qua sandbox của mình và cho anh ta xem diff + eval score."
+          }
         },
         {
           "speaker_id": "tomas_pohovor_grok",
           "text": "Až když uvidí, že to umí chytit to, co on chytá, teprve bych mu nabídl, ať to zkusí na jednom malém ticketu.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Erst wenn er sieht, dass es das fängt, was er fängt, würde ich ihm anbieten, es an einem kleinen Ticket auszuprobieren.",
+            "en": "Only once he sees it can catch what he catches would I offer to let him try it on one small ticket.",
+            "fr": "Ce n'est que quand il verra que ça attrape ce que lui attrape que je lui proposerais d'essayer sur un petit ticket.",
+            "it": "Solo quando vedrà che riesce a beccare quello che becca lui, gli proporrei di provarlo su un piccolo ticket.",
+            "ja": "彼が見つけるものをこれも見つけられると分かって、初めて小さなチケット一枚で試してもらう。",
+            "ko": "자기가 잡아내는 걸 이것도 잡아낸다는 걸 보고 나서야, 작은 티켓 하나로 써 보라고 권하겠습니다.",
+            "pl": "Dopiero kiedy zobaczy, że to łapie to, co on łapie, zaproponowałbym, żeby spróbował na jednym małym tickecie.",
+            "pt-BR": "Só quando ele visse que aquilo pega o que ele pega, eu sugeriria que testasse em um ticket pequeno.",
+            "ru": "И только когда он увидит, что оно ловит то же, что ловит он, я бы предложил попробовать на одном маленьком тикете.",
+            "uk": "І лише коли він побачить, що воно ловить те саме, що ловить він, я б запропонував спробувати на одному маленькому тікеті.",
+            "vi": "Chỉ khi anh ta thấy nó bắt được những gì anh ta bắt được, tôi mới đề nghị anh ta thử trên một ticket nhỏ."
+          }
         }
       ],
       "sfx": [],
@@ -525,7 +733,20 @@
         {
           "speaker_id": "tomas_pohovor_grok",
           "text": "Žádný mandate. Jen důkaz.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Kein Mandat. Nur ein Beweis.",
+            "en": "No mandate. Just proof.",
+            "fr": "Pas de mandat. Juste une preuve.",
+            "it": "Nessun mandato. Solo una prova.",
+            "ja": "押し付けはしない。証拠だけ。",
+            "ko": "강제는 없습니다. 증거만.",
+            "pl": "Żadnego nakazu. Tylko dowód.",
+            "pt-BR": "Nada de mandato. Só prova.",
+            "ru": "Никаких указаний сверху. Только доказательство.",
+            "uk": "Жодних наказів згори. Лише доказ.",
+            "vi": "Không ép buộc. Chỉ có bằng chứng."
+          }
         }
       ],
       "sfx": [],

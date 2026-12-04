@@ -1,5 +1,18 @@
 {
   "title": "Jednání II: Čas, poslech a „ne-engineering“",
+  "title_i18n": {
+    "de": "Akt II: Zeit, Zuhören und „Nicht-Engineering“",
+    "en": "Act II: Time, Listening and “Non-Engineering”",
+    "fr": "Acte II : Le temps, l'écoute et le « non-engineering »",
+    "it": "Atto II: Tempo, ascolto e “non-engineering”",
+    "ja": "第二幕:時間、傾聴、そして「非エンジニアリング」",
+    "ko": "제2막: 시간, 경청, 그리고 ‘비엔지니어링’",
+    "pl": "Akt II: Czas, słuchanie i „nie-engineering”",
+    "pt-BR": "Ato II: Tempo, escuta e “não engenharia”",
+    "ru": "Действие II: Время, умение слушать и «не-инжиниринг»",
+    "uk": "Дія II: Час, уміння слухати й «не-інжиніринг»",
+    "vi": "Hồi II: Thời gian, lắng nghe và “phi kỹ thuật”"
+  },
   "panels": [
     {
       "shot": "establishing",
@@ -17,7 +30,20 @@
         {
           "speaker_id": "",
           "text": "Olinův běh.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Olins Durchlauf.",
+            "en": "Olin's run.",
+            "fr": "La version d'Olin.",
+            "it": "La versione di Olin.",
+            "ja": "オリンの回。",
+            "ko": "올린의 회차.",
+            "pl": "Podejście Olina.",
+            "pt-BR": "A rodada do Olin.",
+            "ru": "Прогон Олина.",
+            "uk": "Прогін Оліна.",
+            "vi": "Lượt của Olin."
+          }
         }
       ],
       "sfx": [],
@@ -62,7 +88,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "A pak je tu governance, sandboxing, multi-agent handoff, evaly, UI, pricing a ještě…",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Und dann gibt's noch Governance, Sandboxing, Multi-Agent-Handoff, Evals, UI, Pricing und außerdem…",
+            "en": "And then there's governance, sandboxing, multi-agent handoff, evals, UI, pricing, and also…",
+            "fr": "Et puis il y a la governance, le sandboxing, le handoff multi-agent, les evals, l'UI, le pricing, et encore…",
+            "it": "E poi c'è la governance, il sandboxing, l'handoff multi-agent, gli eval, la UI, il pricing e poi ancora…",
+            "ja": "それからガバナンス、サンドボックス化、マルチエージェントのハンドオフ、eval、UI、プライシング、あとは…",
+            "ko": "그리고 거버넌스, 샌드박싱, 멀티 에이전트 핸드오프, eval, UI, 가격 정책, 그리고 또…",
+            "pl": "A potem jest jeszcze governance, sandboxing, multi-agent handoff, evale, UI, pricing i jeszcze…",
+            "pt-BR": "E aí tem governance, sandboxing, handoff multiagente, evals, UI, pricing e ainda…",
+            "ru": "А ещё есть governance, sandboxing, multi-agent handoff, эвалы, UI, прайсинг и ещё…",
+            "uk": "А ще є governance, sandboxing, multi-agent handoff, евали, UI, прайсинг і ще…",
+            "vi": "Rồi còn governance, sandboxing, multi-agent handoff, eval, UI, pricing, rồi còn…"
+          }
         }
       ],
       "sfx": [],
@@ -88,7 +127,20 @@
         {
           "speaker_id": "architekt_pohovor_gemini",
           "text": "Oline, máme málo času, zkusme to stočit k pointě.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Olin, wir haben wenig Zeit, lass uns auf den Punkt kommen.",
+            "en": "Olin, we're short on time, let's try to steer this to the point.",
+            "fr": "Olin, on manque de temps, essayons d'en venir au fait.",
+            "it": "Olin, abbiamo poco tempo, proviamo ad arrivare al punto.",
+            "ja": "オリンさん、時間がないので、要点に持っていきましょう。",
+            "ko": "올린 씨, 시간이 별로 없어요. 요점으로 가 보죠.",
+            "pl": "Olin, mamy mało czasu, spróbujmy przejść do sedna.",
+            "pt-BR": "Olin, temos pouco tempo, vamos tentar chegar ao ponto.",
+            "ru": "Олин, у нас мало времени, давайте ближе к сути.",
+            "uk": "Оліне, у нас мало часу, давайте ближче до суті.",
+            "vi": "Olin, chúng ta không còn nhiều thời gian, thử đi vào trọng tâm nhé."
+          }
         }
       ],
       "sfx": [],
@@ -114,7 +166,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Jo, jasně, už to mám. Co dál?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Ja, klar, hab ich. Was noch?",
+            "en": "Yeah, sure, got it. What's next?",
+            "fr": "Ouais, bien sûr, c'est bon. Et ensuite ?",
+            "it": "Sì, certo, ci sono. E poi?",
+            "ja": "ああ、はい、わかってます。で、次は?",
+            "ko": "네, 그럼요, 알겠어요. 다음은요?",
+            "pl": "Jasne, jasne, już mam. Co dalej?",
+            "pt-BR": "Tá, claro, já entendi. E agora?",
+            "ru": "Да, конечно, уже понял. Что дальше?",
+            "uk": "Так, звісно, вже зрозумів. Що далі?",
+            "vi": "Ừ, được thôi, xong rồi. Tiếp theo là gì?"
+          }
         }
       ],
       "sfx": [],
@@ -140,7 +205,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Mně pořád uniká point, proč to brzdíme – žádný časový rozvrh nikde nevisel, klidně bychom se o tom mohli bavit další hodinu.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Mir entgeht immer noch der Punkt, warum wir bremsen – nirgends hing ein Zeitplan, wir könnten locker noch eine Stunde darüber reden.",
+            "en": "I still don't get the point of slowing down – no schedule was posted anywhere, we could easily talk about this for another hour.",
+            "fr": "Je ne vois toujours pas pourquoi on freine – aucun planning n'était affiché nulle part, on pourrait en parler encore une heure.",
+            "it": "Continuo a non capire perché freniamo – non c'era nessun programma appeso da nessuna parte, potremmo parlarne tranquillamente un'altra ora.",
+            "ja": "なんでブレーキをかけるのか、まだピンと来ないんですよね――時間割なんてどこにも貼ってなかったし、あと一時間でも話せますよ。",
+            "ko": "왜 속도를 늦추는지 아직도 모르겠어요 – 시간표가 어디 붙어 있던 것도 아니고, 한 시간 더 얘기해도 되는데요.",
+            "pl": "Dalej nie łapię, po co hamujemy – nigdzie nie wisiał żaden harmonogram, spokojnie moglibyśmy o tym gadać jeszcze godzinę.",
+            "pt-BR": "Ainda não entendi por que a gente tá freando – não tinha cronograma pendurado em lugar nenhum, dava pra falar disso mais uma hora tranquilo.",
+            "ru": "Я всё ещё не понимаю, зачем мы тормозим – никакого расписания нигде не висело, мы спокойно могли бы проговорить об этом ещё час.",
+            "uk": "Я досі не розумію, навіщо ми гальмуємо – жодного розкладу ніде не висіло, ми спокійно могли б говорити про це ще годину.",
+            "vi": "Tôi vẫn chưa hiểu sao mình lại phanh lại – có thấy lịch trình nào dán ở đâu đâu, mình hoàn toàn có thể nói thêm một tiếng nữa."
+          }
         }
       ],
       "sfx": [],
@@ -166,7 +244,20 @@
         {
           "speaker_id": "compliance_pohovor_gemini",
           "text": "A co týmy mimo engineering? Legal, HR, analytici, co si něco naklikají o víkendu?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Und was ist mit Teams außerhalb des Engineerings? Legal, HR, Analysten, die sich am Wochenende was zusammenklicken?",
+            "en": "And what about teams outside engineering? Legal, HR, analysts who click something together over the weekend?",
+            "fr": "Et les équipes hors engineering ? Le juridique, les RH, les analystes qui bricolent un truc en quelques clics le week-end ?",
+            "it": "E i team fuori dall'engineering? Legal, HR, analisti che si mettono insieme qualcosa a colpi di clic nel weekend?",
+            "ja": "エンジニアリング以外のチームはどうです?法務、人事、週末にクリックで何か作っちゃうアナリストとか。",
+            "ko": "엔지니어링 밖의 팀들은요? 법무, 인사, 주말에 클릭 몇 번으로 뭔가 만들어 내는 분석가들은요?",
+            "pl": "A co z zespołami spoza engineeringu? Legal, HR, analitycy, którzy coś sobie wyklikają w weekend?",
+            "pt-BR": "E os times fora de engenharia? Jurídico, RH, analistas que montam alguma coisa no clique no fim de semana?",
+            "ru": "А что с командами вне инжиниринга? Юристы, HR, аналитики, которые накликивают что-то на выходных?",
+            "uk": "А що з командами поза інжинірингом? Юристи, HR, аналітики, які щось наклацують на вихідних?",
+            "vi": "Còn các team ngoài engineering thì sao? Pháp chế, HR, mấy bạn analyst cuối tuần tự click ra cái gì đó?"
+          }
         }
       ],
       "sfx": [],
@@ -192,7 +283,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Hele, já mám svýho servisáka, ten teď vajbí sám a jede to skvěle.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Schau, ich hab meinen eigenen Servicetechniker, der vibe-codet jetzt allein und läuft super.",
+            "en": "Look, I've got my own repair guy, he's vibe-coding solo now and it runs great.",
+            "fr": "Écoute, j'ai mon petit dépanneur, il vibe-code tout seul maintenant et ça roule super.",
+            "it": "Senti, io ho il mio tecnico di fiducia, adesso vibe-coda da solo e va alla grande.",
+            "ja": "うちには専属の修理屋がいて、今は一人でバイブコーディングしてて絶好調ですよ。",
+            "ko": "저기요, 저한텐 전담 수리 기사가 있는데, 지금 혼자 바이브 코딩하는데 아주 잘 굴러가요.",
+            "pl": "Słuchajcie, ja mam swojego serwisanta, teraz sam sobie vibe'uje i śmiga świetnie.",
+            "pt-BR": "Olha, eu tenho meu técnico de manutenção, agora ele tá no vibe sozinho e tá rodando lindo.",
+            "ru": "Слушайте, у меня есть свой ремонтник, он сейчас вайбит сам, и всё отлично работает.",
+            "uk": "Слухайте, у мене є свій ремонтник, він зараз сам вайбить, і все чудово працює.",
+            "vi": "Này, tôi có anh thợ bảo trì riêng, giờ ổng tự vibe một mình và chạy ngon lành."
+          }
         }
       ],
       "sfx": [],
@@ -218,7 +322,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Nepotřebuju na to složitý procesy, lidi se musí hlavně nebát zeptat, když něco nejde.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Dafür brauch ich keine komplizierten Prozesse, die Leute dürfen vor allem keine Angst haben zu fragen, wenn was nicht geht.",
+            "en": "I don't need complex processes for that – people just have to not be afraid to ask when something's stuck.",
+            "fr": "Pas besoin de processus compliqués, les gens doivent surtout ne pas avoir peur de demander quand ça coince.",
+            "it": "Non mi servono processi complicati, la gente deve soprattutto non aver paura di chiedere quando qualcosa non va.",
+            "ja": "複雑なプロセスなんていりません。大事なのは、うまくいかない時に皆が遠慮なく聞けることです。",
+            "ko": "복잡한 프로세스는 필요 없어요. 중요한 건 뭔가 안 될 때 사람들이 겁먹지 않고 물어보는 거예요.",
+            "pl": "Nie potrzebuję do tego skomplikowanych procesów, ludzie przede wszystkim muszą się nie bać zapytać, jak coś nie działa.",
+            "pt-BR": "Não preciso de processo complicado pra isso, o principal é o pessoal não ter medo de perguntar quando algo não funciona.",
+            "ru": "Мне не нужны для этого сложные процессы, главное – чтобы люди не боялись спросить, когда что-то не получается.",
+            "uk": "Мені не потрібні для цього складні процеси, головне – щоб люди не боялися спитати, коли щось не виходить.",
+            "vi": "Tôi không cần quy trình phức tạp, quan trọng là mọi người đừng ngại hỏi khi có gì trục trặc."
+          }
         }
       ],
       "sfx": [],
@@ -277,7 +394,20 @@
         {
           "speaker_id": "",
           "text": "Karlův běh.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Karels Durchlauf.",
+            "en": "Karel's run.",
+            "fr": "La version de Karel.",
+            "it": "La versione di Karel.",
+            "ja": "カレルの回。",
+            "ko": "카렐의 회차.",
+            "pl": "Podejście Karla.",
+            "pt-BR": "A rodada do Karel.",
+            "ru": "Прогон Карела.",
+            "uk": "Прогін Карела.",
+            "vi": "Lượt của Karel."
+          }
         }
       ],
       "sfx": [],
@@ -303,12 +433,38 @@
         {
           "speaker_id": "karel_pohovor_gemini",
           "text": "Vidím, že se blížíme k půlce.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Ich sehe, wir nähern uns der Halbzeit.",
+            "en": "I see we're getting close to halfway.",
+            "fr": "Je vois qu'on approche de la mi-temps.",
+            "it": "Vedo che ci stiamo avvicinando a metà.",
+            "ja": "そろそろ折り返しですね。",
+            "ko": "벌써 절반쯤 왔네요.",
+            "pl": "Widzę, że zbliżamy się do połowy.",
+            "pt-BR": "Vejo que estamos chegando na metade.",
+            "ru": "Вижу, мы подходим к середине.",
+            "uk": "Бачу, ми наближаємося до половини.",
+            "vi": "Tôi thấy chúng ta sắp đi được nửa thời gian."
+          }
         },
         {
           "speaker_id": "karel_pohovor_gemini",
           "text": "Zastavím se tady – dává vám v tuhle chvíli větší smysl ukázat guardraily pro analytika z provozu, nebo review proces pro seniora na tradingu?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Ich halte kurz an – ist es für Sie gerade sinnvoller, die Guardrails für einen Ops-Analysten zu zeigen oder den Review-Prozess für einen Senior im Trading?",
+            "en": "Let me pause here – would it make more sense to you right now to show guardrails for an ops analyst, or the review process for a senior trader?",
+            "fr": "Je m'arrête ici – est-ce plus utile pour vous, là, que je montre les guardrails pour un analyste ops, ou le process de review pour un senior du trading ?",
+            "it": "Mi fermo qui – in questo momento ha più senso per voi che mostri i guardrail per un analista ops o il processo di review per un senior del trading?",
+            "ja": "ここで一度止めます――今お見せするなら、運用アナリスト向けのガードレールと、トレーディングのシニア向けのreviewプロセス、どちらが有意義ですか?",
+            "ko": "여기서 잠깐 멈출게요 – 지금은 운영 분석가를 위한 가드레일과 트레이딩 시니어를 위한 review 프로세스 중 어느 쪽이 더 의미 있을까요?",
+            "pl": "Zatrzymam się tu – co ma dla was teraz większy sens: pokazać guardraile dla analityka z operacji czy proces review dla seniora z tradingu?",
+            "pt-BR": "Vou parar aqui – faz mais sentido pra vocês agora eu mostrar os guardrails pra um analista de ops ou o processo de review pra um sênior do trading?",
+            "ru": "Остановлюсь здесь – что вам сейчас полезнее: показать guardrails для аналитика из операционки или процесс review для сеньора в трейдинге?",
+            "uk": "Зупинюся тут – що вам зараз корисніше: показати guardrails для аналітика з операційки чи процес review для сеньйора в трейдингу?",
+            "vi": "Tôi dừng ở đây một chút – lúc này các anh chị thấy nên xem guardrail cho analyst vận hành, hay quy trình review cho senior bên trading?"
+          }
         }
       ],
       "sfx": [],
@@ -334,7 +490,20 @@
         {
           "speaker_id": "architekt_pohovor_gemini",
           "text": "Ukaž ten ops analytik a guardraily. To je teď horké.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Zeig den Ops-Analysten und die Guardrails. Das ist gerade heiß.",
+            "en": "Show the ops analyst and the guardrails. That's hot right now.",
+            "fr": "Montre l'analyste ops et les guardrails. C'est brûlant en ce moment.",
+            "it": "Fai vedere l'analista ops e i guardrail. È un tema caldo adesso.",
+            "ja": "opsアナリストとガードレールを見せて。今まさにホットな話題だから。",
+            "ko": "ops 분석가랑 가드레일 보여 줘요. 지금 그게 제일 뜨거운 주제예요.",
+            "pl": "Pokaż tego analityka ops i guardraile. To teraz gorący temat.",
+            "pt-BR": "Mostra o analista de ops e os guardrails. Isso tá quente agora.",
+            "ru": "Покажи аналитика ops и guardrails. Это сейчас горячая тема.",
+            "uk": "Покажи аналітика ops і guardrails. Це зараз гаряча тема.",
+            "vi": "Cho xem analyst ops và guardrail đi. Cái đó đang nóng."
+          }
         }
       ],
       "sfx": [],
@@ -360,12 +529,38 @@
         {
           "speaker_id": "karel_pohovor_gemini",
           "text": "Dobře. Analytik nechce být inženýr, chce rychle a bezpečně vyřešit svůj problém.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Gut. Der Analyst will kein Ingenieur sein, er will sein Problem schnell und sicher lösen.",
+            "en": "Okay. The analyst doesn't want to be an engineer, they want to solve their problem fast and safely.",
+            "fr": "D'accord. L'analyste ne veut pas devenir ingénieur, il veut régler son problème vite et en sécurité.",
+            "it": "Bene. L'analista non vuole fare l'ingegnere, vuole risolvere il suo problema in fretta e in sicurezza.",
+            "ja": "わかりました。アナリストはエンジニアになりたいわけじゃない。自分の問題を速く安全に解決したいんです。",
+            "ko": "좋아요. 분석가는 엔지니어가 되고 싶은 게 아니라, 자기 문제를 빠르고 안전하게 해결하고 싶은 거예요.",
+            "pl": "Dobrze. Analityk nie chce być inżynierem, chce szybko i bezpiecznie rozwiązać swój problem.",
+            "pt-BR": "Beleza. O analista não quer virar engenheiro, quer resolver o problema dele rápido e com segurança.",
+            "ru": "Хорошо. Аналитик не хочет быть инженером, он хочет быстро и безопасно решить свою проблему.",
+            "uk": "Добре. Аналітик не хоче бути інженером, він хоче швидко й безпечно розв'язати свою проблему.",
+            "vi": "Được. Analyst không muốn làm kỹ sư, họ muốn giải quyết vấn đề của mình nhanh và an toàn."
+          }
         },
         {
           "speaker_id": "karel_pohovor_gemini",
           "text": "Dám mu šablonu a sandbox bez přístupu k produkčním tajemstvím, ale s jasným vlastníkem a schválením.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Ich gebe ihm eine Vorlage und eine Sandbox ohne Zugriff auf Produktions-Secrets, aber mit klarem Owner und Freigabe.",
+            "en": "I give them a template and a sandbox with no access to production secrets, but with a clear owner and sign-off.",
+            "fr": "Je lui donne un template et une sandbox sans accès aux secrets de prod, mais avec un responsable clair et une validation.",
+            "it": "Gli do un template e una sandbox senza accesso ai segreti di produzione, ma con un owner chiaro e un'approvazione.",
+            "ja": "テンプレートと、本番のシークレットにアクセスできないsandboxを渡します。ただし責任者と承認ははっきりさせて。",
+            "ko": "템플릿과 프로덕션 시크릿에 접근할 수 없는 sandbox를 줄게요. 대신 명확한 오너와 승인 절차를 붙여서요.",
+            "pl": "Dam mu szablon i sandbox bez dostępu do produkcyjnych sekretów, ale z jasnym właścicielem i akceptacją.",
+            "pt-BR": "Dou a ele um template e um sandbox sem acesso aos segredos de produção, mas com um dono claro e aprovação.",
+            "ru": "Дам ему шаблон и sandbox без доступа к продовым секретам, но с понятным владельцем и согласованием.",
+            "uk": "Дам йому шаблон і sandbox без доступу до продових секретів, але з чітким власником і погодженням.",
+            "vi": "Tôi đưa họ một template và sandbox không có quyền truy cập secret production, nhưng có owner rõ ràng và bước phê duyệt."
+          }
         }
       ],
       "sfx": [],
@@ -390,7 +585,20 @@
         {
           "speaker_id": "karel_pohovor_gemini",
           "text": "Když to přesáhne mantinely, pipeline se zastaví.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Wenn es den Rahmen sprengt, hält die Pipeline an.",
+            "en": "If it crosses the boundaries, the pipeline stops.",
+            "fr": "Si ça dépasse les bornes, la pipeline s'arrête.",
+            "it": "Se supera i paletti, la pipeline si ferma.",
+            "ja": "枠を越えたら、pipelineが止まります。",
+            "ko": "선을 넘으면 pipeline이 멈춰요.",
+            "pl": "Jeśli wyjdzie poza bandy, pipeline się zatrzyma.",
+            "pt-BR": "Se passar dos limites, o pipeline para.",
+            "ru": "Если выйдет за рамки, pipeline остановится.",
+            "uk": "Якщо вийде за рамки, pipeline зупиниться.",
+            "vi": "Nếu vượt quá giới hạn, pipeline sẽ dừng lại."
+          }
         }
       ],
       "sfx": [],
@@ -416,7 +624,20 @@
         {
           "speaker_id": "karel_pohovor_gemini",
           "text": "A souhlasím s tím, co zaznělo – otevřená komunikace je klíč, ale v regulovaném prostředí ji musí jistit jasná pravidla a čitelný audit.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Und ich stimme dem Gesagten zu – offene Kommunikation ist der Schlüssel, aber im regulierten Umfeld müssen klare Regeln und ein lesbarer Audit sie absichern.",
+            "en": "And I agree with what was said – open communication is key, but in a regulated environment it has to be backed by clear rules and a readable audit.",
+            "fr": "Et je suis d'accord avec ce qui a été dit – la communication ouverte est essentielle, mais dans un environnement régulé, elle doit être encadrée par des règles claires et un audit lisible.",
+            "it": "E sono d'accordo con quanto detto – la comunicazione aperta è fondamentale, ma in un ambiente regolamentato va protetta da regole chiare e un audit leggibile.",
+            "ja": "それと、先ほどの意見に賛成です――オープンなコミュニケーションは鍵です。でも規制環境では、明確なルールと読める監査がそれを支えないと。",
+            "ko": "그리고 앞서 나온 말에 동의해요 – 열린 소통이 핵심이죠. 하지만 규제 환경에선 명확한 규칙과 읽기 쉬운 감사 기록이 뒷받침해야 해요.",
+            "pl": "I zgadzam się z tym, co padło – otwarta komunikacja to klucz, ale w regulowanym środowisku muszą ją asekurować jasne zasady i czytelny audyt.",
+            "pt-BR": "E concordo com o que foi dito – comunicação aberta é fundamental, mas num ambiente regulado ela precisa ser garantida por regras claras e uma auditoria legível.",
+            "ru": "И я согласен с тем, что прозвучало – открытая коммуникация это ключ, но в регулируемой среде её должны страховать чёткие правила и читаемый аудит.",
+            "uk": "І я погоджуюся з тим, що прозвучало – відкрита комунікація це ключ, але в регульованому середовищі її мають страхувати чіткі правила й читабельний аудит.",
+            "vi": "Và tôi đồng ý với điều vừa nói – giao tiếp cởi mở là chìa khóa, nhưng trong môi trường có quản lý, nó phải được bảo đảm bằng quy tắc rõ ràng và audit dễ đọc."
+          }
         }
       ],
       "sfx": [],

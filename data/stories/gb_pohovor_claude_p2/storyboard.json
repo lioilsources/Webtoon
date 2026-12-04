@@ -1,5 +1,18 @@
 {
   "title": "Obraz druhý: Dvanáct témat",
+  "title_i18n": {
+    "de": "Zweites Bild: Zwölf Themen",
+    "en": "Scene Two: Twelve Topics",
+    "fr": "Deuxième tableau : Douze sujets",
+    "it": "Secondo quadro: Dodici temi",
+    "ja": "第二場:12のテーマ",
+    "ko": "제2장: 열두 가지 주제",
+    "pl": "Odsłona druga: Dwanaście tematów",
+    "pt-BR": "Segundo quadro: Doze temas",
+    "ru": "Картина вторая: Двенадцать тем",
+    "uk": "Картина друга: Дванадцять тем",
+    "vi": "Cảnh hai: Mười hai chủ đề"
+  },
   "panels": [
     {
       "shot": "establishing",
@@ -16,7 +29,20 @@
         {
           "speaker_id": "",
           "text": "Hraje Vševěd",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Vševěd ist dran",
+            "en": "Vševěd's turn",
+            "fr": "Au tour de Vševěd",
+            "it": "Tocca a Vševěd",
+            "ja": "フシェヴィエトの番",
+            "ko": "프셰비에트 차례",
+            "pl": "Gra Vševěd",
+            "pt-BR": "Vez de Vševěd",
+            "ru": "Играет Вшевед",
+            "uk": "Грає Вшевед",
+            "vi": "Lượt của Vševěd"
+          }
         }
       ],
       "sfx": [],
@@ -63,12 +89,38 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Brána bere pravidla ze základu, nikdy ze změny, kterou posuzuje. To je první téma. Druhé: evaly. Třetí: lokální modely a kdy se vyplatí.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Das Gate nimmt die Regeln aus der Basis, nie aus der Änderung, die es prüft. Das ist Thema eins. Zwei: Evals. Drei: lokale Modelle und wann sie sich lohnen.",
+            "en": "The gate takes its rules from the base, never from the change it's judging. That's topic one. Two: evals. Three: local models and when they pay off.",
+            "fr": "Le gate prend ses règles dans la base, jamais dans le changement qu’il évalue. Premier sujet. Deuxième : les evals. Troisième : les modèles locaux et quand ils sont rentables.",
+            "it": "Il gate prende le regole dalla base, mai dalla modifica che valuta. Primo tema. Secondo: gli eval. Terzo: i modelli locali e quando convengono.",
+            "ja": "ゲートはルールをベースから取る。審査対象の変更からは絶対に取らない。これが第一のテーマ。第二:eval。第三:ローカルモデルと、元が取れる条件。",
+            "ko": "게이트는 규칙을 베이스에서 가져옵니다. 심사하는 변경에서는 절대 안 가져오죠. 이게 첫 번째 주제. 두 번째: eval. 세 번째: 로컬 모델과 언제 수지가 맞는지.",
+            "pl": "Bramka bierze reguły z bazy, nigdy ze zmiany, którą ocenia. To temat pierwszy. Drugi: evale. Trzeci: lokalne modele i kiedy się opłacają.",
+            "pt-BR": "O gate tira as regras da base, nunca da mudança que está avaliando. Esse é o primeiro tema. Segundo: evals. Terceiro: modelos locais e quando compensam.",
+            "ru": "Гейт берёт правила из базы, никогда — из изменения, которое проверяет. Это первая тема. Вторая: эвалы. Третья: локальные модели и когда они окупаются.",
+            "uk": "Гейт бере правила з бази, ніколи — зі зміни, яку перевіряє. Це перша тема. Друга: евали. Третя: локальні моделі й коли вони окупаються.",
+            "vi": "Gate lấy luật từ nhánh gốc, không bao giờ từ chính thay đổi nó đang xét. Đó là chủ đề một. Hai: eval. Ba: model chạy local và khi nào thì đáng."
+          }
         },
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Čtvrté: broker nad GPU. Páté: MCP. Šesté: konvence, podle kterých agenti pracují.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Vier: ein Broker für die GPUs. Fünf: MCP. Sechs: die Konventionen, nach denen Agenten arbeiten.",
+            "en": "Four: a GPU broker. Five: MCP. Six: the conventions agents work by.",
+            "fr": "Quatrième : un broker pour les GPU. Cinquième : MCP. Sixième : les conventions de travail des agents.",
+            "it": "Quarto: un broker sopra le GPU. Quinto: MCP. Sesto: le convenzioni con cui lavorano gli agenti.",
+            "ja": "第四:GPUのブローカー。第五:MCP。第六:エージェントが従う規約。",
+            "ko": "네 번째: GPU 브로커. 다섯 번째: MCP. 여섯 번째: 에이전트가 따르는 컨벤션.",
+            "pl": "Czwarty: broker nad GPU. Piąty: MCP. Szósty: konwencje, według których pracują agenci.",
+            "pt-BR": "Quarto: um broker de GPU. Quinto: MCP. Sexto: as convenções que os agentes seguem.",
+            "ru": "Четвёртая: брокер над GPU. Пятая: MCP. Шестая: конвенции, по которым работают агенты.",
+            "uk": "Четверта: брокер над GPU. П’ята: MCP. Шоста: конвенції, за якими працюють агенти.",
+            "vi": "Bốn: broker cho GPU. Năm: MCP. Sáu: các quy ước agent làm việc theo."
+          }
         }
       ],
       "sfx": [],
@@ -110,7 +162,20 @@
         {
           "speaker_id": "architekt_pohovor_claude",
           "text": "Můžu se zeptat? Jak by ta brána seděla na agenta, kterého už máme?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Darf ich fragen? Wie würde das Gate zu dem Agenten passen, den wir schon haben?",
+            "en": "May I ask? How would that gate fit with the agent we already have?",
+            "fr": "Je peux poser une question ? Comment ce gate s’articulerait avec l’agent qu’on a déjà ?",
+            "it": "Posso chiedere? Come si incastrerebbe quel gate con l’agente che abbiamo già?",
+            "ja": "質問いいですか?そのゲートは、うちに既にあるエージェントとどう噛み合うんです?",
+            "ko": "하나 여쭤봐도 될까요? 그 게이트가 저희가 이미 가진 에이전트와는 어떻게 맞물리죠?",
+            "pl": "Mogę zapytać? Jak ta bramka pasowałaby do agenta, którego już mamy?",
+            "pt-BR": "Posso perguntar? Como esse gate se encaixaria no agente que já temos?",
+            "ru": "Можно вопрос? Как этот гейт ляжет на агента, который у нас уже есть?",
+            "uk": "Можна запитати? Як цей гейт ляже на агента, який у нас уже є?",
+            "vi": "Cho tôi hỏi được không? Cái gate đó sẽ khớp thế nào với agent chúng tôi đang có?"
+          }
         }
       ],
       "sfx": [],
@@ -136,7 +201,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Brána je na agentovi nezávislá, posuzuje jen změnu.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Das Gate ist vom Agenten unabhängig, es prüft nur die Änderung.",
+            "en": "The gate is independent of the agent; it only judges the change.",
+            "fr": "Le gate est indépendant de l’agent, il n’évalue que le changement.",
+            "it": "Il gate è indipendente dall’agente, valuta solo la modifica.",
+            "ja": "ゲートはエージェントから独立しています。見るのは変更だけです。",
+            "ko": "게이트는 에이전트와 독립적입니다. 변경만 심사하죠.",
+            "pl": "Bramka jest niezależna od agenta, ocenia tylko zmianę.",
+            "pt-BR": "O gate é independente do agente, só avalia a mudança.",
+            "ru": "Гейт не зависит от агента, он оценивает только изменение.",
+            "uk": "Гейт не залежить від агента, він оцінює лише зміну.",
+            "vi": "Gate độc lập với agent, nó chỉ xét thay đổi."
+          }
         }
       ],
       "sfx": [],
@@ -178,7 +256,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Sedmé: observabilita.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Sieben: Observability.",
+            "en": "Seven: observability.",
+            "fr": "Septième : l’observabilité.",
+            "it": "Settimo: l’osservabilità.",
+            "ja": "第七:オブザーバビリティ。",
+            "ko": "일곱 번째: 옵저버빌리티.",
+            "pl": "Siódmy: obserwowalność.",
+            "pt-BR": "Sétimo: observabilidade.",
+            "ru": "Седьмая: наблюдаемость.",
+            "uk": "Сьома: спостережуваність.",
+            "vi": "Bảy: observability."
+          }
         }
       ],
       "sfx": [],
@@ -221,7 +312,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Je to moje prezentace. A adopce AI je široké téma.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Es ist meine Präsentation. Und KI-Adoption ist ein weites Feld.",
+            "en": "It's my presentation. And AI adoption is a broad topic.",
+            "fr": "C’est ma présentation. Et l’adoption de l’IA, c’est un vaste sujet.",
+            "it": "È la mia presentazione. E l’adozione dell’AI è un tema ampio.",
+            "ja": "これは僕のプレゼンです。それにAI導入は幅広いテーマなので。",
+            "ko": "제 발표니까요. 그리고 AI 도입은 넓은 주제입니다.",
+            "pl": "To moja prezentacja. A wdrażanie AI to szeroki temat.",
+            "pt-BR": "A apresentação é minha. E adoção de IA é um tema amplo.",
+            "ru": "Это моя презентация. А внедрение ИИ — тема широкая.",
+            "uk": "Це моя презентація. А впровадження ШІ — тема широка.",
+            "vi": "Đây là bài trình bày của tôi. Và áp dụng AI là chủ đề rộng."
+          }
         }
       ],
       "sfx": [],
@@ -241,12 +345,38 @@
         {
           "speaker_id": "",
           "text": "Nápověda: Pustil ho ke slovu a odpověděl správně. Právě se ale dozvěděl, že Firma má vlastního agenta, a nezeptal se na něj.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Souffleur: Er ließ ihn zu Wort kommen und antwortete richtig. Aber er hat gerade erfahren, dass die Firma einen eigenen Agenten hat, und nicht danach gefragt.",
+            "en": "Prompter: He let him speak and gave the right answer. But he'd just learned the Firm has its own agent, and he didn't ask about it.",
+            "fr": "Souffleur : Il l’a laissé parler et a bien répondu. Mais il vient d’apprendre que la Firme a son propre agent, et il n’a rien demandé à son sujet.",
+            "it": "Suggeritore: Gli ha dato la parola e ha risposto bene. Ma ha appena scoperto che l’Azienda ha un suo agente, e non ha chiesto nulla.",
+            "ja": "プロンプター:発言させて、正しく答えた。だが今、この会社には自前のエージェントがあると知ったのに、それについて何も聞かなかった。",
+            "ko": "프롬프터: 말할 기회를 주었고, 답도 맞았다. 하지만 방금 회사에 자체 에이전트가 있다는 걸 알고도 그에 대해 묻지 않았다.",
+            "pl": "Sufler: Dopuścił go do głosu i odpowiedział poprawnie. Ale właśnie się dowiedział, że Firma ma własnego agenta, i nie zapytał o niego.",
+            "pt-BR": "Ponto: Deixou-o falar e respondeu certo. Mas acabou de saber que a Empresa tem um agente próprio, e não perguntou nada sobre ele.",
+            "ru": "Суфлёр: Дал ему слово и ответил правильно. Но он только что узнал, что у Фирмы есть свой агент, и ничего о нём не спросил.",
+            "uk": "Суфлер: Дав йому слово й відповів правильно. Але він щойно дізнався, що у Фірми є власний агент, і нічого про нього не спитав.",
+            "vi": "Người nhắc vở: Anh để người kia nói và trả lời đúng. Nhưng vừa biết Công ty có agent riêng, anh lại không hỏi gì về nó."
+          }
         },
         {
           "speaker_id": "",
           "text": "Poslouchat v téhle místnosti znamená, že to, co řeknou, změní, kudy půjdeš dál. Jeho trasa se nepohnula.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Zuhören heißt in diesem Raum: Was sie sagen, ändert, wohin du als Nächstes gehst. Seine Route hat sich nicht bewegt.",
+            "en": "Listening in this room means letting what they say change where you go next. His route didn't budge.",
+            "fr": "Écouter, dans cette pièce, c’est laisser ce qu’ils disent changer la suite de ton chemin. Son itinéraire n’a pas bougé.",
+            "it": "Ascoltare, in questa stanza, significa che ciò che dicono cambia la strada che prendi. Il suo percorso non si è mosso.",
+            "ja": "この部屋で聴くとは、相手の言葉で次の進路が変わることだ。彼のルートは一歩も動かなかった。",
+            "ko": "이 방에서 듣는다는 건, 그들의 말이 네가 갈 다음 길을 바꾼다는 뜻이다. 그의 경로는 꿈쩍도 하지 않았다.",
+            "pl": "Słuchać w tym pokoju znaczy, że to, co powiedzą, zmieni, którędy pójdziesz dalej. Jego trasa ani drgnęła.",
+            "pt-BR": "Ouvir, nesta sala, significa deixar o que eles dizem mudar o seu próximo passo. A rota dele não se mexeu.",
+            "ru": "Слушать в этой комнате — значит, что сказанное ими меняет, куда ты пойдёшь дальше. Его маршрут не сдвинулся.",
+            "uk": "Слухати в цій кімнаті означає, що сказане ними змінює, куди ти підеш далі. Його маршрут не зрушив.",
+            "vi": "Lắng nghe trong căn phòng này nghĩa là điều họ nói sẽ đổi hướng bạn đi tiếp. Lộ trình của anh ta chẳng xê dịch."
+          }
         }
       ],
       "sfx": [],
@@ -271,7 +401,20 @@
         {
           "speaker_id": "",
           "text": "Hraje Zeptal",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Zeptal ist dran",
+            "en": "Zeptal's turn",
+            "fr": "Au tour de Zeptal",
+            "it": "Tocca a Zeptal",
+            "ja": "ゼプタルの番",
+            "ko": "제프탈 차례",
+            "pl": "Gra Zeptal",
+            "pt-BR": "Vez de Zeptal",
+            "ru": "Играет Зептал",
+            "uk": "Грає Зептал",
+            "vi": "Lượt của Zeptal"
+          }
         }
       ],
       "sfx": [],
@@ -297,17 +440,56 @@
         {
           "speaker_id": "zeptal_pohovor_claude",
           "text": "Připravil jsem si dvanáct témat. Podle toho, co jste řekli, vám dnes pomůžou tři. Brána, která změnu od agenta pustí k člověku až s důkazy.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Ich habe zwölf Themen vorbereitet. Nach dem, was Sie gesagt haben, helfen Ihnen heute drei. Ein Gate, das eine Änderung vom Agenten erst mit Belegen zum Menschen durchlässt.",
+            "en": "I prepared twelve topics. From what you've said, three will help you today. A gate that only lets an agent's change through to a human once it comes with evidence.",
+            "fr": "J’ai préparé douze sujets. D’après ce que vous avez dit, trois vous aideront aujourd’hui. Un gate qui ne laisse passer le changement d’un agent jusqu’à un humain qu’avec des preuves.",
+            "it": "Ho preparato dodici temi. Da quello che avete detto, oggi ve ne servono tre. Un gate che fa arrivare a una persona la modifica dell’agente solo con le prove.",
+            "ja": "テーマを12個用意してきました。お話からすると、今日役立つのは3つです。エージェントの変更を、証拠が揃って初めて人間に回すゲート。",
+            "ko": "주제를 열두 개 준비했습니다. 말씀을 들어 보니 오늘 도움이 될 건 세 개입니다. 에이전트의 변경을 증거가 갖춰져야만 사람에게 넘기는 게이트.",
+            "pl": "Przygotowałem dwanaście tematów. Z tego, co państwo powiedzieli, dziś pomogą trzy. Bramka, która przepuści zmianę od agenta do człowieka dopiero z dowodami.",
+            "pt-BR": "Preparei doze temas. Pelo que vocês disseram, três vão ajudar hoje. Um gate que só deixa a mudança do agente chegar a um humano com evidências.",
+            "ru": "Я подготовил двенадцать тем. Судя по тому, что вы сказали, сегодня вам помогут три. Гейт, который пропускает изменение от агента к человеку только с доказательствами.",
+            "uk": "Я підготував дванадцять тем. З того, що ви сказали, сьогодні вам допоможуть три. Гейт, який пропускає зміну від агента до людини лише з доказами.",
+            "vi": "Tôi chuẩn bị mười hai chủ đề. Theo những gì anh chị nói, hôm nay ba cái sẽ có ích. Một gate chỉ chuyển thay đổi của agent tới người khi đã kèm bằng chứng."
+          }
         },
         {
           "speaker_id": "zeptal_pohovor_claude",
           "text": "Pravidlo, že schvaluje někdo jiný než autor. A měření fronty před schválením. Zbylých devět nechám v zápisníku.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Eine Regel, dass jemand anderes als der Autor freigibt. Und eine Messung der Warteschlange vor Freigabe. Die übrigen neun bleiben im Notizbuch.",
+            "en": "A rule that someone other than the author approves. And measuring the queue before approval. I'll leave the other nine in my notebook.",
+            "fr": "Une règle : celui qui valide n’est pas l’auteur. Et la mesure de la file d’attente avant validation. Les neuf autres restent dans mon carnet.",
+            "it": "Una regola: approva qualcuno che non è l’autore. E la misura della coda prima dell’approvazione. Gli altri nove li lascio nel taccuino.",
+            "ja": "承認するのは作成者以外、というルール。それと承認待ちの列の計測。残りの9つはノートにしまっておきます。",
+            "ko": "작성자가 아닌 다른 사람이 승인한다는 규칙. 그리고 승인 전 대기열 측정. 나머지 아홉 개는 수첩에 넣어 두겠습니다.",
+            "pl": "Zasada, że zatwierdza ktoś inny niż autor. I pomiar kolejki przed zatwierdzeniem. Pozostałe dziewięć zostawię w notesie.",
+            "pt-BR": "Uma regra de que quem aprova não é o autor. E a medição da fila antes da aprovação. Os outros nove ficam no caderno.",
+            "ru": "Правило, что утверждает не автор. И замер очереди до утверждения. Остальные девять оставлю в блокноте.",
+            "uk": "Правило, що затверджує не автор. І вимірювання черги до затвердження. Решту дев’ять залишу в нотатнику.",
+            "vi": "Quy tắc người duyệt phải khác người viết. Và đo hàng chờ duyệt. Chín cái còn lại tôi để trong sổ."
+          }
         },
         {
           "speaker_id": "zeptal_pohovor_claude",
           "text": "Kdyby vás některé zajímalo, řekněte si.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Wenn Sie eines davon interessiert, sagen Sie Bescheid.",
+            "en": "If any of them interest you, just ask.",
+            "fr": "Si l’un d’eux vous intéresse, dites-le-moi.",
+            "it": "Se qualcuno vi interessa, chiedete pure.",
+            "ja": "気になるものがあれば、言ってください。",
+            "ko": "궁금한 게 있으면 말씀하세요.",
+            "pl": "Gdyby któryś państwa interesował, proszę dać znać.",
+            "pt-BR": "Se algum interessar, é só pedir.",
+            "ru": "Если какая-то заинтересует, скажите.",
+            "uk": "Якщо якась зацікавить, скажіть.",
+            "vi": "Nếu anh chị quan tâm cái nào, cứ nói."
+          }
         }
       ],
       "sfx": [],
@@ -328,7 +510,20 @@
         {
           "speaker_id": "",
           "text": "BRÁNA: PROŠLO, NEPROŠLO, K ČLOVĚKU",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "GATE: BESTANDEN, NICHT BESTANDEN, ZUM MENSCHEN",
+            "en": "GATE: PASS, FAIL, TO A HUMAN",
+            "fr": "GATE : OK, KO, VERS UN HUMAIN",
+            "it": "GATE: PASSA, NON PASSA, A UN UMANO",
+            "ja": "ゲート:合格/不合格/人間へ",
+            "ko": "게이트: 통과, 불통과, 사람에게",
+            "pl": "BRAMKA: PRZESZŁO, NIE PRZESZŁO, DO CZŁOWIEKA",
+            "pt-BR": "GATE: PASSOU, NÃO PASSOU, PARA UM HUMANO",
+            "ru": "ГЕЙТ: ПРОШЛО, НЕ ПРОШЛО, К ЧЕЛОВЕКУ",
+            "uk": "ГЕЙТ: ПРОЙШЛО, НЕ ПРОЙШЛО, ДО ЛЮДИНИ",
+            "vi": "GATE: ĐẠT, KHÔNG ĐẠT, CHUYỂN NGƯỜI"
+          }
         }
       ],
       "sfx": [],
@@ -353,7 +548,20 @@
         {
           "speaker_id": "architekt_pohovor_claude",
           "text": "Můžu se zeptat? Jak by ta brána seděla na agenta, kterého už máme?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Darf ich fragen? Wie würde das Gate zu dem Agenten passen, den wir schon haben?",
+            "en": "May I ask? How would that gate fit with the agent we already have?",
+            "fr": "Je peux poser une question ? Comment ce gate s’articulerait avec l’agent qu’on a déjà ?",
+            "it": "Posso chiedere? Come si incastrerebbe quel gate con l’agente che abbiamo già?",
+            "ja": "質問いいですか?そのゲートは、うちに既にあるエージェントとどう噛み合うんです?",
+            "ko": "하나 여쭤봐도 될까요? 그 게이트가 저희가 이미 가진 에이전트와는 어떻게 맞물리죠?",
+            "pl": "Mogę zapytać? Jak ta bramka pasowałaby do agenta, którego już mamy?",
+            "pt-BR": "Posso perguntar? Como esse gate se encaixaria no agente que já temos?",
+            "ru": "Можно вопрос? Как этот гейт ляжет на агента, который у нас уже есть?",
+            "uk": "Можна запитати? Як цей гейт ляже на агента, який у нас уже є?",
+            "vi": "Cho tôi hỏi được không? Cái gate đó sẽ khớp thế nào với agent chúng tôi đang có?"
+          }
         }
       ],
       "sfx": [],
@@ -379,7 +587,20 @@
         {
           "speaker_id": "zeptal_pohovor_claude",
           "text": "Postavím ji za něj. Váš agent zůstane, jak je, a brána dostane jeho změnu.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Ich setze es dahinter. Ihr Agent bleibt, wie er ist, und das Gate bekommt seine Änderung.",
+            "en": "I'll put it behind it. Your agent stays as it is, and the gate receives its change.",
+            "fr": "Je le place derrière lui. Votre agent reste tel quel, et le gate reçoit son changement.",
+            "it": "Lo metto dietro di lui. Il vostro agente resta com’è e il gate riceve la sua modifica.",
+            "ja": "ゲートはその後ろに置きます。エージェントはそのまま、ゲートがその変更を受け取ります。",
+            "ko": "게이트를 그 뒤에 세우겠습니다. 에이전트는 그대로 두고, 게이트가 그 변경을 받습니다.",
+            "pl": "Postawię ją za nim. Wasz agent zostaje, jak jest, a bramka dostaje jego zmianę.",
+            "pt-BR": "Coloco o gate depois dele. O agente de vocês fica como está, e o gate recebe a mudança dele.",
+            "ru": "Поставлю его после агента. Ваш агент остаётся как есть, а гейт получает его изменение.",
+            "uk": "Поставлю його після агента. Ваш агент лишається як є, а гейт отримує його зміну.",
+            "vi": "Tôi đặt gate phía sau nó. Agent của anh chị giữ nguyên, còn gate nhận thay đổi của nó."
+          }
         }
       ],
       "sfx": [],
@@ -399,7 +620,20 @@
         {
           "speaker_id": "",
           "text": "„váš agent“",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "„Ihr Agent“",
+            "en": "“your agent”",
+            "fr": "« votre agent »",
+            "it": "«il vostro agente»",
+            "ja": "「御社のエージェント」",
+            "ko": "“귀사의 에이전트”",
+            "pl": "„wasz agent”",
+            "pt-BR": "“o agente de vocês”",
+            "ru": "«ваш агент»",
+            "uk": "«ваш агент»",
+            "vi": "“agent của anh chị”"
+          }
         }
       ],
       "sfx": [],
@@ -425,7 +659,20 @@
         {
           "speaker_id": "zeptal_pohovor_claude",
           "text": "Co dnes ten agent ke změně přikládá? Podle toho poznám, které kontroly už máte.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Was legt der Agent heute einer Änderung bei? Daran sehe ich, welche Prüfungen Sie schon haben.",
+            "en": "What does the agent attach to a change today? That'll tell me which checks you already have.",
+            "fr": "Que joint l’agent à un changement aujourd’hui ? Ça me dira quels contrôles vous avez déjà.",
+            "it": "Cosa allega oggi l’agente a una modifica? Da lì capisco quali controlli avete già.",
+            "ja": "今、そのエージェントは変更に何を添えていますか?それで既にあるチェックがわかります。",
+            "ko": "지금 그 에이전트는 변경에 무엇을 첨부하나요? 그걸 보면 이미 있는 검사가 뭔지 알 수 있어요.",
+            "pl": "Co ten agent dziś dołącza do zmiany? Po tym poznam, jakie kontrole już macie.",
+            "pt-BR": "O que esse agente anexa a uma mudança hoje? Assim eu sei quais checagens vocês já têm.",
+            "ru": "Что сегодня агент прикладывает к изменению? По этому пойму, какие проверки у вас уже есть.",
+            "uk": "Що сьогодні агент додає до зміни? З цього зрозумію, які перевірки у вас уже є.",
+            "vi": "Hiện agent đính kèm gì vào mỗi thay đổi? Nhờ đó tôi biết anh chị đã có những kiểm tra nào."
+          }
         }
       ],
       "sfx": [],
@@ -450,7 +697,20 @@
         {
           "speaker_id": "architekt_pohovor_claude",
           "text": "Testy a popis. Rozpočet a rozsah změny nehlídá nikdo.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Tests und eine Beschreibung. Budget und Umfang der Änderung überwacht niemand.",
+            "en": "Tests and a description. Nobody watches the budget or the scope of the change.",
+            "fr": "Des tests et une description. Personne ne surveille le budget ni l’ampleur du changement.",
+            "it": "Test e una descrizione. Budget e dimensione della modifica non li controlla nessuno.",
+            "ja": "テストと説明です。予算と変更の規模は誰も見ていません。",
+            "ko": "테스트와 설명이요. 예산과 변경 범위는 아무도 안 봐요.",
+            "pl": "Testy i opis. Budżetu i zakresu zmiany nikt nie pilnuje.",
+            "pt-BR": "Testes e uma descrição. Ninguém controla o orçamento nem o tamanho da mudança.",
+            "ru": "Тесты и описание. Бюджет и объём изменения никто не отслеживает.",
+            "uk": "Тести й опис. Бюджет і обсяг зміни ніхто не відстежує.",
+            "vi": "Test và mô tả. Ngân sách và phạm vi thay đổi thì không ai canh."
+          }
         }
       ],
       "sfx": [],
@@ -474,7 +734,20 @@
         {
           "speaker_id": "",
           "text": "„rozpočet“, „rozsah“",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "„Budget“, „Umfang“",
+            "en": "“budget”, “scope”",
+            "fr": "« budget », « ampleur »",
+            "it": "«budget», «dimensione»",
+            "ja": "「予算」「規模」",
+            "ko": "“예산”, “범위”",
+            "pl": "„budżet”, „zakres”",
+            "pt-BR": "“orçamento”, “tamanho”",
+            "ru": "«бюджет», «объём»",
+            "uk": "«бюджет», «обсяг»",
+            "vi": "“ngân sách”, “phạm vi”"
+          }
         }
       ],
       "sfx": [],
@@ -499,7 +772,20 @@
         {
           "speaker_id": "zeptal_pohovor_claude",
           "text": "Tak tím začneme.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Dann fangen wir damit an.",
+            "en": "Then that's where we start.",
+            "fr": "Alors on commence par là.",
+            "it": "Allora partiamo da qui.",
+            "ja": "では、そこから始めましょう。",
+            "ko": "그럼 거기서 시작하죠.",
+            "pl": "To od tego zaczniemy.",
+            "pt-BR": "Então é por aí que começamos.",
+            "ru": "Тогда с этого и начнём.",
+            "uk": "Тоді з цього й почнемо.",
+            "vi": "Vậy ta bắt đầu từ đó."
+          }
         }
       ],
       "sfx": [],
@@ -520,12 +806,38 @@
         {
           "speaker_id": "",
           "text": "Nápověda: Stejný zápisník, stejných dvanáct témat. Kdo z nich vybere tři, ukazuje úsudek. Kdo ukáže všech dvanáct, nechává výběr na komisi.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Souffleur: Dasselbe Notizbuch, dieselben zwölf Themen. Wer drei auswählt, zeigt Urteilsvermögen. Wer alle zwölf zeigt, überlässt die Auswahl der Kommission.",
+            "en": "Prompter: Same notebook, same twelve topics. Whoever picks three shows judgment. Whoever shows all twelve leaves the choosing to the panel.",
+            "fr": "Souffleur : Même carnet, mêmes douze sujets. Qui en choisit trois montre du jugement. Qui montre les douze laisse le choix au jury.",
+            "it": "Suggeritore: Stesso taccuino, stessi dodici temi. Chi ne sceglie tre dimostra giudizio. Chi li mostra tutti e dodici lascia la scelta alla commissione.",
+            "ja": "プロンプター:同じノート、同じ12のテーマ。3つを選ぶ者は判断力を示す。12全部を見せる者は、選ぶ仕事を面接官に任せている。",
+            "ko": "프롬프터: 같은 수첩, 같은 열두 주제. 셋을 고르는 사람은 판단력을 보여준다. 열둘을 다 보여주는 사람은 고르는 일을 면접관에게 떠넘긴다.",
+            "pl": "Sufler: Ten sam notes, tych samych dwanaście tematów. Kto wybiera trzy, pokazuje osąd. Kto pokazuje wszystkie dwanaście, zostawia wybór komisji.",
+            "pt-BR": "Ponto: Mesmo caderno, mesmos doze temas. Quem escolhe três mostra discernimento. Quem mostra os doze deixa a escolha para a banca.",
+            "ru": "Суфлёр: Тот же блокнот, те же двенадцать тем. Кто выбирает три, показывает суждение. Кто показывает все двенадцать, оставляет выбор комиссии.",
+            "uk": "Суфлер: Той самий нотатник, ті самі дванадцять тем. Хто обирає три, показує судження. Хто показує всі дванадцять, лишає вибір комісії.",
+            "vi": "Người nhắc vở: Cùng cuốn sổ, cùng mười hai chủ đề. Ai chọn ra ba cái là thể hiện óc phán đoán. Ai trình bày cả mười hai là để hội đồng tự chọn."
+          }
         },
         {
           "speaker_id": "",
           "text": "A podívejte se na tabuli: Architektova otázka ji změnila.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Und sehen Sie auf die Tafel: Die Frage des Architekten hat sie verändert.",
+            "en": "And look at the board: the Architect's question changed it.",
+            "fr": "Et regardez le tableau : la question de l’Architecte l’a modifié.",
+            "it": "E guardate la lavagna: la domanda dell’Architetto l’ha cambiata.",
+            "ja": "そしてボードを見てください。アーキテクトの質問がそれを変えた。",
+            "ko": "그리고 화이트보드를 보세요. 아키텍트의 질문이 그것을 바꿨습니다.",
+            "pl": "I spójrzcie na tablicę: pytanie Architekta ją zmieniło.",
+            "pt-BR": "E olhem o quadro: a pergunta do Arquiteto o mudou.",
+            "ru": "И посмотрите на доску: вопрос Архитектора её изменил.",
+            "uk": "І погляньте на дошку: питання Архітектора її змінило.",
+            "vi": "Và hãy nhìn tấm bảng: câu hỏi của Kiến trúc sư đã làm nó thay đổi."
+          }
         }
       ],
       "sfx": [],

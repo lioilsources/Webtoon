@@ -1,5 +1,18 @@
 {
   "title": "Verdikt",
+  "title_i18n": {
+    "de": "Urteil",
+    "en": "The Verdict",
+    "fr": "Le verdict",
+    "it": "Il verdetto",
+    "ja": "評決",
+    "ko": "판결",
+    "pl": "Werdykt",
+    "pt-BR": "O veredito",
+    "ru": "Вердикт",
+    "uk": "Вердикт",
+    "vi": "Phán quyết"
+  },
   "panels": [
     {
       "shot": "establishing",
@@ -38,7 +51,20 @@
         {
           "speaker_id": "milos_pohovor_lechat",
           "text": "Ten první uměl všechno.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Der Erste konnte alles.",
+            "en": "The first one could do everything.",
+            "fr": "Le premier savait tout faire.",
+            "it": "Il primo sapeva fare tutto.",
+            "ja": "最初の人は何でもできた。",
+            "ko": "첫 번째 사람은 뭐든 할 줄 알았죠.",
+            "pl": "Ten pierwszy umiał wszystko.",
+            "pt-BR": "O primeiro sabia fazer tudo.",
+            "ru": "Первый умел всё.",
+            "uk": "Перший умів усе.",
+            "vi": "Người đầu tiên cái gì cũng biết."
+          }
         }
       ],
       "sfx": [],
@@ -63,7 +89,20 @@
         {
           "speaker_id": "vera_pohovor_lechat",
           "text": "Ten druhý uměl ptát. My jsme mu nemuseli vysvětlovat naše problémy — on si je zadal sám, otázkami.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Der Zweite konnte fragen. Wir mussten ihm unsere Probleme nicht erklären — er hat sie sich selbst erfragt.",
+            "en": "The second one knew how to ask. We didn't have to explain our problems to him — he drew them out himself, with questions.",
+            "fr": "Le second savait poser des questions. On n'a pas eu à lui expliquer nos problèmes — il les a fait sortir lui-même, à coups de questions.",
+            "it": "Il secondo sapeva fare domande. Non abbiamo dovuto spiegargli i nostri problemi — se li è tirati fuori da solo, con le domande.",
+            "ja": "二人目は訊くことができた。こちらが問題を説明する必要はなかった——彼が自分で、質問で引き出したから。",
+            "ko": "두 번째 사람은 물을 줄 알았어요. 우리가 문제를 설명할 필요가 없었죠 — 그가 직접 질문으로 끌어냈으니까.",
+            "pl": "Ten drugi umiał pytać. Nie musieliśmy mu tłumaczyć naszych problemów — sam je z nas wyciągnął pytaniami.",
+            "pt-BR": "O segundo sabia perguntar. Não precisamos explicar nossos problemas a ele — ele mesmo os tirou de nós, com perguntas.",
+            "ru": "Второй умел спрашивать. Нам не пришлось объяснять ему наши проблемы — он сам их вытянул вопросами.",
+            "uk": "Другий умів питати. Нам не довелося пояснювати йому наші проблеми — він сам їх витягнув запитаннями.",
+            "vi": "Người thứ hai biết hỏi. Chúng ta không phải giải thích vấn đề cho anh ấy — anh ấy tự khơi ra bằng câu hỏi."
+          }
         }
       ],
       "sfx": [],
@@ -88,7 +127,20 @@
         {
           "speaker_id": "vera_pohovor_lechat",
           "text": "U týmu, který má měnit chování bez mandátu, si nedovedu představit lepší zkoušku.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Für ein Team, das Verhalten ohne Mandat ändern soll, kann ich mir keine bessere Prüfung vorstellen.",
+            "en": "For a team that has to change behavior without a mandate, I can't imagine a better test.",
+            "fr": "Pour une équipe qui doit changer les comportements sans mandat, je n'imagine pas de meilleure épreuve.",
+            "it": "Per un team che deve cambiare i comportamenti senza mandato, non riesco a immaginare prova migliore.",
+            "ja": "権限なしで行動を変えなければならないチームにとって、これ以上の試験は思いつかない。",
+            "ko": "권한 없이 행동을 바꿔야 하는 팀에게 이보다 나은 시험은 상상이 안 되네요.",
+            "pl": "Dla zespołu, który ma zmieniać zachowania bez mandatu, nie wyobrażam sobie lepszego sprawdzianu.",
+            "pt-BR": "Para um time que precisa mudar comportamentos sem mandato, não consigo imaginar teste melhor.",
+            "ru": "Для команды, которой надо менять поведение без мандата, я не представляю лучшего испытания.",
+            "uk": "Для команди, яка має змінювати поведінку без мандата, я не уявляю кращого випробування.",
+            "vi": "Với một nhóm phải thay đổi hành vi mà không có quyền hạn, tôi không nghĩ ra bài kiểm tra nào tốt hơn."
+          }
         }
       ],
       "sfx": [],
@@ -113,7 +165,20 @@
         {
           "speaker_id": "milos_pohovor_lechat",
           "text": "A ten první by u nás asi strašně rychle začal navrhovat vlastní architekturu…",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Und der Erste hätte bei uns wohl furchtbar schnell angefangen, seine eigene Architektur zu entwerfen…",
+            "en": "And the first one would probably have started designing his own architecture here terribly fast…",
+            "fr": "Et le premier se serait sans doute mis très vite à concevoir sa propre architecture chez nous…",
+            "it": "E il primo da noi avrebbe cominciato prestissimo a progettare la sua architettura…",
+            "ja": "それに最初の人は、うちに来たらすぐさま自分のアーキテクチャを設計し始めただろうね…",
+            "ko": "그리고 첫 번째 사람은 우리 회사에 오면 아마 엄청 빨리 자기만의 아키텍처를 설계하기 시작했을 거고…",
+            "pl": "A ten pierwszy pewnie strasznie szybko zacząłby u nas projektować własną architekturę…",
+            "pt-BR": "E o primeiro provavelmente começaria a projetar a própria arquitetura aqui rapidinho…",
+            "ru": "А первый у нас, наверное, ужасно быстро начал бы проектировать собственную архитектуру…",
+            "uk": "А перший у нас, мабуть, страшенно швидко почав би проєктувати власну архітектуру…",
+            "vi": "Còn người đầu tiên, về đây chắc sẽ rất nhanh bắt đầu thiết kế kiến trúc riêng của mình…"
+          }
         }
       ],
       "sfx": [],
@@ -138,7 +203,20 @@
         {
           "speaker_id": "vera_pohovor_lechat",
           "text": "…a bojoval o ni i proti nám. Přesně. Proto.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "…und sie sogar gegen uns verteidigt. Genau. Deshalb.",
+            "en": "…and fought for it even against us. Exactly. That's why.",
+            "fr": "…et se serait battu pour elle, même contre nous. Exactement. Voilà pourquoi.",
+            "it": "…e avrebbe lottato per difenderla anche contro di noi. Esatto. Ecco perché.",
+            "ja": "…私たちに逆らってでも、それを守ろうとしたでしょう。その通り。だからです。",
+            "ko": "…우리한테 맞서서라도 그걸 지키려고 싸웠겠죠. 맞아요. 그래서예요.",
+            "pl": "…i walczyłby o nią nawet przeciwko nam. Dokładnie. Dlatego.",
+            "pt-BR": "…e brigaria por ela até contra nós. Exatamente. Por isso.",
+            "ru": "…и боролся бы за неё даже против нас. Именно. Поэтому.",
+            "uk": "…і боровся б за неї навіть проти нас. Саме так. Тому.",
+            "vi": "…và đấu tranh cho nó kể cả chống lại chúng ta. Chính xác. Vì thế đấy."
+          }
         }
       ],
       "sfx": [],
@@ -181,7 +259,20 @@
         {
           "speaker_id": "vera_pohovor_lechat",
           "text": "Pane Maröne, byl jste technicky přesvědčivý a práci byste zvládl. Ale tuhle pozici neobsazujeme technicky. Děkuji.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Herr Marön, Sie waren technisch überzeugend und würden die Arbeit schaffen. Aber diese Stelle besetzen wir nicht nach Technik. Danke.",
+            "en": "Mr. Marön, you were technically convincing and you could do the job. But we're not filling this position on technical grounds. Thank you.",
+            "fr": "Monsieur Marön, vous avez été convaincant techniquement et vous sauriez faire le travail. Mais ce poste ne se pourvoit pas sur la technique. Merci.",
+            "it": "Signor Marön, è stato tecnicamente convincente e il lavoro lo saprebbe fare. Ma questa posizione non la copriamo su basi tecniche. Grazie.",
+            "ja": "マレーンさん、技術的には説得力がありましたし、仕事もこなせるでしょう。ですが、このポジションは技術で選ぶものではありません。ありがとうございました。",
+            "ko": "마뢴 씨, 기술적으로는 설득력 있었고 일도 해내실 겁니다. 하지만 이 자리는 기술로 뽑는 자리가 아닙니다. 감사합니다.",
+            "pl": "Panie Marönie, był pan technicznie przekonujący i poradziłby pan sobie z pracą. Ale tego stanowiska nie obsadzamy technicznie. Dziękuję.",
+            "pt-BR": "Sr. Marön, o senhor foi tecnicamente convincente e daria conta do trabalho. Mas esta vaga não se preenche pelo técnico. Obrigada.",
+            "ru": "Господин Марён, вы были технически убедительны и справились бы с работой. Но эту позицию мы закрываем не по технике. Спасибо.",
+            "uk": "Пане Марене, ви були технічно переконливі й упоралися б із роботою. Але цю посаду ми обсаджуємо не за технікою. Дякую.",
+            "vi": "Anh Marön, về kỹ thuật anh rất thuyết phục và anh làm được việc. Nhưng vị trí này chúng tôi không tuyển theo kỹ thuật. Cảm ơn anh."
+          }
         }
       ],
       "sfx": [],
@@ -206,7 +297,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Pořád nechápu. Byla to moje prezentace a AI adopce je široké téma, takže…",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Ich verstehe immer noch nicht. Es war meine Präsentation, und KI-Adoption ist ein breites Thema, also…",
+            "en": "I still don't get it. It was my presentation, and AI adoption is a broad topic, so…",
+            "fr": "Je ne comprends toujours pas. C'était ma présentation, et l'adoption de l'IA est un sujet vaste, donc…",
+            "it": "Continuo a non capire. Era la mia presentazione, e l'adozione dell'AI è un tema ampio, quindi…",
+            "ja": "まだ分かりません。私のプレゼンでしたし、AI導入は幅広いテーマですから…",
+            "ko": "아직도 모르겠네요. 제 발표였고, AI 도입은 넓은 주제니까…",
+            "pl": "Dalej nie rozumiem. To była moja prezentacja, a adopcja AI to szeroki temat, więc…",
+            "pt-BR": "Continuo sem entender. Era a minha apresentação, e adoção de IA é um tema amplo, então…",
+            "ru": "Всё равно не понимаю. Это была моя презентация, а внедрение ИИ — широкая тема, так что…",
+            "uk": "Досі не розумію. Це була моя презентація, а впровадження ШІ — широка тема, тож…",
+            "vi": "Tôi vẫn không hiểu. Đó là bài thuyết trình của tôi, và áp dụng AI là chủ đề rộng, nên…"
+          }
         }
       ],
       "sfx": [],
@@ -232,7 +336,20 @@
         {
           "speaker_id": "milos_pohovor_lechat",
           "text": "Přesně proto.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Genau deshalb.",
+            "en": "That's exactly why.",
+            "fr": "C'est justement pour ça.",
+            "it": "Proprio per questo.",
+            "ja": "まさにそれが理由です。",
+            "ko": "바로 그래서입니다.",
+            "pl": "Właśnie dlatego.",
+            "pt-BR": "Exatamente por isso.",
+            "ru": "Именно поэтому.",
+            "uk": "Саме тому.",
+            "vi": "Chính vì thế."
+          }
         }
       ],
       "sfx": [],
@@ -275,7 +392,20 @@
         {
           "speaker_id": "vera_pohovor_lechat",
           "text": "Pane Jan, vyhráváte. A víte co je nejlepší? My jsme Vás nevybrali za prezentaci.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Herr Jan, Sie haben gewonnen. Und wissen Sie, was das Beste ist? Wir haben Sie nicht wegen der Präsentation ausgewählt.",
+            "en": "Mr. Jan, you win. And you know the best part? We didn't pick you for the presentation.",
+            "fr": "Monsieur Jan, vous avez gagné. Et vous savez le meilleur ? Ce n'est pas pour la présentation qu'on vous a choisi.",
+            "it": "Signor Jan, ha vinto. E sa qual è la cosa migliore? Non l'abbiamo scelta per la presentazione.",
+            "ja": "ヤンさん、あなたの勝ちです。しかも一番面白いのは、プレゼンで選んだわけじゃないということ。",
+            "ko": "얀 씨, 당신이 이겼습니다. 그런데 제일 좋은 게 뭔지 아세요? 우리는 발표 때문에 당신을 뽑은 게 아닙니다.",
+            "pl": "Panie Janie, wygrywa pan. I wie pan, co jest najlepsze? Nie wybraliśmy pana za prezentację.",
+            "pt-BR": "Sr. Jan, o senhor venceu. E sabe qual é a melhor parte? Não escolhemos o senhor pela apresentação.",
+            "ru": "Господин Ян, Вы победили. И знаете, что самое приятное? Мы выбрали Вас не за презентацию.",
+            "uk": "Пане Яне, Ви перемогли. І знаєте, що найкраще? Ми обрали Вас не за презентацію.",
+            "vi": "Anh Jan, anh thắng. Và anh biết điều hay nhất là gì không? Chúng tôi không chọn anh vì bài thuyết trình."
+          }
         }
       ],
       "sfx": [],
@@ -300,7 +430,20 @@
         {
           "speaker_id": "vera_pohovor_lechat",
           "text": "Vybrali jsme Vás za tři otázky, které jste položil v první minutě, a za tu minutu, kdy jste se zastavil, když jsme řekli, že času je málo.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Wir haben Sie wegen der drei Fragen ausgewählt, die Sie in der ersten Minute gestellt haben, und wegen der Minute, in der Sie aufgehört haben, als wir sagten, die Zeit wird knapp.",
+            "en": "We picked you for the three questions you asked in the first minute, and for that minute when you stopped as soon as we said time was running short.",
+            "fr": "On vous a choisi pour les trois questions posées dans la première minute, et pour cette minute où vous vous êtes arrêté quand on a dit qu'il restait peu de temps.",
+            "it": "L'abbiamo scelta per le tre domande che ha fatto nel primo minuto, e per quel minuto in cui si è fermato quando abbiamo detto che il tempo stringeva.",
+            "ja": "選んだ理由は、最初の一分であなたがした三つの質問。そして「時間がありません」と言われて、あなたが止まったあの一分です。",
+            "ko": "우리가 당신을 뽑은 건 첫 1분에 던진 세 가지 질문, 그리고 시간이 얼마 없다고 했을 때 멈춘 그 1분 때문입니다.",
+            "pl": "Wybraliśmy pana za trzy pytania, które zadał pan w pierwszej minucie, i za tę minutę, kiedy się pan zatrzymał, gdy powiedzieliśmy, że zostało mało czasu.",
+            "pt-BR": "Escolhemos o senhor pelas três perguntas que fez no primeiro minuto e por aquele minuto em que parou quando dissemos que o tempo estava acabando.",
+            "ru": "Мы выбрали Вас за три вопроса, которые Вы задали в первую минуту, и за ту минуту, когда Вы остановились, услышав, что времени мало.",
+            "uk": "Ми обрали Вас за три запитання, які Ви поставили в першу хвилину, і за ту хвилину, коли Ви зупинилися, почувши, що часу мало.",
+            "vi": "Chúng tôi chọn anh vì ba câu hỏi anh đặt ra trong phút đầu tiên, và vì phút anh dừng lại khi chúng tôi nói không còn nhiều thời gian."
+          }
         }
       ],
       "sfx": [],
@@ -325,7 +468,20 @@
         {
           "speaker_id": "jan_pohovor_lechat",
           "text": "Tak to mi nedáš — já si myslel, že rozhodl ten prototyp.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Na so was — ich dachte, der Prototyp hätte entschieden.",
+            "en": "Well, how about that — I thought it was the prototype that clinched it.",
+            "fr": "Ça alors — moi qui croyais que c'était le prototype qui avait tout décidé.",
+            "it": "Ma guarda un po' — pensavo che a decidere fosse stato il prototipo.",
+            "ja": "これは参ったな——てっきり、決め手はプロトタイプだと思っていました。",
+            "ko": "이거 참 — 저는 프로토타입이 결정적이었다고 생각했는데요.",
+            "pl": "No proszę — a ja myślałem, że rozstrzygnął prototyp.",
+            "pt-BR": "Olha só — eu achava que tinha sido o protótipo.",
+            "ru": "Вот это да — а я думал, что всё решил прототип.",
+            "uk": "Оце так — а я думав, що все вирішив прототип.",
+            "vi": "Thật không ngờ — tôi cứ tưởng chính cái prototype mới là thứ quyết định."
+          }
         }
       ],
       "sfx": [],
@@ -350,7 +506,20 @@
         {
           "speaker_id": "milos_pohovor_lechat",
           "text": "Prototyp Vás dostal na shortlist. Zbytek rozhodla ta minuta.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Der Prototyp hat Sie auf die Shortlist gebracht. Den Rest hat diese Minute entschieden.",
+            "en": "The prototype got you on the shortlist. That minute decided the rest.",
+            "fr": "Le prototype vous a mis sur la shortlist. Le reste, c'est cette minute qui l'a décidé.",
+            "it": "Il prototipo l'ha portata in shortlist. Il resto l'ha deciso quel minuto.",
+            "ja": "プロトタイプでshortlistには入れた。残りを決めたのは、あの一分です。",
+            "ko": "프로토타입은 당신을 shortlist에 올려놨죠. 나머지는 그 1분이 결정했습니다.",
+            "pl": "Prototyp wprowadził pana na shortlistę. Resztę rozstrzygnęła ta minuta.",
+            "pt-BR": "O protótipo colocou o senhor na shortlist. O resto, quem decidiu foi aquele minuto.",
+            "ru": "Прототип вывел Вас в shortlist. Остальное решила та минута.",
+            "uk": "Прототип вивів Вас у shortlist. Решту вирішила та хвилина.",
+            "vi": "Prototype đưa anh vào shortlist. Phần còn lại do phút đó quyết định."
+          }
         }
       ],
       "sfx": [],

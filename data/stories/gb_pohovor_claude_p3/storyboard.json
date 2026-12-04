@@ -1,5 +1,18 @@
 {
   "title": "Obraz třetí: Právníci a personalisté",
+  "title_i18n": {
+    "de": "Drittes Bild: Juristen und Personaler",
+    "en": "Scene Three: Lawyers and HR",
+    "fr": "Troisième tableau : Juristes et RH",
+    "it": "Terzo quadro: Legali e HR",
+    "ja": "第三場:法務と人事",
+    "ko": "제3장: 법무와 HR",
+    "pl": "Odsłona trzecia: Prawnicy i kadrowcy",
+    "pt-BR": "Terceiro quadro: Advogados e RH",
+    "ru": "Картина третья: Юристы и кадровики",
+    "uk": "Картина третя: Юристи й кадровики",
+    "vi": "Cảnh ba: Pháp chế và nhân sự"
+  },
   "panels": [
     {
       "shot": "establishing",
@@ -16,7 +29,20 @@
         {
           "speaker_id": "",
           "text": "Hraje Vševěd",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Vševěd ist dran",
+            "en": "Vševěd's turn",
+            "fr": "Au tour de Vševěd",
+            "it": "Tocca a Vševěd",
+            "ja": "フシェヴィエトの番",
+            "ko": "프셰비에트 차례",
+            "pl": "Gra Vševěd",
+            "pt-BR": "Vez de Vševěd",
+            "ru": "Играет Вшевед",
+            "uk": "Грає Вшевед",
+            "vi": "Lượt của Vševěd"
+          }
         }
       ],
       "sfx": [],
@@ -43,7 +69,20 @@
         {
           "speaker_id": "personalistka_pohovor_claude",
           "text": "U nás adopcí neprochází jen engineering. Taky právní a HR. Tam je to těžší.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Bei uns geht nicht nur Engineering durch die Adoption. Auch Recht und HR. Dort ist es schwieriger.",
+            "en": "Here it's not just engineering going through adoption. Legal and HR too. That's where it's harder.",
+            "fr": "Chez nous, l’adoption ne concerne pas que l’engineering. Le juridique et les RH aussi. Là, c’est plus dur.",
+            "it": "Da noi l’adozione non riguarda solo l’engineering. Anche l’ufficio legale e l’HR. Lì è più difficile.",
+            "ja": "うちで導入を進めているのはエンジニアリングだけじゃありません。法務と人事もです。そっちが難しくて。",
+            "ko": "저희는 엔지니어링만 도입하는 게 아니에요. 법무와 HR도요. 거기가 더 어려워요.",
+            "pl": "U nas wdrożenie przechodzi nie tylko engineering. Także dział prawny i HR. Tam jest trudniej.",
+            "pt-BR": "Aqui a adoção não passa só pela engenharia. Jurídico e RH também. Lá é mais difícil.",
+            "ru": "У нас внедрение проходит не только engineering. Ещё юристы и HR. Там сложнее.",
+            "uk": "У нас упровадження проходить не лише engineering. Ще юристи й HR. Там складніше.",
+            "vi": "Ở đây không chỉ mảng engineering áp dụng AI. Cả pháp chế và nhân sự nữa. Ở đó khó hơn."
+          }
         }
       ],
       "sfx": [],
@@ -69,7 +108,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "S tím nesouhlasím. Můj servisák si dnes vajbí appku na zakázky úplně sám, a není to programátor. Jde to všude.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Da widerspreche ich. Mein Handwerker vibe-codet sich gerade ganz allein eine App für seine Aufträge, und er ist kein Programmierer. Das geht überall.",
+            "en": "I disagree. My repair guy vibe-codes his own job-tracking app these days, all by himself, and he's no programmer. It works everywhere.",
+            "fr": "Je ne suis pas d’accord. Mon réparateur vibe-code tout seul une appli pour ses commandes, et il n’est pas développeur. Ça marche partout.",
+            "it": "Non sono d’accordo. Il mio tecnico si sta facendo in vibe coding un’app per le commesse, da solo, e non è un programmatore. Funziona ovunque.",
+            "ja": "それには反対です。うちの修理屋なんて、プログラマーでもないのに受注管理アプリを一人でバイブコーディングしてますよ。どこでもできます。",
+            "ko": "동의 못 합니다. 제 수리 기사님은 프로그래머도 아닌데 요즘 주문 관리 앱을 혼자 바이브 코딩해요. 어디서든 됩니다.",
+            "pl": "Nie zgadzam się. Mój serwisant sam sobie vibe-coduje apkę do zleceń, a nie jest programistą. Da się wszędzie.",
+            "pt-BR": "Discordo. Meu técnico está fazendo sozinho, no vibe coding, um app para os pedidos dele, e ele não é programador. Dá em qualquer lugar.",
+            "ru": "Не соглашусь. Мой мастер сейчас сам вайб-кодит приложение для заказов, а он не программист. Это работает везде.",
+            "uk": "Не погоджуюся. Мій майстер зараз сам вайб-кодить застосунок для замовлень, а він не програміст. Це працює всюди.",
+            "vi": "Tôi không đồng ý. Ông thợ sửa chữa của tôi giờ tự vibe code app quản lý đơn hàng, mà ông ấy đâu phải lập trình viên. Ở đâu cũng làm được."
+          }
         }
       ],
       "sfx": [],
@@ -95,7 +147,20 @@
         {
           "speaker_id": "ol1n_pohovor",
           "text": "Osmé téma.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Thema acht.",
+            "en": "Topic eight.",
+            "fr": "Huitième sujet.",
+            "it": "Ottavo tema.",
+            "ja": "第八のテーマ。",
+            "ko": "여덟 번째 주제.",
+            "pl": "Temat ósmy.",
+            "pt-BR": "Oitavo tema.",
+            "ru": "Восьмая тема.",
+            "uk": "Восьма тема.",
+            "vi": "Chủ đề tám."
+          }
         }
       ],
       "sfx": [],
@@ -132,12 +197,38 @@
         {
           "speaker_id": "",
           "text": "Nápověda: Řekla mu, kde je to u nich těžké. To byla pozvánka. Odpověděl protipříkladem ze svého světa a téma zavřel.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Souffleur: Sie hat ihm gesagt, wo es bei ihnen schwer ist. Das war eine Einladung. Er antwortete mit einem Gegenbeispiel aus seiner Welt und schloss das Thema.",
+            "en": "Prompter: She told him where it's hard for them. That was an invitation. He answered with a counterexample from his own world and closed the topic.",
+            "fr": "Souffleur : Elle lui a dit où c’était difficile chez eux. C’était une invitation. Il a répondu par un contre-exemple de son monde et a clos le sujet.",
+            "it": "Suggeritore: Lei gli ha detto dove da loro è difficile. Era un invito. Lui ha risposto con un controesempio dal suo mondo e ha chiuso il tema.",
+            "ja": "プロンプター:彼女は、自分たちのどこが難しいかを教えた。それは招待だった。彼は自分の世界の反例で答え、話題を閉じた。",
+            "ko": "프롬프터: 그녀는 어디가 어려운지 말해 주었다. 그건 초대였다. 그는 자기 세계의 반례로 답하고 주제를 닫아 버렸다.",
+            "pl": "Sufler: Powiedziała mu, gdzie jest u nich trudno. To było zaproszenie. Odpowiedział kontrprzykładem ze swojego świata i zamknął temat.",
+            "pt-BR": "Ponto: Ela disse onde é difícil para eles. Era um convite. Ele respondeu com um contraexemplo do mundo dele e encerrou o assunto.",
+            "ru": "Суфлёр: Она сказала ему, где у них трудно. Это было приглашение. Он ответил контрпримером из своего мира и закрыл тему.",
+            "uk": "Суфлер: Вона сказала йому, де в них важко. Це було запрошення. Він відповів контрприкладом зі свого світу й закрив тему.",
+            "vi": "Người nhắc vở: Chị ấy đã nói chỗ nào ở họ là khó. Đó là một lời mời. Anh ta đáp bằng một phản ví dụ từ thế giới của mình và đóng chủ đề lại."
+          }
         },
         {
           "speaker_id": "",
           "text": "Historka je dobrá, jen přišla místo otázky.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Die Anekdote ist gut, sie kam nur anstelle einer Frage.",
+            "en": "The story is good; it just came instead of a question.",
+            "fr": "L’anecdote est bonne, elle est juste venue à la place d’une question.",
+            "it": "L’aneddoto è buono, solo che è arrivato al posto di una domanda.",
+            "ja": "話自体はいい。ただ、質問の代わりに出てきてしまった。",
+            "ko": "일화는 좋다. 다만 질문 대신 나왔을 뿐이다.",
+            "pl": "Historyjka jest dobra, tylko przyszła zamiast pytania.",
+            "pt-BR": "A história é boa, só veio no lugar de uma pergunta.",
+            "ru": "История хорошая, просто она прозвучала вместо вопроса.",
+            "uk": "Історія добра, просто вона прозвучала замість питання.",
+            "vi": "Câu chuyện hay đấy, chỉ là nó đến thay cho một câu hỏi."
+          }
         }
       ],
       "sfx": [],
@@ -158,7 +249,20 @@
         {
           "speaker_id": "",
           "text": "Hraje Zeptal",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Zeptal ist dran",
+            "en": "Zeptal's turn",
+            "fr": "Au tour de Zeptal",
+            "it": "Tocca a Zeptal",
+            "ja": "ゼプタルの番",
+            "ko": "제프탈 차례",
+            "pl": "Gra Zeptal",
+            "pt-BR": "Vez de Zeptal",
+            "ru": "Играет Зептал",
+            "uk": "Грає Зептал",
+            "vi": "Lượt của Zeptal"
+          }
         }
       ],
       "sfx": [],
@@ -183,7 +287,20 @@
         {
           "speaker_id": "personalistka_pohovor_claude",
           "text": "U nás adopcí neprochází jen engineering. Taky právní a HR. Tam je to těžší.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Bei uns geht nicht nur Engineering durch die Adoption. Auch Recht und HR. Dort ist es schwieriger.",
+            "en": "Here it's not just engineering going through adoption. Legal and HR too. That's where it's harder.",
+            "fr": "Chez nous, l’adoption ne concerne pas que l’engineering. Le juridique et les RH aussi. Là, c’est plus dur.",
+            "it": "Da noi l’adozione non riguarda solo l’engineering. Anche l’ufficio legale e l’HR. Lì è più difficile.",
+            "ja": "うちで導入を進めているのはエンジニアリングだけじゃありません。法務と人事もです。そっちが難しくて。",
+            "ko": "저희는 엔지니어링만 도입하는 게 아니에요. 법무와 HR도요. 거기가 더 어려워요.",
+            "pl": "U nas wdrożenie przechodzi nie tylko engineering. Także dział prawny i HR. Tam jest trudniej.",
+            "pt-BR": "Aqui a adoção não passa só pela engenharia. Jurídico e RH também. Lá é mais difícil.",
+            "ru": "У нас внедрение проходит не только engineering. Ещё юристы и HR. Там сложнее.",
+            "uk": "У нас упровадження проходить не лише engineering. Ще юристи й HR. Там складніше.",
+            "vi": "Ở đây không chỉ mảng engineering áp dụng AI. Cả pháp chế và nhân sự nữa. Ở đó khó hơn."
+          }
         }
       ],
       "sfx": [],
@@ -209,7 +326,20 @@
         {
           "speaker_id": "zeptal_pohovor_claude",
           "text": "To je pro návrh důležité. Co přesně je tam těžší?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Das ist für den Entwurf wichtig. Was genau ist dort schwieriger?",
+            "en": "That matters for the design. What exactly is harder there?",
+            "fr": "C’est important pour la proposition. Qu’est-ce qui est plus dur, exactement ?",
+            "it": "È importante per la proposta. Cosa è più difficile, esattamente?",
+            "ja": "それは設計に大事です。具体的に何が難しいんですか?",
+            "ko": "설계에 중요한 얘기네요. 정확히 뭐가 더 어려운가요?",
+            "pl": "To ważne dla projektu. Co dokładnie jest tam trudniejsze?",
+            "pt-BR": "Isso é importante para a proposta. O que exatamente é mais difícil lá?",
+            "ru": "Это важно для проекта. Что именно там сложнее?",
+            "uk": "Це важливо для проєкту. Що саме там складніше?",
+            "vi": "Điều đó quan trọng cho thiết kế. Cụ thể ở đó khó hơn chỗ nào?"
+          }
         }
       ],
       "sfx": [],
@@ -235,7 +365,20 @@
         {
           "speaker_id": "personalistka_pohovor_claude",
           "text": "Právníci se bojí, že jim do modelu uteče smlouva. A v HR nikdo neví, co se smí.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Die Juristen fürchten, dass ihnen ein Vertrag ins Modell entwischt. Und in HR weiß niemand, was erlaubt ist.",
+            "en": "Lawyers are afraid a contract will leak into the model. And in HR nobody knows what's allowed.",
+            "fr": "Les juristes ont peur qu’un contrat fuite dans le modèle. Et aux RH, personne ne sait ce qui est permis.",
+            "it": "I legali temono che un contratto finisca nel modello. E nell’HR nessuno sa cosa è permesso.",
+            "ja": "法務は契約書がモデルに漏れるのを怖がっています。人事では、何が許されるのか誰も知らない。",
+            "ko": "법무팀은 계약서가 모델로 새어 나갈까 봐 걱정해요. HR은 뭐가 허용되는지 아무도 몰라요.",
+            "pl": "Prawnicy boją się, że umowa ucieknie im do modelu. A w HR nikt nie wie, co wolno.",
+            "pt-BR": "Os advogados têm medo de que um contrato vaze para o modelo. E no RH ninguém sabe o que pode.",
+            "ru": "Юристы боятся, что договор утечёт в модель. А в HR никто не знает, что можно.",
+            "uk": "Юристи бояться, що договір витече в модель. А в HR ніхто не знає, що можна.",
+            "vi": "Bên pháp chế sợ hợp đồng bị lọt vào model. Còn bên nhân sự thì không ai biết được phép làm gì."
+          }
         }
       ],
       "sfx": [],
@@ -260,7 +403,20 @@
         {
           "speaker_id": "zeptal_pohovor_claude",
           "text": "Takže jim nechybí nástroj. Chybí jim pravidlo a někdo, kdo za výstup ručí.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Ihnen fehlt also kein Werkzeug. Es fehlt eine Regel und jemand, der für das Ergebnis geradesteht.",
+            "en": "So they're not missing a tool. They're missing a rule and someone who vouches for the output.",
+            "fr": "Donc il ne leur manque pas un outil. Il leur manque une règle et quelqu’un qui réponde du résultat.",
+            "it": "Quindi non gli manca uno strumento. Gli manca una regola e qualcuno che risponda del risultato.",
+            "ja": "つまり足りないのはツールじゃない。ルールと、出力に責任を持つ人です。",
+            "ko": "그러니까 부족한 건 도구가 아니네요. 규칙과, 결과물을 책임질 사람이죠.",
+            "pl": "Czyli nie brakuje im narzędzia. Brakuje im zasady i kogoś, kto ręczy za wynik.",
+            "pt-BR": "Então não falta uma ferramenta. Falta uma regra e alguém que responda pelo resultado.",
+            "ru": "Значит, им не хватает не инструмента. Им не хватает правила и того, кто отвечает за результат.",
+            "uk": "Отже, їм бракує не інструмента. Їм бракує правила й того, хто відповідає за результат.",
+            "vi": "Vậy họ không thiếu công cụ. Họ thiếu một quy tắc và một người chịu trách nhiệm cho đầu ra."
+          }
         }
       ],
       "sfx": [],
@@ -280,7 +436,20 @@
         {
           "speaker_id": "",
           "text": "„stejný princip i mimo kód: pravidlo, důkaz, schvaluje jiný člověk“",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "„gleiches Prinzip auch jenseits von Code: Regel, Beleg, ein anderer gibt frei“",
+            "en": "“same principle beyond code: rule, evidence, someone else approves”",
+            "fr": "« même principe hors du code : règle, preuve, un autre valide »",
+            "it": "«stesso principio anche fuori dal codice: regola, prova, approva un altro»",
+            "ja": "「コード以外でも同じ原則:ルール、証拠、承認は別の人」",
+            "ko": "“코드 밖에서도 같은 원칙: 규칙, 증거, 승인은 다른 사람”",
+            "pl": "„ta sama zasada poza kodem: reguła, dowód, zatwierdza ktoś inny”",
+            "pt-BR": "“mesmo princípio fora do código: regra, evidência, outra pessoa aprova”",
+            "ru": "«тот же принцип и вне кода: правило, доказательство, утверждает другой»",
+            "uk": "«той самий принцип і поза кодом: правило, доказ, затверджує інший»",
+            "vi": "“cùng nguyên tắc cả ngoài code: quy tắc, bằng chứng, người khác duyệt”"
+          }
         }
       ],
       "sfx": [],
@@ -306,7 +475,20 @@
         {
           "speaker_id": "zeptal_pohovor_claude",
           "text": "Znám to i z druhé strany. Můj servisák si dnes appku na zakázky staví sám. Jemu ale nikdo přes rameno nekouká. Vám regulátor ano.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Ich kenne es auch von der anderen Seite. Mein Handwerker baut sich gerade selbst eine App für seine Aufträge. Ihm schaut aber niemand über die Schulter. Ihnen schon: der Regulator.",
+            "en": "I know it from the other side too. My repair guy builds his own job-tracking app these days. But nobody's looking over his shoulder. The regulator is looking over yours.",
+            "fr": "Je connais aussi l’autre côté. Mon réparateur se construit tout seul une appli pour ses commandes. Mais personne ne regarde par-dessus son épaule. Par-dessus la vôtre, il y a le régulateur.",
+            "it": "Lo conosco anche dall’altro lato. Il mio tecnico si costruisce da solo un’app per le commesse. Ma a lui nessuno guarda sopra la spalla. A voi sì, il regolatore.",
+            "ja": "逆の側も知っています。うちの修理屋は受注管理アプリを自分で作っています。でも彼の肩越しに覗く人はいない。皆さんには規制当局がいる。",
+            "ko": "반대편 사정도 압니다. 제 수리 기사님은 요즘 주문 관리 앱을 혼자 만들어요. 그런데 그분 어깨 너머로 보는 사람은 없죠. 여러분에겐 규제 당국이 있고요.",
+            "pl": "Znam to też z drugiej strony. Mój serwisant sam buduje sobie apkę do zleceń. Ale jemu nikt nie zagląda przez ramię. Wam regulator tak.",
+            "pt-BR": "Conheço o outro lado também. Meu técnico está montando sozinho um app para os pedidos. Mas ninguém olha por cima do ombro dele. Por cima do de vocês, o regulador olha.",
+            "ru": "Я знаю это и с другой стороны. Мой мастер сейчас сам делает приложение для заказов. Но ему никто через плечо не заглядывает. А вам — регулятор.",
+            "uk": "Я знаю це й з іншого боку. Мій майстер зараз сам робить застосунок для замовлень. Але йому ніхто через плече не зазирає. А вам — регулятор.",
+            "vi": "Tôi biết cả phía bên kia. Ông thợ của tôi giờ tự làm app quản lý đơn hàng. Nhưng chẳng ai nhìn qua vai ông ấy. Còn anh chị thì có cơ quan quản lý nhìn."
+          }
         }
       ],
       "sfx": [],
@@ -332,7 +514,20 @@
         {
           "speaker_id": "personalistka_pohovor_claude",
           "text": "Přesně tak.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Genau.",
+            "en": "Exactly.",
+            "fr": "Exactement.",
+            "it": "Esatto.",
+            "ja": "その通りです。",
+            "ko": "바로 그거예요.",
+            "pl": "Właśnie tak.",
+            "pt-BR": "Exatamente.",
+            "ru": "Именно.",
+            "uk": "Саме так.",
+            "vi": "Chính xác."
+          }
         }
       ],
       "sfx": [],
@@ -351,7 +546,20 @@
         {
           "speaker_id": "",
           "text": "Nápověda: Stejná historka o servisákovi. Tentokrát přišla až po otázce a podepřela to, co řekli oni.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Souffleur: Dieselbe Anekdote über den Handwerker. Diesmal kam sie erst nach der Frage und stützte, was sie gesagt hatten.",
+            "en": "Prompter: Same story about the repair guy. This time it came after the question and backed up what they had said.",
+            "fr": "Souffleur : Même anecdote sur le réparateur. Cette fois, elle est venue après la question et a appuyé ce qu’ils avaient dit.",
+            "it": "Suggeritore: Stesso aneddoto sul tecnico. Stavolta è arrivato dopo la domanda e ha sostenuto quello che avevano detto loro.",
+            "ja": "プロンプター:同じ修理屋の話。今回は質問の後に出てきて、彼らの言ったことを裏付けた。",
+            "ko": "프롬프터: 같은 수리 기사 일화. 이번엔 질문 다음에 나왔고, 그들이 한 말을 뒷받침했다.",
+            "pl": "Sufler: Ta sama historyjka o serwisancie. Tym razem przyszła dopiero po pytaniu i podparła to, co powiedzieli oni.",
+            "pt-BR": "Ponto: A mesma história do técnico. Desta vez veio depois da pergunta e reforçou o que eles disseram.",
+            "ru": "Суфлёр: Та же история про мастера. На этот раз она прозвучала после вопроса и подкрепила то, что сказали они.",
+            "uk": "Суфлер: Та сама історія про майстра. Цього разу вона прозвучала після питання й підкріпила те, що сказали вони.",
+            "vi": "Người nhắc vở: Cùng câu chuyện về ông thợ. Lần này nó đến sau câu hỏi và củng cố điều họ đã nói."
+          }
         }
       ],
       "sfx": [],
