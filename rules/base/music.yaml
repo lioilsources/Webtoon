@@ -48,3 +48,11 @@ gamebooks:
   archion_chatgpt: {seed: 4225, prompt: "glitchy lo-fi, stuttering broken beat, tape stops, interrupted melancholic electric piano, baby monitor static"}   # chatgpt
   archion_lechat: {seed: 4226, prompt: "french musette waltz, melancholic accordion, slow, nylon guitar, rainy paris evening"}   # le chat
   archion_grok: {seed: 4227, prompt: "tense legal thriller score, staccato strings, ticking clock, low brass hits, timpani"}   # grok
+  # Pohovor pack: one job interview per LLM, each in its own room, music follows the room
+  pohovor_chatgpt: {seed: 4228, prompt: "czech brass band polka, accordion and clarinet, oom-pah tuba, cheerful village fair, gentle humour"}   # chatgpt, czech office (lada)
+  pohovor_gemini: {seed: 4229, prompt: "1960s pop art lounge, twangy surf guitar, vibraphone, hand claps, bright california sunshine, playful"}   # gemini, stanford (warhol)
+  pohovor_grok: {seed: 4230, prompt: "anime space opera, retro 80s synthesizer, soaring synth strings, cosmic arpeggios, weightless and wide"}   # grok, orbit (manga)
+  pohovor_deepseek: {seed: 4231, prompt: "traditional chinese pipa and xiao flute, slow pentatonic melody, soft temple bell, misty and scholarly"}   # deepseek, chinese university (ink)
+  pohovor_claude: {seed: 4232, prompt: "minimal clean electronica, glassy marimba, sterile ambient pads, precise soft clicks, cool and clinical"}   # claude, pharma cleanroom (vector)
+  pohovor_lechat: {seed: 4233, prompt: "provencal acoustic guitar and mandolin, cicadas, warm mediterranean afternoon, gentle swaying rhythm"}   # le chat, marseille (van gogh)
+  pohovor_kimi: {seed: 4234, prompt: "ancient greek lyre and aulos flute, frame drum, distant epic choir, majestic and mythic"}   # kimi, olympus (fresco)
