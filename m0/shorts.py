@@ -217,6 +217,11 @@ def local_episode(story_ids, images):
                               if n == 0 and len(story_ids) > 1 else {})})
     if len(story_ids) == 1:
         return {"title": sbs[0]["title"], "title_i18n": sbs[0].get("title_i18n"), "panels": panels}, w["id"]
+    # a node's world (w_gb_<gamebook>_<node>) is titled "<world> — <node>"; the gamebook's own world is
+    # data/stories/<gamebook>, its id the ids' common prefix (gamebook.py names nodes gb_<gamebook>_<node>)
+    gamebook = os.path.commonprefix(story_ids).rsplit("_", 1)[0].removeprefix("gb_")
+    base = DATA / "stories" / gamebook / "world.json"
+    w = json.loads(base.read_text()) if base.exists() else w
     return {"title": w["title"], "title_i18n": w.get("title_i18n"), "panels": panels}, w["id"]
 
 

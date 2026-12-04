@@ -110,7 +110,8 @@ def main():
     for i in idx:
         p = prompts.build(panels[i], world, styles, args.preset, sfw=not world.get("free"), regional=args.regions)
         for k in range(args.seeds):
-            jobs.append((i, k, p, args.seed_base + i * 100 + k))
+            # a panel may pin its seed (one that came out right on a re-roll); otherwise base + 100 per panel
+            jobs.append((i, k, p, panels[i].get("seed", args.seed_base + i * 100) + k))
     print(f"{len(jobs)} images → {outdir}  (preset={args.preset or world['style_id']}, ref={args.ref})")
     if args.dry_run:
         for i, k, p, seed in jobs:
