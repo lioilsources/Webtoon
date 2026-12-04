@@ -1,6 +1,7 @@
 # YouTube posts for the Pohovor pack: one video per play (m0/shorts.py, all nodes of a gamebook), CZ and EN.
 # Drafted through PromoClown (project `webtoon`, --platform youtube --kind video: the plays run 3–13 min, longer
 # than a Short) and published only after Olin's approval in Telegram. TikTok: the same files, uploaded by hand.
+# Description = videos.<model>.<lang>.hook (one paragraph, different per play) + blank line + common.<lang>.
 # Video files: out/shorts/pohovor/pohovor_<model>_{cs,en}.mp4 on the machine that rendered them.
 
 common:
@@ -20,25 +21,25 @@ common:
 videos:
   lechat:
     model: Le Chat
-    cs: {title: "Kafíčko s miliardáři – pohovor, který napsal Le Chat | Toonfork", style: "Van Gogh, Marseille"}
-    en: {title: "Coffee with Billionaires – a job interview written by Le Chat | Toonfork", style: "Van Gogh, Marseille"}
+    cs: {title: "Kafíčko s miliardáři – pohovor, který napsal Le Chat | Toonfork", style: "Van Gogh, Marseille", hook: "Marön a Jan předvádějí v zasedačce nad marseillským přístavem, komise Věra a Miloš poslouchá a vypravěč čas od času zastaví obraz. Na konci přijde verdikt i řeč o „neengineeringu“ a močálu."}
+    en: {title: "Coffee with Billionaires – a job interview written by Le Chat | Toonfork", style: "Van Gogh, Marseille", hook: "Marön and Jan pitch in a boardroom above the Old Port of Marseille, while Věra and Miloš listen and a narrator freezes the scene to comment. It ends with a verdict and a speech about \"non-engineering\" and the swamp."}
   grok:
     model: Grok
-    cs: {title: "Dva kandidáti, jedna tabule – pohovor na orbitě, napsal Grok | Toonfork", style: "manga, vesmírná stanice"}
-    en: {title: "Two Candidates, One Whiteboard – an interview in orbit, written by Grok | Toonfork", style: "manga, space station"}
+    cs: {title: "Dva kandidáti, jedna tabule – pohovor na orbitě, napsal Grok | Toonfork", style: "manga, vesmírná stanice", hook: "Marek a Tomáš se střídají u jedné tabule v zasedačce na vesmírné stanici. AI lead, platform lead a engineering manager se ptají, dokud se nezačne zhasínat."}
+    en: {title: "Two Candidates, One Whiteboard – an interview in orbit, written by Grok | Toonfork", style: "manga, space station", hook: "Marek and Tomáš take turns at one whiteboard in a meeting room on a space station. The AI lead, the platform lead and the engineering manager keep asking until the lights go down."}
   claude:
     model: Claude
-    cs: {title: "Dvě tabule – pohovor v čisté laboratoři, napsal Claude | Toonfork", style: "vektor, farmaceutická laboratoř"}
-    en: {title: "Two Whiteboards – a cleanroom interview written by Claude | Toonfork", style: "vector, pharma cleanroom"}
+    cs: {title: "Dvě tabule – pohovor v čisté laboratoři, napsal Claude | Toonfork", style: "vektor, farmaceutická laboratoř", hook: "Vševěd a Zeptal, každý u své tabule, v zasedačce farmaceutického cleanroomu. Sedm obrazů: dvanáct témat, právníci a personalisté, dochází čas a nakonec porada komise."}
+    en: {title: "Two Whiteboards – a cleanroom interview written by Claude | Toonfork", style: "vector, pharma cleanroom", hook: "Vševěd and Zeptal, each at their own whiteboard, in a pharma cleanroom meeting room. Seven scenes: twelve topics, lawyers and HR, time running out, and finally the committee's deliberation."}
   chatgpt:
     model: ChatGPT
-    cs: {title: "Dva kandidáti, jedna židle – pohovor, který napsal ChatGPT | Toonfork", style: "Josef Lada, česká kancelář"}
-    en: {title: "Two Candidates, One Chair – a job interview written by ChatGPT | Toonfork", style: "Czech folk art"}
+    cs: {title: "Dva kandidáti, jedna židle – pohovor, který napsal ChatGPT | Toonfork", style: "Josef Lada, česká kancelář", hook: "Olin a Adam soupeří o jednu židli v české kanceláři jako od Josefa Lady. Vize, lidé, střet s AI architektem, prototyp a rozhodnutí CTO a HR."}
+    en: {title: "Two Candidates, One Chair – a job interview written by ChatGPT | Toonfork", style: "Czech folk art", hook: "Olin and Adam compete for one chair in a Czech office drawn like a folk-art storybook. Vision, people, a clash with the AI architect, a prototype, and the decision of the CTO and HR."}
   deepseek:
     model: DeepSeek
-    cs: {title: "Dva pohovory – tragikomedie, kterou napsal DeepSeek | Toonfork", style: "tuš a vodovky, čínská univerzita"}
-    en: {title: "Two Interviews – a tragicomedy written by DeepSeek | Toonfork", style: "ink and watercolour, Chinese university"}
+    cs: {title: "Dva pohovory – tragikomedie, kterou napsal DeepSeek | Toonfork", style: "tuš a vodovky, čínská univerzita", hook: "Nedo a Ido předvádějí prototyp v zasedací síni čínské univerzity, tuší a vodovkami. Tragikomedie o tom, tom, co se stane, když v síni zhasne světlo, a o vyhlášení."}
+    en: {title: "Two Interviews – a tragicomedy written by DeepSeek | Toonfork", style: "ink and watercolour, Chinese university", hook: "Nedo and Ido present their prototypes in a Chinese university hall, in ink and watercolour. A tragicomedy about what happens when the lights go out in the hall, and about the announcement."}
   gemini:
     model: Gemini
-    cs: {title: "Dvě továrny na sny – pohovor, který napsal Gemini | Toonfork", style: "pop-art, kampus"}
-    en: {title: "Two Dream Factories – a job interview written by Gemini | Toonfork", style: "pop art, campus"}
+    cs: {title: "Dvě továrny na sny – pohovor, který napsal Gemini | Toonfork", style: "pop-art, kampus", hook: "Olin a Karel v pop-artové seminárce na Stanfordu, každý má svůj běh. Tři jednání: zadání, čas a poslech, verdikt."}
+    en: {title: "Two Dream Factories – a job interview written by Gemini | Toonfork", style: "pop art, campus", hook: "Olin and Karel in a pop-art seminar room at Stanford, each gets a run. Three acts: the brief, time and listening, the verdict."}
