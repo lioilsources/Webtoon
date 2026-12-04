@@ -1,0 +1,44 @@
+# YouTube posts for the Pohovor pack: one video per play (m0/shorts.py, all nodes of a gamebook), CZ and EN.
+# Drafted through PromoClown (project `webtoon`, --platform youtube --kind video: the plays run 3–13 min, longer
+# than a Short) and published only after Olin's approval in Telegram. TikTok: the same files, uploaded by hand.
+# Video files: out/shorts/pohovor/pohovor_<model>_{cs,en}.mp4 on the machine that rendered them.
+
+common:
+  cs: |
+    Jeden pracovní pohovor, dva kandidáti. Scénář napsal jazykový model {model}, kreslený komiks z appky Toonfork.
+    Balík Pohovor: šest her o tomtéž pohovoru, každou napsal jiný model.
+    Toonfork – komiksy a gamebooky offline, 12 jazyků:
+    iPhone: https://apps.apple.com/us/app/toonfork-comics-gamebooks/id6825365010
+    Android: https://play.google.com/store/apps/details?id=com.ol1n.webtoon
+  en: |
+    One job interview, two candidates. Script written by the language model {model}, drawn as a comic in the Toonfork app.
+    The Interview pack: six plays about the same interview, each written by a different model.
+    Toonfork – offline comics and gamebooks in 12 languages:
+    iPhone: https://apps.apple.com/us/app/toonfork-comics-gamebooks/id6825365010
+    Android: https://play.google.com/store/apps/details?id=com.ol1n.webtoon
+
+videos:
+  lechat:
+    model: Le Chat
+    cs: {title: "Kafíčko s miliardáři – pohovor, který napsal Le Chat | Toonfork", style: "Van Gogh, Marseille"}
+    en: {title: "Coffee with Billionaires – a job interview written by Le Chat | Toonfork", style: "Van Gogh, Marseille"}
+  grok:
+    model: Grok
+    cs: {title: "Dva kandidáti, jedna tabule – pohovor na orbitě, napsal Grok | Toonfork", style: "manga, vesmírná stanice"}
+    en: {title: "Two Candidates, One Whiteboard – an interview in orbit, written by Grok | Toonfork", style: "manga, space station"}
+  claude:
+    model: Claude
+    cs: {title: "Dvě tabule – pohovor v čisté laboratoři, napsal Claude | Toonfork", style: "vektor, farmaceutická laboratoř"}
+    en: {title: "Two Whiteboards – a cleanroom interview written by Claude | Toonfork", style: "vector, pharma cleanroom"}
+  chatgpt:
+    model: ChatGPT
+    cs: {title: "Dva kandidáti, jedna židle – pohovor, který napsal ChatGPT | Toonfork", style: "Josef Lada, česká kancelář"}
+    en: {title: "Two Candidates, One Chair – a job interview written by ChatGPT | Toonfork", style: "Czech folk art"}
+  deepseek:
+    model: DeepSeek
+    cs: {title: "Dva pohovory – tragikomedie, kterou napsal DeepSeek | Toonfork", style: "tuš a vodovky, čínská univerzita"}
+    en: {title: "Two Interviews – a tragicomedy written by DeepSeek | Toonfork", style: "ink and watercolour, Chinese university"}
+  gemini:
+    model: Gemini
+    cs: {title: "Dvě továrny na sny – pohovor, který napsal Gemini | Toonfork", style: "pop-art, kampus"}
+    en: {title: "Two Dream Factories – a job interview written by Gemini | Toonfork", style: "pop art, campus"}
