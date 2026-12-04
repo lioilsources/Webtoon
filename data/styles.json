@@ -2323,31 +2323,30 @@
       "cfg": 4.0
     },
     "pohovor_lada": {
-      "checkpoint": "Illustrious-XL-v2.0.safetensors",
+      "checkpoint": "noobai-xl-eps11.safetensors",
       "prediction": "eps",
       "artist_tags": [],
       "aesthetic_tags": [
-        "(naive art:1.2)",
-        "folk art",
-        "gouache (medium)",
+        "(naive art:1.3)",
+        "(folk art:1.3)",
+        "(gouache (medium):1.2)",
         "traditional media",
-        "thick outlines",
+        "(thick outlines:1.2)",
+        "black outlines",
         "flat color",
-        "round face",
-        "blush",
-        "cheerful",
-        "childlike",
+        "simple shading",
+        "storybook illustration",
         "czech village",
         "snow",
-        "cottage"
+        "cottage",
+        "cheerful"
       ],
       "quality_pos": [
         "masterpiece",
         "best quality",
+        "newest",
         "absurdres",
-        "highres",
-        "adult proportions",
-        "detailed faces"
+        "highres"
       ],
       "quality_neg": [
         "worst quality",
@@ -2367,7 +2366,12 @@
         "manga",
         "big eyes",
         "neon",
-        "dark"
+        "dark",
+        "blush",
+        "watercolor (medium)",
+        "soft shading",
+        "gradient",
+        "shiny skin"
       ],
       "sampler": "euler_ancestral",
       "scheduler": "normal",
@@ -2500,7 +2504,13 @@
         "3d render",
         "cgi",
         "neon",
-        "glossy"
+        "glossy",
+        "calligraphy",
+        "chinese text",
+        "seal",
+        "stamp",
+        "kanji",
+        "text"
       ],
       "sampler": "euler_ancestral",
       "scheduler": "normal",
@@ -2593,7 +2603,10 @@
         "cgi",
         "anime",
         "flat color",
-        "clean lineart"
+        "clean lineart",
+        "sunflower",
+        "flower field",
+        "field"
       ],
       "sampler": "euler_ancestral",
       "scheduler": "normal",
