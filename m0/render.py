@@ -96,7 +96,10 @@ def main():
         args.ip_weight = IP["weight_char_refs"] if args.char_refs else IP["weight_ref"]  # a white-background sheet at full strength also drags its pose and backdrop in
     world = load_json(args.world)
     styles = load_json(DATA / "styles.json")
-    char = next(c for c in world["characters"] if args.character in (None, c["id"]))
+    # a node may have no characters at all (e.g. an empty stage); then there is no identity to check
+    char = next((c for c in world["characters"] if args.character in (None, c["id"])), None)
+    if char is None and (args.sheet or args.character):
+        raise SystemExit(f"character {args.character!r} not in {args.world}")
     by_id = {c["id"]: c for c in world["characters"]}
     if args.sheet:
         panels = [sheet_panel(char)]
@@ -190,7 +193,7 @@ def main():
         name = f"p{i:02d}_s{k}.png"
         (outdir / name).write_bytes(png)
         rec.update(file=name, seed=s, status="failed" if bad else "ok", rating=tags.get("rating"), wd14_tags=top_tags(tags))
-        if char["id"] in {c["id"] for c in panels[i].get("characters", [])} or args.sheet:
+        if char and (char["id"] in {c["id"] for c in panels[i].get("characters", [])} or args.sheet):
             rec["identity"] = identity(tags, char, panels[i].get("shot"))
         # Every character in frame, so a drifting second lead shows up too (WD14 tags the whole image:
         # in a two-shot it catches a lost hair colour, not two people swapping theirs).
