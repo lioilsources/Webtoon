@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:ol1n_liveops/ol1n_liveops.dart';
 import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 
 import '../i18n/languages.dart';
@@ -195,6 +196,20 @@ class SettingsScreen extends ConsumerWidget {
             tr(ui, 'settings.restoreHint'),
             style: TextStyle(color: scheme.onSurfaceVariant, fontSize: 13),
           ),
+          // "Rate the app" opens the store page, never the native dialog (lib/telemetry/
+          // review_prompt.dart). Not in the Kids profile.
+          if (!kids) ...[
+            const SizedBox(height: 28),
+            ComicCard(
+              child: ListTile(
+                key: const ValueKey('settings-rate'),
+                contentPadding: EdgeInsets.zero,
+                leading: const Icon(Icons.star_outline),
+                title: Text(tr(ui, 'settings.rate'), style: ComicFonts.ui(800)),
+                onTap: Ol1nLiveOps.review.openStorePage,
+              ),
+            ),
+          ],
           // Anonymous statistics (docs/telemetry.md): only in builds that can send them, and
           // not in the Kids profile, which is never measured.
           if (Telemetry.isConfigured && !kids) ...[

@@ -9,6 +9,7 @@ import 'dart:async';
 
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:ol1n_liveops/ol1n_liveops.dart';
 import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:visibility_detector/visibility_detector.dart';
@@ -16,6 +17,7 @@ import 'package:visibility_detector/visibility_detector.dart';
 import '../i18n/ui_strings.dart';
 import '../providers/language_provider.dart';
 import '../shop/store_gateway.dart' show kFakeIap;
+import 'review_prompt.dart';
 import 'telemetry_dictionary.dart';
 
 /// App id in StoreMetrics (`apps.yaml`).
@@ -24,8 +26,9 @@ const kTelemetryApp = 'webtoon';
 /// `TELEMETRY_TESTER=true` or a fake-IAP dev build marks the events as a tester's.
 const kTelemetryTester = bool.fromEnvironment('TELEMETRY_TESTER') || kFakeIap;
 
-/// The client's few values (`telemetry_*` keys) next to the app's own in SharedPreferences.
-class PrefsTelemetryStore implements TelemetryStore {
+/// The client's few values (`telemetry_*` keys, and `liveops_*` of the rating prompt) next to
+/// the app's own in SharedPreferences.
+class PrefsTelemetryStore implements TelemetryStore, LiveOpsStore {
   PrefsTelemetryStore(this._prefs);
   final SharedPreferences _prefs;
 
@@ -75,8 +78,10 @@ Map<String, Object> telemetryCommon(String? lang) => {
       : 'original',
 };
 
-/// The reader profile changed (or was loaded): only Adults are measured.
+/// The reader profile changed (or was loaded): only Adults are measured, and only Adults are
+/// ever asked for a rating.
 void telemetryProfile({required bool adults}) {
+  reviewProfile(adults: adults);
   if (adults) {
     Telemetry.resume();
   } else {
@@ -146,6 +151,7 @@ class EpisodeReading {
       _finish(i, last: false);
     }
     _done.add(index);
+    episodeReadMoment();
     if (_open && _index == index) _finish(index, last: last);
   }
 
@@ -164,10 +170,10 @@ class EpisodeReading {
   }
 }
 
-/// [child] with [onSeen] called once it is at least half visible. Only in builds that measure:
-/// elsewhere (local builds, tests, Studio) it is [child] itself, with no detector.
+/// [child] with [onSeen] called once it is at least half visible. Only in builds that measure
+/// or can ask for a rating: elsewhere (tests, Studio) it is [child] itself, with no detector.
 Widget whenSeen(Key key, Widget child, VoidCallback onSeen) {
-  if (!Telemetry.isConfigured) return child;
+  if (!Telemetry.isConfigured && !Ol1nLiveOps.isReady) return child;
   return VisibilityDetector(
     key: key,
     onVisibilityChanged: (info) {

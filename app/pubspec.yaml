@@ -49,6 +49,11 @@ dependencies:
   ol1n_telemetry:
     git:
       url: https://github.com/lioilsources/Ol1nTelemetry.git
+      ref: v0.3.0
+  # Rating prompt (lib/telemetry/review_prompt.dart): the native store dialog, the package decides when.
+  ol1n_liveops:
+    git:
+      url: https://github.com/lioilsources/ol1n_liveops.git
       ref: v0.1.0
 
 dev_dependencies:

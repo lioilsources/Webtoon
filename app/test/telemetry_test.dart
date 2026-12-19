@@ -5,9 +5,11 @@ import 'dart:io';
 
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:ol1n_liveops/ol1n_liveops.dart';
 import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 import 'package:ol1n_telemetry/testing.dart';
 import 'package:webtoon/profile/reader_profile.dart';
+import 'package:webtoon/telemetry/review_prompt.dart';
 import 'package:webtoon/telemetry/telemetry_dictionary.dart';
 import 'package:webtoon/telemetry/telemetry_setup.dart';
 
@@ -39,7 +41,11 @@ void main() {
   });
 
   test('the code sends only dictionary events, and every one of them', () {
-    expect(telemetryTrackCallProblems(toonforkDictionary), isEmpty);
+    // The rating prompt's events are sent by ol1n_liveops, not by lib/.
+    expect(
+      telemetryTrackCallProblems(buildToonforkDictionary(liveOps: false)),
+      isEmpty,
+    );
   });
 
   test('no key, no network', () async {
@@ -199,4 +205,64 @@ void main() {
       expect(telemetryCommon('xx'), {'bubbles': 'original'});
     });
   });
+
+  group('rating prompt', () {
+    final events = <String>[];
+    final platform = _FakeReviewPlatform();
+
+    setUpAll(() async {
+      await Ol1nLiveOps.init(
+        LiveOpsConfig(
+          app: kTelemetryApp,
+          appVersion: kAppVersion,
+          appStoreId: kAppStoreId,
+          store: MemoryLiveOpsStore(),
+          meter: (e, _) => events.add(e),
+        ),
+        platform: platform,
+        observeLifecycle: false,
+      );
+    });
+
+    setUp(events.clear);
+
+    test('an episode read to its end is the success checkpoint (Adults)', () {
+      reviewProfile(adults: true);
+      EpisodeReading()
+        ..open(1, 'library')
+        ..reachedEnd(1, last: false)
+        ..reachedEnd(1, last: false); // seen again: counted once
+      expect(events, ['core_action']);
+    });
+
+    test('Kids are never asked', () {
+      reviewProfile(adults: false);
+      EpisodeReading()
+        ..open(1, 'library')
+        ..reachedEnd(1, last: true);
+      expect(events, isEmpty);
+    });
+
+    test('"Rate the app" opens the store page, never the dialog', () async {
+      await Ol1nLiveOps.review.openStorePage();
+      expect(platform.listings, [kAppStoreId]);
+      expect(platform.requests, 0);
+      expect(events, ['store_review_link']);
+    });
+  });
+}
+
+class _FakeReviewPlatform implements ReviewPlatform {
+  final listings = <String?>[];
+  var requests = 0;
+
+  @override
+  Future<bool> isAvailable() async => true;
+
+  @override
+  Future<void> requestReview() async => requests++;
+
+  @override
+  Future<void> openStoreListing({String? appStoreId}) async =>
+      listings.add(appStoreId);
 }

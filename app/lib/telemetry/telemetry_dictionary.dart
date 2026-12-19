@@ -59,7 +59,20 @@ const kBranchActions = {
   'export',
 };
 
-final toonforkDictionary = TelemetryDictionary(
+/// The LiveOps events of the rating prompt (lib/telemetry/review_prompt.dart). ol1n_liveops sends
+/// them, not the app's code: `paywall_view` comes with the vocabulary and is never sent here.
+final kLiveOpsEvents = TelemetryDictionary.liveOps(
+  coreActions: {'episode_read'},
+  moments: {'episode_read'},
+);
+
+final toonforkDictionary = buildToonforkDictionary();
+
+/// The dictionary; [liveOps] false leaves out [kLiveOpsEvents] (the test of the app's own
+/// `Telemetry.track` calls, which cannot see the package's).
+TelemetryDictionary buildToonforkDictionary({
+  bool liveOps = true,
+}) => TelemetryDictionary(
   appVersion: kAppVersion,
   languages: kReaderLanguages.toSet(),
   screens: {...kHomeScreens, ...kScreenRoutes.values},
@@ -125,5 +138,6 @@ final toonforkDictionary = TelemetryDictionary(
       },
     ),
     'packs_ready': {'ms': const IntProp(600000), 'extracted': const BoolProp()},
+    if (liveOps) ...kLiveOpsEvents,
   },
 );

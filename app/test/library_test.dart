@@ -225,14 +225,20 @@ void main() {
     expect(find.byKey(const ValueKey('settings-app-icon')), findsOneWidget);
     // the icon picker pushes Úložiště below the fold
     await tester.scrollUntilVisible(
-      find.byKey(const ValueKey('reinstall-starter')),
-      300,
+      find.byKey(const ValueKey('storage-used')),
+      100,
       scrollable: find.byType(Scrollable).first,
     );
     await tester.pumpAndSettle();
     expect(find.byKey(const ValueKey('storage-used')), findsOneWidget);
     expect(find.text('Fixture'), findsOneWidget);
     expect(find.text('v1 · 2 příběhy'), findsOneWidget);
+    await tester.scrollUntilVisible(
+      find.byKey(const ValueKey('reinstall-starter')),
+      100,
+      scrollable: find.byType(Scrollable).first,
+    );
+    await tester.pumpAndSettle();
     expect(find.byKey(const ValueKey('reinstall-starter')), findsOneWidget);
 
     await tester.tap(find.byKey(const ValueKey('reinstall-starter')));
