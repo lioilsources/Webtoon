@@ -1,9 +1,12 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'app.dart';
 import 'config.dart';
 import 'profile/reader_profile.dart';
+import 'telemetry/review_prompt.dart';
 import 'telemetry/telemetry_setup.dart';
 
 Future<void> main() async {
@@ -14,6 +17,7 @@ Future<void> main() async {
   if (!kStudioBuild) {
     final profile = await PrefsProfileStore().load();
     await startTelemetry(container, adults: profile == ReaderProfile.adults);
+    unawaited(startReviewPrompt(adults: profile == ReaderProfile.adults));
   }
   runApp(
     UncontrolledProviderScope(container: container, child: const WebtoonApp()),

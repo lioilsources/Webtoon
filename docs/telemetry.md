@@ -97,6 +97,11 @@ Answers: what a new reader does after the first launch (the first-session funnel
 | `start` | enum | `cold`, `resume` |
 | `session_band_first` | bool | yes/no |
 | `days_band_first` | bool | yes/no |
+| `day_first` | bool | yes/no; the first `app_open` on this device in its local calendar day (DAU) |
+| `week_first` | bool | yes/no; the first in its Monday-based week (WAU) |
+| `month_first` | bool | yes/no; the first in its calendar month (MAU) |
+| `install_week` | int | optional, only with `day_first: true`; 0–10000, the Monday-based week of the first measured launch |
+| `day_index` | int | optional, only with `day_first: true`; 0–400, days since the first measured launch |
 | `campaign` | campaign | optional, `^[a-z0-9-]{1,24}$` |
 
 ### `screen_view`
@@ -318,3 +323,39 @@ Answers: how long the splash keeps a new reader waiting (load time).
 |---|---|---|
 | `ms` | int | 0–600000 |
 | `extracted` | bool | yes/no |
+
+### `core_action`
+
+The app's success checkpoint happened: an episode was read to its end (`episode_read`, the end block came into view). Sent by the rating prompt (package `ol1n_liveops`), only in the Adults profile.
+
+Answers: how often readers reach the checkpoint that may ask for a rating.
+
+| Property | Type | Values |
+|---|---|---|
+| `action` | enum | `episode_read` |
+
+### `paywall_view`
+
+Part of the shared LiveOps vocabulary; the reader does not send it.
+
+| Property | Type | Values |
+|---|---|---|
+
+### `review_requested`
+
+The native rating dialog of iOS/Android was asked for after `moment`. The system decides whether it actually shows; whether or how the reader rated is never known to the app.
+
+Answers: how often the prompt is asked for (at most three times a year per device).
+
+| Property | Type | Values |
+|---|---|---|
+| `moment` | enum | `episode_read` |
+
+### `store_review_link`
+
+Settings → "Rate the app" was tapped (it opens the store page).
+
+Answers: whether readers rate on their own.
+
+| Property | Type | Values |
+|---|---|---|
