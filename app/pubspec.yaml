@@ -45,6 +45,13 @@ dependencies:
   crypto: ^3.0.7
   path: ^1.9.1
   in_app_purchase: ^3.3.1
+  # Ol1n Pass: one purchase that unlocks every Ol1n app. On when the build
+  # has the RevenueCat keys, see lib/shop/pass_access.dart.
+  ol1n_pass:
+    git:
+      url: https://github.com/lioilsources/Pass.git
+      ref: e50d21dd253cafd61998246baf609991531e6b17
+      path: ol1n_pass
   # Anonymous usage statistics (docs/telemetry.md); silent without TELEMETRY_KEY.
   ol1n_telemetry:
     git:

@@ -137,17 +137,28 @@ class Entitlements {
   /// (book and kit) after a later catalog makes them paid.
   final Set<String> grandfathered;
 
-  const Entitlements([this.receipts = const {}, this.grandfathered = const {}]);
+  const Entitlements([
+    this.receipts = const {},
+    this.grandfathered = const {},
+    this.pass = false,
+  ]);
+
+  /// Ol1n Pass: every product counts as owned while it lasts. Never saved with the
+  /// receipts: the Pass package keeps its own cache, and a refunded Pass takes it back.
+  final bool pass;
+
+  Entitlements withPass(bool pass) =>
+      Entitlements(receipts, grandfathered, pass);
 
   Set<String> get productIds => receipts.keys.toSet();
 
-  bool ownsProduct(String id) => receipts.containsKey(id);
+  bool ownsProduct(String id) => pass || receipts.containsKey(id);
 
   Entitlements grant(Receipt r) =>
-      Entitlements({...receipts, r.productId: r}, grandfathered);
+      Entitlements({...receipts, r.productId: r}, grandfathered, pass);
 
   Entitlements withGrandfathered(Iterable<String> ids) =>
-      Entitlements(receipts, {...grandfathered, ...ids});
+      Entitlements(receipts, {...grandfathered, ...ids}, pass);
 
   bool _grandfatheredPack(CatalogPack pack) =>
       pack.gamebook &&
@@ -225,9 +236,11 @@ class EntitlementRepository {
   Entitlements get current => _current;
 
   Future<Entitlements> load() async {
-    _current = Entitlements({
-      for (final r in await store.load()) r.productId: r,
-    }, await store.loadGrandfathered());
+    _current = Entitlements(
+      {for (final r in await store.load()) r.productId: r},
+      await store.loadGrandfathered(),
+      _current.pass,
+    );
     return _current;
   }
 
@@ -242,6 +255,9 @@ class EntitlementRepository {
     await store.saveGrandfathered(_current.grandfathered);
     return _current;
   }
+
+  /// Ol1n Pass gained or lost; nothing is saved.
+  Entitlements setPass(bool pass) => _current = _current.withPass(pass);
 
   Future<Entitlements> grant(Receipt r) async {
     _current = _current.grant(r);
