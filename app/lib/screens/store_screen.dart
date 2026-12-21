@@ -7,6 +7,7 @@ import '../packs/pack_store.dart' show formatBytes;
 import '../profile/parental_gate.dart';
 import '../profile/reader_profile.dart';
 import '../shop/catalog.dart';
+import '../shop/pass_access.dart';
 import '../shop/shop_controller.dart';
 import '../theme.dart';
 import '../widgets/common.dart';
@@ -193,7 +194,10 @@ class StoreScreen extends ConsumerWidget {
             );
     }
     return Scaffold(
-      appBar: AppBar(title: Text(tr(lang, 'store.title'))),
+      appBar: AppBar(
+        title: Text(tr(lang, 'store.title')),
+        actions: const [PassButton()],
+      ),
       body: body,
     );
   }

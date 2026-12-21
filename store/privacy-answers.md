@@ -53,6 +53,19 @@ nesbírá ani nesdílí. Platby zpracovává Google Play.
 
 Target audience zůstává 16+ (appka není v Designed for Families); dětský profil se neměří.
 
+## Od prvního buildu s Ol1n Passem
+
+Build s `RC_IOS_KEY` / `RC_ANDROID_KEY` mluví s RevenueCat (zpracovatel, kontrola nákupů) pod náhodným ID Passu,
+uloženým v klíčence (iOS) nebo sdíleným s dalšími appkami Ol1n v zařízení. Přidat, zbytek nechat:
+
+- **App Store → App Privacy:** Identifiers → **User ID** a Purchases → **Purchase History**, obojí **linked to the
+  user**, bez trackingu, účel **App Functionality**.
+- **Google Play → Data safety:** Personal info → **User IDs** a Financial info → **Purchase history**, collected,
+  not shared (zpracovatel), povinné, účel **App functionality**. Žádost o smazání: **Yes**, e-mailem na
+  `business@olin.now`.
+
+APK pro Firebase a macOS klíč Passu nemají, nic z toho neposílají.
+
 ## Mimo repo, změnit před zapnutím
 
 - App Store Connect → App Privacy (tabulka výše).

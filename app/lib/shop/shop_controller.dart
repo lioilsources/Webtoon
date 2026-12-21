@@ -3,7 +3,7 @@
 
 import 'dart:async';
 
-import 'package:flutter/foundation.dart' show debugPrint;
+import 'package:flutter/foundation.dart' show ValueListenable, debugPrint;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 
@@ -13,6 +13,7 @@ import 'catalog.dart';
 import 'catalog_repository.dart';
 import 'entitlements.dart';
 import 'pack_downloader.dart';
+import 'pass_access.dart';
 import 'store_gateway.dart';
 
 /// A one-off message for a snackbar; [id] changes for every new one.
@@ -202,7 +203,34 @@ class ShopController extends StateNotifier<ShopState> {
     }
   }
 
+  ValueListenable<bool>? _pass;
+  Future<void> Function()? _restorePass;
+
+  /// Makes Ol1n Pass a second way to own every product, and [restore] part of
+  /// Restore purchases.
+  void attachPass(
+    ValueListenable<bool> hasPass, {
+    Future<void> Function()? restore,
+  }) {
+    _pass?.removeListener(_onPassChanged);
+    _pass = hasPass..addListener(_onPassChanged);
+    _restorePass = restore;
+    _onPassChanged();
+  }
+
+  void _onPassChanged() {
+    if (!mounted) return;
+    final has = _pass?.value ?? false;
+    if (has == state.entitlements.pass) return;
+    state = state.copyWith(entitlements: entitlementRepo.setPass(has));
+  }
+
   Future<void> restore() async {
+    try {
+      await _restorePass?.call();
+    } catch (e) {
+      debugPrint('shop: Pass restore failed: $e');
+    }
     await gateway.restore();
   }
 
@@ -319,6 +347,7 @@ class ShopController extends StateNotifier<ShopState> {
 
   @override
   void dispose() {
+    _pass?.removeListener(_onPassChanged);
     _sub?.cancel();
     super.dispose();
   }
@@ -370,6 +399,7 @@ final shopProvider = StateNotifierProvider<ShopController, ShopState>((ref) {
     installer: ref.watch(packInstallerProvider),
     onPacksChanged: () => ref.read(packsRevisionProvider.notifier).state++,
   );
+  PassAccess.attach(c);
   c.start();
   return c;
 });
