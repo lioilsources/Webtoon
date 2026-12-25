@@ -1,0 +1,1772 @@
+# Gamebook — Jsme v cíli? Absurdní aktovka o šesti bytostech, které už nemají kam jít (data/scripts/cekarna/olin.md).
+# Lineární, bez voleb: jeden uzel na obraz (p1–p8). Vzniká skriptem tools/cekarna_graph.py (nodes se přepisují).
+#
+# Postavy (data/stories/cekarna/world.json): První, Druhá a Anděl jsou bytosti bez pohlaví (androgynní). Putin je postava
+# hry, ne podobizna: starší holohlavějící muž v drahém obleku, bez portrétních tagů. Kršna má tradiční ikonografii
+# (modrá pleť, paví pero, flétna, žluté dhóti), kreslí se s úctou.
+#
+# Prostředí: čekárna jako jeviště (stůl se zvadlou růží, miskou s hlínou a volantem), v p6–p7 šero, s Kršnou teplé
+# světlo; p8 nákupní centrum. V panelu nejvýš jedna postava; skupinové poznámky („Všichni zmlknou“) kreslí stůl.
+# Kreslí se ze `script` (m0/gamebook.py draft): `say` = replika doslova, `see` = scénická poznámka jako obraz,
+# `caption` jen u zvuků a tmy. Styl: zvolí se po testu na L40S (kandidáti cekarna_* v data/styles.json).
+
+schema: 1
+id: cekarna
+title: Jsme v cíli?
+title_i18n: {}
+world: w_cekarna
+audience: adult
+language: cs
+style_id: cekarna_olej
+profile: drama
+product_id: pack_cekarna_1
+start: p1
+premise: Šest bytostí v čekárně, které už nemají kam jít, a nic nechtějí. Přijde Kršna a neřekne jim nic. V nákupním centru 21. století dá Anděl Putinovi pírko, za které nemusí nic dát.
+characters:
+- prvni_cekarna
+- druha_cekarna
+- nevestka_cekarna
+- korenarka_cekarna
+- muz_cekarna
+- sofer_cekarna
+- krsna_cekarna
+- mojzis_cekarna
+- zizka_cekarna
+- putin_cekarna
+- andel_cekarna
+locations:
+- id: l_cekarna
+  name: Čekárna
+  description: stůl se zvadlou růží, miskou s hlínou a volantem
+- id: l_cekarna_tma
+  name: Čekárna – šero
+  description: jediný kužel světla
+- id: l_cekarna_svetlo
+  name: Čekárna – teplé světlo
+  description: s Kršnou
+- id: l_obchodak
+  name: Nákupní centrum
+  description: automat na kávu, lavička, obrazovka
+draft:
+  speakers:
+    První: prvni
+    Druhá: druha
+    Nevěstka: nevestka
+    Kořenářka: korenarka
+    Muž: muz
+    Šofér: sofer
+    Kršna: krsna
+    Mojžíš: mojzis
+    Žižka: zizka
+    Putin: putin
+    Anděl: andel
+  faces:
+    prvni:
+    - - apathetic expression
+      - looking at another
+    - - tired expression
+      - half-closed eyes
+    - - blank stare
+      - looking up
+    druha:
+    - - melancholic expression
+      - looking at another
+    - - slight sad smile
+      - looking at another
+    - - thoughtful expression
+      - looking down
+    nevestka:
+    - - bored expression
+      - looking at another
+    - - knowing smirk
+      - looking at another
+    - - tired expression
+      - looking away
+    korenarka:
+    - - confident expression
+      - holding herbs
+    - - cheerful expression
+      - raised index finger
+    - - serious expression
+      - looking at another
+    muz:
+    - - tense expression
+      - looking at another
+    - - stern expression
+      - arms crossed
+    - - irritated expression
+      - adjusting glasses
+    sofer:
+    - - puzzled expression
+      - scratching head
+    - - shrugging
+      - looking at another
+    - - grumpy expression
+      - looking at another
+    krsna:
+    - - gentle smile
+      - looking at another
+    - - serene expression
+      - holding a bamboo flute
+    - - playful smile
+      - looking at another
+    mojzis:
+    - - wise expression
+      - holding a tablet computer
+    - - thoughtful expression
+      - looking at another
+    - - tired smile
+      - looking at another
+    zizka:
+    - - stern expression
+      - sitting on an electric scooter
+    - - sceptical expression
+      - holding a smartphone
+    - - gruff smile
+      - looking at another
+    putin:
+    - - cold expression
+      - looking at another
+    - - smug expression
+      - looking at another
+    - - stiff expression
+      - hands clasped
+    andel:
+    - - gentle expression
+      - looking at another
+    - - calm smile
+      - holding a small white feather
+    - - serene expression
+      - looking down
+  speaking:
+    krsna:
+    - upper body
+    - standing
+    - from front
+    mojzis:
+    - upper body
+    - standing
+    - from front
+    zizka:
+    - upper body
+    - from front
+    putin:
+    - upper body
+    - standing
+    - from front
+    andel:
+    - upper body
+    - standing
+    - from front
+    muz:
+    - upper body
+    - standing
+    - from front
+    default:
+    - upper body
+    - sitting on a chair
+    - from front
+
+nodes:
+  p1:
+    title: 'Obraz první: Čekárna'
+    location: l_cekarna
+    cast:
+      druha: druha_cekarna
+      nevestka: nevestka_cekarna
+      prvni: prvni_cekarna
+    next: p2
+    script:
+    - see: Prostor připomíná čekárnu. Uprostřed stojí stůl, na něm zvadlá růže, miska s hlínou a volant.
+      shot: establishing
+      caption: Prostor připomíná čekárnu. Uprostřed stojí stůl, na němž leží zvadlá růže, miska s hlínou a volant. Nikdo neví, odkud se vzaly.
+      tags:
+      - small table
+      - wilted rose
+      - bowl of soil
+      - steering wheel
+      - row of plastic chairs
+      - no humans
+      gap: medium
+      animate: fluorescent tube light flickering faintly, static camera
+    - say: prvni
+      text: Jsme v cíli?
+    - say: druha
+      text: Možná.
+    - say: prvni
+      text: Nechce se mi souložit.
+    - say: druha
+      text: Mně se nechce bavit.
+    - say: prvni
+      text: Mohli bychom si zahrát.
+    - say: druha
+      text: Na co?
+    - say: prvni
+      text: Na život.
+    - say: druha
+      text: Ten už jsme hráli.
+    - say: prvni
+      text: Možná že cíl není meta.
+    - say: druha
+      text: Ale úděl.
+    - say: prvni
+      text: V krvi stopa Kapuleta.
+    - say: druha
+      text: Romeo a Julie?
+    - say: prvni
+      text: Dva lidé, kteří měli alespoň důvod zemřít.
+    - see: Vchází NEVĚSTKA. Má výraz člověka, který už všechno viděl, ale nic z toho ho nepřekvapilo.
+      shot: medium
+      who: nevestka
+      tags:
+      - walking in through a door
+      - tired knowing look
+      - unimpressed
+      - from front
+    - say: nevestka
+      text: Je tady volno?
+    - say: prvni
+      text: Záleží, co nabízíte.
+    - say: nevestka
+      text: To, co vždycky.
+    - say: druha
+      text: A co to je?
+    - say: nevestka
+      text: Sex.
+    - say: prvni
+      text: A něco jiného?
+    - say: nevestka
+      text: Co by mělo být něco jiného?
+    - say: druha
+      text: Třeba procházka. Povídání. Ležet vedle sebe.
+    - say: nevestka
+      text: To se platí zvlášť?
+    - say: prvni
+      text: Ne.
+    - say: nevestka
+      text: Tak to neumím.
+    - say: druha
+      text: Nikdy jste nedělala nic jiného?
+    - say: nevestka
+      text: Jednou jsem vařila čaj.
+    - say: prvni
+      text: A jaké to bylo?
+    - say: nevestka
+      text: Nikdo mi za něj nezaplatil.
+    - say: druha
+      text: To muselo být strašné.
+    - say: nevestka
+      text: Bylo to poprvé, co jsem měla pocit, že jsem něco udělala zadarmo. A nikdo si toho nevšiml.
+    - see: Posadí se.
+      shot: medium
+      who: nevestka
+      tags:
+      - sitting down on a plastic chair
+      - crossing legs
+      - bored expression
+  p2:
+    title: 'Obraz druhý: Kořeny'
+    location: l_cekarna
+    cast:
+      druha: druha_cekarna
+      korenarka: korenarka_cekarna
+      nevestka: nevestka_cekarna
+      prvni: prvni_cekarna
+      sofer: sofer_cekarna
+    next: p3
+    script:
+    - see: Kořeny. Tatáž čekárna.
+      shot: establishing
+      tags:
+      - small table
+      - wilted rose
+      - bowl of soil
+      - steering wheel
+      - row of plastic chairs
+      - no humans
+      gap: medium
+    - see: Vchází KOŘENÁŘKA. Nese velký svazek rostlin, několik lahviček a pytel hlíny.
+      shot: medium
+      who: korenarka
+      tags:
+      - walking in
+      - carrying a big bundle of herbs
+      - small glass bottles
+      - sack over the shoulder
+      - determined expression
+    - say: korenarka
+      text: Kdo je tady nemocný?
+    - say: prvni
+      text: Všichni.
+    - say: korenarka
+      text: Výborně. To bude jednoduché.
+    - say: druha
+      text: Umíte vyléčit i prázdnotu?
+    - say: korenarka
+      text: Prázdnota je nedostatek něčeho.
+    - say: prvni
+      text: Čeho?
+    - say: korenarka
+      text: Toho, co vám chybí.
+    - say: prvni
+      text: A co nám chybí?
+    - say: korenarka
+      text: To musíte vědět vy.
+    - say: nevestka
+      text: Mně chybí dětství.
+    - say: korenarka
+      text: Na to mám mateřídoušku.
+    - say: nevestka
+      text: A na to, že jsem nikdy nebyla matkou?
+    - say: korenarka
+      text: Pampelišku.
+    - say: druha
+      text: A na neopětovanou lásku?
+    - say: korenarka
+      text: Třezalku.
+    - say: prvni
+      text: A na smrt?
+    - say: korenarka
+      text: Na smrt nemám nic.
+    - say: prvni
+      text: Tak k čemu jste?
+    - say: korenarka
+      text: Abych vám pomohla dožít se smrti v lepším zdravotním stavu.
+    - say: sofer
+      text: To bych potřeboval!
+      tags:
+      - shouting
+      - standing in a doorway
+      - from front
+    - see: Vchází ŠOFÉR.
+      shot: medium
+      who: sofer
+      tags:
+      - walking in through a door
+      - confused expression
+      - looking around
+      - holding a cap
+  p3:
+    title: 'Obraz třetí: Kamion'
+    location: l_cekarna
+    cast:
+      druha: druha_cekarna
+      korenarka: korenarka_cekarna
+      nevestka: nevestka_cekarna
+      prvni: prvni_cekarna
+      sofer: sofer_cekarna
+    next: p4
+    script:
+    - see: Kamion. Tatáž čekárna.
+      shot: establishing
+      tags:
+      - small table
+      - wilted rose
+      - bowl of soil
+      - steering wheel
+      - row of plastic chairs
+      - no humans
+      gap: medium
+    - say: sofer
+      text: Kde to jsem?
+    - say: prvni
+      text: V cíli.
+    - say: sofer
+      text: Tak to jsem špatně odbočil.
+    - say: druha
+      text: Kam jedete?
+    - say: sofer
+      text: Do Hamburku.
+    - say: prvni
+      text: A odkud?
+    - say: sofer
+      text: Z Hamburku.
+    - say: druha
+      text: To nedává smysl.
+    - say: sofer
+      text: Mně taky ne. Ale dispečer říkal, že to musí být hotové do rána.
+    - say: nevestka
+      text: A co vozíte?
+    - say: sofer
+      text: Zboží.
+    - say: prvni
+      text: Jaké?
+    - say: sofer
+      text: Nevím. Zapečetěný kontejner.
+    - say: korenarka
+      text: A co je uvnitř?
+    - say: sofer
+      text: Možná náhradní díly.
+    - say: druha
+      text: Pro co?
+    - say: sofer
+      text: Pro něco, co už neexistuje.
+    - say: prvni
+      text: Takže vozíte mrtvé věci pro mrtvý svět.
+    - say: sofer
+      text: Přesně. A platí mi za to.
+    - say: nevestka
+      text: Vy jste šťastný člověk.
+    - say: sofer
+      text: Proč?
+    - say: nevestka
+      text: Máte alespoň volant.
+    - say: sofer
+      text: A vy máte co?
+    - say: nevestka
+      text: Zkušenosti.
+    - say: sofer
+      text: Tak si je dejte na palubní desku.
+  p4:
+    title: 'Obraz čtvrtý: Řád'
+    location: l_cekarna
+    cast:
+      druha: druha_cekarna
+      korenarka: korenarka_cekarna
+      muz: muz_cekarna
+      nevestka: nevestka_cekarna
+      prvni: prvni_cekarna
+      sofer: sofer_cekarna
+    next: p5
+    script:
+    - see: Řád. Tatáž čekárna.
+      shot: establishing
+      tags:
+      - small table
+      - wilted rose
+      - bowl of soil
+      - steering wheel
+      - row of plastic chairs
+      - no humans
+      gap: medium
+    - see: Znenadání vtrhne MUŽ. Několikrát prudce udeří do stolu.
+      shot: medium
+      who: muz
+      tags:
+      - bursting in
+      - slamming fist on the table
+      - furious
+      - shouting
+      - motion lines
+    - say: muz
+      text: TICHO!
+      tags:
+      - yelling
+      - veins on forehead
+      - rigid posture
+    - see: Všichni zmlknou.
+      shot: close-up
+      tags: &id002
+      - small table
+      - wilted rose
+      - bowl of soil
+      - steering wheel
+      - silence
+      - no humans
+      - still life
+    - say: muz
+      text: Tady se nedá existovat!
+    - say: prvni
+      text: A kde se dá?
+    - say: muz
+      text: To není otázka! Tady je růže. Růže má být ve váze. Hlína patří do květináče. Volant patří do auta. A vy všichni sedíte na špatných místech!
+    - say: druha
+      text: A kde máme sedět?
+    - say: muz
+      text: Tam, kam patříte!
+    - say: nevestka
+      text: A kam patřím já?
+    - say: muz
+      text: To nevím!
+    - say: nevestka
+      text: Tak vidíte. Nevíte všechno.
+    - say: muz
+      text: Já vím, co je správně!
+    - say: korenarka
+      text: A co je správně?
+    - say: muz
+      text: Aby věci fungovaly!
+    - say: sofer
+      text: Mně funguje kamion.
+    - say: muz
+      text: Tak ho nastartujte!
+    - say: sofer
+      text: Nemám klíčky.
+    - say: muz
+      text: TAK SI JE SEŽEŇTE!
+      tags:
+      - shouting
+      - furious
+      - clenched fists
+    - say: prvni
+      text: A co když žádné nejsou?
+    - say: muz
+      text: MUSÍ BÝT!
+      tags:
+      - yelling
+      - veins on forehead
+      - rigid posture
+    - say: druha
+      text: Proč?
+    - say: muz
+      text: PROTOŽE BEZ KLÍČKŮ SE NEDÁ JET!
+      tags:
+      - shouting
+      - pointing a finger
+      - angry
+    - say: prvni
+      text: A kam bychom jeli?
+    - say: muz
+      text: TO JE JEDNO!
+      tags:
+      - shouting
+      - furious
+      - clenched fists
+    - see: Dlouhé ticho.
+      shot: wide
+      tags: &id001
+      - empty chairs
+      - small table
+      - wilted rose
+      - bowl of soil
+      - steering wheel
+      - silence
+      - no humans
+      - still life
+    - say: nevestka
+      text: Já bych si dala čaj.
+    - say: korenarka
+      text: Mám meduňku.
+    - say: muz
+      text: ČAJ SE PIJE Z HRNKU!
+      tags:
+      - shouting
+      - pointing a finger
+      - angry
+    - say: korenarka
+      text: Já vím.
+    - say: muz
+      text: TAK PROČ HO NEMÁTE?
+      tags:
+      - shouting
+      - furious
+      - clenched fists
+    - say: korenarka
+      text: Protože jsem léčila lidi. Na hrnky jsem neměla čas.
+  p5:
+    title: 'Obraz pátý: Ráj'
+    location: l_cekarna
+    cast:
+      druha: druha_cekarna
+      korenarka: korenarka_cekarna
+      muz: muz_cekarna
+      nevestka: nevestka_cekarna
+      prvni: prvni_cekarna
+      sofer: sofer_cekarna
+    next: p6
+    script:
+    - see: Ráj. Tatáž čekárna.
+      shot: establishing
+      tags:
+      - small table
+      - wilted rose
+      - bowl of soil
+      - steering wheel
+      - row of plastic chairs
+      - no humans
+      gap: medium
+    - say: druha
+      text: Možná bychom měli odejít.
+    - say: prvni
+      text: Kam?
+    - say: druha
+      text: Někam, kde nebude hluk.
+    - say: nevestka
+      text: Mohli bychom si jen lehnout vedle sebe.
+    - say: sofer
+      text: Já bych jel.
+    - say: korenarka
+      text: Já bych vám dala něco na spaní.
+    - say: muz
+      text: SPÁT SE MUSÍ V NOCI!
+      tags:
+      - shouting
+      - pointing a finger
+      - angry
+    - say: prvni
+      text: A co když je noc celý život?
+    - say: muz
+      text: TO NENÍ MOŽNÉ!
+      tags:
+      - shouting
+      - furious
+      - clenched fists
+    - say: druha
+      text: Proč?
+    - say: muz
+      text: PROTOŽE PAK BY NEBYL DEN!
+      tags:
+      - yelling
+      - veins on forehead
+      - rigid posture
+    - say: prvni
+      text: A k čemu je den?
+    - say: sofer
+      text: Na řízení.
+    - say: nevestka
+      text: Na práci.
+    - say: korenarka
+      text: Na sběr bylin.
+    - say: muz
+      text: NA POŘÁDEK!
+      tags:
+      - shouting
+      - pointing a finger
+      - angry
+    - say: druha
+      text: A na lásku?
+    - see: Všichni se na ni podívají.
+      shot: close-up
+      who: druha
+      tags:
+      - being stared at
+      - shy expression
+      - looking down
+      - sitting on a chair
+    - say: nevestka
+      text: Já ji nikdy nepoznala.
+    - say: korenarka
+      text: Já ji léčila.
+    - say: sofer
+      text: Já ji vozil.
+    - say: muz
+      text: Já ji nedokážu definovat.
+    - say: prvni
+      text: Já ji chtěl.
+    - say: druha
+      text: A já ji možná pořád chci.
+    - see: Dlouhé ticho.
+      shot: wide
+      tags: *id001
+    - say: prvni
+      text: Opustit tělo pro pár chvil ráje.
+    - say: nevestka
+      text: To jsem celý život nabízela.
+    - say: druha
+      text: Ale nikdo tam nezůstal.
+    - say: nevestka
+      text: Nikdo.
+    - say: korenarka
+      text: Možná bych na to něco měla.
+    - say: prvni
+      text: Nechte si to.
+    - say: korenarka
+      text: Proč?
+    - say: prvni
+      text: Protože už nechci být zdravý.
+    - say: sofer
+      text: Tak já jedu.
+    - say: muz
+      text: NEMŮŽETE ODJET! JEŠTĚ JSME NEDOŘEŠILI POŘADÍ!
+      tags:
+      - yelling
+      - veins on forehead
+      - rigid posture
+    - say: sofer
+      text: Já už jsem všechno dovezl.
+    - say: muz
+      text: CO JSTE DOVEZL?
+      tags:
+      - shouting
+      - pointing a finger
+      - angry
+    - say: sofer
+      text: Nic.
+    - say: prvni
+      text: Tak jsme v cíli?
+    - say: druha
+      text: Možná.
+  p6:
+    title: 'Obraz šestý: Učitel'
+    location: l_cekarna
+    cast:
+      druha: druha_cekarna
+      korenarka: korenarka_cekarna
+      muz: muz_cekarna
+      nevestka: nevestka_cekarna
+      prvni: prvni_cekarna
+      sofer: sofer_cekarna
+    next: p7
+    script:
+    - see: Učitel. Tatáž čekárna.
+      shot: establishing
+      tags:
+      - small table
+      - wilted rose
+      - bowl of soil
+      - steering wheel
+      - row of plastic chairs
+      - no humans
+      gap: medium
+    - see: Všichni postupně usínají. PRVNÍ zůstává sedět.
+      shot: wide
+      tags:
+      - chairs in the dark
+      - small table
+      - wilted rose
+      - bowl of soil
+      - steering wheel
+      - dim light
+      - night
+      - no humans
+      loc: l_cekarna_tma
+    - say: prvni
+      text: Nechce se nic, když tu nejsi.
+      loc: l_cekarna_tma
+    - say: druha
+      text: Ještě nespím.
+      loc: l_cekarna_tma
+    - say: prvni
+      text: Snad spát. A uspat v sobě tu prázdnotu a lenost.
+      loc: l_cekarna_tma
+    - say: druha
+      text: To není lenost.
+      loc: l_cekarna_tma
+    - say: prvni
+      text: Co tedy?
+      loc: l_cekarna_tma
+    - say: druha
+      text: Možná poslední zbytek touhy.
+      loc: l_cekarna_tma
+    - say: prvni
+      text: Do prdele.
+      loc: l_cekarna_tma
+    - say: druha
+      text: Co je?
+      loc: l_cekarna_tma
+    - say: prvni
+      text: Jaký jsem to učitel.
+      loc: l_cekarna_tma
+    - say: druha
+      text: Proč?
+      loc: l_cekarna_tma
+    - say: prvni
+      text: Učím děti hrát. Učím je poslouchat. Učím je, že každá nota má své místo. Že ticho je stejně důležité jako zvuk.
+      loc: l_cekarna_tma
+    - say: druha
+      text: A nemá?
+      loc: l_cekarna_tma
+    - say: prvni
+      text: Nevím.
+      loc: l_cekarna_tma
+    - say: druha
+      text: Tak proč to učíš?
+      loc: l_cekarna_tma
+    - say: prvni
+      text: Protože když hrají, na chvíli mám pocit, že něco existuje.
+      loc: l_cekarna_tma
+    - say: nevestka
+      text: A kolik to stojí?
+      tags:
+      - sleeping
+      - eyes closed
+      - talking in sleep
+      - head on arms
+      loc: l_cekarna_tma
+    - say: korenarka
+      text: Ticho nic nestojí.
+      loc: l_cekarna_tma
+    - say: muz
+      text: TICHO MÁ PŘESNOU DÉLKU!
+      tags:
+      - shouting
+      - pointing a finger
+      - angry
+      loc: l_cekarna_tma
+    - say: sofer
+      text: Tak už sakra jeďte!
+      loc: l_cekarna_tma
+    - see: PRVNÍ se podívá na ostatní.
+      shot: medium
+      who: prvni
+      tags:
+      - sitting awake in the dark
+      - looking to the side
+      - melancholic
+      loc: l_cekarna_tma
+    - say: prvni
+      text: Možná nejsme v cíli.
+      loc: l_cekarna_tma
+    - say: druha
+      text: Možná jsme jen na zastávce.
+      loc: l_cekarna_tma
+    - say: prvni
+      text: A co když už žádná další není?
+      loc: l_cekarna_tma
+    - say: druha
+      text: Tak si tu chvíli sedneme.
+      loc: l_cekarna_tma
+    - see: Všichni mlčí.
+      shot: close-up
+      tags:
+      - small table
+      - wilted rose
+      - bowl of soil
+      - steering wheel
+      - dim light
+      - silence
+      - no humans
+      - still life
+      loc: l_cekarna_tma
+    - see: Z dálky zazní jediný tón klavíru.
+      shot: close-up
+      caption: Z dálky zazní jediný tón klavíru.
+      tags:
+      - a single piano key pressed
+      - darkness
+      - no humans
+      loc: l_cekarna_tma
+    - say: muz
+      text: TO BYLA ŠPATNÁ NOTA!
+      tags:
+      - shouting
+      - pointing a finger
+      - angry
+      loc: l_cekarna_tma
+    - say: prvni
+      text: Já vím.
+      loc: l_cekarna_tma
+    - see: Zhasne světlo.
+      shot: wide
+      caption: Zhasne světlo.
+      tags: &id003
+      - completely dark room
+      - faint outline of a table
+      - black background
+      - no humans
+      loc: l_cekarna_tma
+  p7:
+    title: 'Obraz sedmý: Kršna a poslední smysl'
+    location: l_cekarna_tma
+    cast:
+      druha: druha_cekarna
+      korenarka: korenarka_cekarna
+      krsna: krsna_cekarna
+      muz: muz_cekarna
+      nevestka: nevestka_cekarna
+      prvni: prvni_cekarna
+      sofer: sofer_cekarna
+    next: p8
+    script:
+    - see: Jeviště je stále stejné. Šofér spí s hlavou na stole. Nevěstka si prohlíží dlaně. Kořenářka třídí byliny. Muž rovná předměty do přesných řad. První a Druhá sedí vedle sebe.
+      shot: establishing
+      tags:
+      - small table
+      - wilted rose
+      - bowl of soil
+      - steering wheel
+      - chairs in a row
+      - dim light
+      - no humans
+    - see: Zazní flétna.
+      shot: close-up
+      caption: Zazní flétna.
+      tags:
+      - warm light through a door gap
+      - darkness
+      - no humans
+    - say: muz
+      text: KDO TO DĚLÁ?
+      tags:
+      - yelling
+      - veins on forehead
+      - rigid posture
+    - say: sofer
+      text: Jestli je to couvací alarm, tak mě trefí.
+    - say: nevestka
+      text: To je nějaký zákazník?
+    - say: korenarka
+      text: To není žádná rostlina.
+    - see: Vchází KRŠNA. Bosý, s flétnou. Usmívá se.
+      shot: full
+      who: krsna
+      tags:
+      - walking in barefoot
+      - playing a bamboo flute
+      - gentle smile
+      - warm glow
+      - full body
+      loc: l_cekarna_svetlo
+      animate: soft golden light glowing around him, peacock feather swaying, static camera
+    - say: prvni
+      text: Kdo jsi?
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Kdo chceš, abych byl?
+      loc: l_cekarna_svetlo
+    - say: prvni
+      text: Další problém.
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Pak jsem přišel správně.
+      loc: l_cekarna_svetlo
+    - say: druha
+      text: Jsi Bůh?
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Někdy mě tak nazývají.
+      loc: l_cekarna_svetlo
+    - say: muz
+      text: TO NENÍ ODPOVĚĎ!
+      tags:
+      - shouting
+      - pointing a finger
+      - angry
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: A přesto jsi ji slyšel.
+      loc: l_cekarna_svetlo
+    - say: muz
+      text: MUSÍŠ SE VYJÁDŘIT PŘESNĚ!
+      tags:
+      - shouting
+      - furious
+      - clenched fists
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Přesnost je dobrá pro šípy. Ne vždy pro pravdu.
+      loc: l_cekarna_svetlo
+    - say: sofer
+      text: Takže jsi nějaký filozof?
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Ne. Hraji.
+      loc: l_cekarna_svetlo
+    - say: prvni
+      text: To už jsme zkoušeli.
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: A přestali jste?
+      loc: l_cekarna_svetlo
+    - say: prvni
+      text: Nemělo to smysl.
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: A musí mít hra smysl, aby se hrála?
+      loc: l_cekarna_svetlo
+    - say: druha
+      text: Musí mít život smysl, aby se žil?
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Když tančíš, ptáš se předem, kam tě tanec dovede?
+      loc: l_cekarna_svetlo
+    - say: nevestka
+      text: Já se vždycky ptala, kam mě dovede zákazník.
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: A někdy jsi tančila jen pro sebe?
+      loc: l_cekarna_svetlo
+    - say: nevestka
+      text: Nikdy.
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Tak jsi možná ještě nezačala.
+      loc: l_cekarna_svetlo
+    - say: nevestka
+      text: A kdo mi zaplatí?
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Nikdo.
+      loc: l_cekarna_svetlo
+    - say: nevestka
+      text: Tak proč bych to dělala?
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Protože můžeš.
+      loc: l_cekarna_svetlo
+    - see: Nevěstka se poprvé usměje.
+      shot: close-up
+      who: nevestka
+      tags:
+      - first genuine smile
+      - surprised by herself
+      - soft expression
+      loc: l_cekarna_svetlo
+    - say: korenarka
+      text: Říkají, že jsi všemocný.
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Říkají mnoho věcí.
+      loc: l_cekarna_svetlo
+    - say: korenarka
+      text: Dokážeš vyléčit všechno?
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Ne.
+      loc: l_cekarna_svetlo
+    - say: korenarka
+      text: Tak co jsi za Boha?
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Ten, který tě nenutí být lékařkou světa.
+      loc: l_cekarna_svetlo
+    - say: korenarka
+      text: A co mám tedy dělat?
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Nech někdy něco růst bez tvého zásahu.
+      loc: l_cekarna_svetlo
+    - see: Kořenářka položí byliny na zem.
+      shot: medium
+      who: korenarka
+      tags:
+      - putting herbs on the floor
+      - kneeling
+      - calm expression
+      loc: l_cekarna_svetlo
+    - say: sofer
+      text: A ty umíš řídit?
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Řídím vozatajský vůz.
+      loc: l_cekarna_svetlo
+    - say: sofer
+      text: Tak to bychom si mohli rozumět. Kam jedeš?
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Nikdy jsem nepřestal jet.
+      loc: l_cekarna_svetlo
+    - say: sofer
+      text: A kam?
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: To není nejdůležitější.
+      loc: l_cekarna_svetlo
+    - say: sofer
+      text: To říká každý, kdo nemá tachograf.
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Vozíš náklad, který neznáš. Já vozím člověka, který se bojí poznat sám sebe.
+      loc: l_cekarna_svetlo
+    - say: sofer
+      text: A co když nechci nic poznávat?
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Pak alespoň řiď pozorně.
+      loc: l_cekarna_svetlo
+    - say: muz
+      text: A TY! TY MÁŠ VŠECHNO PŘESNĚ USPOŘÁDANÉ?
+      tags:
+      - yelling
+      - veins on forehead
+      - rigid posture
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Ne.
+      loc: l_cekarna_svetlo
+    - say: muz
+      text: TAK JAK MŮŽEŠ BÝT BŮH?
+      tags:
+      - shouting
+      - pointing a finger
+      - angry
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Protože nemusím mít všechno pod kontrolou.
+      loc: l_cekarna_svetlo
+    - say: muz
+      text: TO JE NESMYSL!
+      tags:
+      - shouting
+      - furious
+      - clenched fists
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Možná.
+      loc: l_cekarna_svetlo
+    - say: muz
+      text: NESMÍŠ ŘÍKAT MOŽNÁ!
+      tags:
+      - yelling
+      - veins on forehead
+      - rigid posture
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Proč?
+      loc: l_cekarna_svetlo
+    - say: muz
+      text: PROTOŽE POTOM NENÍ JISTÉ NIC!
+      tags:
+      - shouting
+      - pointing a finger
+      - angry
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: A co když je největší jistotou právě to, že nemusíš všemu rozumět?
+      loc: l_cekarna_svetlo
+    - see: Muž se rozčílí, prudce odstrčí židli. Kršna neuhne.
+      shot: medium
+      who: muz
+      tags:
+      - pushing a chair away violently
+      - furious
+      - shouting
+      - motion lines
+      loc: l_cekarna_svetlo
+    - say: muz
+      text: NENÁVIDÍM CHAOS!
+      tags:
+      - shouting
+      - pointing a finger
+      - angry
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Já vím.
+      loc: l_cekarna_svetlo
+    - say: muz
+      text: NENÁVIDÍM, KDYŽ SE VĚCI MĚNÍ!
+      tags:
+      - shouting
+      - furious
+      - clenched fists
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Já vím.
+      loc: l_cekarna_svetlo
+    - say: muz
+      text: A TY SE TOMU SMĚJEŠ?
+      tags:
+      - yelling
+      - veins on forehead
+      - rigid posture
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Ne. Usmívám se na tebe.
+      loc: l_cekarna_svetlo
+    - see: Dlouhé ticho.
+      shot: wide
+      tags: *id001
+      loc: l_cekarna_svetlo
+    - say: prvni
+      text: A co nám vlastně chceš říct?
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Nic.
+      loc: l_cekarna_svetlo
+    - say: prvni
+      text: Přišel jsi zbytečně.
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Možná.
+      loc: l_cekarna_svetlo
+    - say: druha
+      text: My už nechceme nic. Nechce se nám souložit, bavit se, hrát. Nechce se nám ani žít.
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: A přesto mluvíte.
+      loc: l_cekarna_svetlo
+    - say: prvni
+      text: Ze zvyku.
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: A přesto se posloucháte.
+      loc: l_cekarna_svetlo
+    - say: druha
+      text: Možná.
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: A přesto jste zůstali spolu.
+      loc: l_cekarna_svetlo
+    - see: První se podívá na Druhou.
+      shot: close-up
+      who: prvni
+      tags:
+      - looking at another
+      - tender expression
+      - sitting on a chair
+      loc: l_cekarna_svetlo
+    - say: prvni
+      text: Možná že cíl je úděl a ne meta.
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: A možná není třeba cíle.
+      loc: l_cekarna_svetlo
+    - say: prvni
+      text: Tak proč jsme tady?
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Abyste byli.
+      loc: l_cekarna_svetlo
+    - say: prvni
+      text: To je málo.
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Proč?
+      loc: l_cekarna_svetlo
+    - say: prvni
+      text: Protože člověk potřebuje něco víc.
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: A co když je právě tohle jeho utrpení?
+      loc: l_cekarna_svetlo
+    - say: druha
+      text: A co láska?
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Miluj. Ale nedělej z lásky vlastnictví.
+      loc: l_cekarna_svetlo
+    - say: prvni
+      text: A když odejde?
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Nech ji odejít.
+      loc: l_cekarna_svetlo
+    - say: prvni
+      text: To se snadno říká.
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Nikdy jsem neřekl, že je to snadné.
+      loc: l_cekarna_svetlo
+    - see: Druhá se nakloní k Prvnímu.
+      shot: close-up
+      who: druha
+      tags:
+      - leaning to the side
+      - tender expression
+      - sitting on a chair
+      loc: l_cekarna_svetlo
+    - say: druha
+      text: Mohli bychom jen ležet vedle sebe.
+      loc: l_cekarna_svetlo
+    - say: prvni
+      text: A nic nechtít?
+      loc: l_cekarna_svetlo
+    - say: druha
+      text: Jen být.
+      loc: l_cekarna_svetlo
+    - see: KRŠNA zvedne flétnu.
+      shot: medium
+      who: krsna
+      tags:
+      - raising a bamboo flute
+      - eyes half closed
+      - serene
+      loc: l_cekarna_svetlo
+    - say: nevestka
+      text: A co sex?
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: I tělo může být modlitbou.
+      loc: l_cekarna_svetlo
+    - say: korenarka
+      text: A co nemoc?
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: I nemoc je součástí života. Ale není třeba ji milovat.
+      loc: l_cekarna_svetlo
+    - say: sofer
+      text: A co práce?
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Dělej ji, jako by na ní záleželo. Nelpi na tom, co ti přinese.
+      loc: l_cekarna_svetlo
+    - say: muz
+      text: A CO POŘÁDEK?
+      tags:
+      - yelling
+      - veins on forehead
+      - rigid posture
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Udělej si pořádek ve svém pokoji.
+      loc: l_cekarna_svetlo
+    - say: muz
+      text: KONEČNĚ NĚKDO ROZUMNÝ!
+      tags:
+      - shouting
+      - pointing a finger
+      - angry
+      loc: l_cekarna_svetlo
+    - see: Všichni se zasmějí.
+      shot: medium
+      who: korenarka
+      tags:
+      - laughing
+      - hand over mouth
+      - sitting on a chair
+      loc: l_cekarna_svetlo
+    - say: prvni
+      text: Do prdele.
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Co je?
+      loc: l_cekarna_svetlo
+    - say: prvni
+      text: Jaký jsem to učitel.
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Učíš děti hrát?
+      loc: l_cekarna_svetlo
+    - say: prvni
+      text: Ano.
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Tak je neuč, aby vyhrály.
+      loc: l_cekarna_svetlo
+    - say: prvni
+      text: A co je mám učit?
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Aby hrály.
+      loc: l_cekarna_svetlo
+    - see: Flétna zazní znovu.
+      shot: close-up
+      who: krsna
+      caption: Flétna zazní znovu.
+      tags:
+      - playing a bamboo flute
+      - eyes closed
+      - hands on the flute
+      loc: l_cekarna_svetlo
+    - say: prvni
+      text: Jsme v cíli?
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: Ne.
+      loc: l_cekarna_svetlo
+    - say: prvni
+      text: Tak kde jsme?
+      loc: l_cekarna_svetlo
+    - say: krsna
+      text: V hudbě.
+      loc: l_cekarna_svetlo
+    - see: Zhasne světlo. Flétna pokračuje ještě několik okamžiků.
+      shot: wide
+      caption: Zhasne světlo. Flétna pokračuje ještě několik okamžiků.
+      tags:
+      - dark room
+      - a faint warm glow fading
+      - no humans
+      loc: l_cekarna_svetlo
+  p8:
+    title: 'Obraz osmý: Co člověk musí dokázat'
+    location: l_obchodak
+    cast:
+      andel: andel_cekarna
+      mojzis: mojzis_cekarna
+      putin: putin_cekarna
+      zizka: zizka_cekarna
+    ending: good
+    script:
+    - see: 21. století. Nákupní centrum. Vedle automatu na kávu stojí Mojžíš s tabletem v ruce. Jan Žižka sedí na elektrické koloběžce a prohlíží si mobil. Na obrazovce běží zprávy.
+      shot: establishing
+      caption: 21. století. Nákupní centrum.
+      tags:
+      - coffee vending machine
+      - metal bench
+      - news screen
+      - no humans
+    - say: mojzis
+      text: Tohle je zvláštní doba.
+    - say: zizka
+      text: Proč?
+    - say: mojzis
+      text: Lidé mají všechno. A přesto se ptají, co mají dělat.
+    - say: zizka
+      text: Za nás se neptali. Prostě se šlo.
+    - say: mojzis
+      text: Kam?
+    - say: zizka
+      text: Do boje.
+    - say: mojzis
+      text: A co tam našli?
+    - say: zizka
+      text: Většinou další boj.
+    - say: mojzis
+      text: Já jim přinesl deset přikázání.
+    - say: zizka
+      text: A dodržovali je?
+    - say: mojzis
+      text: Ne.
+    - say: zizka
+      text: Tak já jim přinesl vozovou hradbu.
+    - say: mojzis
+      text: A dodržovali ji?
+    - say: zizka
+      text: Ta alespoň chvíli držela.
+    - say: mojzis
+      text: Dnes mají internet. Mohou si přečíst všechno, co kdy člověk napsal.
+    - say: zizka
+      text: A co z toho?
+    - say: mojzis
+      text: Nic.
+    - say: zizka
+      text: Tak to se nezměnilo.
+    - see: Žižka ukáže na automat.
+      shot: medium
+      who: zizka
+      tags:
+      - sitting on an electric scooter
+      - pointing at a coffee vending machine
+      - suspicious expression
+    - say: zizka
+      text: Co je to?
+    - say: mojzis
+      text: Káva.
+    - say: zizka
+      text: A proč si ji člověk nemůže uvařit sám?
+    - say: mojzis
+      text: Protože na to nemá čas.
+    - say: zizka
+      text: A co dělá?
+    - say: mojzis
+      text: Vydělává peníze, aby si mohl koupit kávu, kterou nemá čas uvařit.
+    - say: zizka
+      text: To je velmi dobře opevněné šílenství.
+    - see: Chvíle ticha.
+      shot: close-up
+      tags:
+      - coffee vending machine
+      - paper cups
+      - no humans
+      - still life
+    - say: mojzis
+      text: Myslíš, že člověk musí v životě něco dokázat?
+    - say: zizka
+      text: Já dokázal, že se dá bojovat i bez jednoho oka.
+    - say: mojzis
+      text: To není odpověď.
+    - say: zizka
+      text: A ty jsi dokázal, že se dá čtyřicet let chodit pouští a stejně nedojít tam, kam člověk chtěl.
+    - say: mojzis
+      text: Aspoň jsem je vyvedl z otroctví.
+    - say: zizka
+      text: A co potom?
+    - say: mojzis
+      text: Potom začali otročit jiným věcem.
+    - say: zizka
+      text: Tak vidíš.
+    - see: Zazní zvuk přijíždějícího automobilu. Vstupuje PUTIN. Má telefon u ucha, drahý oblek a výraz člověka, který právě dokončil důležitý telefonát.
+      shot: medium
+      who: putin
+      caption: Zazní zvuk přijíždějícího automobilu.
+      tags:
+      - walking in
+      - phone at the ear
+      - self-satisfied expression
+      - from front
+    - say: putin
+      text: Člověk musí něco dokázat. Musí po sobě něco zanechat. Jinak jeho život neměl cenu.
+    - say: zizka
+      text: A co jsi dokázal ty?
+    - say: putin
+      text: Vybudoval jsem moc.
+    - say: mojzis
+      text: A k čemu?
+    - say: putin
+      text: K tomu, aby mě respektovali.
+    - say: zizka
+      text: Respektovali, nebo se báli?
+    - say: putin
+      text: To je někdy totéž.
+    - say: mojzis
+      text: Není.
+    - say: putin
+      text: Vy dva jste žili v jiných dobách. Dnes musí člověk jednat. Musí být silný. Musí rozhodovat. Musí mít výsledky.
+    - say: zizka
+      text: Já měl výsledky. Někteří lidé kvůli nim přišli o hlavu.
+    - say: mojzis
+      text: A já měl zákony. Někteří lidé kvůli nim přišli o život.
+    - say: putin
+      text: Tak vidíte. Bez tvrdosti to nejde.
+    - say: mojzis
+      text: Řekni mi, co bys chtěl, kdybys nemusel nic dokazovat.
+    - say: putin
+      text: To je nesmyslná otázka.
+    - say: zizka
+      text: Tak ji zkus zodpovědět.
+    - say: putin
+      text: Chtěl bych, aby mě uznávali.
+    - say: mojzis
+      text: A kdyby tě uznávali všichni?
+    - say: putin
+      text: Pak bych chtěl, aby mě obdivovali.
+    - say: zizka
+      text: A kdyby tě obdivovali všichni?
+    - say: putin
+      text: Pak by mě museli poslouchat.
+    - say: mojzis
+      text: A kdyby tě poslouchali všichni?
+    - say: putin
+      text: Pak bych měl všechno.
+    - say: zizka
+      text: A co bys s tím dělal?
+    - see: Putin mlčí.
+      shot: close-up
+      who: putin
+      tags:
+      - silent
+      - blank stare
+      - lips pressed together
+    - say: mojzis
+      text: Víš, já jsem jednou mluvil s Bohem.
+    - say: putin
+      text: A co ti řekl?
+    - say: mojzis
+      text: Že nemám žádnou moc.
+    - say: putin
+      text: Tak to nebyl moc dobrý obchod.
+    - say: zizka
+      text: Já jsem zase jednou přišel o druhé oko.
+    - say: putin
+      text: A co jsi získal?
+    - say: zizka
+      text: Možná méně jistoty.
+    - see: Všichni zmlknou.
+      shot: close-up
+      tags: *id002
+    - see: Z horní části jeviště se snese ANDĚL. Nemá meč, nemá korunu. Je bosý. V ruce drží malé bílé pírko.
+      shot: full
+      who: andel
+      tags:
+      - descending from above
+      - floating
+      - barefoot
+      - holding a small white feather
+      - soft light from above
+      - full body
+      animate: slowly floating down, white robe fluttering, soft light from above, static camera
+    - say: andel
+      text: Vladimir.
+    - say: putin
+      text: Kdo jsi?
+    - say: andel
+      text: Nikdo důležitý.
+    - say: putin
+      text: Co chceš?
+    - say: andel
+      text: Něco ti dát.
+    - say: putin
+      text: Dar?
+    - say: andel
+      text: Ano.
+    - say: putin
+      text: Jakou má hodnotu?
+    - say: andel
+      text: Nevím.
+    - say: putin
+      text: Odkud pochází?
+    - say: andel
+      text: Z mého křídla.
+    - say: putin
+      text: A co za něj chceš?
+    - say: andel
+      text: Nic.
+    - see: Anděl přistoupí k Putinovi a opatrně mu zasune pírko za ucho.
+      shot: close-up
+      who: andel
+      tags:
+      - placing a feather behind an ear
+      - gentle hands
+      - careful
+      - profile
+    - see: Putin se nejprve usměje. Potom se dotkne pírka. Jeho tvář se změní.
+      shot: close-up
+      who: putin
+      tags:
+      - small white feather behind the ear
+      - touching the feather
+      - smile fading
+      - expression changing
+    - say: putin
+      text: Co to je?
+    - say: andel
+      text: Pírko.
+    - say: putin
+      text: Proč jsi mi ho dal?
+    - say: andel
+      text: Protože jsi ho nedostal.
+    - say: putin
+      text: Nerozumím.
+    - say: andel
+      text: Nemusíš.
+    - see: Putin se začne třást. Z očí mu vytrysknou slzy.
+      shot: close-up
+      who: putin
+      tags:
+      - small white feather behind the ear
+      - trembling
+      - tears streaming down
+      - crying
+    - say: putin
+      text: Já...
+    - see: Odmlčí se.
+      shot: close-up
+      who: putin
+      tags:
+      - small white feather behind the ear
+      - speechless
+      - teary eyes
+    - say: mojzis
+      text: Co se stalo?
+    - say: putin
+      text: Já nevím.
+    - say: zizka
+      text: Bolí tě něco?
+    - see: Putin zavrtí hlavou.
+      shot: close-up
+      who: putin
+      tags:
+      - small white feather behind the ear
+      - shaking head
+      - tears
+    - say: putin
+      text: Já jsem nikdy...
+    - see: Znovu se rozpláče. Sundá si hodinky a položí je na stůl.
+      shot: close-up
+      tags:
+      - gold wristwatch on a metal bench
+      - no humans
+      - still life
+    - say: putin
+      text: Já jsem nikdy nic takového nedostal.
+    - say: mojzis
+      text: Co?
+    - say: putin
+      text: Něco, za co nemusím nic dát.
+    - see: Anděl ho pohladí po hlavě.
+      shot: close-up
+      who: andel
+      tags:
+      - stroking someone's head
+      - tender expression
+      - looking down
+    - say: putin
+      text: A co teď?
+    - say: andel
+      text: Nic.
+    - say: putin
+      text: Musím něco udělat?
+    - say: andel
+      text: Ne.
+    - say: putin
+      text: Musím si to zasloužit?
+    - say: andel
+      text: Ne.
+    - say: putin
+      text: A co když si to nezasloužím?
+    - say: andel
+      text: To není tvoje starost.
+    - see: Putin si zakryje obličej dlaněmi. Pláče.
+      shot: medium
+      who: putin
+      tags:
+      - small white feather behind the ear
+      - covering face with both hands
+      - crying
+      - sitting on a bench
+    - say: zizka
+      text: Tak tohle jsem ještě neviděl.
+      tags:
+      - quiet voice
+      - whispering
+      - awed expression
+    - say: mojzis
+      text: Já ano.
+    - say: zizka
+      text: Kdy?
+    - say: mojzis
+      text: Když lidé poprvé pochopili, že mohou být milováni.
+    - see: Anděl pomalu odchází.
+      shot: full
+      who: andel
+      tags:
+      - walking away
+      - from behind
+      - small white wings
+      - barefoot
+    - say: putin
+      text: Počkej!
+    - see: Anděl se zastaví.
+      shot: full
+      who: andel
+      tags:
+      - stopping
+      - looking back over the shoulder
+      - small white wings
+    - say: putin
+      text: Co mám s tím pírkem dělat?
+    - say: andel
+      text: Nech si ho.
+    - say: putin
+      text: A co když mi ho někdo vezme?
+    - say: andel
+      text: Pak ti zůstane to, co se stalo.
+    - see: Anděl zmizí.
+      shot: wide
+      tags:
+      - single white feather
+      - floating feather
+      - empty mall
+      - no humans
+    - see: Dlouhé ticho.
+      shot: wide
+      tags: *id001
+    - say: zizka
+      text: Tak co, Mojžíši? Jsme v cíli?
+    - say: mojzis
+      text: Možná.
+    - say: zizka
+      text: A co teď?
+    - say: mojzis
+      text: Nevím.
+    - see: Putin sedí na lavičce. Pírko má stále za uchem.
+      shot: medium
+      who: putin
+      tags:
+      - sitting on a metal bench
+      - small white feather behind the ear
+      - calm teary face
+      - looking down
+    - say: putin
+      text: Myslíte, že člověk musí v životě něco dokázat?
+    - say: zizka
+      text: Ne.
+    - say: mojzis
+      text: Ale něco může dostat.
+    - say: putin
+      text: A co?
+    - say: mojzis
+      text: Milost.
+    - see: Putin se znovu rozpláče.
+      shot: close-up
+      who: putin
+      tags:
+      - small white feather behind the ear
+      - crying
+      - tears
+    - see: Z automatu začne téct káva. Nikdo si jí nevšímá.
+      shot: close-up
+      caption: Z automatu začne téct káva. Nikdo si jí nevšímá.
+      tags:
+      - coffee pouring into a paper cup
+      - vending machine
+      - overflowing
+      - no humans
+      animate: coffee pouring into a paper cup and overflowing, static camera
+    - say: zizka
+      text: Mojžíši?
+    - say: mojzis
+      text: Ano?
+    - say: zizka
+      text: Já bych si dal jednu.
+    - say: mojzis
+      text: Já taky.
+    - say: putin
+      text: Já zaplatím.
+    - say: zizka
+      text: Tak to už jsi zase vedle.
+    - see: Zhasne světlo.
+      shot: wide
+      caption: Zhasne světlo.
+      tags: *id003
