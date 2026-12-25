@@ -1,6 +1,8 @@
 """data/scripts/cekarna/olin.md → data/gamebooks/cekarna/graph.yaml (nodes p1–p8, one per obraz).
 
-    python3 tools/cekarna_graph.py
+    python3 tools/cekarna_graph.py          # graph.yaml; then m0/gamebook.py draft (which drops bubbles[].i18n)
+    python3 tools/cekarna_graph.py i18n     # translations from data/gamebooks/cekarna/i18n/<lang>.json into the
+                                            # storyboards, node titles and world (lists aligned with cs.json, by text)
 
 Lines word for word (`say`), stage directions as pictures (`see`, tags below). Rerun after editing the play or the
 direction table; the header of graph.yaml is in HEADER.
@@ -189,5 +191,44 @@ def main():
     print(OUT, {k: len(v["script"]) for k, v in nodes.items()})
 
 
+def i18n():
+    import json
+    d = OUT.parent / "i18n"
+    cs = json.loads((d / "cs.json").read_text())
+    tr = {}
+    for f in sorted(d.glob("*.json")):
+        if f.stem == "cs":
+            continue
+        t = json.loads(f.read_text())
+        if len(t) != len(cs):
+            raise SystemExit(f"{f}: {len(t)} items, cs has {len(cs)}")
+        for src, dst in zip(cs, t):
+            tr.setdefault(src, {})[f.stem] = dst
+    langs = sorted({lang for v in tr.values() for lang in v})
+    missing = 0
+    for sb_path in sorted(ROOT.glob("data/stories/gb_cekarna_p*/storyboard.json")):
+        sb = json.loads(sb_path.read_text())
+        sb = {"title": sb["title"], "title_i18n": tr.get(sb["title"], {}), **{k: v for k, v in sb.items() if k not in ("title", "title_i18n")}}
+        for p in sb["panels"]:
+            for b in p["bubbles"]:
+                if b["text"] in tr:
+                    b["i18n"] = tr[b["text"]]
+                else:
+                    missing += 1
+        sb_path.write_text(json.dumps(sb, ensure_ascii=False, indent=2) + "\n")
+    text = OUT.read_text()
+    g = yaml.safe_load(text)
+    g["title_i18n"] = tr.get(g["title"], {})
+    head, _ = text.split("\nschema:", 1)
+    OUT.write_text(head + "\n" + yaml.safe_dump(g, allow_unicode=True, sort_keys=False, width=200))
+    w_path = ROOT / "data/stories/cekarna/world.json"
+    w = json.loads(w_path.read_text())
+    w["title_i18n"] = tr.get(w["title"], {})
+    w["synopsis_i18n"] = tr.get(w["synopsis"], {})
+    w_path.write_text(json.dumps(w, ensure_ascii=False, indent=1))
+    print(f"i18n: {len(langs)} languages {langs}, {missing} bubbles without a translation")
+
+
 if __name__ == "__main__":
-    main()
+    import sys
+    i18n() if sys.argv[1:] == ["i18n"] else main()

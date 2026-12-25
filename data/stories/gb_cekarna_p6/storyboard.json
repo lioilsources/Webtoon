@@ -1,5 +1,18 @@
 {
   "title": "Obraz šestý: Učitel",
+  "title_i18n": {
+    "de": "Sechstes Bild: Der Lehrer",
+    "en": "Scene Six: The Teacher",
+    "fr": "Sixième tableau : Le professeur",
+    "it": "Quadro sesto: L'insegnante",
+    "ja": "第六場：教師",
+    "ko": "제6장: 선생",
+    "pl": "Obraz szósty: Nauczyciel",
+    "pt-BR": "Sexto quadro: O professor",
+    "ru": "Картина шестая: Учитель",
+    "uk": "Картина шоста: Учитель",
+    "vi": "Cảnh sáu: Người thầy"
+  },
   "panels": [
     {
       "shot": "establishing",
@@ -56,7 +69,20 @@
         {
           "speaker_id": "prvni_cekarna",
           "text": "Nechce se nic, když tu nejsi.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Ich will nichts, wenn du nicht da bist.",
+            "en": "I don’t want anything when you’re not here.",
+            "fr": "Je n’ai envie de rien quand tu n’es pas là.",
+            "it": "Non si ha voglia di niente, se non ci sei.",
+            "ja": "きみがいないと、何もしたくない。",
+            "ko": "네가 없으면 아무것도 하고 싶지 않아.",
+            "pl": "Nic się nie chce, kiedy cię nie ma.",
+            "pt-BR": "Não dá vontade de nada quando você não está.",
+            "ru": "Ничего не хочется, когда тебя нет.",
+            "uk": "Нічого не хочеться, коли тебе немає.",
+            "vi": "Chẳng muốn gì cả khi không có cậu ở đây."
+          }
         }
       ],
       "sfx": [],
@@ -81,7 +107,20 @@
         {
           "speaker_id": "druha_cekarna",
           "text": "Ještě nespím.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Ich schlafe noch nicht.",
+            "en": "I’m not asleep yet.",
+            "fr": "Je ne dors pas encore.",
+            "it": "Non dormo ancora.",
+            "ja": "まだ起きてる。",
+            "ko": "아직 안 자.",
+            "pl": "Jeszcze nie śpię.",
+            "pt-BR": "Ainda não estou dormindo.",
+            "ru": "Я ещё не сплю.",
+            "uk": "Я ще не сплю.",
+            "vi": "Mình chưa ngủ."
+          }
         }
       ],
       "sfx": [],
@@ -106,7 +145,20 @@
         {
           "speaker_id": "prvni_cekarna",
           "text": "Snad spát. A uspat v sobě tu prázdnotu a lenost.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Schlafen vielleicht. Und die Leere und die Trägheit in mir einschläfern.",
+            "en": "To sleep, perhaps. And put this emptiness and sloth in me to sleep.",
+            "fr": "Dormir, peut-être. Et endormir en moi ce vide et cette paresse.",
+            "it": "Magari dormire. E addormentare in me questo vuoto e questa pigrizia.",
+            "ja": "眠れたらいい。この空っぽと怠け心も、眠らせてしまえたら。",
+            "ko": "차라리 자고 싶어. 이 공허랑 게으름도 재워 버리고.",
+            "pl": "Może spać. I uśpić w sobie tę pustkę i lenistwo.",
+            "pt-BR": "Quem sabe dormir. E fazer dormir em mim esse vazio e essa preguiça.",
+            "ru": "Может, уснуть. И усыпить в себе эту пустоту и лень.",
+            "uk": "Хіба що спати. І приспати в собі цю порожнечу й лінь.",
+            "vi": "Thôi thì ngủ. Và ru ngủ trong mình sự trống rỗng và lười nhác này."
+          }
         }
       ],
       "sfx": [],
@@ -131,7 +183,20 @@
         {
           "speaker_id": "druha_cekarna",
           "text": "To není lenost.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Das ist keine Trägheit.",
+            "en": "It isn’t sloth.",
+            "fr": "Ce n’est pas de la paresse.",
+            "it": "Non è pigrizia.",
+            "ja": "それは怠けじゃない。",
+            "ko": "그건 게으름이 아니야.",
+            "pl": "To nie lenistwo.",
+            "pt-BR": "Não é preguiça.",
+            "ru": "Это не лень.",
+            "uk": "Це не лінь.",
+            "vi": "Đó không phải lười nhác."
+          }
         }
       ],
       "sfx": [],
@@ -156,7 +221,20 @@
         {
           "speaker_id": "prvni_cekarna",
           "text": "Co tedy?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Was dann?",
+            "en": "What, then?",
+            "fr": "Quoi, alors ?",
+            "it": "E allora cos'è?",
+            "ja": "じゃあ何？",
+            "ko": "그럼 뭔데?",
+            "pl": "To co?",
+            "pt-BR": "Então o quê?",
+            "ru": "А что же?",
+            "uk": "А що тоді?",
+            "vi": "Thế là gì?"
+          }
         }
       ],
       "sfx": [],
@@ -181,7 +259,20 @@
         {
           "speaker_id": "druha_cekarna",
           "text": "Možná poslední zbytek touhy.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Vielleicht der letzte Rest von Sehnsucht.",
+            "en": "Maybe the last scrap of desire.",
+            "fr": "Peut-être le dernier reste de désir.",
+            "it": "Forse l'ultimo resto di desiderio.",
+            "ja": "たぶん、欲望の最後の残り。",
+            "ko": "어쩌면 마지막 남은 욕망.",
+            "pl": "Może ostatnia resztka pragnienia.",
+            "pt-BR": "Talvez o último resto de desejo.",
+            "ru": "Может быть, последний остаток желания.",
+            "uk": "Може, останній залишок жаги.",
+            "vi": "Có lẽ là chút khao khát cuối cùng."
+          }
         }
       ],
       "sfx": [],
@@ -206,7 +297,20 @@
         {
           "speaker_id": "prvni_cekarna",
           "text": "Do prdele.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Verdammte Scheiße.",
+            "en": "Fuck.",
+            "fr": "Putain de merde.",
+            "it": "Cazzo.",
+            "ja": "クソッ。",
+            "ko": "씨발.",
+            "pl": "Kurwa.",
+            "pt-BR": "Porra.",
+            "ru": "Блядь.",
+            "uk": "До сраки.",
+            "vi": "Mẹ kiếp."
+          }
         }
       ],
       "sfx": [],
@@ -231,7 +335,20 @@
         {
           "speaker_id": "druha_cekarna",
           "text": "Co je?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Was ist?",
+            "en": "What is it?",
+            "fr": "Qu’est-ce qu’il y a ?",
+            "it": "Che c'è?",
+            "ja": "どうした？",
+            "ko": "왜 그래?",
+            "pl": "Co jest?",
+            "pt-BR": "Que foi?",
+            "ru": "Что такое?",
+            "uk": "Що таке?",
+            "vi": "Có chuyện gì?"
+          }
         }
       ],
       "sfx": [],
@@ -256,7 +373,20 @@
         {
           "speaker_id": "prvni_cekarna",
           "text": "Jaký jsem to učitel.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Was bin ich für ein Lehrer.",
+            "en": "What a teacher I am.",
+            "fr": "Quel professeur je fais.",
+            "it": "Che razza di insegnante sono.",
+            "ja": "なんて教師なんだ、自分は。",
+            "ko": "나 같은 게 무슨 선생이야.",
+            "pl": "Ale ze mnie nauczyciel.",
+            "pt-BR": "Que belo professor eu sou.",
+            "ru": "Ну какой из меня учитель.",
+            "uk": "Ну й учитель з мене.",
+            "vi": "Mình đúng là thứ thầy giáo gì không biết."
+          }
         }
       ],
       "sfx": [],
@@ -281,7 +411,20 @@
         {
           "speaker_id": "druha_cekarna",
           "text": "Proč?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Warum?",
+            "en": "Why?",
+            "fr": "Pourquoi ?",
+            "it": "Perché?",
+            "ja": "なぜ？",
+            "ko": "왜?",
+            "pl": "Dlaczego?",
+            "pt-BR": "Por quê?",
+            "ru": "Почему?",
+            "uk": "Чому?",
+            "vi": "Tại sao?"
+          }
         }
       ],
       "sfx": [],
@@ -306,7 +449,20 @@
         {
           "speaker_id": "prvni_cekarna",
           "text": "Učím děti hrát. Učím je poslouchat. Učím je, že každá nota má své místo. Že ticho je stejně důležité jako zvuk.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Ich bringe Kindern das Spielen bei. Ich bringe ihnen das Zuhören bei. Ich bringe ihnen bei, dass jede Note ihren Platz hat. Dass die Stille genauso wichtig ist wie der Klang.",
+            "en": "I teach children to play. I teach them to listen. I teach them that every note has its place. That silence matters as much as sound.",
+            "fr": "J’apprends aux enfants à jouer. Je leur apprends à écouter. Je leur apprends que chaque note a sa place. Que le silence compte autant que le son.",
+            "it": "Insegno ai bambini a suonare. Insegno loro ad ascoltare. Insegno loro che ogni nota ha il suo posto. Che il silenzio è importante quanto il suono.",
+            "ja": "子どもたちに演奏を教えてる。聴くことを教えてる。どの音にも居場所があると教えてる。沈黙は音と同じくらい大切だと。",
+            "ko": "아이들한테 연주를 가르쳐. 듣는 법을 가르쳐. 모든 음에는 제자리가 있다고 가르쳐. 침묵도 소리만큼 중요하다고.",
+            "pl": "Uczę dzieci grać. Uczę je słuchać. Uczę je, że każda nuta ma swoje miejsce. Że cisza jest tak samo ważna jak dźwięk.",
+            "pt-BR": "Eu ensino as crianças a tocar. Ensino a escutar. Ensino que cada nota tem o seu lugar. Que o silêncio é tão importante quanto o som.",
+            "ru": "Я учу детей играть. Учу их слушать. Учу их, что у каждой ноты своё место. Что тишина так же важна, как звук.",
+            "uk": "Я вчу дітей грати. Вчу їх слухати. Вчу, що кожна нота має своє місце. Що тиша так само важлива, як звук.",
+            "vi": "Mình dạy bọn trẻ chơi đàn. Dạy chúng lắng nghe. Dạy chúng rằng nốt nào cũng có chỗ của nó. Rằng im lặng cũng quan trọng như âm thanh."
+          }
         }
       ],
       "sfx": [],
@@ -331,7 +487,20 @@
         {
           "speaker_id": "druha_cekarna",
           "text": "A nemá?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Und ist sie das nicht?",
+            "en": "And doesn’t it?",
+            "fr": "Et ce n’est pas vrai ?",
+            "it": "E non è così?",
+            "ja": "違うの？",
+            "ko": "안 그래?",
+            "pl": "A nie jest?",
+            "pt-BR": "E não é?",
+            "ru": "А разве нет?",
+            "uk": "А хіба ні?",
+            "vi": "Không phải sao?"
+          }
         }
       ],
       "sfx": [],
@@ -356,7 +525,20 @@
         {
           "speaker_id": "prvni_cekarna",
           "text": "Nevím.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Ich weiß nicht.",
+            "en": "I don’t know.",
+            "fr": "Je ne sais pas.",
+            "it": "Non lo so.",
+            "ja": "わからない。",
+            "ko": "몰라.",
+            "pl": "Nie wiem.",
+            "pt-BR": "Não sei.",
+            "ru": "Не знаю.",
+            "uk": "Не знаю.",
+            "vi": "Không biết."
+          }
         }
       ],
       "sfx": [],
@@ -381,7 +563,20 @@
         {
           "speaker_id": "druha_cekarna",
           "text": "Tak proč to učíš?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Warum bringst du es ihnen dann bei?",
+            "en": "Then why do you teach it?",
+            "fr": "Alors pourquoi tu l’enseignes ?",
+            "it": "Allora perché lo insegni?",
+            "ja": "じゃあ、なぜそれを教えるの？",
+            "ko": "그럼 왜 그걸 가르쳐?",
+            "pl": "To czemu tego uczysz?",
+            "pt-BR": "Então por que você ensina isso?",
+            "ru": "Тогда зачем ты этому учишь?",
+            "uk": "То навіщо ти цього вчиш?",
+            "vi": "Thế sao cậu lại dạy?"
+          }
         }
       ],
       "sfx": [],
@@ -406,7 +601,20 @@
         {
           "speaker_id": "prvni_cekarna",
           "text": "Protože když hrají, na chvíli mám pocit, že něco existuje.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Weil ich, wenn sie spielen, für einen Moment das Gefühl habe, dass etwas existiert.",
+            "en": "Because when they play, for a moment I feel that something exists.",
+            "fr": "Parce que quand ils jouent, j’ai un instant le sentiment que quelque chose existe.",
+            "it": "Perché quando suonano, per un attimo ho la sensazione che qualcosa esista.",
+            "ja": "子どもたちが弾いていると、一瞬だけ、何かが存在する気がするから。",
+            "ko": "아이들이 연주하면, 잠깐이나마 뭔가가 존재한다는 느낌이 드니까.",
+            "pl": "Bo kiedy grają, przez chwilę mam wrażenie, że coś istnieje.",
+            "pt-BR": "Porque quando elas tocam, por um momento eu sinto que alguma coisa existe.",
+            "ru": "Потому что, когда они играют, мне на минуту кажется, что что-то существует.",
+            "uk": "Бо коли вони грають, мені на мить здається, що щось існує.",
+            "vi": "Vì khi chúng chơi, trong khoảnh khắc mình có cảm giác rằng có cái gì đó tồn tại."
+          }
         }
       ],
       "sfx": [],
@@ -433,7 +641,20 @@
         {
           "speaker_id": "nevestka_cekarna",
           "text": "A kolik to stojí?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Und was kostet das?",
+            "en": "And how much does it cost?",
+            "fr": "Et ça coûte combien ?",
+            "it": "E quanto costa?",
+            "ja": "それで、おいくら？",
+            "ko": "그거 얼마예요?",
+            "pl": "A ile to kosztuje?",
+            "pt-BR": "E quanto custa?",
+            "ru": "А сколько это стоит?",
+            "uk": "А скільки це коштує?",
+            "vi": "Thế giá bao nhiêu?"
+          }
         }
       ],
       "sfx": [],
@@ -458,7 +679,20 @@
         {
           "speaker_id": "korenarka_cekarna",
           "text": "Ticho nic nestojí.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Stille kostet nichts.",
+            "en": "Silence costs nothing.",
+            "fr": "Le silence ne coûte rien.",
+            "it": "Il silenzio non costa niente.",
+            "ja": "沈黙はただです。",
+            "ko": "침묵은 공짜예요.",
+            "pl": "Cisza nic nie kosztuje.",
+            "pt-BR": "O silêncio não custa nada.",
+            "ru": "Тишина ничего не стоит.",
+            "uk": "Тиша нічого не коштує.",
+            "vi": "Im lặng thì không mất tiền."
+          }
         }
       ],
       "sfx": [],
@@ -484,7 +718,20 @@
         {
           "speaker_id": "muz_cekarna",
           "text": "TICHO MÁ PŘESNOU DÉLKU!",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "STILLE HAT EINE GENAUE LÄNGE!",
+            "en": "SILENCE HAS AN EXACT LENGTH!",
+            "fr": "LE SILENCE A UNE DURÉE EXACTE !",
+            "it": "IL SILENZIO HA UNA DURATA PRECISA!",
+            "ja": "沈黙には正確な長さがある！！",
+            "ko": "침묵에는 정확한 길이가 있어!!",
+            "pl": "CISZA MA DOKŁADNĄ DŁUGOŚĆ!",
+            "pt-BR": "O SILÊNCIO TEM DURAÇÃO EXATA!",
+            "ru": "У ТИШИНЫ ТОЧНАЯ ДЛИТЕЛЬНОСТЬ!",
+            "uk": "ТИША МАЄ ТОЧНУ ТРИВАЛІСТЬ!",
+            "vi": "IM LẶNG CÓ ĐỘ DÀI CHÍNH XÁC!"
+          }
         }
       ],
       "sfx": [],
@@ -509,7 +756,20 @@
         {
           "speaker_id": "sofer_cekarna",
           "text": "Tak už sakra jeďte!",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Jetzt fahrt doch endlich, verdammt!",
+            "en": "Then get driving, damn it!",
+            "fr": "Mais roulez donc, bon sang !",
+            "it": "Ma partite, accidenti!",
+            "ja": "いいかげん、さっさと行けよ！",
+            "ko": "그럼 제발 좀 가라고!",
+            "pl": "Jedźcież już, do cholery!",
+            "pt-BR": "Então vão logo, droga!",
+            "ru": "Да езжайте уже, чёрт возьми!",
+            "uk": "Та їдьте вже, чорт забирай!",
+            "vi": "Thì đi tiếp đi, chết tiệt!"
+          }
         }
       ],
       "sfx": [],
@@ -551,7 +811,20 @@
         {
           "speaker_id": "prvni_cekarna",
           "text": "Možná nejsme v cíli.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Vielleicht sind wir nicht am Ziel.",
+            "en": "Maybe we’re not there yet.",
+            "fr": "Peut-être qu’on n’est pas arrivés.",
+            "it": "Forse non siamo alla meta.",
+            "ja": "たぶん、目的地じゃない。",
+            "ko": "어쩌면 목적지가 아닐지도.",
+            "pl": "Może nie jesteśmy u celu.",
+            "pt-BR": "Talvez não estejamos no destino.",
+            "ru": "Может, мы не у цели.",
+            "uk": "Може, ми не біля мети.",
+            "vi": "Có lẽ ta chưa đến đích."
+          }
         }
       ],
       "sfx": [],
@@ -576,7 +849,20 @@
         {
           "speaker_id": "druha_cekarna",
           "text": "Možná jsme jen na zastávce.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Vielleicht sind wir nur an einer Haltestelle.",
+            "en": "Maybe we’re only at a stop.",
+            "fr": "Peut-être qu’on est juste à un arrêt.",
+            "it": "Forse siamo solo a una fermata.",
+            "ja": "たぶん、ただの停留所。",
+            "ko": "어쩌면 그냥 정류장일지도.",
+            "pl": "Może jesteśmy tylko na przystanku.",
+            "pt-BR": "Talvez estejamos só numa parada.",
+            "ru": "Может, мы просто на остановке.",
+            "uk": "Може, ми лише на зупинці.",
+            "vi": "Có lẽ ta chỉ đang ở một trạm dừng."
+          }
         }
       ],
       "sfx": [],
@@ -601,7 +887,20 @@
         {
           "speaker_id": "prvni_cekarna",
           "text": "A co když už žádná další není?",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Und wenn keine mehr kommt?",
+            "en": "And what if there isn’t another one?",
+            "fr": "Et s’il n’y en a plus d’autre ?",
+            "it": "E se non ce n'è un'altra?",
+            "ja": "もし、次の停留所がもうなかったら？",
+            "ko": "다음 정류장이 더는 없다면?",
+            "pl": "A jeśli następnego już nie ma?",
+            "pt-BR": "E se não houver mais nenhuma?",
+            "ru": "А если следующей уже нет?",
+            "uk": "А якщо наступної вже немає?",
+            "vi": "Lỡ chẳng còn trạm nào nữa thì sao?"
+          }
         }
       ],
       "sfx": [],
@@ -626,7 +925,20 @@
         {
           "speaker_id": "druha_cekarna",
           "text": "Tak si tu chvíli sedneme.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Dann setzen wir uns hier eine Weile hin.",
+            "en": "Then we’ll sit here a while.",
+            "fr": "Alors on s’assoit ici un moment.",
+            "it": "Allora ci sediamo qui un momento.",
+            "ja": "なら、ここでしばらく座っていよう。",
+            "ko": "그럼 여기 잠깐 앉아 있자.",
+            "pl": "To posiedzimy tu chwilę.",
+            "pt-BR": "Então a gente senta aqui um pouco.",
+            "ru": "Тогда посидим тут немного.",
+            "uk": "Тоді посидимо тут трохи.",
+            "vi": "Thì ta ngồi đây một lúc."
+          }
         }
       ],
       "sfx": [],
@@ -665,7 +977,20 @@
         {
           "speaker_id": "",
           "text": "Z dálky zazní jediný tón klavíru.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Aus der Ferne erklingt ein einziger Klavierton.",
+            "en": "A single piano note sounds from far away.",
+            "fr": "Au loin résonne une seule note de piano.",
+            "it": "Da lontano risuona un'unica nota di pianoforte.",
+            "ja": "遠くで、ピアノの音がひとつだけ鳴る。",
+            "ko": "멀리서 피아노 음 하나가 울린다.",
+            "pl": "Z oddali rozlega się pojedynczy dźwięk fortepianu.",
+            "pt-BR": "De longe soa uma única nota de piano.",
+            "ru": "Издалека звучит одна-единственная нота рояля.",
+            "uk": "Здалеку лунає одна-єдина нота фортепіано.",
+            "vi": "Từ xa vang lên một nốt dương cầm duy nhất."
+          }
         }
       ],
       "sfx": [],
@@ -691,7 +1016,20 @@
         {
           "speaker_id": "muz_cekarna",
           "text": "TO BYLA ŠPATNÁ NOTA!",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "DAS WAR EINE FALSCHE NOTE!",
+            "en": "THAT WAS A WRONG NOTE!",
+            "fr": "C’ÉTAIT UNE FAUSSE NOTE !",
+            "it": "QUELLA ERA UNA NOTA SBAGLIATA!",
+            "ja": "今のは間違った音だ！！",
+            "ko": "방금 그건 틀린 음이야!!",
+            "pl": "TO BYŁA FAŁSZYWA NUTA!",
+            "pt-BR": "ESSA NOTA ESTAVA ERRADA!",
+            "ru": "ЭТО БЫЛА ФАЛЬШИВАЯ НОТА!",
+            "uk": "ЦЕ БУЛА ФАЛЬШИВА НОТА!",
+            "vi": "ĐÓ LÀ NỐT SAI!"
+          }
         }
       ],
       "sfx": [],
@@ -716,7 +1054,20 @@
         {
           "speaker_id": "prvni_cekarna",
           "text": "Já vím.",
-          "kind": "speech"
+          "kind": "speech",
+          "i18n": {
+            "de": "Ich weiß.",
+            "en": "I know.",
+            "fr": "Je sais.",
+            "it": "Lo so.",
+            "ja": "わかっている。",
+            "ko": "알아.",
+            "pl": "Wiem.",
+            "pt-BR": "Eu sei.",
+            "ru": "Я знаю.",
+            "uk": "Я знаю.",
+            "vi": "Tôi biết."
+          }
         }
       ],
       "sfx": [],
@@ -737,7 +1088,20 @@
         {
           "speaker_id": "",
           "text": "Zhasne světlo.",
-          "kind": "narration"
+          "kind": "narration",
+          "i18n": {
+            "de": "Das Licht geht aus.",
+            "en": "The light goes out.",
+            "fr": "La lumière s’éteint.",
+            "it": "Si spegne la luce.",
+            "ja": "明かりが消える。",
+            "ko": "불이 꺼진다.",
+            "pl": "Gaśnie światło.",
+            "pt-BR": "A luz se apaga.",
+            "ru": "Гаснет свет.",
+            "uk": "Гасне світло.",
+            "vi": "Đèn tắt."
+          }
         }
       ],
       "sfx": [],
