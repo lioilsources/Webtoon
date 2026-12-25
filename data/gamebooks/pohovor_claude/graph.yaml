@@ -1,0 +1,234 @@
+# Gamebook — Dvě tabule. Balík Pohovor, verze „Claude“: jednoaktovka o jednom kole pohovoru, které se hraje dvakrát;
+# scénář napsal model Claude (data/scripts/pohovor/claude.md).
+# Lineární, bez voleb: jeden uzel na obraz (p1–p7), epilog je uvnitř p7. Každý obraz se hraje dvakrát, nejdřív
+# s Vševědem, potom se Zeptalem; přepnutí značí úvodní obraz s titulkem „Hraje Vševěd“ / „Hraje Zeptal“.
+#
+# Obsazení (Olin, 2026-12): VŠEVĚD = neúspěšný uchazeč, má Olinovu podobu (sdílená postava ol1n_pohovor, stejná ve všech
+# světech balíku až na oblečení; tady jen jméno „Vševěd“). ZEPTAL = úspěšný, stejný overal i notebook, ale jasně jiný:
+# tmavé krátké vlasy, hladce oholený, bez brýlí. Předsedkyně, Architekt a Personalistka jsou vlastní postavy tohoto světa.
+# Vševěd a Zeptal nikdy v jednom obraze (kdo nehraje, stojí ve hře ve štronzu, v obraze není).
+#
+# Prostředí (přepisuje scénu hry): zasedačka uvnitř farmaceutické bezprašné místnosti, plochý vektor: bílá a tyrkysová,
+# skleněné stěny, přetlakové dveře s manometrem, dvě bílé tabule vedle sebe (levá Vševědova, pravá Zeptalova), ocelový
+# stůl, laminární strop. Všichni v bílých overalech, kukly stažené dozadu, aby byl vidět obličej. Text hry nechává
+# „regulovanou tradingovou firmu“ ze zadání: místnost se mění, slova ne.
+# Lokace: l_zasedacka (obě tabule skoro prázdné), l_zasedacka_sipky (levá plná šipek), l_zasedacka_krabice (pravá
+# s jednou krabicí), l_zasedacka_prazdna (epilog).
+#
+# Kreslí se ze `script` (m0/gamebook.py draft): `say` = replika ve vlastním panelu mluvčího, doslova; `see` = scénická
+# poznámka jako obraz; `caption` = hlas NÁPOVĚDY z budky (slyší ho jen diváci, v obraze není) a slova psaná na tabuli.
+# Na tabulích, v zápisníku ani na stěně není v obraze čitelný text; co je napsané, nese jen titulek.
+# Závěrečná tabulka „Co si z jeviště odnést“ je zkrácená na tři titulky na konci p7 (úvodní věta a šest vět na příště).
+# Styl: pohovor_vektor (data/styles.json).
+
+schema: 1
+id: pohovor_claude
+title: "Dvě tabule (Claude)"
+title_i18n: {en: "Two Whiteboards (Claude)", de: "Zwei Tafeln (Claude)", fr: "Deux tableaux (Claude)", it: "Due lavagne (Claude)", ja: "二枚のホワイトボード（Claude）", ko: "두 개의 화이트보드 (Claude)", pl: "Dwie tablice (Claude)", pt-BR: "Dois quadros (Claude)", ru: "Две доски (Claude)", uk: "Дві дошки (Claude)", vi: "Hai tấm bảng (Claude)"}
+world: w_pohovor_claude
+audience: adult
+language: cs
+style_id: pohovor_vektor
+profile: drama
+product_id: pack_pohovor_1
+start: p1
+
+premise: >
+  Dva uchazeči, stejná praxe, stejný materiál, stejná komise. Každý obraz pohovoru se hraje dvakrát, nejdřív
+  s Vševědem, potom se Zeptalem. Liší se jen tím, co udělají s tím, co jim komise řekne.
+
+characters: [ol1n_pohovor, zeptal_pohovor_claude, predsedkyne_pohovor_claude, architekt_pohovor_claude, personalistka_pohovor_claude]
+
+locations:
+  - {id: l_zasedacka, name: Zasedačka v cleanroomu, description: "dvě bílé tabule vedle sebe, skoro prázdné"}
+  - {id: l_zasedacka_sipky, name: Zasedačka – levá tabule, description: "Vševědova tabule plná šipek"}
+  - {id: l_zasedacka_krabice, name: Zasedačka – pravá tabule, description: "Zeptalova tabule s jednou krabicí"}
+  - {id: l_zasedacka_prazdna, name: Prázdná zasedačka, description: "epilog, nikdo tu není"}
+
+draft:
+  speakers: {Vševěd: vseved, Zeptal: zeptal, Předsedkyně: predsedkyne, Architekt: architekt, Personalistka: personalistka}
+  faces:
+    vseved: [[confident smile, looking at another], [enthusiastic, talking with hand gestures], [focused expression, looking at a whiteboard]]
+    zeptal: [[calm expression, looking at another], [attentive expression, listening], [slight smile, looking at another]]
+    predsedkyne: [[neutral expression, looking at another], [serious expression, arms crossed], [slight smile, looking at another]]
+    architekt: [[curious expression, looking at another], [thoughtful expression, hand on chin], [serious expression, looking at a whiteboard]]
+    personalistka: [[polite smile, looking at another], [serious expression, holding a folder], [attentive expression, looking at another]]
+  speaking:
+    vseved: [upper body, standing, from front]
+    zeptal: [upper body, standing, from front]
+    default: [upper body, sitting at a table, from front]
+
+nodes:
+  p1:
+    title: "Obraz první: Máte slovo"
+    location: l_zasedacka
+    cast: {vseved: ol1n_pohovor, zeptal: zeptal_pohovor_claude, predsedkyne: predsedkyne_pohovor_claude, architekt: architekt_pohovor_claude, personalistka: personalistka_pohovor_claude}
+    next: p2
+    script:
+      - {see: "Zasedačka uvnitř bezprašné místnosti. Dvě bílé tabule vedle sebe: levá je Vševědova, pravá Zeptalova. Časový rozvrh nevisí nikde.", shot: establishing, caption: "Na stěně visí zadání: „Navrhněte softwarovou továrnu pro regulovanou tradingovou firmu.“", tags: [two blank whiteboards side by side, empty steel table, glass walls, airlock door with a pressure gauge], gap: medium, animate: "laminar airflow from the ceiling, faint dust motes drifting down, static camera"}
+      - {see: "Hraje Vševěd. Stojí u levé tabule s notebookem.", shot: medium, who: vseved, caption: "Hraje Vševěd", tags: [standing by a whiteboard, holding a closed laptop, confident expression, from front]}
+      - {say: predsedkyne, text: "Vítejte. Zadání znáte, tabule je vaše. Máte slovo.", tags: [neutral expression, hands folded on the table]}
+      - {say: vseved, text: "Děkuju. Mám toho hodně, tak rovnou začnu.", tags: [eager smile, opening a laptop]}
+      - {see: "Otevře notebook a na tabuli napíše velké „1. BRÁNA“.", shot: medium, who: vseved, caption: "„1. BRÁNA“", tags: [holding a marker, standing at a whiteboard, from side, energetic]}
+      - {say: vseved, text: "Softwarová továrna nevyrábí kód. Vyrábí změny, které přicházejí s důkazy.", tags: [confident smile, raised index finger]}
+      - {see: "Je to dobrá věta a komise si ji zapíše.", shot: medium, who: predsedkyne, tags: [taking notes on a notepad, sitting at a steel table, approving nod]}
+      - {see: "Architekt se nadechne k otázce, pak si ji nechá na později.", shot: close-up, who: architekt, tags: [about to speak, open mouth, raised hand halfway, hesitating]}
+      - {say: vseved, text: "Ptát se, co už mají postavené? Ztráta času, stejně se to za měsíc změní. Tohle je předváděčka mého řešení.", shot: close-up, tags: [aside, looking at viewer, smug smile]}
+      - {see: "Na stěně visí zadání. Firma, pro kterou je, sedí u stolu.", shot: close-up, caption: "Nápověda: Na stěně visí „pro regulovanou tradingovou firmu“. Ta firma sedí dva metry od něj. Řešení pro ni se bez ní posoudit nedá.", tags: [blank framed sheet, glass wall, steel table in the background, three empty chairs]}
+      - {see: "Hraje Zeptal. Stojí u pravé tabule, stejný overal, stejný notebook.", shot: medium, who: zeptal, caption: "Hraje Zeptal", tags: [standing by a whiteboard, holding a closed laptop, calm expression, from front], gap: medium}
+      - {say: predsedkyne, text: "Vítejte. Zadání znáte, tabule je vaše. Máte slovo.", tags: [neutral expression, hands folded on the table]}
+      - {say: zeptal, text: "Děkuju. Než začnu, potřebuju od vás pár odpovědí. Kolik máme času a co chcete mít na konci v ruce?", tags: [calm expression, open palm gesture, looking at another]}
+      - {say: predsedkyne, text: "Čtyřicet minut. Na konci chceme vědět, čím byste u nás začal.", tags: [slight smile, looking at another]}
+      - {say: zeptal, text: "Dobře. A k věci: co už máte postavené, co z toho chcete zachovat a kde vás to dnes nejvíc bolí?", tags: [attentive expression, looking at another]}
+      - {say: architekt, text: "Máme interního agenta pro vývojáře a toho chceme zachovat. Bolí nás revize. Agenti píšou rychleji, než stíháme číst, a změny se před schválením hromadí.", tags: [suddenly animated, eager expression, gesturing with both hands]}
+      - {say: personalistka, text: "A regulátor chce u každé změny vědět, kdo ji schválil.", tags: [serious expression, holding a folder]}
+      - {see: "Zeptal píše na tabuli jejich slovy.", shot: medium, who: zeptal, caption: "„agent zůstává“, „fronta před schválením“, „kdo schválil“", tags: [holding a marker, standing at a whiteboard, from side, listening expression]}
+      - {say: zeptal, text: "Pět minut otázek je za námi. Dvacet minut vám ukážu návrh, deset nechám na vaše námitky a posledních pět na doporučení. Sedí to tak?", tags: [calm expression, looking at another, marker in hand]}
+      - {say: predsedkyne, text: "Sedí.", shot: close-up, tags: [slight smile, nodding]}
+      - {see: "Pravá tabule: tři krátké řádky, všechny jejich.", shot: close-up, loc: l_zasedacka_krabice, caption: "Nápověda: Rozvrh nevisel ani jemu. Řekl si o něj a pověsil ho sám. A na tabuli zatím nenapsal jediné vlastní slovo.", tags: [whiteboard with three short lines, lots of white space, marker on the ledge, no letters]}
+
+  p2:
+    title: "Obraz druhý: Dvanáct témat"
+    location: l_zasedacka_sipky
+    cast: {vseved: ol1n_pohovor, zeptal: zeptal_pohovor_claude, predsedkyne: predsedkyne_pohovor_claude, architekt: architekt_pohovor_claude, personalistka: personalistka_pohovor_claude}
+    next: p3
+    script:
+      - {see: "Hraje Vševěd. Levá tabule začíná nápisem z prvního obrazu.", shot: establishing, caption: "Hraje Vševěd", tags: [two whiteboards side by side, steel table, glass walls, airlock door with a pressure gauge], gap: medium, animate: "laminar airflow from the ceiling, faint dust motes drifting down, static camera"}
+      - {see: "Vševěd píše a mluví zároveň. Všechno, co říká, je pravda.", shot: wide, who: vseved, tags: [standing at a whiteboard, holding a marker, talking, energetic, from side]}
+      - {say: vseved, text: "Brána bere pravidla ze základu, nikdy ze změny, kterou posuzuje. To je první téma. Druhé: evaly. Třetí: lokální modely a kdy se vyplatí. Čtvrté: broker nad GPU. Páté: MCP. Šesté: konvence, podle kterých agenti pracují.", tags: [enthusiastic, talking with hand gestures, marker in hand]}
+      - {see: "Tabule se plní. Šipky vedou odevšad všude.", shot: close-up, tags: [whiteboard filling with arrows pointing everywhere, tangled diagram of boxes, illegible marks, no letters], animate: "arrows spreading across the whiteboard one after another, static camera"}
+      - {say: architekt, text: "Můžu se zeptat? Jak by ta brána seděla na agenta, kterého už máme?", tags: [raising a hand, curious expression]}
+      - {say: vseved, text: "Brána je na agentovi nezávislá, posuzuje jen změnu.", tags: [polite expression, precise, looking at another]}
+      - {see: "Otočí se zpátky k tabuli.", shot: medium, who: vseved, tags: [turning to a whiteboard, from side, marker raised]}
+      - {say: vseved, text: "Sedmé: observabilita.", tags: [focused expression, looking at a whiteboard]}
+      - {see: "Z Architektovy otázky na tabuli nepřibylo nic.", shot: close-up, who: architekt, tags: [looking at a whiteboard, disappointed, sitting at a steel table]}
+      - {say: vseved, text: "Je to moje prezentace. A adopce AI je široké téma.", shot: close-up, tags: [aside, looking at viewer, shrugging]}
+      - {see: "Levá tabule. Trasa se nepohnula.", shot: close-up, caption: "Nápověda: Pustil ho ke slovu a odpověděl správně. Právě se ale dozvěděl, že Firma má vlastního agenta, a nezeptal se na něj. Poslouchat v téhle místnosti znamená, že to, co řeknou, změní, kudy půjdeš dál. Jeho trasa se nepohnula.", tags: [whiteboard crowded with arrows and boxes, illegible marks, no letters]}
+      - {see: "Hraje Zeptal. Ukáže divákům zápisník: dvanáct řádků, stejných jako vlevo.", shot: medium, who: zeptal, loc: l_zasedacka_krabice, caption: "Hraje Zeptal", tags: [holding up an open notebook, illegible lines, standing by a whiteboard, calm expression, from front], gap: medium}
+      - {say: zeptal, text: "Připravil jsem si dvanáct témat. Podle toho, co jste řekli, vám dnes pomůžou tři. Brána, která změnu od agenta pustí k člověku až s důkazy. Pravidlo, že schvaluje někdo jiný než autor. A měření fronty před schválením. Zbylých devět nechám v zápisníku. Kdyby vás některé zajímalo, řekněte si.", loc: l_zasedacka_krabice, tags: [calm expression, closing a notebook, looking at another]}
+      - {see: "Nakreslí jednu krabici s nápisem BRÁNA a tři výstupy.", shot: close-up, loc: l_zasedacka_krabice, caption: "BRÁNA: PROŠLO, NEPROŠLO, K ČLOVĚKU", tags: [whiteboard with one box, three arrows, a hand holding a marker, simple clean diagram, no letters]}
+      - {say: architekt, text: "Můžu se zeptat? Jak by ta brána seděla na agenta, kterého už máme?", loc: l_zasedacka_krabice, tags: [raising a hand, curious expression]}
+      - {say: zeptal, text: "Postavím ji za něj. Váš agent zůstane, jak je, a brána dostane jeho změnu.", loc: l_zasedacka_krabice, tags: [attentive expression, nodding, looking at another]}
+      - {see: "Dokreslí před bránu krabičku „váš agent“.", shot: close-up, loc: l_zasedacka_krabice, caption: "„váš agent“", tags: [hand drawing a small box, whiteboard, arrow into a larger box, no letters]}
+      - {say: zeptal, text: "Co dnes ten agent ke změně přikládá? Podle toho poznám, které kontroly už máte.", loc: l_zasedacka_krabice, tags: [curious expression, looking at another, marker in hand]}
+      - {say: architekt, text: "Testy a popis. Rozpočet a rozsah změny nehlídá nikdo.", loc: l_zasedacka_krabice, tags: [engaged expression, counting on fingers]}
+      - {see: "Zeptal připíše dvě slova.", shot: medium, who: zeptal, loc: l_zasedacka_krabice, caption: "„rozpočet“, „rozsah“", tags: [holding a marker, standing at a whiteboard, from side, focused expression]}
+      - {say: zeptal, text: "Tak tím začneme.", loc: l_zasedacka_krabice, shot: close-up, tags: [slight smile, looking at another]}
+      - {see: "Pravá tabule. Otázka ji změnila.", shot: close-up, loc: l_zasedacka_krabice, caption: "Nápověda: Stejný zápisník, stejných dvanáct témat. Kdo z nich vybere tři, ukazuje úsudek. Kdo ukáže všech dvanáct, nechává výběr na komisi. A podívejte se na tabuli: Architektova otázka ji změnila.", tags: [whiteboard with two boxes, three arrows, lots of white space, no letters]}
+
+  p3:
+    title: "Obraz třetí: Právníci a personalisté"
+    location: l_zasedacka_sipky
+    cast: {vseved: ol1n_pohovor, zeptal: zeptal_pohovor_claude, predsedkyne: predsedkyne_pohovor_claude, architekt: architekt_pohovor_claude, personalistka: personalistka_pohovor_claude}
+    next: p4
+    script:
+      - {see: "Hraje Vševěd. Levá tabule je hustší, komise sedí u ocelového stolu.", shot: establishing, caption: "Hraje Vševěd", tags: [whiteboard crowded with arrows, steel table, glass walls, airlock door with a pressure gauge], gap: medium, animate: "laminar airflow from the ceiling, faint dust motes drifting down, static camera"}
+      - {say: personalistka, text: "U nás adopcí neprochází jen engineering. Taky právní a HR. Tam je to těžší.", tags: [serious expression, holding a folder]}
+      - {say: vseved, text: "S tím nesouhlasím. Můj servisák si dnes vajbí appku na zakázky úplně sám, a není to programátor. Jde to všude.", tags: [confident smile, shaking head, talking with hand gestures]}
+      - {say: vseved, text: "Osmé téma.", tags: [turning to a whiteboard, from side, marker raised]}
+      - {see: "Personalistka si něco zapíše a zavře desky.", shot: medium, who: personalistka, tags: [closing a folder, sitting at a steel table, polite neutral expression]}
+      - {see: "Zavřené desky na ocelovém stole.", shot: close-up, caption: "Nápověda: Řekla mu, kde je to u nich těžké. To byla pozvánka. Odpověděl protipříkladem ze svého světa a téma zavřel. Historka je dobrá, jen přišla místo otázky.", tags: [closed folder, steel table, a pen on top]}
+      - {see: "Hraje Zeptal. Pravá tabule s jednou krabicí.", shot: establishing, loc: l_zasedacka_krabice, caption: "Hraje Zeptal", tags: [whiteboard with one box, three arrows, steel table, glass walls], gap: medium}
+      - {say: personalistka, text: "U nás adopcí neprochází jen engineering. Taky právní a HR. Tam je to těžší.", loc: l_zasedacka_krabice, tags: [serious expression, holding a folder]}
+      - {say: zeptal, text: "To je pro návrh důležité. Co přesně je tam těžší?", loc: l_zasedacka_krabice, tags: [attentive expression, listening, looking at another]}
+      - {say: personalistka, text: "Právníci se bojí, že jim do modelu uteče smlouva. A v HR nikdo neví, co se smí.", loc: l_zasedacka_krabice, tags: [opening a folder, explaining, looking at another]}
+      - {say: zeptal, text: "Takže jim nechybí nástroj. Chybí jim pravidlo a někdo, kdo za výstup ručí.", loc: l_zasedacka_krabice, tags: [thoughtful expression, nodding]}
+      - {see: "Připíše pod bránu jeden řádek.", shot: close-up, loc: l_zasedacka_krabice, caption: "„stejný princip i mimo kód: pravidlo, důkaz, schvaluje jiný člověk“", tags: [hand holding a marker, box on a whiteboard, one short line of marks, no letters]}
+      - {say: zeptal, text: "Znám to i z druhé strany. Můj servisák si dnes appku na zakázky staví sám. Jemu ale nikdo přes rameno nekouká. Vám regulátor ano.", loc: l_zasedacka_krabice, tags: [slight smile, looking at another, marker in hand]}
+      - {say: personalistka, text: "Přesně tak.", loc: l_zasedacka_krabice, shot: close-up, tags: [first smile, warm smile, looking at another]}
+      - {see: "Otevřené desky na stole.", shot: close-up, loc: l_zasedacka_krabice, caption: "Nápověda: Stejná historka o servisákovi. Tentokrát přišla až po otázce a podepřela to, co řekli oni.", tags: [open folder, steel table, a pen in a gloved hand]}
+
+  p4:
+    title: "Obraz čtvrtý: Času je málo"
+    location: l_zasedacka_sipky
+    cast: {vseved: ol1n_pohovor, zeptal: zeptal_pohovor_claude, predsedkyne: predsedkyne_pohovor_claude, architekt: architekt_pohovor_claude, personalistka: personalistka_pohovor_claude}
+    next: p5
+    script:
+      - {see: "Hraje Vševěd. Čtyřicet minut běží.", shot: establishing, caption: "Hraje Vševěd", tags: [whiteboard crowded with arrows, steel table, glass walls, airlock door with a pressure gauge], gap: medium, animate: "laminar airflow from the ceiling, faint dust motes drifting down, static camera"}
+      - {see: "Předsedkyně se podívá na hodinky.", shot: medium, who: predsedkyne, tags: [glancing at a wristwatch, sitting at a steel table, serious expression]}
+      - {say: predsedkyne, text: "Času máme málo.", shot: close-up, tags: [serious expression, looking at another]}
+      - {say: vseved, text: "Jasně, jen dokončím myšlenku.", tags: [raising a hand, eager expression]}
+      - {see: "Dokončí ji. Trvá to minutu a je to dobrá myšlenka.", shot: medium, who: vseved, tags: [talking with hand gestures, enthusiastic, standing at a crowded whiteboard, from side]}
+      - {say: vseved, text: "Tak. Co dál?", tags: [satisfied smile, spreading hands, looking at another]}
+      - {see: "Ticho. Členové komise se podívají jeden na druhého.", shot: close-up, who: predsedkyne, tags: [glancing sideways, silent, awkward expression]}
+      - {say: architekt, text: "Třeba… bezpečnost?", tags: [unsure expression, looking aside]}
+      - {say: vseved, text: "Výborně, to je deváté téma!", shot: close-up, tags: [beaming, delighted, pointing at another]}
+      - {say: vseved, text: "Vešel jsem se do limitu, nepřetahoval jsem. A žádný rozvrh nikde nevisel.", shot: close-up, tags: [aside, looking at viewer, smug expression]}
+      - {see: "Zeď bez rozvrhu.", shot: close-up, caption: "Nápověda: O minuty nešlo. „Času je málo“ bývá prosba: vyberte za nás, co je nejdůležitější. On jim výběr vrátil otázkou „co dál?“ a oni sáhli naslepo.", tags: [a blank glass wall, round pressure gauge, airlock door]}
+      - {see: "Hraje Zeptal. Předsedkyně se podívá na hodinky.", shot: medium, who: predsedkyne, loc: l_zasedacka_krabice, caption: "Hraje Zeptal", tags: [glancing at a wristwatch, sitting at a steel table, serious expression], gap: medium}
+      - {say: predsedkyne, text: "Času máme málo.", loc: l_zasedacka_krabice, shot: close-up, tags: [serious expression, looking at another]}
+      - {say: zeptal, text: "Rozumím. Mám ještě dvě věci a obě se nevejdou: ukázku brány naživo, nebo plán prvních třiceti dnů. Kvůli té frontě před schválením bych volil plán a ukázku vám poslal odkazem. Souhlasíte?", loc: l_zasedacka_krabice, tags: [calm expression, holding up two fingers, looking at another]}
+      - {say: predsedkyne, text: "Plán.", loc: l_zasedacka_krabice, shot: close-up, tags: [slight smile, decisive, nodding]}
+      - {see: "Pravá tabule, pořád skoro prázdná.", shot: close-up, loc: l_zasedacka_krabice, caption: "Nápověda: Taky se zeptal, co dál. Přinesl k tomu ale dvě možnosti a řekl, kterou by vybral sám.", tags: [whiteboard with one box, three arrows, lots of white space, no letters]}
+
+  p5:
+    title: "Obraz pátý: Dvě otázky z komise"
+    location: l_zasedacka_sipky
+    cast: {vseved: ol1n_pohovor, zeptal: zeptal_pohovor_claude, predsedkyne: predsedkyne_pohovor_claude, architekt: architekt_pohovor_claude, personalistka: personalistka_pohovor_claude}
+    next: p6
+    script:
+      - {see: "Hraje Vševěd. Dvě otázky z komise.", shot: establishing, caption: "Hraje Vševěd", tags: [whiteboard crowded with arrows, steel table, glass walls, airlock door with a pressure gauge], gap: medium, animate: "laminar airflow from the ceiling, faint dust motes drifting down, static camera"}
+      - {see: "Architekt má před sebou jeho životopis.", shot: medium, who: architekt, tags: [holding a sheet of paper, sitting at a steel table, thoughtful expression]}
+      - {say: architekt, text: "V životopise máte práci napříč týmy. Kdo to používal a co se tím změnilo?", tags: [curious expression, looking at another]}
+      - {say: vseved, text: "Dva roky v architektonické skupině. MCP server, který vývojáři používali denně. Generátory klientů. Ze začátku to byl boj, nikdo to nechtěl a všichni ukazovali na chyby. Obcházel jsem týmy osobně, psal návody, tlačil to do Slacku.", tags: [enthusiastic, talking with hand gestures, looking up]}
+      - {see: "Mluví tři minuty. Nepadne jediné číslo.", shot: medium, who: vseved, tags: [talking at length, gesturing widely, from side, standing at a crowded whiteboard]}
+      - {say: predsedkyne, text: "A jak kontrolujete, co vám agent napíše?", tags: [serious expression, looking at another]}
+      - {say: vseved, text: "Diffy nečtu. Pull request beru jako checkpoint.", tags: [casual expression, shrugging]}
+      - {see: "Předsedkyně zvedne obočí. Nikdo se nedoptá.", shot: close-up, who: predsedkyne, tags: [raised eyebrow, skeptical expression, silent]}
+      - {see: "Ticho nad stolem.", shot: close-up, caption: "Nápověda: Obojí je pravda a obojí zůstalo viset ve vzduchu. Příběh bez čísla zní jako dojem. A „diffy nečtu“ bez druhé poloviny věty zní jako „nekontroluju“.", tags: [steel table with a closed notepad, a pen, glass wall behind]}
+      - {see: "Hraje Zeptal. Architekt má před sebou jeho životopis.", shot: medium, who: architekt, loc: l_zasedacka_krabice, caption: "Hraje Zeptal", tags: [holding a sheet of paper, sitting at a steel table, thoughtful expression], gap: medium}
+      - {say: architekt, text: "V životopise máte práci napříč týmy. Kdo to používal a co se tím změnilo?", loc: l_zasedacka_krabice, tags: [curious expression, looking at another]}
+      - {say: zeptal, text: "Dva příklady, krátce. Dashboardy pro integraci s velkým partnerem: příčina incidentu u partnera se dřív hledala týdny a někdy se nenašla vůbec, potom hodiny až dny. Generátory klientů z OpenAPI, ze kterých pak vznikl interní MCP server: přes pět týmů na třech kontinentech, nižší desítky služeb. Starší služby se většinou nepřidaly, nové ano.", loc: l_zasedacka_krabice, tags: [calm expression, counting on fingers, looking at another]}
+      - {say: predsedkyne, text: "A jak kontrolujete, co vám agent napíše?", loc: l_zasedacka_krabice, tags: [serious expression, looking at another]}
+      - {say: zeptal, text: "Na vlastních produktech schvaluju plán předem a chování ověřují testy a CI. Diffy tam nečtu. V týmu dělám review tak, jak ho dělá tým. Proto je v tom návrhu brána: změnu neschvaluje ten, kdo ji napsal.", loc: l_zasedacka_krabice, tags: [calm expression, pointing at a whiteboard, looking at another]}
+      - {see: "Předsedkyně si to zapíše.", shot: close-up, who: predsedkyne, loc: l_zasedacka_krabice, caption: "Nápověda: Stejná praxe, stejná fakta. Přibylo číslo před a po, kdo to převzal a druhá polovina věty.", tags: [taking notes on a notepad, slight nod, satisfied expression]}
+
+  p6:
+    title: "Obraz šestý: Konec"
+    location: l_zasedacka_sipky
+    cast: {vseved: ol1n_pohovor, zeptal: zeptal_pohovor_claude, predsedkyne: predsedkyne_pohovor_claude, architekt: architekt_pohovor_claude, personalistka: personalistka_pohovor_claude}
+    next: p7
+    script:
+      - {see: "Hraje Vševěd. Levá tabule je popsaná do posledního rohu. Dvanáct témat, desítky šipek, nic není podtržené.", shot: establishing, caption: "Hraje Vševěd", tags: [whiteboard covered edge to edge, arrows, boxes, dozens of arrows, nothing underlined, illegible marks, no letters], gap: medium}
+      - {say: predsedkyne, text: "Musíme končit.", shot: close-up, tags: [serious expression, closing a notepad]}
+      - {say: vseved, text: "Jasně. Dalo by se o tom bavit ještě hodinu! A poslední věc: komunikace v týmu musí být otevřená. Lidi se nesmí bát zeptat, když něco nejde.", tags: [enthusiastic, laughing, spreading arms]}
+      - {see: "Komise přikývne. Architekt se dívá na tabuli a hledá, kde začít číst.", shot: medium, who: architekt, tags: [squinting at a crowded whiteboard, confused expression, sitting at a steel table]}
+      - {say: personalistka, text: "Děkujeme, bylo to působivé. Upřímně si ale myslíme, že by vás to u nás asi nebavilo.", tags: [polite smile, closing a folder]}
+      - {see: "Desítky šipek, žádný začátek.", shot: wide, caption: "Nápověda: Mluvil o tom, že se lidé nesmí bát zeptat, a sám se jich na jejich Firmu nezeptal ani jednou. Komise udělala totéž co on u kódu: nevěřila tvrzení, dívala se na chování. A to „nebavilo by vás to u nás“ čtu z budky takhle: jejich svět ho dnes nezajímal, tak proč by ho zajímal od pondělí.", tags: [crowded whiteboard, empty steel table, glass walls]}
+      - {see: "Hraje Zeptal. Na pravé tabuli je jedna krabice, tři výstupy a pár slov. Většinu z nich řekla komise.", shot: close-up, loc: l_zasedacka_krabice, caption: "Hraje Zeptal", tags: [whiteboard with one box, three arrows, a few short marks, lots of white space, no letters], gap: medium}
+      - {say: predsedkyne, text: "Musíme končit.", loc: l_zasedacka_krabice, shot: close-up, tags: [serious expression, closing a notepad]}
+      - {say: zeptal, text: "Stihnu to: jedno doporučení a jedna otázka. Začněte bránou u jednoho týmu a jedné služby, váš agent zůstane, jak je. Za třicet dní budete vědět, kolik změn projde bez člověka, kolik jich brána vrátí a jestli se fronta před schválením zkrátila.", loc: l_zasedacka_krabice, tags: [calm expression, holding up one finger, looking at another]}
+      - {see: "Napíše na tabuli jeden řádek a podtrhne ho.", shot: close-up, loc: l_zasedacka_krabice, caption: "„1 tým, 1 služba, 30 dní“", tags: [hand underlining with a marker, whiteboard, one bold underline, no letters]}
+      - {say: zeptal, text: "A otázka: co z toho, co jsem dnes řekl, na vaši Firmu nesedí?", loc: l_zasedacka_krabice, tags: [attentive expression, open palm gesture, looking at another]}
+      - {say: architekt, text: "Rozpočet na změnu u nás nikdo neumí spočítat.", loc: l_zasedacka_krabice, tags: [thoughtful expression, hand on chin]}
+      - {say: zeptal, text: "To jsem nevěděl. Pak bych rozpočet první měsíc jen měřil a hlídat ho začal až potom. Díky, tohle bych bez vás neodhadl.", loc: l_zasedacka_krabice, tags: [slight smile, nodding, looking at another]}
+      - {see: "Jedna podtržená věta.", shot: close-up, loc: l_zasedacka_krabice, caption: "Nápověda: O otevřené komunikaci neřekl ani slovo. Čtyřicet minut ji předváděl.", tags: [whiteboard with one box, three arrows and one underlined line, lots of white space, no letters]}
+
+  p7:
+    title: "Obraz sedmý: Porada a vyhlášení"
+    location: l_zasedacka
+    cast: {vseved: ol1n_pohovor, zeptal: zeptal_pohovor_claude, predsedkyne: predsedkyne_pohovor_claude, architekt: architekt_pohovor_claude, personalistka: personalistka_pohovor_claude}
+    ending: good
+    script:
+      - {see: "Uchazeči odešli. Komise stojí před oběma tabulemi.", shot: establishing, tags: [two whiteboards side by side, left one crowded with arrows, right one with a single box, chairs pushed back, empty steel table], gap: medium, animate: "laminar airflow from the ceiling, faint dust motes drifting down, static camera"}
+      - {say: architekt, text: "Tenhle toho umí víc. Vlastní inferenční stack, broker, evaly. Byl jsem ohromený.", loc: l_zasedacka_sipky, pose: [upper body, standing, from front], tags: [impressed expression, pointing at a crowded whiteboard]}
+      - {say: predsedkyne, text: "Já taky. A co ví on o nás?", loc: l_zasedacka_sipky, pose: [upper body, standing, from front], tags: [arms crossed, serious expression, looking at a whiteboard]}
+      - {see: "Ticho.", shot: wide, loc: l_zasedacka_sipky, tags: [crowded whiteboard, silent room, glass walls]}
+      - {say: personalistka, text: "Tady jsou naše slova. „Fronta před schválením.“ „Kdo schválil.“ To jsem říkala já.", loc: l_zasedacka_krabice, pose: [upper body, standing, from front], tags: [pointing at a whiteboard, surprised smile]}
+      - {say: architekt, text: "A tady je můj agent. Nechal ho tam.", loc: l_zasedacka_krabice, pose: [upper body, standing, from front], tags: [quiet smile, pointing at a whiteboard, small box]}
+      - {say: predsedkyne, text: "S kým z nich chcete v pondělí ráno řešit incident?", pose: [upper body, standing, from front], shot: close-up, tags: [serious expression, looking at another]}
+      - {see: "Všichni tři se podívají na pravou tabuli.", shot: close-up, loc: l_zasedacka_krabice, tags: [whiteboard with one box, three arrows and one underlined line, lots of white space, no letters]}
+      - {see: "Uchazeči se vrátí. Přetlakové dveře se otevřou.", shot: medium, tags: [airlock door sliding open, round pressure gauge, glass wall, bright light]}
+      - {say: predsedkyne, text: "Pane Vševěde, byli jsme z vás ohromeni. Do týmu vás ale nevezmeme. Vítězem dnešního kola je pan Zeptal.", pose: [upper body, standing, from front], tags: [composed expression, looking at another]}
+      - {say: vseved, text: "Mocenská hra. Ten architekt je žába na prameni.", shot: close-up, tags: [aside, looking at viewer, bitter smile]}
+      - {see: "Dveře se za uchazeči zavřou.", shot: close-up, caption: "Nápověda: Možná. Z budky mu do hlavy nevidím. Vím jen, že Zeptal potkal stejnou žábu u stejného pramene. Zeptal se jí, jakou má vodu, a ona mu ji sama nabrala.", tags: [closed airlock door, round pressure gauge needle settling]}
+      - {see: "Epilog. Zasedačka je prázdná.", shot: establishing, loc: l_zasedacka_prazdna, caption: "Epilog", tags: [empty meeting room, two whiteboards, chairs pushed back, dimmed light], gap: medium}
+      - {see: "Vševěd stojí před svou tabulí a dlouho se dívá na dvanáct témat.", shot: medium, who: vseved, loc: l_zasedacka_prazdna, tags: [standing at a crowded whiteboard, from side, long stare, quiet expression]}
+      - {see: "Pak vezme houbu a smaže je.", shot: close-up, loc: l_zasedacka_prazdna, tags: [gloved hand wiping a whiteboard, eraser, smeared marker, clean white streaks], animate: "the eraser sweeping across the whiteboard, marks vanishing, static camera"}
+      - {see: "Nahoru napíše tři řádky.", shot: close-up, loc: l_zasedacka_prazdna, caption: "Co už máte postavené? Co z toho chcete zachovat? Kde vás to nejvíc bolí?", tags: [clean whiteboard, three short lines at the top, a hand holding a marker, no letters]}
+      - {see: "Odstoupí. Zápisník s dvanácti tématy si strčí do kapsy. Nevyhodí ho.", shot: medium, who: vseved, loc: l_zasedacka_prazdna, tags: [putting a notebook into a pocket, stepping back, calm expression, from front]}
+      - {see: "Tabule se třemi řádky.", shot: wide, loc: l_zasedacka_prazdna, caption: "Nápověda: Všechno, co umí, má dál v kapse. Od Zeptala ho nedělí nic, co by se musel roky učit: pět minut otázek na začátku, tři témata místo dvanácti a jedna podtržená věta na konci.", tags: [clean whiteboard, three short lines, empty room, dimmed light]}
+      - {see: "Tma.", shot: wide, loc: l_zasedacka_prazdna, tags: [dark empty room, lights off, faint teal glow, pressure gauge], gap: large}
+      - {see: "Co si z jeviště odnést.", shot: wide, loc: l_zasedacka_prazdna, caption: "Oba uchazeči věděli v každém obraze totéž. Rozhodlo, co udělali s tím, co komise řekla.", tags: [two whiteboards side by side, dim light, empty room]}
+      - {see: "Věty na příště, první polovina.", shot: close-up, loc: l_zasedacka_prazdna, caption: "„Co už máte postavené, co chcete zachovat a kde to bolí?“ „Mám toho víc, dnes vám pomůžou tyhle tři věci.“ „Co přesně je tam těžší?“", tags: [a clean whiteboard, a marker on the ledge, dim light]}
+      - {see: "Věty na příště, druhá polovina.", shot: close-up, loc: l_zasedacka_prazdna, caption: "„Mám A nebo B, volil bych B. Souhlasíte?“ „Dřív týdny, potom hodiny až dny.“ „Co z toho na vaši firmu nesedí?“", tags: [closed notebook, steel table, dim light]}

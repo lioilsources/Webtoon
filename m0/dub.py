@@ -22,6 +22,8 @@ import rules
 from common import OUT
 
 D = rules.load("shorts")["dub"]
+# The audio service on SPARK (AiStack); its LAN address stays out of the public repo.
+D["url"] = os.environ.get("WEBTOON_AUDIO", "").rstrip("/")
 SR = 48000
 CACHE = OUT / "shorts" / "_tts"
 
@@ -43,6 +45,8 @@ def spoken(text):
 
 
 def _post(path, body):
+    if not D["url"]:
+        raise SystemExit("WEBTOON_AUDIO is not set: the audio service URL (backend/.env.example)")
     req = urllib.request.Request(D["url"] + path, data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
     try:
         return json.load(urllib.request.urlopen(req, timeout=300))

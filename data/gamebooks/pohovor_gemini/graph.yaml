@@ -1,0 +1,117 @@
+# Gamebook — Dvě továrny na sny. Verze „Gemini“ z balíku Pohovor: stejné zadání (pohovor na AI architekta pro
+# regulovanou tradingovou firmu), divadelní scénář napsal model Gemini (data/scripts/pohovor/gemini.md).
+# Tři jednání, lineární, bez voleb. Repliky jsou doslova ze scénáře; dvě dlouhé (Karlův analytik, verdikt
+# Compliance/Product) jsou rozdělené do dvou po sobě jdoucích replik, slovo od slova.
+#
+# Postavy: Olin = neúspěšný kandidát pod svým jménem (ol1n_pohovor, v celém balíku stejný vzhled: krátké blond vlasy,
+# plnovous, brýle s tenkou obroučkou, vypadá pod 40). Karel = úspěšný kandidát, tmavé vlasy, oholený, bez brýlí.
+# Komise jsou dva lidé: AI Architekt (oholená hlava, prošedivělá bradka) a Compliance/Product (černý mikádo).
+# Nikdy dvě postavy v jednom obraze: „oba kandidáti stojí vedle sebe“ je dvojice panelů.
+#
+# Prostředí (přebíjí scénu hry): seminární místnost na Stanfordu jako sítotisk Andyho Warhola — červené cihlové
+# arkády a palmy za oknem, kalifornské slunce, velký whiteboard, stůl s notebooky, blikající světlo nahrávání.
+# Olinův běh: l_stanford_olin (ostré horké světlo, růžová a žlutá, hektické). Karlův běh: l_stanford_karel (klidná
+# tyrkysová). Verdikt: l_stanford_verdikt (růžová a tyrkysová vedle sebe). Whiteboard a obrazovky bez čitelného
+# textu; „nahrávání přes Claude“ je jen červené světýlko.
+#
+# Kreslí se z `script` (m0/gamebook.py draft): `say` = replika ve vlastním panelu mluvčího, `see` = scénická poznámka
+# jako obraz, `caption` = titulek (vypravěč), nikdy kreslený text.
+
+schema: 1
+id: pohovor_gemini
+title: "Dvě továrny na sny (Gemini)"
+title_i18n: {en: "Two Dream Factories (Gemini)", de: "Zwei Traumfabriken (Gemini)", fr: "Deux usines à rêves (Gemini)", it: "Due fabbriche di sogni (Gemini)", ja: "二つの夢工場（Gemini）", ko: "두 개의 꿈 공장 (Gemini)", pl: "Dwie fabryki snów (Gemini)", pt-BR: "Duas fábricas de sonhos (Gemini)", ru: "Две фабрики грёз (Gemini)", uk: "Дві фабрики мрій (Gemini)", vi: "Hai nhà máy giấc mơ (Gemini)"}
+world: w_pohovor_gemini
+audience: adult
+language: cs
+style_id: pohovor_warhol
+profile: drama
+product_id: pack_pohovor_1
+start: p0
+
+premise: >
+  Pohovor na Stanfordu: dva kandidáti mají navrhnout AI továrnu pro regulovanou tradingovou firmu. Olin jede svou
+  vlastní show, Karel se ptá komise, co ji pálí. Komise hlídá čas, audit a lidi napříč firmou.
+
+characters: [ol1n_pohovor, karel_pohovor_gemini, architekt_pohovor_gemini, compliance_pohovor_gemini]
+
+locations:
+  - {id: l_stanford, name: Seminární místnost na Stanfordu, description: "palmy a cihlové arkády za oknem, whiteboard, notebooky"}
+  - {id: l_stanford_olin, name: Seminárka – Olinův běh, description: "ostré horké světlo, růžová a žlutá"}
+  - {id: l_stanford_karel, name: Seminárka – Karlův běh, description: "klidné tyrkysové světlo"}
+  - {id: l_stanford_verdikt, name: Seminárka – verdikt, description: "odpolední slunce, růžová vedle tyrkysové"}
+
+draft:
+  speakers: {Olin: olin, Karel: karel, AI Architekt: arch, Compliance/Product: comp}
+  faces:
+    olin: [[confident grin, gesturing broadly], [excited expression, talking fast], [impatient expression, waving a marker]]
+    karel: [[calm expression, looking at another], [slight smile, open palm gesture], [attentive expression, head tilted]]
+    arch: [[neutral expression, arms crossed], [raised eyebrow, looking at another], [serious expression, glancing at a watch]]
+    comp: [[polite smile, holding a pen], [serious expression, looking at another], [skeptical expression, notes on the table]]
+  speaking: {olin: [upper body, standing, from front], karel: [upper body, standing, from front], default: [upper body, sitting at a table, from front]}
+
+nodes:
+  p0:
+    title: "Jednání I: Rámec a zadání"
+    location: l_stanford_olin
+    cast: {olin: ol1n_pohovor, karel: karel_pohovor_gemini, arch: architekt_pohovor_gemini, comp: compliance_pohovor_gemini}
+    next: p1
+    script:
+      - {see: "Seminární místnost na Stanfordu. Za oknem palmy a červené cihly, kalifornské slunce. Velký whiteboard, stůl s notebooky, na stole bliká nahrávání.", shot: establishing, loc: l_stanford, tags: [empty seminar room, palm trees in the window, big blank whiteboard, laptops on a long table, blinking red recording light, no humans], gap: medium, animate: "red recording light blinking, palm leaves swaying outside, sunlight flickering"}
+      - {caption: "Olinův běh.", see: "Světlo ostré a horké, růžová a žlutá.", shot: wide, tags: [harsh hot pink light, acid yellow glare, whiteboard full of arrows, scattered markers, no humans]}
+      - {see: "Olin stojí u whiteboardu, kreslí hustý diagram vlastních agentů a továrny.", shot: medium, who: olin, tags: [standing at a whiteboard, drawing with a marker, dense diagram of boxes and arrows, intense focus, from side]}
+      - {say: olin, text: "Takže já to vidím jednoduše – AI adopce je obrovský téma, nedá se to zúžit na jednu krabičku.", tags: [confident grin, pointing at the whiteboard, holding a marker]}
+      - {say: olin, text: "Tady mám svoji továrnu, funguje mi lokálně, stavím na tom celé věci a mám to promyšlené do šroubku.", tags: [proud expression, tapping the whiteboard, marker in hand]}
+      - {say: arch, text: "Zajímavý. Ale připomeňme si kontext – regulovaný trading, reálné peníze, auditní stopa. Jak tohle sedí na to, co teď řeší naše týmy?", tags: [raised eyebrow, fingers steepled, laptop open]}
+      - {say: olin, text: "No já to beru jako svojí prezentaci a cross-team pozici, tak ukazuju, jak to má vypadat správně.", tags: [shrugging, self-assured smile, marker in hand]}
+      - {say: olin, text: "Vlastně ani nevidím důvod se vracet k tomu, co už je, když chceme postavit továrnu.", tags: [dismissive hand wave, looking at the whiteboard]}
+      - {see: "Komise si mlčky něco poznamená. Nahrávání bliká.", shot: close-up, tags: [hand writing in a notebook, blinking red recording light, laptop edge, pen]}
+      - {see: "Světlo na chvíli zhasne.", shot: wide, loc: l_stanford, tags: [dark room, lights off, faint window glow, silhouettes of palm trees, no humans], gap: large}
+      - {caption: "Karlův běh.", see: "Klidné tyrkysové světlo. Střídá Karel.", shot: wide, loc: l_stanford_karel, tags: [calm turquoise light, tidy whiteboard with two columns, orderly table, soft shadows, no humans]}
+      - {say: karel, loc: l_stanford_karel, text: "Díky. Než půjdu do detailu, chci si ověřit jednu věc: zadání mluví o tom, že jsem měsíc poslouchal lidi od tradingu přes compliance až po ops.", tags: [calm expression, looking at another, hands relaxed]}
+      - {say: karel, loc: l_stanford_karel, text: "Chci navrhnout továrnu, která jim pomůže, aniž by rozbila order handling nebo audit. Souhlasí tenhle fokus?", tags: [attentive expression, open palm gesture, head tilted]}
+      - {say: comp, loc: l_stanford_karel, text: "Přesně tak. Nejvíc nás pálí důvěra seniorů a bezpečnost změn.", tags: [nodding, serious expression, pen in hand]}
+      - {say: karel, loc: l_stanford_karel, text: "Super, tak ukážu jen dva pilíře do hloubky – bezpečné hranice a adopci – a zbytek nechám na diskuzi.", tags: [slight smile, raising two fingers, standing at a tidy whiteboard]}
+      - {see: "Karel nakreslí na tabuli dva sloupce, nic víc.", shot: close-up, loc: l_stanford_karel, tags: [hand drawing two clean columns, blue marker, tidy whiteboard, calm light]}
+
+  p1:
+    title: "Jednání II: Čas, poslech a „ne-engineering“"
+    location: l_stanford_olin
+    cast: {olin: ol1n_pohovor, karel: karel_pohovor_gemini, arch: architekt_pohovor_gemini, comp: compliance_pohovor_gemini}
+    next: p2
+    script:
+      - {caption: "Olinův běh.", see: "Zpět Olin. Ostré světlo, whiteboard přeplněný.", shot: establishing, tags: [harsh hot pink light, acid yellow glare, overcrowded whiteboard, markers everywhere, no humans], gap: medium}
+      - {see: "Olin mluví rychle, ruka lítá po fixách.", shot: medium, who: olin, tags: [grabbing markers, fast hand motion, motion lines, excited expression, standing at a whiteboard]}
+      - {say: olin, text: "A pak je tu governance, sandboxing, multi-agent handoff, evaly, UI, pricing a ještě…", tags: [talking fast, counting on fingers, wide eyes]}
+      - {say: arch, text: "Oline, máme málo času, zkusme to stočit k pointě.", tags: [glancing at a watch, serious expression, raised hand]}
+      - {say: olin, text: "Jo, jasně, už to mám. Co dál?", tags: [quick nod, finishing a line with a marker, hurried]}
+      - {say: olin, text: "Mně pořád uniká point, proč to brzdíme – žádný časový rozvrh nikde nevisel, klidně bychom se o tom mohli bavit další hodinu.", tags: [frowning, spreading arms, impatient expression]}
+      - {say: comp, text: "A co týmy mimo engineering? Legal, HR, analytici, co si něco naklikají o víkendu?", tags: [skeptical expression, leaning forward, pen in hand]}
+      - {say: olin, text: "Hele, já mám svýho servisáka, ten teď vajbí sám a jede to skvěle.", tags: [cocky grin, thumbs up, relaxed shoulders]}
+      - {say: olin, text: "Nepotřebuju na to složitý procesy, lidi se musí hlavně nebát zeptat, když něco nejde.", tags: [shrugging, casual hand gesture, confident expression]}
+      - {see: "Komise si vymění pohled.", shot: close-up, who: arch, tags: [side glance, raised eyebrow, silent, sitting at a table]}
+      - {see: "Nahrávání tiše běží.", shot: close-up, tags: [blinking red recording light, laptop edge, quiet table, no humans], gap: large, animate: "red recording light blinking slowly, static camera"}
+      - {caption: "Karlův běh.", see: "Klidné tyrkysové světlo. Karel stojí u tabule, jednu ruku má volnou, občas se otočí ke komisi.", shot: medium, who: karel, loc: l_stanford_karel, tags: [standing at a tidy whiteboard, one hand free, turning towards the table, calm turquoise light]}
+      - {say: karel, loc: l_stanford_karel, text: "Vidím, že se blížíme k půlce. Zastavím se tady – dává vám v tuhle chvíli větší smysl ukázat guardraily pro analytika z provozu, nebo review proces pro seniora na tradingu?", tags: [attentive expression, open palm gesture, looking at another]}
+      - {say: arch, loc: l_stanford_karel, text: "Ukaž ten ops analytik a guardraily. To je teď horké.", tags: [slight nod, pointing with a pen, interested expression]}
+      - {say: karel, loc: l_stanford_karel, text: "Dobře. Analytik nechce být inženýr, chce rychle a bezpečně vyřešit svůj problém. Dám mu šablonu a sandbox bez přístupu k produkčním tajemstvím, ale s jasným vlastníkem a schválením.", tags: [calm expression, drawing a box on the whiteboard, marker in hand]}
+      - {say: karel, loc: l_stanford_karel, text: "Když to přesáhne mantinely, pipeline se zastaví.", tags: [serious expression, flat hand stop gesture]}
+      - {say: karel, loc: l_stanford_karel, text: "A souhlasím s tím, co zaznělo – otevřená komunikace je klíč, ale v regulovaném prostředí ji musí jistit jasná pravidla a čitelný audit.", tags: [slight smile, looking at another, hands relaxed]}
+      - {see: "Compliance/Product si spokojeně udělá poznámku.", shot: close-up, who: comp, loc: l_stanford_karel, tags: [small approving smile, writing a note, sitting at a table]}
+
+  p2:
+    title: "Jednání III: Verdikt"
+    location: l_stanford_verdikt
+    cast: {olin: ol1n_pohovor, karel: karel_pohovor_gemini, arch: architekt_pohovor_gemini, comp: compliance_pohovor_gemini}
+    ending: good
+    script:
+      - {see: "Odpolední slunce. Komise má před sebou poznámky.", shot: establishing, tags: [long table with notes and papers, closed laptops, afternoon sun through palm trees, no humans], gap: medium, animate: "palm shadows drifting slowly across the table, static camera"}
+      - {see: "Oba kandidáti stojí vedle sebe. Olin.", shot: medium, who: olin, tags: [standing, hands in pockets, restless expression, hot pink light on one side]}
+      - {see: "A Karel.", shot: medium, who: karel, tags: [standing, hands folded, calm expression, turquoise light on one side]}
+      - {say: arch, text: "Oba jste ukázali technický přehled a energii. Jenže u tohohle pohovoru nešlo jen o to postavit chytrý systém o samotě.", tags: [serious expression, hands on papers, looking at another]}
+      - {say: comp, text: "Oline, byl jsi místy fakt dobrý – spousta nápadů, tah na branku. Jenže jsi jel hlavně svůj vlastní pořad, neptal ses, co reálně řešíme, a působilo to, že neposloucháš.", tags: [frank expression, looking at another, pen in hand]}
+      - {say: comp, text: "Navíc otevřeně řekněme: v regulovaném prostředí s tolika vazbami by tě to asi po čase dost nebavilo.", tags: [sympathetic expression, slight shrug]}
+      - {see: "Olin to přijme bez slova.", shot: close-up, who: olin, tags: [tight smile, looking down, glasses glinting]}
+      - {say: karel, text: "Já to chápu. Já jsem se snažil napojit na vaše konkrétní bolesti, hlídat čas pro diskuzi a přiznat, kde musí zůstat lidská odpovědnost.", tags: [calm expression, modest nod, hands folded]}
+      - {say: arch, text: "A právě proto dneska vyhrává Karel. Ne proto, že by měl všechny odpovědi na světě, ale protože stavěl pro naše lidi a náš kontext, ne jen pro sebe.", tags: [faint smile, decisive expression, closing a folder]}
+      - {see: "Opona.", shot: wide, loc: l_stanford, tags: [empty seminar room, whiteboard wiped clean, sunset light, palm trees in the window, no humans], gap: large}
