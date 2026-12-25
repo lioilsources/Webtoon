@@ -1,6 +1,6 @@
 """Instrumental music library for shorts.py, rendered by AiStack's audio service (ACE-Step, container audio-music).
 
-    python3 m0/music.py [--only lofi_1]          # WEBTOON_AUDIO overrides the Spark LAN endpoint
+    WEBTOON_AUDIO=<audio service URL> python3 m0/music.py [--only lofi_1]
     → data/music/<name>.mp3, one per MOODS entry; existing tracks are skipped
 
 On demand: runs whenever AiStack reports the model available; one job at a time,
@@ -17,7 +17,7 @@ import urllib.request
 import rules
 from common import DATA, http
 
-AUDIO_URL = os.environ.get("WEBTOON_AUDIO", "http://192.168.88.66:8093")
+AUDIO_URL = os.environ.get("WEBTOON_AUDIO", "").rstrip("/")  # the AiStack audio service (backend/.env.example)
 LIB = DATA / "music"
 # Length, model and the moods: rules/base/music.yaml.
 R = rules.load("music")
@@ -26,6 +26,8 @@ MOODS = dict(R["moods"])
 
 
 def render(name, prompt, seed):
+    if not AUDIO_URL:
+        raise SystemExit("WEBTOON_AUDIO is not set: the audio service URL (backend/.env.example)")
     job = json.loads(http("POST", f"{AUDIO_URL}/v1/audio/music", {
         "prompt": prompt + R["prompt_suffix"], "duration_s": LENGTH, "seed": seed,
         "instrumental": True, "loop": False, "format": "mp3", "variations": 1}))
