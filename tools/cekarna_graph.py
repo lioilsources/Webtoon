@@ -1,8 +1,10 @@
-"""data/scripts/cekarna/olin.md → data/gamebooks/cekarna/graph.yaml (nodes p1–p8, one per obraz).
+"""data/scripts/cekarna/olin.md → four gamebooks with the same play and title, one per style (VARIANTS):
+data/gamebooks/cekarna_<v>/graph.yaml (nodes p1–p8, one per obraz) and its world data/stories/cekarna_<v>/world.json
+(from data/scripts/cekarna/world.json, only id and style differ).
 
-    python3 tools/cekarna_graph.py          # graph.yaml; then m0/gamebook.py draft (which drops bubbles[].i18n)
-    python3 tools/cekarna_graph.py i18n     # translations from data/gamebooks/cekarna/i18n/<lang>.json into the
-                                            # storyboards, node titles and world (lists aligned with cs.json, by text)
+    python3 tools/cekarna_graph.py          # graphs and worlds; then m0/gamebook.py draft for each graph
+    python3 tools/cekarna_graph.py i18n     # translations from data/scripts/cekarna/i18n/<lang>.json into every
+                                            # storyboard, node title, title and world (lists aligned with cs.json)
 
 Lines word for word (`say`), stage directions as pictures (`see`, tags below). Rerun after editing the play or the
 direction table; the header of graph.yaml is in HEADER.
@@ -14,7 +16,15 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "data/scripts/cekarna/olin.md"
-OUT = ROOT / "data/gamebooks/cekarna/graph.yaml"
+BASE_WORLD = ROOT / "data/scripts/cekarna/world.json"
+I18N = ROOT / "data/scripts/cekarna/i18n"
+# Olin 2026-12-25: real, ink and colour, sketch, watercolour, ink (style test on L40S, „9 4 1 2“ + „3 tuš“).
+VARIANTS = {"real": "cekarna_real", "tusbarvy": "cekarna_tus_barvy", "skica": "cekarna_skica", "vodovky": "cekarna_vodovky",
+            "tus": "cekarna_tus"}
+
+
+def out(v):
+    return ROOT / f"data/gamebooks/cekarna_{v}/graph.yaml"
 
 SPEAKERS = {"PRVNÍ": "prvni", "DRUHÁ": "druha", "NEVĚSTKA": "nevestka", "KOŘENÁŘKA": "korenarka", "MUŽ": "muz",
             "ŠOFÉR": "sofer", "KRŠNA": "krsna", "MOJŽÍŠ": "mojzis", "ŽIŽKA": "zizka", "PUTIN": "putin", "ANDĚL": "andel"}
@@ -88,7 +98,7 @@ HEADER = """# Gamebook — Jsme v cíli? Absurdní aktovka o šesti bytostech, k
 # Prostředí: čekárna jako jeviště (stůl se zvadlou růží, miskou s hlínou a volantem), v p6–p7 šero, s Kršnou teplé
 # světlo; p8 nákupní centrum. V panelu nejvýš jedna postava; skupinové poznámky („Všichni zmlknou“) kreslí stůl.
 # Kreslí se ze `script` (m0/gamebook.py draft): `say` = replika doslova, `see` = scénická poznámka jako obraz,
-# `caption` jen u zvuků a tmy. Styl: zvolí se po testu na L40S (kandidáti cekarna_* v data/styles.json).
+# `caption` jen u zvuků a tmy. Styly: po testu na L40S (2026-12-25) čtyři varianty, viz VARIANTS v nástroji.
 """
 
 
@@ -154,10 +164,25 @@ def main():
         used = sorted({e.get("say") or e.get("who") for e in script} - {None})
         nodes[nid] = {"title": f"Obraz {ORD[i]}: {TITLES[i]}", "location": LOC0[i], "cast": {k: CAST[k] for k in used},
                       **({"next": f"p{i + 2}"} if i < 7 else {"ending": "good"}), "script": script}
-    head = yaml.safe_load(OUT.read_text().split("\nnodes:", 1)[0]) if OUT.exists() else None
+    import json
+    base = json.loads(BASE_WORLD.read_text())
+    for v, style in VARIANTS.items():
+        w_path = ROOT / f"data/stories/cekarna_{v}/world.json"
+        w_path.parent.mkdir(parents=True, exist_ok=True)
+        old = json.loads(w_path.read_text()) if w_path.exists() else {}
+        w = {**base, "id": f"w_cekarna_{v}", "style_id": style,
+             "title_i18n": old.get("title_i18n", {}), "synopsis_i18n": old.get("synopsis_i18n", {})}
+        w_path.write_text(json.dumps(w, ensure_ascii=False, indent=1))
+        write_graph(v, style, nodes)
+
+
+def write_graph(v, style, nodes):
+    o = out(v)
+    o.parent.mkdir(parents=True, exist_ok=True)
+    head = yaml.safe_load(o.read_text().split("\nnodes:", 1)[0]) if o.exists() else None
     g = head or {
-        "schema": 1, "id": "cekarna", "title": "Jsme v cíli?", "title_i18n": {}, "world": "w_cekarna", "audience": "adult",
-        "language": "cs", "style_id": "cekarna_olej", "profile": "drama", "product_id": "pack_cekarna_1", "start": "p1",
+        "schema": 1, "id": f"cekarna_{v}", "title": "Jsme v cíli?", "title_i18n": {}, "world": f"w_cekarna_{v}", "audience": "adult",
+        "language": "cs", "style_id": style, "profile": "drama", "product_id": "pack_cekarna_1", "start": "p1",
         "premise": "Šest bytostí v čekárně, které už nemají kam jít, a nic nechtějí. Přijde Kršna a neřekne jim nic. "
                    "V nákupním centru 21. století dá Anděl Putinovi pírko, za které nemusí nic dát.",
         "characters": list(CAST.values()),
@@ -187,13 +212,14 @@ def main():
         },
     }
     body = yaml.safe_dump({"nodes": nodes}, allow_unicode=True, sort_keys=False, width=200)
-    OUT.write_text(HEADER + "\n" + yaml.safe_dump(g, allow_unicode=True, sort_keys=False, width=200) + "\n" + body)
-    print(OUT, {k: len(v["script"]) for k, v in nodes.items()})
+    o.write_text(HEADER + f"# Varianta: {v} (styl {style}); stejná hra a název jako ostatní cekarna_*.\n\n"
+                 + yaml.safe_dump(g, allow_unicode=True, sort_keys=False, width=200) + "\n" + body)
+    print(o, {k: len(n["script"]) for k, n in nodes.items()})
 
 
 def i18n():
     import json
-    d = OUT.parent / "i18n"
+    d = I18N
     cs = json.loads((d / "cs.json").read_text())
     tr = {}
     for f in sorted(d.glob("*.json")):
@@ -206,7 +232,7 @@ def i18n():
             tr.setdefault(src, {})[f.stem] = dst
     langs = sorted({lang for v in tr.values() for lang in v})
     missing = 0
-    for sb_path in sorted(ROOT.glob("data/stories/gb_cekarna_p*/storyboard.json")):
+    for sb_path in sorted(ROOT.glob("data/stories/gb_cekarna_*_p*/storyboard.json")):
         sb = json.loads(sb_path.read_text())
         sb = {"title": sb["title"], "title_i18n": tr.get(sb["title"], {}), **{k: v for k, v in sb.items() if k not in ("title", "title_i18n")}}
         for p in sb["panels"]:
@@ -216,16 +242,17 @@ def i18n():
                 else:
                     missing += 1
         sb_path.write_text(json.dumps(sb, ensure_ascii=False, indent=2) + "\n")
-    text = OUT.read_text()
-    g = yaml.safe_load(text)
-    g["title_i18n"] = tr.get(g["title"], {})
-    head, _ = text.split("\nschema:", 1)
-    OUT.write_text(head + "\n" + yaml.safe_dump(g, allow_unicode=True, sort_keys=False, width=200))
-    w_path = ROOT / "data/stories/cekarna/world.json"
-    w = json.loads(w_path.read_text())
-    w["title_i18n"] = tr.get(w["title"], {})
-    w["synopsis_i18n"] = tr.get(w["synopsis"], {})
-    w_path.write_text(json.dumps(w, ensure_ascii=False, indent=1))
+    for v in VARIANTS:
+        text = out(v).read_text()
+        g = yaml.safe_load(text)
+        g["title_i18n"] = tr.get(g["title"], {})
+        head, _ = text.split("\nschema:", 1)
+        out(v).write_text(head + "\n" + yaml.safe_dump(g, allow_unicode=True, sort_keys=False, width=200))
+        w_path = ROOT / f"data/stories/cekarna_{v}/world.json"
+        w = json.loads(w_path.read_text())
+        w["title_i18n"] = tr.get(w["title"], {})
+        w["synopsis_i18n"] = tr.get(w["synopsis"], {})
+        w_path.write_text(json.dumps(w, ensure_ascii=False, indent=1))
     print(f"i18n: {len(langs)} languages {langs}, {missing} bubbles without a translation")
 
 
