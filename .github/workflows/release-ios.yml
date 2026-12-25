@@ -134,7 +134,7 @@ jobs:
 
       - name: Build Flutter iOS (no codesign)
         working-directory: app
-        run: flutter build ios --release --no-codesign --dart-define=WEBTOON_API=$WEBTOON_API
+        run: flutter build ios --release --no-codesign --dart-define=WEBTOON_API=$WEBTOON_API --dart-define=RC_IOS_KEY=${{ secrets.RC_IOS_KEY }} --dart-define=PASS_KEYCHAIN_GROUP=${{ secrets.IOS_TEAM_ID }}.com.ol1n.pass --dart-define=TELEMETRY_KEY=${{ secrets.TELEMETRY_KEY }} --dart-define=TELEMETRY_HOST=${{ secrets.TELEMETRY_HOST }}
 
       - name: Archive with manual signing
         env:
