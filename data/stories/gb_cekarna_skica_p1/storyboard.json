@@ -1,0 +1,1231 @@
+{
+  "title": "Obraz první: Čekárna",
+  "title_i18n": {
+    "de": "Erstes Bild: Das Wartezimmer",
+    "en": "Scene One: The Waiting Room",
+    "fr": "Premier tableau : La salle d’attente",
+    "it": "Quadro primo: La sala d'attesa",
+    "ja": "第一場：待合室",
+    "ko": "제1장: 대기실",
+    "pl": "Obraz pierwszy: Poczekalnia",
+    "pt-BR": "Primeiro quadro: A sala de espera",
+    "ru": "Картина первая: Зал ожидания",
+    "uk": "Картина перша: Почекальня",
+    "vi": "Cảnh một: Phòng chờ"
+  },
+  "panels": [
+    {
+      "shot": "establishing",
+      "location_id": "l_cekarna",
+      "characters": [],
+      "visual_tags": [
+        "small table",
+        "wilted rose",
+        "bowl of soil",
+        "steering wheel",
+        "row of plastic chairs",
+        "no humans",
+        "no humans"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "",
+          "text": "Prostor připomíná čekárnu. Uprostřed stojí stůl, na němž leží zvadlá růže, miska s hlínou a volant. Nikdo neví, odkud se vzaly.",
+          "kind": "narration",
+          "i18n": {
+            "de": "Der Raum erinnert an ein Wartezimmer. In der Mitte steht ein Tisch, darauf eine welke Rose, eine Schale Erde und ein Lenkrad. Niemand weiß, woher sie kommen.",
+            "en": "The space resembles a waiting room. In the middle stands a table with a wilted rose, a bowl of soil and a steering wheel on it. Nobody knows where they came from.",
+            "fr": "L’espace évoque une salle d’attente. Au milieu, une table, et sur la table une rose fanée, un bol de terre et un volant. Personne ne sait d’où ils viennent.",
+            "it": "Lo spazio ricorda una sala d'attesa. Al centro c'è un tavolo su cui giacciono una rosa appassita, una ciotola di terra e un volante. Nessuno sa da dove vengano.",
+            "ja": "待合室のような空間。中央にテーブルがあり、しおれたバラ、土の入った鉢、ハンドルが置かれている。それらがどこから来たのか、誰も知らない。",
+            "ko": "대기실 같은 공간. 한가운데 탁자가 있고, 그 위에 시든 장미, 흙 담긴 그릇, 운전대가 놓여 있다. 그것들이 어디서 왔는지 아무도 모른다.",
+            "pl": "Przestrzeń przypomina poczekalnię. Pośrodku stoi stół, na którym leżą zwiędła róża, miska z ziemią i kierownica. Nikt nie wie, skąd się wzięły.",
+            "pt-BR": "O espaço lembra uma sala de espera. No centro há uma mesa, sobre a qual estão uma rosa murcha, uma tigela de terra e um volante. Ninguém sabe de onde vieram.",
+            "ru": "Пространство напоминает зал ожидания. Посередине стоит стол, на нём лежат увядшая роза, миска с землёй и руль. Никто не знает, откуда они взялись.",
+            "uk": "Простір нагадує почекальню. Посередині стоїть стіл, на ньому лежать зів'яла троянда, миска із землею і кермо. Ніхто не знає, звідки вони взялися.",
+            "vi": "Không gian giống một phòng chờ. Ở giữa có chiếc bàn, trên đó đặt một bông hồng héo, một bát đất và một tay lái. Không ai biết chúng từ đâu ra."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "medium",
+      "animate": true,
+      "motion": "fluorescent tube light flickering faintly, static camera"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "prvni_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "tired expression",
+        "half-closed eyes"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "prvni_cekarna",
+          "text": "Jsme v cíli?",
+          "kind": "speech",
+          "i18n": {
+            "de": "Sind wir am Ziel?",
+            "en": "Are we there yet?",
+            "fr": "On est arrivés ?",
+            "it": "Siamo alla meta?",
+            "ja": "ここが目的地？",
+            "ko": "목적지에 왔어?",
+            "pl": "Jesteśmy u celu?",
+            "pt-BR": "Estamos no destino?",
+            "ru": "Мы у цели?",
+            "uk": "Ми вже біля мети?",
+            "vi": "Ta đã đến đích chưa?"
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "druha_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "thoughtful expression",
+        "looking down"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "druha_cekarna",
+          "text": "Možná.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Vielleicht.",
+            "en": "Maybe.",
+            "fr": "Peut-être.",
+            "it": "Forse.",
+            "ja": "たぶん。",
+            "ko": "아마도.",
+            "pl": "Może.",
+            "pt-BR": "Talvez.",
+            "ru": "Может быть.",
+            "uk": "Можливо.",
+            "vi": "Có lẽ."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "prvni_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "apathetic expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "prvni_cekarna",
+          "text": "Nechce se mi souložit.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Ich habe keine Lust zu kopulieren.",
+            "en": "I don’t feel like copulating.",
+            "fr": "Je n’ai pas envie de copuler.",
+            "it": "Non ho voglia di accoppiarmi.",
+            "ja": "交わる気にもならない。",
+            "ko": "성교하고 싶지 않아.",
+            "pl": "Nie chce mi się spółkować.",
+            "pt-BR": "Não tenho vontade de copular.",
+            "ru": "Мне не хочется совокупляться.",
+            "uk": "Мені не хочеться злягатися.",
+            "vi": "Tôi chẳng muốn giao hợp."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "druha_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "slight sad smile",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "druha_cekarna",
+          "text": "Mně se nechce bavit.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Ich habe keine Lust zu reden.",
+            "en": "I don’t feel like talking.",
+            "fr": "Moi, je n’ai pas envie de parler.",
+            "it": "Io non ho voglia di divertirmi.",
+            "ja": "楽しむ気にもならない。",
+            "ko": "나는 즐기고 싶지 않아.",
+            "pl": "A mnie nie chce się bawić.",
+            "pt-BR": "E eu não tenho vontade de me divertir.",
+            "ru": "А мне не хочется развлекаться.",
+            "uk": "А мені — розважатися.",
+            "vi": "Tôi chẳng muốn vui chơi."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "prvni_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "blank stare",
+        "looking up"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "prvni_cekarna",
+          "text": "Mohli bychom si zahrát.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Wir könnten spielen.",
+            "en": "We could play.",
+            "fr": "On pourrait jouer.",
+            "it": "Potremmo giocare.",
+            "ja": "何か遊ぼうか。",
+            "ko": "우리 뭐라도 하고 놀까.",
+            "pl": "Moglibyśmy w coś zagrać.",
+            "pt-BR": "A gente podia jogar.",
+            "ru": "Можно было бы сыграть.",
+            "uk": "Можна було б у щось пограти.",
+            "vi": "Mình có thể chơi một trò."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "druha_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "melancholic expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "druha_cekarna",
+          "text": "Na co?",
+          "kind": "speech",
+          "i18n": {
+            "de": "Was?",
+            "en": "At what?",
+            "fr": "À quoi ?",
+            "it": "A cosa?",
+            "ja": "何を？",
+            "ko": "뭘 하고?",
+            "pl": "W co?",
+            "pt-BR": "Jogar o quê?",
+            "ru": "Во что?",
+            "uk": "У що?",
+            "vi": "Trò gì?"
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "prvni_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "tired expression",
+        "half-closed eyes"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "prvni_cekarna",
+          "text": "Na život.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Leben.",
+            "en": "At life.",
+            "fr": "À la vie.",
+            "it": "Alla vita.",
+            "ja": "人生ごっこ。",
+            "ko": "인생 놀이.",
+            "pl": "W życie.",
+            "pt-BR": "A vida.",
+            "ru": "В жизнь.",
+            "uk": "У життя.",
+            "vi": "Trò đời."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "druha_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "thoughtful expression",
+        "looking down"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "druha_cekarna",
+          "text": "Ten už jsme hráli.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Das haben wir schon gespielt.",
+            "en": "We’ve played that one.",
+            "fr": "On y a déjà joué.",
+            "it": "Ci abbiamo già giocato.",
+            "ja": "それはもうやった。",
+            "ko": "그건 이미 했잖아.",
+            "pl": "W to już graliśmy.",
+            "pt-BR": "Essa a gente já jogou.",
+            "ru": "В неё мы уже играли.",
+            "uk": "У нього ми вже грали.",
+            "vi": "Trò đó chơi rồi."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "prvni_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "apathetic expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "prvni_cekarna",
+          "text": "Možná že cíl není meta.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Vielleicht ist das Ziel keine Ziellinie.",
+            "en": "Maybe the destination isn’t a finish line.",
+            "fr": "Peut-être que le but n’est pas une ligne d’arrivée.",
+            "it": "Forse la meta non è un traguardo.",
+            "ja": "たぶん目的地は、ゴールじゃない。",
+            "ko": "어쩌면 목적지는 결승선이 아닐지도.",
+            "pl": "Może cel to nie meta.",
+            "pt-BR": "Talvez o destino não seja a meta.",
+            "ru": "Может, цель — не финиш.",
+            "uk": "Може, мета — це не фініш.",
+            "vi": "Có lẽ đích không phải vạch đến."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "druha_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "slight sad smile",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "druha_cekarna",
+          "text": "Ale úděl.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Sondern Schicksal.",
+            "en": "But a fate.",
+            "fr": "Mais un destin.",
+            "it": "Ma una sorte.",
+            "ja": "宿命だ。",
+            "ko": "숙명이지.",
+            "pl": "Lecz los.",
+            "pt-BR": "Mas a sina.",
+            "ru": "А судьба.",
+            "uk": "А доля.",
+            "vi": "Mà là số phận."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "prvni_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "blank stare",
+        "looking up"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "prvni_cekarna",
+          "text": "V krvi stopa Kapuleta.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Im Blut ein Capulet-Mal.",
+            "en": "Capulet blood, and too late.",
+            "fr": "Du sang Capulet sur les mains.",
+            "it": "Nel sangue dei Capuleti, la morte.",
+            "ja": "血に残るキャピュレットの痕。",
+            "ko": "핏속엔 캐풀렛의 흔적.",
+            "pl": "We krwi ślad Kapuleta.",
+            "pt-BR": "No sangue, a marca Capuleta.",
+            "ru": "В крови — Капулетти вражда.",
+            "uk": "У крові слід Капулетті.",
+            "vi": "Trong máu vết nhà Capulet."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "druha_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "melancholic expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "druha_cekarna",
+          "text": "Romeo a Julie?",
+          "kind": "speech",
+          "i18n": {
+            "de": "Romeo und Julia?",
+            "en": "Romeo and Juliet?",
+            "fr": "Roméo et Juliette ?",
+            "it": "Romeo e Giulietta?",
+            "ja": "ロミオとジュリエット？",
+            "ko": "로미오와 줄리엣?",
+            "pl": "Romeo i Julia?",
+            "pt-BR": "Romeu e Julieta?",
+            "ru": "Ромео и Джульетта?",
+            "uk": "Ромео і Джульєтта?",
+            "vi": "Romeo và Juliet?"
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "prvni_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "tired expression",
+        "half-closed eyes"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "prvni_cekarna",
+          "text": "Dva lidé, kteří měli alespoň důvod zemřít.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Zwei Menschen, die wenigstens einen Grund hatten zu sterben.",
+            "en": "Two people who at least had a reason to die.",
+            "fr": "Deux êtres qui avaient au moins une raison de mourir.",
+            "it": "Due persone che almeno avevano un motivo per morire.",
+            "ja": "少なくとも、死ぬ理由があったふたり。",
+            "ko": "적어도 죽을 이유는 있었던 두 사람.",
+            "pl": "Dwoje ludzi, którzy mieli przynajmniej powód, żeby umrzeć.",
+            "pt-BR": "Duas pessoas que pelo menos tinham um motivo para morrer.",
+            "ru": "Двое, у которых была хотя бы причина умереть.",
+            "uk": "Двоє людей, у яких бодай була причина померти.",
+            "vi": "Hai người ít ra còn có lý do để chết."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "nevestka_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "walking in through a door",
+        "tired knowing look",
+        "unimpressed",
+        "from front"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "nevestka_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "tired expression",
+        "looking away"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "nevestka_cekarna",
+          "text": "Je tady volno?",
+          "kind": "speech",
+          "i18n": {
+            "de": "Ist hier frei?",
+            "en": "Is this seat free?",
+            "fr": "C’est libre ?",
+            "it": "È libero qui?",
+            "ja": "ここ、空いてる？",
+            "ko": "여기 자리 있어요?",
+            "pl": "Czy tu wolne?",
+            "pt-BR": "Está livre?",
+            "ru": "Здесь свободно?",
+            "uk": "Тут вільно?",
+            "vi": "Ở đây còn chỗ không?"
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "prvni_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "apathetic expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "prvni_cekarna",
+          "text": "Záleží, co nabízíte.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Kommt darauf an, was Sie anbieten.",
+            "en": "Depends what you’re offering.",
+            "fr": "Ça dépend de ce que vous proposez.",
+            "it": "Dipende da cosa offre.",
+            "ja": "何を売ってるかによる。",
+            "ko": "뭘 파느냐에 따라 다르죠.",
+            "pl": "Zależy, co pani oferuje.",
+            "pt-BR": "Depende do que você oferece.",
+            "ru": "Смотря что вы предлагаете.",
+            "uk": "Залежить, що пропонуєте.",
+            "vi": "Tùy cô bán gì."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "nevestka_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "knowing smirk",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "nevestka_cekarna",
+          "text": "To, co vždycky.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Das Übliche.",
+            "en": "The usual.",
+            "fr": "Comme d’habitude.",
+            "it": "Quello di sempre.",
+            "ja": "いつものやつ。",
+            "ko": "늘 파는 거요.",
+            "pl": "To, co zawsze.",
+            "pt-BR": "O de sempre.",
+            "ru": "То же, что всегда.",
+            "uk": "Те, що й завжди.",
+            "vi": "Thứ vẫn bán."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "druha_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "thoughtful expression",
+        "looking down"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "druha_cekarna",
+          "text": "A co to je?",
+          "kind": "speech",
+          "i18n": {
+            "de": "Und was ist das?",
+            "en": "And what’s that?",
+            "fr": "Et c’est quoi ?",
+            "it": "E cioè?",
+            "ja": "それは何？",
+            "ko": "그게 뭔데요?",
+            "pl": "A co to jest?",
+            "pt-BR": "E o que é?",
+            "ru": "А что это?",
+            "uk": "А що це?",
+            "vi": "Là thứ gì?"
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "nevestka_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "bored expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "nevestka_cekarna",
+          "text": "Sex.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Sex.",
+            "en": "Sex.",
+            "fr": "Le sexe.",
+            "it": "Sesso.",
+            "ja": "セックス。",
+            "ko": "섹스.",
+            "pl": "Seks.",
+            "pt-BR": "Sexo.",
+            "ru": "Секс.",
+            "uk": "Секс.",
+            "vi": "Tình dục."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "prvni_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "tired expression",
+        "half-closed eyes"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "prvni_cekarna",
+          "text": "A něco jiného?",
+          "kind": "speech",
+          "i18n": {
+            "de": "Und etwas anderes?",
+            "en": "And anything else?",
+            "fr": "Et autre chose ?",
+            "it": "E qualcos'altro?",
+            "ja": "ほかには？",
+            "ko": "다른 건요?",
+            "pl": "A coś innego?",
+            "pt-BR": "E outra coisa?",
+            "ru": "А что-нибудь другое?",
+            "uk": "А щось інше?",
+            "vi": "Còn gì khác không?"
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "nevestka_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "tired expression",
+        "looking away"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "nevestka_cekarna",
+          "text": "Co by mělo být něco jiného?",
+          "kind": "speech",
+          "i18n": {
+            "de": "Was soll denn etwas anderes sein?",
+            "en": "What would anything else be?",
+            "fr": "Qu’est-ce que ce serait, autre chose ?",
+            "it": "Che cosa dovrebbe essere qualcos'altro?",
+            "ja": "ほかに何があるっていうの？",
+            "ko": "다른 게 뭐가 있어야 하죠?",
+            "pl": "A co miałoby być czymś innym?",
+            "pt-BR": "O que seria outra coisa?",
+            "ru": "А что может быть другим?",
+            "uk": "А що мало б бути інше?",
+            "vi": "Khác là khác thế nào?"
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "druha_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "melancholic expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "druha_cekarna",
+          "text": "Třeba procházka. Povídání. Ležet vedle sebe.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Ein Spaziergang zum Beispiel. Reden. Nebeneinander liegen.",
+            "en": "A walk, say. Talking. Lying next to each other.",
+            "fr": "Une promenade, par exemple. Parler. Être allongés l’un à côté de l’autre.",
+            "it": "Per esempio una passeggiata. Chiacchierare. Stare sdraiati vicini.",
+            "ja": "たとえば散歩。おしゃべり。並んで横になること。",
+            "ko": "예를 들면 산책. 이야기. 나란히 누워 있기.",
+            "pl": "Na przykład spacer. Rozmowa. Leżenie obok siebie.",
+            "pt-BR": "Um passeio, por exemplo. Conversar. Ficar deitado lado a lado.",
+            "ru": "Например, прогулка. Разговор. Лежать рядом.",
+            "uk": "Скажімо, прогулянка. Розмова. Лежати поруч.",
+            "vi": "Chẳng hạn đi dạo. Trò chuyện. Nằm cạnh nhau."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "nevestka_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "knowing smirk",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "nevestka_cekarna",
+          "text": "To se platí zvlášť?",
+          "kind": "speech",
+          "i18n": {
+            "de": "Kostet das extra?",
+            "en": "Is that extra?",
+            "fr": "C’est en supplément ?",
+            "it": "Si paga a parte?",
+            "ja": "それは別料金？",
+            "ko": "그건 따로 받아요?",
+            "pl": "To płatne osobno?",
+            "pt-BR": "Isso se paga à parte?",
+            "ru": "Это оплачивается отдельно?",
+            "uk": "За це платять окремо?",
+            "vi": "Cái đó tính tiền riêng à?"
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "prvni_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "blank stare",
+        "looking up"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "prvni_cekarna",
+          "text": "Ne.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Nein.",
+            "en": "No.",
+            "fr": "Non.",
+            "it": "No.",
+            "ja": "いや。",
+            "ko": "아니.",
+            "pl": "Nie.",
+            "pt-BR": "Não.",
+            "ru": "Нет.",
+            "uk": "Ні.",
+            "vi": "Không."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "nevestka_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "bored expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "nevestka_cekarna",
+          "text": "Tak to neumím.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Dann kann ich das nicht.",
+            "en": "Then I can’t do it.",
+            "fr": "Alors je ne sais pas faire.",
+            "it": "Allora non lo so fare.",
+            "ja": "じゃあ、それはできない。",
+            "ko": "그럼 그건 못 해요.",
+            "pl": "To tego nie umiem.",
+            "pt-BR": "Então isso eu não sei fazer.",
+            "ru": "Тогда я так не умею.",
+            "uk": "Тоді я так не вмію.",
+            "vi": "Thế thì tôi không biết làm."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "druha_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "slight sad smile",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "druha_cekarna",
+          "text": "Nikdy jste nedělala nic jiného?",
+          "kind": "speech",
+          "i18n": {
+            "de": "Haben Sie nie etwas anderes gemacht?",
+            "en": "Have you never done anything else?",
+            "fr": "Vous n’avez jamais rien fait d’autre ?",
+            "it": "Non ha mai fatto nient'altro?",
+            "ja": "ほかのことは何もしたことがないの？",
+            "ko": "다른 일은 한 번도 안 해 봤어요?",
+            "pl": "Nigdy pani nie robiła nic innego?",
+            "pt-BR": "Você nunca fez outra coisa?",
+            "ru": "Вы никогда не делали ничего другого?",
+            "uk": "Ви ніколи не робили нічого іншого?",
+            "vi": "Cô chưa bao giờ làm việc gì khác sao?"
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "nevestka_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "tired expression",
+        "looking away"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "nevestka_cekarna",
+          "text": "Jednou jsem vařila čaj.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Einmal habe ich Tee gekocht.",
+            "en": "Once I made tea.",
+            "fr": "Une fois, j’ai fait du thé.",
+            "it": "Una volta ho fatto il tè.",
+            "ja": "一度、お茶をいれたことがある。",
+            "ko": "한 번 차를 끓인 적이 있어요.",
+            "pl": "Raz zaparzyłam herbatę.",
+            "pt-BR": "Uma vez eu fiz chá.",
+            "ru": "Однажды я заварила чай.",
+            "uk": "Якось я заварила чай.",
+            "vi": "Có lần tôi pha trà."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "prvni_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "apathetic expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "prvni_cekarna",
+          "text": "A jaké to bylo?",
+          "kind": "speech",
+          "i18n": {
+            "de": "Und wie war das?",
+            "en": "And what was it like?",
+            "fr": "Et c’était comment ?",
+            "it": "E com'è stato?",
+            "ja": "どうだった？",
+            "ko": "어땠어요?",
+            "pl": "I jak było?",
+            "pt-BR": "E como foi?",
+            "ru": "И как это было?",
+            "uk": "І як воно було?",
+            "vi": "Thế thấy sao?"
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "nevestka_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "knowing smirk",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "nevestka_cekarna",
+          "text": "Nikdo mi za něj nezaplatil.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Niemand hat mich dafür bezahlt.",
+            "en": "Nobody paid me for it.",
+            "fr": "Personne ne me l’a payé.",
+            "it": "Nessuno me l'ha pagato.",
+            "ja": "誰もお金を払ってくれなかった。",
+            "ko": "아무도 돈을 안 냈어요.",
+            "pl": "Nikt mi za nią nie zapłacił.",
+            "pt-BR": "Ninguém me pagou por ele.",
+            "ru": "Никто мне за него не заплатил.",
+            "uk": "Ніхто мені за нього не заплатив.",
+            "vi": "Chẳng ai trả tiền cho tôi."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "druha_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "thoughtful expression",
+        "looking down"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "druha_cekarna",
+          "text": "To muselo být strašné.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Das muss schrecklich gewesen sein.",
+            "en": "That must have been terrible.",
+            "fr": "Ça a dû être affreux.",
+            "it": "Dev'essere stato terribile.",
+            "ja": "それはひどかったろうね。",
+            "ko": "끔찍했겠네요.",
+            "pl": "To musiało być straszne.",
+            "pt-BR": "Deve ter sido horrível.",
+            "ru": "Это, должно быть, было ужасно.",
+            "uk": "Мабуть, це було жахливо.",
+            "vi": "Chắc kinh khủng lắm."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "nevestka_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "bored expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "nevestka_cekarna",
+          "text": "Bylo to poprvé, co jsem měla pocit, že jsem něco udělala zadarmo. A nikdo si toho nevšiml.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Es war das erste Mal, dass ich das Gefühl hatte, etwas umsonst getan zu haben. Und keiner hat es bemerkt.",
+            "en": "It was the first time I felt I’d done something for free. And nobody noticed.",
+            "fr": "C’était la première fois que j’avais le sentiment d’avoir fait quelque chose gratuitement. Et personne ne l’a remarqué.",
+            "it": "Era la prima volta che avevo la sensazione di aver fatto qualcosa gratis. E nessuno se n'è accorto.",
+            "ja": "初めてだった、何かをただでしたって感じたのは。そして誰も気づかなかった。",
+            "ko": "처음이었어요, 뭔가를 공짜로 했다는 기분이 든 건. 그리고 아무도 알아채지 못했죠.",
+            "pl": "Pierwszy raz miałam poczucie, że zrobiłam coś za darmo. I nikt tego nie zauważył.",
+            "pt-BR": "Foi a primeira vez que senti que tinha feito alguma coisa de graça. E ninguém percebeu.",
+            "ru": "Впервые у меня было чувство, что я сделала что-то бесплатно. И никто этого не заметил.",
+            "uk": "Уперше я відчула, що зробила щось задарма. І ніхто цього не помітив.",
+            "vi": "Đó là lần đầu tôi thấy mình làm một việc không công. Và chẳng ai để ý."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "nevestka_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "sitting down on a plastic chair",
+        "crossing legs",
+        "bored expression"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "large"
+    }
+  ]
+}

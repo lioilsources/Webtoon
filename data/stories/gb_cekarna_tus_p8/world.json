@@ -1,0 +1,116 @@
+{
+  "id": "w_gb_cekarna_tus_p8",
+  "title": "Jsme v cíli? — Obraz osmý: Co člověk musí dokázat",
+  "title_i18n": {},
+  "synopsis": "Absurdní aktovka o šesti bytostech, které už nemají kam jít. V čekárně se stolem, na kterém leží zvadlá růže, miska s hlínou a volant, se potkají První a Druhá, Nevěstka, Kořenářka, Muž a Šofér. Pak přijde Kršna s flétnou. A v nákupním centru 21. století Mojžíš, Jan Žižka a Putin, kterému Anděl dá pírko.",
+  "synopsis_i18n": {},
+  "tone": "absurdní, tichý, tragikomický, laskavý",
+  "audience": "adult",
+  "language": "cs",
+  "style_id": "cekarna_tus",
+  "profile": "drama",
+  "bible": {
+    "rules": [
+      "SFW. O sexu se jen mluví, nic se neukazuje. Nikdo nikomu neubližuje.",
+      "První, Druhá a Anděl jsou bytosti bez pohlaví: androgynní, bez ženských i mužských znaků.",
+      "Na stole v čekárně leží vždy zvadlá růže, miska s hlínou a volant. Nikdo neví, odkud se vzaly.",
+      "Na obrazovkách, tabletu ani mobilu není čitelný text.",
+      "Putin se kreslí jako postava hry, ne jako podobizna: obecný starší holohlavějící muž v drahém obleku, bez rysů skutečné tváře. Ve variantě real ho hraje herec v kostýmu, ne skutečný člověk."
+    ],
+    "factions": []
+  },
+  "canon": {
+    "nodes": [],
+    "constraints": [
+      "Osm obrazů. Šest bytostí v čekárně nechce nic, Kršna jim neřekne nic a přesto zůstanou spolu. V posledním obraze dostane Putin od Anděla pírko, za které nemusí nic dát, a rozpláče se."
+    ]
+  },
+  "permissions": {
+    "allowed_locations": [
+      "l_obchodak"
+    ]
+  },
+  "characters": [
+    {
+      "id": "mojzis_cekarna",
+      "name": "Mojžíš",
+      "role": "playable",
+      "gender": "m",
+      "count_tag": "1boy",
+      "human": true,
+      "description": "Moses, a very old man aged 80 with a long white beard, long white hair and wise eyes",
+      "base": "old man, elderly, (long white beard:1.3), long white hair, deep wrinkles, wise eyes, weathered skin",
+      "outfits": {
+        "default": "brown woollen robe with a rope belt, sandals, wooden shepherd's staff"
+      },
+      "photo": "Moses, a very old man aged 80 with a long white beard, long white hair and wise eyes",
+      "tag_prompt": "old man, elderly, (long white beard:1.3), long white hair, deep wrinkles, wise eyes, weathered skin, brown woollen robe with a rope belt, sandals, wooden shepherd's staff",
+      "identity_level": "prompt",
+      "reference_images": []
+    },
+    {
+      "id": "zizka_cekarna",
+      "name": "Jan Žižka",
+      "role": "playable",
+      "gender": "m",
+      "count_tag": "1boy",
+      "human": true,
+      "description": "Jan Žižka, a stocky bald man aged 60 with a black eye patch, a drooping moustache and a scarred face",
+      "base": "old man, sixties, stocky, (black eye patch over the left eye:1.3), (long drooping moustache:1.2), bald head, scarred weathered face, stern",
+      "outfits": {
+        "default": "medieval padded gambeson, chainmail shoulders, leather belt, a war mace at the belt, tall boots"
+      },
+      "photo": "Jan Žižka, a stocky bald man aged 60 with a black eye patch, a drooping moustache and a scarred face",
+      "tag_prompt": "old man, sixties, stocky, (black eye patch over the left eye:1.3), (long drooping moustache:1.2), bald head, scarred weathered face, stern, medieval padded gambeson, chainmail shoulders, leather belt, a war mace at the belt, tall boots",
+      "identity_level": "prompt",
+      "reference_images": []
+    },
+    {
+      "id": "putin_cekarna",
+      "name": "Putin",
+      "role": "playable",
+      "gender": "m",
+      "count_tag": "1boy",
+      "human": true,
+      "description": "a short balding man aged 72 with thinning light hair, pale cold eyes and thin lips",
+      "base": "old man, seventies, short, (balding with thinning light hair:1.2), pale cold eyes, thin lips, puffy face, stiff posture",
+      "outfits": {
+        "default": "expensive tailored dark navy suit, white shirt, dark tie, a heavy gold wristwatch"
+      },
+      "photo": "a short balding man aged 72 with thinning light hair, pale cold eyes and thin lips",
+      "tag_prompt": "old man, seventies, short, (balding with thinning light hair:1.2), pale cold eyes, thin lips, puffy face, stiff posture, expensive tailored dark navy suit, white shirt, dark tie, a heavy gold wristwatch",
+      "identity_level": "prompt",
+      "reference_images": []
+    },
+    {
+      "id": "andel_cekarna",
+      "name": "Anděl",
+      "role": "playable",
+      "gender": "x",
+      "count_tag": "1other",
+      "human": true,
+      "description": "an androgynous angel aged 30 with short white hair, small white wings and a calm luminous face",
+      "base": "(androgynous:1.4), (sexless angel:1.3), neither man nor woman, (flat chest:1.3), narrow shoulders, short white hair, smooth ageless face, calm luminous eyes, (small white feathered wings:1.2)",
+      "outfits": {
+        "default": "plain white linen robe, barefoot, (holding a small white feather:1.2)"
+      },
+      "photo": "an androgynous angel aged 30 with short white hair, small white wings and a calm luminous face",
+      "tag_prompt": "(androgynous:1.4), (sexless angel:1.3), neither man nor woman, (flat chest:1.3), narrow shoulders, short white hair, smooth ageless face, calm luminous eyes, (small white feathered wings:1.2), plain white linen robe, barefoot, (holding a small white feather:1.2)",
+      "identity_level": "prompt",
+      "reference_images": []
+    }
+  ],
+  "locations": [
+    {
+      "id": "l_obchodak",
+      "name": "Nákupní centrum",
+      "description": "Nákupní centrum 21. století: automat na kávu, lavička, velká obrazovka se zprávami, lesklá podlaha.",
+      "tag_prompt": "indoors, modern shopping mall, (coffee vending machine:1.3), a metal bench, a large wall screen showing news with no readable text, glossy tiled floor, shop windows, escalator in the background, bright artificial light",
+      "mood": ""
+    }
+  ],
+  "gamebook": {
+    "id": "cekarna_tus",
+    "node": "p8"
+  }
+}

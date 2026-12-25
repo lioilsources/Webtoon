@@ -1,0 +1,158 @@
+{
+  "id": "w_gb_cekarna_skica_p6",
+  "title": "Jsme v cíli? — Obraz šestý: Učitel",
+  "title_i18n": {},
+  "synopsis": "Absurdní aktovka o šesti bytostech, které už nemají kam jít. V čekárně se stolem, na kterém leží zvadlá růže, miska s hlínou a volant, se potkají První a Druhá, Nevěstka, Kořenářka, Muž a Šofér. Pak přijde Kršna s flétnou. A v nákupním centru 21. století Mojžíš, Jan Žižka a Putin, kterému Anděl dá pírko.",
+  "synopsis_i18n": {},
+  "tone": "absurdní, tichý, tragikomický, laskavý",
+  "audience": "adult",
+  "language": "cs",
+  "style_id": "cekarna_skica",
+  "profile": "drama",
+  "bible": {
+    "rules": [
+      "SFW. O sexu se jen mluví, nic se neukazuje. Nikdo nikomu neubližuje.",
+      "První, Druhá a Anděl jsou bytosti bez pohlaví: androgynní, bez ženských i mužských znaků.",
+      "Na stole v čekárně leží vždy zvadlá růže, miska s hlínou a volant. Nikdo neví, odkud se vzaly.",
+      "Na obrazovkách, tabletu ani mobilu není čitelný text.",
+      "Putin se kreslí jako postava hry, ne jako podobizna: obecný starší holohlavějící muž v drahém obleku, bez rysů skutečné tváře. Ve variantě real ho hraje herec v kostýmu, ne skutečný člověk."
+    ],
+    "factions": []
+  },
+  "canon": {
+    "nodes": [],
+    "constraints": [
+      "Osm obrazů. Šest bytostí v čekárně nechce nic, Kršna jim neřekne nic a přesto zůstanou spolu. V posledním obraze dostane Putin od Anděla pírko, za které nemusí nic dát, a rozpláče se."
+    ]
+  },
+  "permissions": {
+    "allowed_locations": [
+      "l_cekarna",
+      "l_cekarna_tma"
+    ]
+  },
+  "characters": [
+    {
+      "id": "prvni_cekarna",
+      "name": "První",
+      "role": "playable",
+      "gender": "x",
+      "count_tag": "1other",
+      "human": true,
+      "description": "an androgynous genderless being aged 45, shaved head, pale skin, tired heavy-lidded eyes, thin, apathetic",
+      "base": "(androgynous:1.3), adult, genderless person, (shaved head:1.2), bald, pale skin, tired heavy-lidded eyes, thin face, flat chest, apathetic expression",
+      "outfits": {
+        "default": "loose plain grey shift dress to the ankles, barefoot"
+      },
+      "photo": "an androgynous genderless being aged 45, shaved head, pale skin, tired heavy-lidded eyes, thin, apathetic",
+      "tag_prompt": "(androgynous:1.3), adult, genderless person, (shaved head:1.2), bald, pale skin, tired heavy-lidded eyes, thin face, flat chest, apathetic expression, loose plain grey shift dress to the ankles, barefoot",
+      "identity_level": "prompt",
+      "reference_images": []
+    },
+    {
+      "id": "druha_cekarna",
+      "name": "Druhá",
+      "role": "playable",
+      "gender": "x",
+      "count_tag": "1other",
+      "human": true,
+      "description": "an androgynous genderless being aged 40, very short cropped light hair, soft face, gentle eyes, a little less resigned",
+      "base": "(androgynous:1.3), adult, genderless person, (very short cropped blonde hair:1.2), soft face, gentle eyes, flat chest, melancholic expression",
+      "outfits": {
+        "default": "loose plain beige shift dress to the ankles, barefoot"
+      },
+      "photo": "an androgynous genderless being aged 40, very short cropped light hair, soft face, gentle eyes, a little less resigned",
+      "tag_prompt": "(androgynous:1.3), adult, genderless person, (very short cropped blonde hair:1.2), soft face, gentle eyes, flat chest, melancholic expression, loose plain beige shift dress to the ankles, barefoot",
+      "identity_level": "prompt",
+      "reference_images": []
+    },
+    {
+      "id": "nevestka_cekarna",
+      "name": "Nevěstka",
+      "role": "playable",
+      "gender": "f",
+      "count_tag": "1girl",
+      "human": true,
+      "description": "a worn-out woman aged 55 with dyed red hair, smudged heavy makeup and tired knowing eyes",
+      "base": "mature female, woman in her fifties, (dyed red hair in a messy updo:1.2), smudged heavy eye makeup, red lipstick, tired knowing eyes, wrinkles",
+      "outfits": {
+        "default": "faded red satin dress with a modest neckline, worn fake fur stole, laddered black tights, scuffed high heels"
+      },
+      "photo": "a worn-out woman aged 55 with dyed red hair, smudged heavy makeup and tired knowing eyes",
+      "tag_prompt": "mature female, woman in her fifties, (dyed red hair in a messy updo:1.2), smudged heavy eye makeup, red lipstick, tired knowing eyes, wrinkles, faded red satin dress with a modest neckline, worn fake fur stole, laddered black tights, scuffed high heels",
+      "identity_level": "prompt",
+      "reference_images": []
+    },
+    {
+      "id": "korenarka_cekarna",
+      "name": "Kořenářka",
+      "role": "playable",
+      "gender": "f",
+      "count_tag": "1girl",
+      "human": true,
+      "description": "an old herbalist woman aged 65 with a long grey braid, a weathered face and bright determined eyes",
+      "base": "old woman, sixties, (long grey braid:1.2), weathered tanned face, bright determined eyes, wrinkles, rosy cheeks",
+      "outfits": {
+        "default": "dark green knitted shawl, long brown linen skirt, apron with pockets full of dried herbs, small glass bottles on a leather belt"
+      },
+      "photo": "an old herbalist woman aged 65 with a long grey braid, a weathered face and bright determined eyes",
+      "tag_prompt": "old woman, sixties, (long grey braid:1.2), weathered tanned face, bright determined eyes, wrinkles, rosy cheeks, dark green knitted shawl, long brown linen skirt, apron with pockets full of dried herbs, small glass bottles on a leather belt",
+      "identity_level": "prompt",
+      "reference_images": []
+    },
+    {
+      "id": "muz_cekarna",
+      "name": "Muž",
+      "role": "playable",
+      "gender": "m",
+      "count_tag": "1boy",
+      "human": true,
+      "description": "a rigid man aged 42 with neat side-parted dark hair, rectangular glasses and an intense stare",
+      "base": "adult male, man in his forties, (neat side-parted dark hair:1.2), rectangular glasses, clean-shaven, tense jaw, rigid posture, intense stare",
+      "outfits": {
+        "default": "white shirt buttoned to the top, narrow black tie, grey trousers with a sharp crease, polished black shoes"
+      },
+      "photo": "a rigid man aged 42 with neat side-parted dark hair, rectangular glasses and an intense stare",
+      "tag_prompt": "adult male, man in his forties, (neat side-parted dark hair:1.2), rectangular glasses, clean-shaven, tense jaw, rigid posture, intense stare, white shirt buttoned to the top, narrow black tie, grey trousers with a sharp crease, polished black shoes",
+      "identity_level": "prompt",
+      "reference_images": []
+    },
+    {
+      "id": "sofer_cekarna",
+      "name": "Šofér",
+      "role": "playable",
+      "gender": "m",
+      "count_tag": "1boy",
+      "human": true,
+      "description": "a heavy-set truck driver aged 56 with grey stubble, a ruddy face and baggy eyes",
+      "base": "adult male, man in his fifties, (grey stubble:1.2), heavy-set, beer belly, ruddy face, baggy eyes, receding hair",
+      "outfits": {
+        "default": "worn baseball cap, red checked flannel shirt with rolled sleeves, padded vest, jeans, work boots"
+      },
+      "photo": "a heavy-set truck driver aged 56 with grey stubble, a ruddy face and baggy eyes",
+      "tag_prompt": "adult male, man in his fifties, (grey stubble:1.2), heavy-set, beer belly, ruddy face, baggy eyes, receding hair, worn baseball cap, red checked flannel shirt with rolled sleeves, padded vest, jeans, work boots",
+      "identity_level": "prompt",
+      "reference_images": []
+    }
+  ],
+  "locations": [
+    {
+      "id": "l_cekarna",
+      "name": "Čekárna",
+      "description": "Prázdná čekárna jako jeviště: řada židlí u zdi, uprostřed stůl se zvadlou růží, miskou s hlínou a volantem od auta.",
+      "tag_prompt": "indoors, bare waiting room like a theatre stage, a row of worn plastic chairs along a pale green wall, (a small table in the middle with a wilted rose, a bowl of soil and a car steering wheel:1.3), linoleum floor, single fluorescent tube light, no windows, empty, absurd, quiet",
+      "mood": ""
+    },
+    {
+      "id": "l_cekarna_tma",
+      "name": "Čekárna – šero",
+      "description": "Tatáž čekárna, šero, jediný kužel světla na stůl.",
+      "tag_prompt": "indoors, dark waiting room like a theatre stage, (single spotlight cone on a small table with a wilted rose, a bowl of soil and a steering wheel:1.3), chairs in shadow, deep shadows, night, quiet",
+      "mood": ""
+    }
+  ],
+  "gamebook": {
+    "id": "cekarna_skica",
+    "node": "p6"
+  }
+}
