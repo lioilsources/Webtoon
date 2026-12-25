@@ -3,6 +3,8 @@ data/gamebooks/cekarna_<v>/graph.yaml (nodes p1–p8, one per obraz) and its wor
 (from data/scripts/cekarna/world.json, only id and style differ).
 
     python3 tools/cekarna_graph.py          # graphs and worlds; then m0/gamebook.py draft for each graph
+    python3 tools/cekarna_graph.py real     # after draft: Putin's panels of the real variant become details (L40S
+                                            # will not draw him photorealistic); his bubbles stay, off-panel
     python3 tools/cekarna_graph.py i18n     # translations from data/scripts/cekarna/i18n/<lang>.json into every
                                             # storyboard, node title, title and world (lists aligned with cs.json)
 
@@ -256,6 +258,36 @@ def i18n():
     print(f"i18n: {len(langs)} languages {langs}, {missing} bubbles without a translation")
 
 
+# Real variant: objects instead of Putin. Before the feather his things, after it the feather; tears when he cries.
+REAL_BEFORE = [["smartphone on a metal bench", "close-up", "no humans"], ["expensive dark navy suit jacket on a bench", "no humans"],
+               ["heavy gold wristwatch", "close-up", "no humans"], ["black leather shoes on a glossy tiled floor", "no humans"]]
+REAL_AFTER = [["small white feather on a dark navy suit", "close-up", "no humans"], ["single white feather", "soft light", "no humans"],
+              ["heavy gold wristwatch on a metal bench", "small white feather", "no humans"]]
+REAL_TEARS = [["teardrops on a gold wristwatch", "close-up", "no humans"], ["wet spots on a dark navy sleeve", "small white feather", "no humans"]]
+
+
+def real():
+    import json
+    sb_path = ROOT / "data/stories/gb_cekarna_real_p8/storyboard.json"
+    sb = json.loads(sb_path.read_text())
+    feather, n, changed = False, 0, []
+    for i, p in enumerate(sb["panels"]):
+        ids = [c["id"] for c in p["characters"]]
+        if "andel_cekarna" in ids and "placing a feather behind an ear" in p["visual_tags"]:
+            feather = True
+        if "putin_cekarna" not in ids:
+            continue
+        crying = any(t in p["visual_tags"] for t in ("crying", "tears", "tears streaming down", "teary eyes"))
+        pool = REAL_TEARS if crying else REAL_AFTER if feather else REAL_BEFORE
+        p["characters"] = [c for c in p["characters"] if c["id"] != "putin_cekarna"]
+        p["visual_tags"] = list(pool[n % len(pool)])
+        p["shot"] = "close-up"
+        n += 1
+        changed.append(f"p{i:02d}")
+    sb_path.write_text(json.dumps(sb, ensure_ascii=False, indent=2) + "\n")
+    print(f"real: {len(changed)} Putin panels as details: {' '.join(changed)}")
+
+
 if __name__ == "__main__":
     import sys
-    i18n() if sys.argv[1:] == ["i18n"] else main()
+    {"i18n": i18n, "real": real}.get(sys.argv[1] if sys.argv[1:] else "", main)()
