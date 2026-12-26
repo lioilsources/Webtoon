@@ -154,7 +154,7 @@ def _natural(panel, chars, design_of, locs, styles, preset, world, sfw):
         extra_neg = ["face", "head", "portrait", "person sitting", "old man"]
     elif not people:
         # An object insert: people words in the preset ("actors in costume", "skin texture") paint a person anyway.
-        quality = [t for t in quality if not re.search(r"\b(actors?|people|person|skin|faces?|portrait)\b", t)]
+        quality = [t for t in quality if not re.search(r"\b(actors?|people|person|performance|skin|faces?|portrait)\b", t)]
         extra_neg = ["person", "people", "man", "woman", "actor", "face", "portrait"]
     pos = dedupe(quality + shot + lead + loc_tags + preset["aesthetic_tags"])
     neg = dedupe(preset["quality_neg"] + styles["always_negative"] + (styles["sfw_negative"] if sfw else [])

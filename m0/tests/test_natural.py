@@ -25,6 +25,7 @@ class NaturalEmptyPanel(unittest.TestCase):
                           "visual_tags": ["gold wristwatch on a table"]})
         self.assertNotIn("actors in costume", out["positive"])
         self.assertNotIn("skin", out["positive"])
+        self.assertNotIn("performance", out["positive"])
         self.assertIn("person", out["negative"])
 
     def test_character_panel_keeps_actors(self):
