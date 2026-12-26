@@ -261,9 +261,9 @@ def i18n():
 # Real variant: objects instead of Putin. Before the feather his things, after it the feather; tears when he cries.
 REAL_BEFORE = [["smartphone on a metal bench", "close-up", "no humans"], ["expensive dark navy suit jacket on a bench", "no humans"],
                ["heavy gold wristwatch", "close-up", "no humans"], ["black leather shoes on a glossy tiled floor", "no humans"]]
-REAL_AFTER = [["small white feather on a dark navy suit", "close-up", "no humans"], ["single white feather", "soft light", "no humans"],
+REAL_AFTER = [["small white feather on a dark navy suit jacket draped over a metal bench", "close-up", "no humans"], ["single white feather", "soft light", "no humans"],
               ["heavy gold wristwatch on a metal bench", "small white feather", "no humans"]]
-REAL_TEARS = [["teardrops on a gold wristwatch", "close-up", "no humans"], ["wet spots on a dark navy sleeve", "small white feather", "no humans"]]
+REAL_TEARS = [["teardrops on a gold wristwatch lying on a metal bench", "close-up", "no humans"], ["wet spots on a dark navy suit jacket draped over a bench", "small white feather", "no humans"]]
 
 
 def real():
