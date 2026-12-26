@@ -152,6 +152,10 @@ def _natural(panel, chars, design_of, locs, styles, preset, world, sfw):
         loc_tags = [t for t in loc_tags if "people" not in t][:R["close_up_location_tags"]]
         quality = [t for t in quality if "face" not in t]
         extra_neg = ["face", "head", "portrait", "person sitting", "old man"]
+    elif not people:
+        # An object insert: people words in the preset ("actors in costume", "skin texture") paint a person anyway.
+        quality = [t for t in quality if not re.search(r"\b(actors?|people|person|skin|faces?|portrait)\b", t)]
+        extra_neg = ["person", "people", "man", "woman", "actor", "face", "portrait"]
     pos = dedupe(quality + shot + lead + loc_tags + preset["aesthetic_tags"])
     neg = dedupe(preset["quality_neg"] + styles["always_negative"] + (styles["sfw_negative"] if sfw else [])
                  + audience_negative(world, styles) + extra_neg)
