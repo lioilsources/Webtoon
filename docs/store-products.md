@@ -44,6 +44,7 @@ Current list (generated; names ≤ 30 and descriptions ≤ 45 characters for App
 | `bundle_all` | bundle | all | 4.99 | Tier 5 | Úplně všechno | Everything | Všechny balíčky všech typů, i budoucí | Every pack of every type, future too |
 | `gamebook_archion` | gamebook | gamebook | 0.99 | Tier 1 | Gamebook: Archion | Gamebook: Archion | Série gamebooků, jeden nákup | A gamebook series, one purchase |
 | `gamebook_gulasspagety` | gamebook | gamebook | 0.99 | Tier 1 | Gamebook: Guláš a špagety | Gamebook: Goulash & Spaghetti | Série gamebooků, jeden nákup | A gamebook series, one purchase |
+| `pack_cekarna_1` | gamebook | drama | 0.99 | Tier 1 | Gamebook: Jsme v cíli? | Gamebook: Are we there yet? | Gamebook v pěti stylech, jeden nákup | One gamebook in five styles |
 <!-- products:end -->
 
 Paid gamebooks (none yet: every published gamebook is free and needs no product), e.g. for a gamebook `drak`:
