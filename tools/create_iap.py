@@ -6,11 +6,12 @@
     ... --only asc | --only play
 
 env: APP_STORE_CONNECT_API_KEY_PATH (fastlane api_key json, key with write access),
-     SUPPLY_JSON_KEY (Play service account json). ASC client: tools/asc.py; Play helper: Store/store-ops/scripts/play_pull.py.
+     SUPPLY_JSON_KEY (Play service account json). ASC client: tools/asc.py; Play token: Store/store-ops/scripts/play_pull.py, else google-auth.
 In CI: .github/workflows/store-iap.yml (Actions → Store IAP → Run; apply=false is the dry run).
 ASC: NON_CONSUMABLE (Family Sharing: the API refuses it, switch it on by hand), cs + en-US localization, every territory, USD base price from the CSV.
 The review screenshot (docs/store-products.md step 5) still has to be added by hand before submitting.
-Play: managed product, en-US + cs-CZ listing, USD default price, other countries converted, active.
+Play: one-time product (monetization API), purchase option 'buy' (legacy compatible), en-US + cs-CZ listing,
+USD price converted to every region by Play, active.
 """
 
 import argparse
@@ -102,38 +103,60 @@ def asc_create(rows, apply):
         print(f"asc {pid}: created ({iap}); add the review screenshot before submitting")
 
 
+def play_token(key):
+    try:
+        sys.path.insert(0, str(STORE))
+        from play_pull import token
+        return token(key)
+    except ImportError:  # no Store checkout: google-auth (uv run --with google-auth --with requests)
+        from google.auth.transport.requests import Request
+        from google.oauth2 import service_account
+        c = service_account.Credentials.from_service_account_file(
+            key, scopes=["https://www.googleapis.com/auth/androidpublisher"])
+        c.refresh(Request())
+        return c.token
+
+
 def play_create(rows, apply):
-    sys.path.insert(0, str(STORE))
-    from play_pull import token
+    """Play monetization API (oneTimeProducts); the legacy inappproducts API answers 403 'migrate'."""
+    tok = play_token(os.environ["SUPPLY_JSON_KEY"])
+    base = f"https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{PACKAGE}"
 
-    tok = token(os.environ["SUPPLY_JSON_KEY"])
-    base = f"https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{PACKAGE}/inappproducts"
-
-    def call(url, method="GET", body=None):
-        req = urllib.request.Request(url, json.dumps(body).encode() if body is not None else None,
+    def call(path, method="GET", body=None):
+        req = urllib.request.Request(base + path, json.dumps(body).encode() if body is not None else None,
                                      {"Authorization": "Bearer " + tok, "Content-Type": "application/json"}, method=method)
         try:
             return json.load(urllib.request.urlopen(req))
         except urllib.error.HTTPError as e:
             if e.code == 404 and method == "GET":
                 return None
-            raise SystemExit(f"play {method} {url}: {e.code} {e.read().decode()[:600]}")
+            raise SystemExit(f"play {method} {path}: {e.code} {e.read().decode()[:600]}")
 
     for p in rows:
         pid = p["product_id"]
-        if call(f"{base}/{pid}"):
+        if call(f"/oneTimeProducts/{pid}"):
             print(f"play {pid}: exists, skipped")
             continue
-        print(f"play {pid}: create managed {p['price_usd']} USD, cs '{p['name_cs']}', en '{p['name_en']}'")
+        print(f"play {pid}: create one-time product {p['price_usd']} USD, cs '{p['name_cs']}', en '{p['name_en']}'")
         if not apply:
             continue
-        call(f"{base}?autoConvertMissingPrices=true", "POST", {
-            "packageName": PACKAGE, "sku": pid, "status": "active", "purchaseType": "managedUser",
-            "defaultLanguage": "en-US",
-            "defaultPrice": {"priceMicros": str(round(float(p["price_usd"]) * 1_000_000)), "currency": "USD"},
-            "listings": {"en-US": {"title": p["name_en"], "description": p["description_en"]},
-                         "cs-CZ": {"title": p["name_cs"], "description": p["description_cs"]}}})
-        print(f"play {pid}: created and active")
+        usd = float(p["price_usd"])
+        conv = call("/pricing:convertRegionPrices", "POST", {"price": {
+            "currencyCode": "USD", "units": str(int(usd)), "nanos": round((usd - int(usd)) * 1e9)}})
+        regions = [{"regionCode": code, "price": v["price"], "availability": "AVAILABLE"}
+                   for code, v in sorted(conv["convertedRegionPrices"].items())]
+        version = conv.get("regionVersion", {}).get("version", "2022/02")
+        body = {"packageName": PACKAGE, "productId": pid,
+                "listings": [{"languageCode": "en-US", "title": p["name_en"], "description": p["description_en"]},
+                             {"languageCode": "cs-CZ", "title": p["name_cs"], "description": p["description_cs"]}],
+                "purchaseOptions": [{"purchaseOptionId": "buy", "buyOption": {"legacyCompatible": True},
+                                     "regionalPricingAndAvailabilityConfigs": regions}]}
+        call("/oneTimeProducts:batchUpdate", "POST", {"requests": [{  # single PATCH answers an HTML 404
+            "oneTimeProduct": body, "updateMask": "listings,purchaseOptions",
+            "regionsVersion": {"version": version}, "allowMissing": True}]})
+        call(f"/oneTimeProducts/{pid}/purchaseOptions:batchUpdateStates", "POST", {"requests": [
+            {"activatePurchaseOptionRequest": {"packageName": PACKAGE, "productId": pid, "purchaseOptionId": "buy"}}]})
+        print(f"play {pid}: created and active ({len(regions)} regions)")
 
 
 def main():
