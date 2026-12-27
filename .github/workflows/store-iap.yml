@@ -8,7 +8,7 @@ on:
       products:
         description: product ids, space separated
         required: true
-        default: gamebook_archion gamebook_gulasspagety
+        default: pack_cekarna_1
       apply:
         description: create them (false = dry run)
         type: boolean
