@@ -68,16 +68,22 @@ func envDur(key string, fallback time.Duration) time.Duration {
 	return fallback
 }
 
+// SparkURL is the default address of a service on the GPU server. The host comes from SPARK_HOST:
+// this repo is public, so the address never lives in it.
+func SparkURL(portPath string) string {
+	return "http://" + envOr("SPARK_HOST", "localhost") + portPath
+}
+
 // Load reads the environment. A .env file in the working directory (backend/.env, gitignored) fills in
 // variables that are not set — on the Mac it holds DATABASE_URL pointing at the Postgres on JODA,
 // so no local Docker is needed. Containers set everything explicitly and have no .env.
 func Load() Config {
 	loadDotEnv(".env")
 	return Config{
-		LLMURL:         envOr("WEBTOON_LLM", "http://192.168.88.66:8080/v1"),
+		LLMURL:         envOr("WEBTOON_LLM", SparkURL(":8080/v1")),
 		LLMModel:       envOr("WEBTOON_LLM_MODEL", "openclaw-default"),
-		ComfyURL:       envOr("WEBTOON_COMFY", "http://192.168.88.66:8188"),
-		WD14URL:        envOr("WEBTOON_WD14", "http://192.168.88.66:8097"),
+		ComfyURL:       envOr("WEBTOON_COMFY", SparkURL(":8188")),
+		WD14URL:        envOr("WEBTOON_WD14", SparkURL(":8097")),
 		ImageAPI:       os.Getenv("WEBTOON_IMAGE_API"),
 		CFAccessID:     os.Getenv("WEBTOON_CF_ACCESS_ID"),
 		CFAccessSecret: os.Getenv("WEBTOON_CF_ACCESS_SECRET"),
