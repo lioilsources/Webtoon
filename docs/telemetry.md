@@ -77,7 +77,7 @@ Sent with every event.
 |---|---|---|
 | `app_version` | enum | the app version (`kAppVersion`, checked against `pubspec.yaml`) |
 | `platform` | enum | `ios`, `android`, `macos`, `windows`, `linux`, `other` |
-| `lang` | enum | the UI language (follows the bubble language; `cs` for the original): `cs`, `en`, `de`, `it`, `fr`, `pl`, `pt-BR`, `ja`, `ko`, `vi`, `ru`, `uk` |
+| `lang` | enum | the UI language (the bubble language when it is a reader language, else the device language when the interface is translated into it, else `cs`): `cs`, `en`, `ar`, `bn`, `ca`, `da`, `de`, `el`, `es`, `fi`, `fr`, `gu`, `he`, `hi`, `hr`, `hu`, `id`, `it`, `ja`, `kn`, `ko`, `ml`, `mr`, `ms`, `nb`, `nl`, `or`, `pa`, `pl`, `pt-BR`, `pt-PT`, `ro`, `ru`, `sk`, `sl`, `sv`, `ta`, `te`, `th`, `tr`, `uk`, `ur`, `vi`, `zh-Hans`, `zh-Hant` |
 | `session_band` | enum | session number: `1`, `2`, `3-5`, `6-10`, `11+` |
 | `days_band` | enum | days since measuring began: `0`, `1`, `2-6`, `7-29`, `30+`, `pre` |
 | `first_session` | bool | the very first session of a new install |

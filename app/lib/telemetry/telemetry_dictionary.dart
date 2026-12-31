@@ -74,7 +74,7 @@ TelemetryDictionary buildToonforkDictionary({
   bool liveOps = true,
 }) => TelemetryDictionary(
   appVersion: kAppVersion,
-  languages: kReaderLanguages.toSet(),
+  languages: kUiLanguages.toSet(),
   screens: {...kHomeScreens, ...kScreenRoutes.values},
   features: {
     'history',

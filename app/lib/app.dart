@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import 'author/create_screen.dart';
 import 'packs/pack_bootstrap.dart';
+import 'i18n/languages.dart';
 import 'i18n/ui_strings.dart';
 import 'profile/reader_profile.dart';
 import 'providers/providers.dart';
@@ -17,27 +19,39 @@ import 'screens/worlds_screen.dart';
 import 'telemetry/telemetry_setup.dart';
 import 'theme.dart';
 
-class WebtoonApp extends StatefulWidget {
+class WebtoonApp extends ConsumerStatefulWidget {
   const WebtoonApp({super.key});
 
   @override
-  State<WebtoonApp> createState() => _WebtoonAppState();
+  ConsumerState<WebtoonApp> createState() => _WebtoonAppState();
 }
 
-class _WebtoonAppState extends State<WebtoonApp> {
+class _WebtoonAppState extends ConsumerState<WebtoonApp> {
   // Anonymous statistics: screens by route name (no-op unless measuring, docs/telemetry.md).
   final _screens = ToonforkScreenObserver();
 
   @override
-  Widget build(BuildContext context) => MaterialApp(
-    title: 'Toonfork',
-    debugShowCheckedModeBanner: false,
-    theme: buildTheme(Brightness.light),
-    darkTheme: buildTheme(Brightness.dark),
-    themeMode: ThemeMode.system,
-    navigatorObservers: [_screens],
-    home: const HomeScreen(),
-  );
+  Widget build(BuildContext context) {
+    // The interface language drives the system widgets (back button, dialogs) and the text
+    // direction: ar / he / ur mirror, and every comic panel keeps its own left-to-right layout.
+    final lang = ref.watch(uiLanguageProvider);
+    return MaterialApp(
+      title: 'Toonfork',
+      debugShowCheckedModeBanner: false,
+      theme: buildTheme(Brightness.light),
+      darkTheme: buildTheme(Brightness.dark),
+      themeMode: ThemeMode.system,
+      locale: localeOfUi(lang),
+      supportedLocales: [for (final l in kUiLanguages) localeOfUi(l)],
+      localizationsDelegates: const [
+        GlobalMaterialLocalizations.delegate,
+        GlobalWidgetsLocalizations.delegate,
+        GlobalCupertinoLocalizations.delegate,
+      ],
+      navigatorObservers: [_screens],
+      home: const HomeScreen(),
+    );
+  }
 }
 
 /// Two shapes, decided by [WebtoonApi.canEdit]:
