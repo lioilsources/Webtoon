@@ -172,7 +172,14 @@ void main() {
         Directionality.of(ctx),
         kRtlLanguages.contains(lang) ? TextDirection.rtl : TextDirection.ltr,
       );
+      // The CJK fonts load in real time and schedule a relayout when they
+      // arrive; let that happen before the tree goes.
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(milliseconds: 100)),
+      );
+      await tester.pump();
       await tester.pumpWidget(const SizedBox());
+      await tester.pump();
     });
   }
 
