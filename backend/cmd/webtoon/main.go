@@ -22,6 +22,8 @@
 //	                                    9:16 trailer (TikTok/Shorts) from data/gamebooks/<id>/trailer.yaml (needs ffmpeg)
 //	webtoon music -prompt text -out x.mp3 [-seconds 70] [-seed n]
 //	                                    one instrumental track from the audio service on SPARK (lease audio-music first)
+//	webtoon voice-worker [-once]        Spark worker of the player voice: JODA queue → spark-broker lease (tts) →
+//	                                    AiStack audio (docs/voice-backend.md; no DB)
 package main
 
 import (
@@ -77,7 +79,7 @@ func main() {
 	cfg := config.Load()
 	var err error
 	switch cmd {
-	case "catalog-bundles", "preview", "trailer", "music": // no database
+	case "catalog-bundles", "preview", "trailer", "music", "voice-worker": // no database
 	default:
 		if cfg.DatabaseURL == "" {
 			slog.Error("DATABASE_URL is not set: put it in backend/.env (Postgres on JODA, see README)")
@@ -107,8 +109,10 @@ func main() {
 		err = runTrailer(args)
 	case "music":
 		err = runMusic(args)
+	case "voice-worker":
+		err = runVoiceWorker(ctx, args)
 	default:
-		err = fmt.Errorf("unknown command %q (serve|migrate|seed|import-demo|translate|export-pack|catalog-bundles|set-faces|preview|trailer|music)", cmd)
+		err = fmt.Errorf("unknown command %q (serve|migrate|seed|import-demo|translate|export-pack|catalog-bundles|set-faces|preview|trailer|music|voice-worker)", cmd)
 	}
 	if err != nil {
 		slog.Error("fatal", "cmd", cmd, "err", err)
@@ -400,9 +404,15 @@ func serve(ctx context.Context, cfg config.Config) error {
 		if wk != nil {
 			waker = wk
 		}
+		var player api.Registrar
+		if vs := newVoiceServer(s.Pool); vs != nil {
+			player = vs
+			wg.Add(1)
+			go func() { defer wg.Done(); vs.RunPurge(ctx, time.Hour) }()
+		}
 		srv := &http.Server{Addr: cfg.ListenAddr, ReadHeaderTimeout: 10 * time.Second,
 			Handler: api.New(api.Config{MediaDir: cfg.MediaDir, MediaBaseURL: cfg.MediaBaseURL, MaxAttempts: cfg.MaxAttempts,
-				LLM: llmClient, Vocab: vocab, CORSOrigins: cfg.CORSOrigins, Langs: cfg.Langs}, s, waker).Handler()}
+				LLM: llmClient, Vocab: vocab, CORSOrigins: cfg.CORSOrigins, Langs: cfg.Langs, Player: player}, s, waker).Handler()}
 		go func() {
 			<-ctx.Done()
 			shut, cancel := context.WithTimeout(context.Background(), 10*time.Second)
@@ -602,6 +612,7 @@ func runExportPack(ctx context.Context, cfg config.Config, args []string) error 
 	fs.StringVar(&o.BaseURL, "base-url", "", "catalog base_urls.pages (default: rules/base/pack.yaml)")
 	pickFile := fs.String("starter-pick", "", "starter selection: yaml of world picks (data/starter_showcase.yaml)")
 	graphFile := fs.String("gamebook", "", "gamebook graph (data/gamebooks/<id>/graph.yaml): its nodes' worlds, one zip, catalog gamebooks[]")
+	variant := fs.String("variant", "", "with -gamebook: export gamebook <id>_<variant> from worlds w_gb_<id>_<node>_<variant>")
 	fs.IntVar(&o.Workers, "workers", 0, "parallel cwebp processes (default: CPUs)")
 	fs.BoolVar(&o.Force, "force", false, "overwrite an existing zip")
 	campaigns := fs.String("campaigns", "", "comma-separated campaign ids")
@@ -637,6 +648,11 @@ func runExportPack(ctx context.Context, cfg config.Config, args []string) error 
 		g, err := pack.ReadGraph(*graphFile)
 		if err != nil {
 			return err
+		}
+		if *variant != "" {
+			if err := g.Variant(*variant); err != nil {
+				return err
+			}
 		}
 		o.Gamebook = g
 		if len(sel.Campaigns) == 0 && len(sel.Worlds) == 0 && len(sel.WorldPrefixes) == 0 {

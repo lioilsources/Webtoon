@@ -1,0 +1,985 @@
+{
+  "title": "Obraz třetí: Kamion",
+  "title_i18n": {
+    "de": "Drittes Bild: Der Lastwagen",
+    "en": "Scene Three: The Truck",
+    "fr": "Troisième tableau : Le camion",
+    "it": "Quadro terzo: Il camion",
+    "ja": "第三場：トラック",
+    "ko": "제3장: 트럭",
+    "pl": "Obraz trzeci: Ciężarówka",
+    "pt-BR": "Terceiro quadro: O caminhão",
+    "ru": "Картина третья: Фура",
+    "uk": "Картина третя: Фура",
+    "vi": "Cảnh ba: Xe tải"
+  },
+  "panels": [
+    {
+      "shot": "establishing",
+      "location_id": "l_cekarna",
+      "characters": [],
+      "visual_tags": [
+        "small table",
+        "wilted rose",
+        "bowl of soil",
+        "steering wheel",
+        "row of plastic chairs",
+        "no humans",
+        "no humans"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "sofer_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "shrugging",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "sofer_cekarna",
+          "text": "Kde to jsem?",
+          "kind": "speech",
+          "i18n": {
+            "de": "Wo bin ich?",
+            "en": "Where am I?",
+            "fr": "Où suis-je ?",
+            "it": "Dove sono?",
+            "ja": "ここはどこだ？",
+            "ko": "여기가 어디요?",
+            "pl": "Gdzie ja jestem?",
+            "pt-BR": "Onde eu estou?",
+            "ru": "Где это я?",
+            "uk": "Де це я?",
+            "vi": "Tôi đang ở đâu thế này?"
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "prvni_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "blank stare",
+        "looking up"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "prvni_cekarna",
+          "text": "V cíli.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Am Ziel.",
+            "en": "There.",
+            "fr": "À destination.",
+            "it": "Alla meta.",
+            "ja": "目的地。",
+            "ko": "목적지.",
+            "pl": "U celu.",
+            "pt-BR": "No destino.",
+            "ru": "У цели.",
+            "uk": "Біля мети.",
+            "vi": "Ở đích."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "sofer_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "puzzled expression",
+        "scratching head"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "sofer_cekarna",
+          "text": "Tak to jsem špatně odbočil.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Dann bin ich falsch abgebogen.",
+            "en": "Then I took a wrong turn.",
+            "fr": "Alors j’ai mal tourné.",
+            "it": "Allora ho sbagliato svolta.",
+            "ja": "じゃあ曲がる道を間違えたな。",
+            "ko": "그럼 길을 잘못 들었군.",
+            "pl": "To źle skręciłem.",
+            "pt-BR": "Então eu virei errado.",
+            "ru": "Значит, я не там свернул.",
+            "uk": "Тоді я не там звернув.",
+            "vi": "Vậy là tôi rẽ nhầm rồi."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "druha_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "slight sad smile",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "druha_cekarna",
+          "text": "Kam jedete?",
+          "kind": "speech",
+          "i18n": {
+            "de": "Wohin fahren Sie?",
+            "en": "Where are you going?",
+            "fr": "Où allez-vous ?",
+            "it": "Dove va?",
+            "ja": "どこへ行くの？",
+            "ko": "어디 가요?",
+            "pl": "Dokąd pan jedzie?",
+            "pt-BR": "Para onde você vai?",
+            "ru": "Куда едете?",
+            "uk": "Куди їдете?",
+            "vi": "Ông đi đâu?"
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "sofer_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "grumpy expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "sofer_cekarna",
+          "text": "Do Hamburku.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Nach Hamburg.",
+            "en": "To Hamburg.",
+            "fr": "À Hambourg.",
+            "it": "Ad Amburgo.",
+            "ja": "ハンブルクへ。",
+            "ko": "함부르크로.",
+            "pl": "Do Hamburga.",
+            "pt-BR": "Para Hamburgo.",
+            "ru": "В Гамбург.",
+            "uk": "До Гамбурга.",
+            "vi": "Đi Hamburg."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "prvni_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "apathetic expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "prvni_cekarna",
+          "text": "A odkud?",
+          "kind": "speech",
+          "i18n": {
+            "de": "Und woher?",
+            "en": "And from where?",
+            "fr": "Et d’où venez-vous ?",
+            "it": "E da dove?",
+            "ja": "どこから？",
+            "ko": "어디서요?",
+            "pl": "A skąd?",
+            "pt-BR": "E de onde?",
+            "ru": "А откуда?",
+            "uk": "А звідки?",
+            "vi": "Từ đâu?"
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "sofer_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "shrugging",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "sofer_cekarna",
+          "text": "Z Hamburku.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Aus Hamburg.",
+            "en": "From Hamburg.",
+            "fr": "De Hambourg.",
+            "it": "Da Amburgo.",
+            "ja": "ハンブルクから。",
+            "ko": "함부르크에서.",
+            "pl": "Z Hamburga.",
+            "pt-BR": "De Hamburgo.",
+            "ru": "Из Гамбурга.",
+            "uk": "З Гамбурга.",
+            "vi": "Từ Hamburg."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "druha_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "thoughtful expression",
+        "looking down"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "druha_cekarna",
+          "text": "To nedává smysl.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Das ergibt keinen Sinn.",
+            "en": "That makes no sense.",
+            "fr": "Ça n’a pas de sens.",
+            "it": "Non ha senso.",
+            "ja": "意味がわからない。",
+            "ko": "말이 안 되잖아요.",
+            "pl": "To nie ma sensu.",
+            "pt-BR": "Isso não faz sentido.",
+            "ru": "Это бессмысленно.",
+            "uk": "Це не має сенсу.",
+            "vi": "Thế thì vô nghĩa."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "sofer_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "puzzled expression",
+        "scratching head"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "sofer_cekarna",
+          "text": "Mně taky ne. Ale dispečer říkal, že to musí být hotové do rána.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Für mich auch nicht. Aber der Disponent hat gesagt, es muss bis morgen früh erledigt sein.",
+            "en": "Not to me either. But dispatch said it has to be done by morning.",
+            "fr": "Pour moi non plus. Mais le dispatcheur a dit que ça devait être fait avant le matin.",
+            "it": "Neanche per me. Ma il dispatcher ha detto che dev'essere fatto entro domattina.",
+            "ja": "俺にもわからん。でも配車係が、朝までに終わらせろってさ。",
+            "ko": "나도 그래요. 근데 배차 담당이 아침까지 끝내야 한대서.",
+            "pl": "Dla mnie też nie. Ale dyspozytor mówił, że ma być zrobione do rana.",
+            "pt-BR": "Para mim também não. Mas o despachante disse que tem que estar pronto até de manhã.",
+            "ru": "Мне тоже так кажется. Но диспетчер сказал, что к утру всё должно быть готово.",
+            "uk": "Для мене теж. Але диспетчер сказав, що до ранку треба встигнути.",
+            "vi": "Tôi cũng thấy vậy. Nhưng điều phối bảo phải xong trước sáng."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "nevestka_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "knowing smirk",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "nevestka_cekarna",
+          "text": "A co vozíte?",
+          "kind": "speech",
+          "i18n": {
+            "de": "Und was fahren Sie?",
+            "en": "And what are you hauling?",
+            "fr": "Et vous transportez quoi ?",
+            "it": "E cosa trasporta?",
+            "ja": "何を運んでるの？",
+            "ko": "뭘 실어요?",
+            "pl": "A co pan wozi?",
+            "pt-BR": "E o que você transporta?",
+            "ru": "А что вы возите?",
+            "uk": "А що возите?",
+            "vi": "Ông chở gì?"
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "sofer_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "grumpy expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "sofer_cekarna",
+          "text": "Zboží.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Ware.",
+            "en": "Goods.",
+            "fr": "De la marchandise.",
+            "it": "Merce.",
+            "ja": "荷物。",
+            "ko": "화물.",
+            "pl": "Towar.",
+            "pt-BR": "Mercadoria.",
+            "ru": "Товар.",
+            "uk": "Товар.",
+            "vi": "Hàng."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "prvni_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "apathetic expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "prvni_cekarna",
+          "text": "Jaké?",
+          "kind": "speech",
+          "i18n": {
+            "de": "Was für Ware?",
+            "en": "What kind?",
+            "fr": "Quelle marchandise ?",
+            "it": "Quale?",
+            "ja": "どんな？",
+            "ko": "무슨 화물?",
+            "pl": "Jaki?",
+            "pt-BR": "Qual?",
+            "ru": "Какой?",
+            "uk": "Який?",
+            "vi": "Hàng gì?"
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "sofer_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "shrugging",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "sofer_cekarna",
+          "text": "Nevím. Zapečetěný kontejner.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Weiß ich nicht. Ein versiegelter Container.",
+            "en": "Don’t know. A sealed container.",
+            "fr": "Je ne sais pas. Un conteneur plombé.",
+            "it": "Non lo so. Un container sigillato.",
+            "ja": "知らねえ。封印されたコンテナだ。",
+            "ko": "몰라요. 봉인된 컨테이너라.",
+            "pl": "Nie wiem. Zaplombowany kontener.",
+            "pt-BR": "Não sei. Um contêiner lacrado.",
+            "ru": "Не знаю. Опломбированный контейнер.",
+            "uk": "Не знаю. Опломбований контейнер.",
+            "vi": "Không biết. Công-te-nơ niêm phong."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "korenarka_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "serious expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "korenarka_cekarna",
+          "text": "A co je uvnitř?",
+          "kind": "speech",
+          "i18n": {
+            "de": "Und was ist drin?",
+            "en": "And what’s inside?",
+            "fr": "Et qu’est-ce qu’il y a dedans ?",
+            "it": "E cosa c'è dentro?",
+            "ja": "中身は？",
+            "ko": "안에 뭐가 들었는데요?",
+            "pl": "A co jest w środku?",
+            "pt-BR": "E o que tem dentro?",
+            "ru": "А что внутри?",
+            "uk": "А що всередині?",
+            "vi": "Bên trong có gì?"
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "sofer_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "puzzled expression",
+        "scratching head"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "sofer_cekarna",
+          "text": "Možná náhradní díly.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Ersatzteile vielleicht.",
+            "en": "Spare parts, maybe.",
+            "fr": "Des pièces détachées, peut-être.",
+            "it": "Forse pezzi di ricambio.",
+            "ja": "たぶん交換部品。",
+            "ko": "아마 예비 부품.",
+            "pl": "Może części zamienne.",
+            "pt-BR": "Talvez peças de reposição.",
+            "ru": "Может, запчасти.",
+            "uk": "Може, запчастини.",
+            "vi": "Có lẽ là phụ tùng."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "druha_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "slight sad smile",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "druha_cekarna",
+          "text": "Pro co?",
+          "kind": "speech",
+          "i18n": {
+            "de": "Wofür?",
+            "en": "For what?",
+            "fr": "Pour quoi ?",
+            "it": "Per cosa?",
+            "ja": "何の？",
+            "ko": "뭐에 쓰는?",
+            "pl": "Do czego?",
+            "pt-BR": "Para quê?",
+            "ru": "Для чего?",
+            "uk": "До чого?",
+            "vi": "Cho cái gì?"
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "sofer_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "grumpy expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "sofer_cekarna",
+          "text": "Pro něco, co už neexistuje.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Für etwas, das es nicht mehr gibt.",
+            "en": "For something that doesn’t exist any more.",
+            "fr": "Pour quelque chose qui n’existe plus.",
+            "it": "Per qualcosa che non esiste più.",
+            "ja": "もう存在しない何かの。",
+            "ko": "이제는 존재하지 않는 무언가에.",
+            "pl": "Do czegoś, czego już nie ma.",
+            "pt-BR": "Para algo que já não existe.",
+            "ru": "Для того, чего уже нет.",
+            "uk": "До чогось, чого вже не існує.",
+            "vi": "Cho một thứ không còn tồn tại."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "prvni_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "apathetic expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "prvni_cekarna",
+          "text": "Takže vozíte mrtvé věci pro mrtvý svět.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Sie fahren also tote Dinge für eine tote Welt.",
+            "en": "So you haul dead things for a dead world.",
+            "fr": "Vous transportez donc des choses mortes pour un monde mort.",
+            "it": "Quindi trasporta cose morte per un mondo morto.",
+            "ja": "つまり、死んだ世界のために死んだ物を運んでる。",
+            "ko": "그러니까 죽은 세상을 위해 죽은 물건을 나르는 거네요.",
+            "pl": "Czyli wozi pan martwe rzeczy dla martwego świata.",
+            "pt-BR": "Então você transporta coisas mortas para um mundo morto.",
+            "ru": "Значит, вы возите мёртвые вещи для мёртвого мира.",
+            "uk": "Отже, ви возите мертві речі для мертвого світу.",
+            "vi": "Vậy là ông chở đồ chết cho một thế giới chết."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "sofer_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "shrugging",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "sofer_cekarna",
+          "text": "Přesně. A platí mi za to.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Genau. Und dafür werde ich bezahlt.",
+            "en": "Exactly. And they pay me for it.",
+            "fr": "Exactement. Et on me paie pour ça.",
+            "it": "Esatto. E mi pagano per questo.",
+            "ja": "そのとおり。しかも金がもらえる。",
+            "ko": "바로 그거요. 그리고 그걸로 돈을 받지.",
+            "pl": "Właśnie. I płacą mi za to.",
+            "pt-BR": "Exato. E me pagam por isso.",
+            "ru": "Именно. И мне за это платят.",
+            "uk": "Саме так. І мені за це платять.",
+            "vi": "Chính xác. Và người ta trả tiền cho tôi."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "nevestka_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "tired expression",
+        "looking away"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "nevestka_cekarna",
+          "text": "Vy jste šťastný člověk.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Sie sind ein glücklicher Mensch.",
+            "en": "You’re a lucky man.",
+            "fr": "Vous êtes un homme heureux.",
+            "it": "Lei è un uomo felice.",
+            "ja": "あなたは幸せな人ね。",
+            "ko": "당신은 행복한 사람이네요.",
+            "pl": "Szczęśliwy z pana człowiek.",
+            "pt-BR": "Você é um homem feliz.",
+            "ru": "Вы счастливый человек.",
+            "uk": "Ви щаслива людина.",
+            "vi": "Ông là người hạnh phúc."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "sofer_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "puzzled expression",
+        "scratching head"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "sofer_cekarna",
+          "text": "Proč?",
+          "kind": "speech",
+          "i18n": {
+            "de": "Warum?",
+            "en": "Why?",
+            "fr": "Pourquoi ?",
+            "it": "Perché?",
+            "ja": "なぜ？",
+            "ko": "왜?",
+            "pl": "Dlaczego?",
+            "pt-BR": "Por quê?",
+            "ru": "Почему?",
+            "uk": "Чому?",
+            "vi": "Tại sao?"
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "nevestka_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "knowing smirk",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "nevestka_cekarna",
+          "text": "Máte alespoň volant.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Sie haben wenigstens ein Lenkrad.",
+            "en": "At least you’ve got a steering wheel.",
+            "fr": "Vous avez au moins un volant.",
+            "it": "Almeno ha un volante.",
+            "ja": "少なくとも、ハンドルがあるもの。",
+            "ko": "적어도 운전대는 있잖아요.",
+            "pl": "Ma pan przynajmniej kierownicę.",
+            "pt-BR": "Pelo menos você tem um volante.",
+            "ru": "У вас хотя бы есть руль.",
+            "uk": "У вас хоч кермо є.",
+            "vi": "Ít ra ông còn có tay lái."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "sofer_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "grumpy expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "sofer_cekarna",
+          "text": "A vy máte co?",
+          "kind": "speech",
+          "i18n": {
+            "de": "Und was haben Sie?",
+            "en": "And what have you got?",
+            "fr": "Et vous, vous avez quoi ?",
+            "it": "E Lei cos'ha?",
+            "ja": "で、あんたには何がある？",
+            "ko": "그럼 당신은 뭐가 있는데?",
+            "pl": "A pani co ma?",
+            "pt-BR": "E você tem o quê?",
+            "ru": "А у вас что?",
+            "uk": "А у вас що?",
+            "vi": "Thế cô có gì?"
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "nevestka_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "bored expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "nevestka_cekarna",
+          "text": "Zkušenosti.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Erfahrung.",
+            "en": "Experience.",
+            "fr": "De l’expérience.",
+            "it": "Esperienza.",
+            "ja": "経験。",
+            "ko": "경험.",
+            "pl": "Doświadczenie.",
+            "pt-BR": "Experiência.",
+            "ru": "Опыт.",
+            "uk": "Досвід.",
+            "vi": "Kinh nghiệm."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "sofer_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "shrugging",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "sofer_cekarna",
+          "text": "Tak si je dejte na palubní desku.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Dann legen Sie sie aufs Armaturenbrett.",
+            "en": "Then stick it on your dashboard.",
+            "fr": "Alors posez-la sur votre tableau de bord.",
+            "it": "Allora se la metta sul cruscotto.",
+            "ja": "じゃあ、ダッシュボードにでも飾っときな。",
+            "ko": "그럼 그걸 대시보드에나 올려놔요.",
+            "pl": "To niech je pani położy na desce rozdzielczej.",
+            "pt-BR": "Então põe no painel.",
+            "ru": "Ну так положите его на приборную панель.",
+            "uk": "То покладіть його собі на панель.",
+            "vi": "Vậy đem nó đặt lên táp-lô đi."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "large"
+    }
+  ]
+}

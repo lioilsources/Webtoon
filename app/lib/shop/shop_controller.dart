@@ -3,14 +3,17 @@
 
 import 'dart:async';
 
-import 'package:flutter/foundation.dart' show debugPrint;
+import 'package:flutter/foundation.dart' show ValueListenable, debugPrint;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:ol1n_telemetry/ol1n_telemetry.dart';
 
 import '../providers/providers.dart';
+import '../telemetry/telemetry_dictionary.dart' show productKind;
 import 'catalog.dart';
 import 'catalog_repository.dart';
 import 'entitlements.dart';
 import 'pack_downloader.dart';
+import 'pass_access.dart';
 import 'store_gateway.dart';
 
 /// A one-off message for a snackbar; [id] changes for every new one.
@@ -86,6 +89,9 @@ class ShopController extends StateNotifier<ShopState> {
   StreamSubscription<PurchaseEvent>? _sub;
   int _notices = 0;
 
+  /// Open `purchase` flows by product id (anonymous statistics).
+  final Map<String, TelemetryFlow> _purchases = {};
+
   ShopController({
     required this.gateway,
     required this.catalogs,
@@ -110,7 +116,24 @@ class ShopController extends StateNotifier<ShopState> {
       catalog: cached,
       loading: cached == null,
     );
+    // Before the refresh may replace it: the cached catalog is the one the installs were made
+    // under (on the first start of a new app version, the one the old version left on disk).
+    await _grandfather(cached);
     await refresh();
+  }
+
+  /// Remembers the installed gamebooks that [catalog] has `free`, so they stay unlocked when a
+  /// later catalog makes them paid. The pack store is loaded before the shop starts (the app
+  /// waits for the pack bootstrap), so installs of an older app version count too.
+  Future<void> _grandfather(Catalog? catalog) async {
+    if (catalog == null) return;
+    final ids = [
+      for (final g in catalog.gamebooks)
+        if (g.free && installer.hasAnyVersion(g.asPack())) g.id,
+    ];
+    if (ids.isEmpty) return;
+    final ents = await entitlementRepo.grandfather(ids);
+    if (mounted) state = state.copyWith(entitlements: ents);
   }
 
   /// Re-downloads catalog.json (when online) and the product prices.
@@ -124,9 +147,12 @@ class ShopController extends StateNotifier<ShopState> {
       final c = await catalogs.refresh();
       if (!mounted) return;
       state = state.copyWith(catalog: c, loading: false);
+      await _grandfather(c);
     } catch (e) {
       debugPrint('shop: catalog refresh failed: $e');
       if (!mounted) return;
+      // Obchod shows the error only when there is no cached catalog either.
+      if (state.catalog == null) Telemetry.errorShown('catalog');
       state = state.copyWith(loading: false, catalogError: '$e');
     }
     await _loadProducts();
@@ -150,6 +176,12 @@ class ShopController extends StateNotifier<ShopState> {
   }
 
   void _notify(String key, [Map<String, Object> args = const {}]) {
+    switch (key) {
+      case 'store.purchaseFailed':
+        Telemetry.errorShown('purchase');
+      case 'store.downloadFailed':
+        Telemetry.errorShown('download');
+    }
     if (mounted) {
       state = state.copyWith(notice: ShopNotice(++_notices, key, args));
     }
@@ -158,15 +190,47 @@ class ShopController extends StateNotifier<ShopState> {
   /// Starts a purchase; the caller has shown the parental gate.
   Future<void> buy(String productId) async {
     state = state.copyWith(buying: {...state.buying, productId});
+    _purchases.remove(productId)?.end('cancel');
+    _purchases[productId] = Telemetry.flow('purchase', {
+      'product': productKind(productId),
+    });
     try {
       await gateway.buy(productId);
     } catch (e) {
+      _purchases.remove(productId)?.end('error');
       state = state.copyWith(buying: {...state.buying}..remove(productId));
       _notify('store.purchaseFailed', {'error': e});
     }
   }
 
+  ValueListenable<bool>? _pass;
+  Future<void> Function()? _restorePass;
+
+  /// Makes Ol1n Pass a second way to own every product, and [restore] part of
+  /// Restore purchases.
+  void attachPass(
+    ValueListenable<bool> hasPass, {
+    Future<void> Function()? restore,
+  }) {
+    _pass?.removeListener(_onPassChanged);
+    _pass = hasPass..addListener(_onPassChanged);
+    _restorePass = restore;
+    _onPassChanged();
+  }
+
+  void _onPassChanged() {
+    if (!mounted) return;
+    final has = _pass?.value ?? false;
+    if (has == state.entitlements.pass) return;
+    state = state.copyWith(entitlements: entitlementRepo.setPass(has));
+  }
+
   Future<void> restore() async {
+    try {
+      await _restorePass?.call();
+    } catch (e) {
+      debugPrint('shop: Pass restore failed: $e');
+    }
     await gateway.restore();
   }
 
@@ -175,6 +239,11 @@ class ShopController extends StateNotifier<ShopState> {
     if (mounted) {
       state = state.copyWith(buying: {...state.buying}..remove(e.productId));
     }
+    _purchases.remove(e.productId)?.end(switch (e.state) {
+      PurchaseState.failed => 'error',
+      PurchaseState.cancelled => 'cancel',
+      _ => 'ok',
+    });
     switch (e.state) {
       case PurchaseState.failed:
         _notify('store.purchaseFailed', {'error': e.error ?? '?'});
@@ -244,15 +313,22 @@ class ShopController extends StateNotifier<ShopState> {
       },
       downloadErrors: {...state.downloadErrors}..remove(pack.id),
     );
+    final flow = Telemetry.flow('pack_download', {
+      'kind': pack.gamebook ? 'gamebook' : 'pack',
+      'update': installer.hasAnyVersion(pack),
+    });
     try {
       await for (final p in installer.download(c, pack, state.entitlements)) {
-        if (!mounted) return;
+        if (!mounted) return flow.end('cancel');
         state = state.copyWith(downloads: {...state.downloads, pack.id: p});
       }
+      flow.end('ok');
       if (!mounted) return;
       state = state.copyWith(downloads: {...state.downloads}..remove(pack.id));
+      if (pack.gamebook && pack.free) await _grandfather(c);
       onPacksChanged();
     } catch (e) {
+      flow.end('error');
       if (!mounted) return;
       state = state.copyWith(
         downloads: {...state.downloads}..remove(pack.id),
@@ -271,6 +347,7 @@ class ShopController extends StateNotifier<ShopState> {
 
   @override
   void dispose() {
+    _pass?.removeListener(_onPassChanged);
     _sub?.cancel();
     super.dispose();
   }
@@ -322,6 +399,7 @@ final shopProvider = StateNotifierProvider<ShopController, ShopState>((ref) {
     installer: ref.watch(packInstallerProvider),
     onPacksChanged: () => ref.read(packsRevisionProvider.notifier).state++,
   );
+  PassAccess.attach(c);
   c.start();
   return c;
 });

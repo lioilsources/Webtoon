@@ -1,0 +1,291 @@
+# Gamebook — Dva kandidáti, jedna židle. Verze „ChatGPT“: balík Pohovor, hru napsal model ChatGPT
+# Zdroj: data/scripts/pohovor/chatgpt.md (divadelní hra v prologu, šesti dějstvích a epilogu), lineární, bez voleb.
+# Text je hra, jak ji model napsal: repliky doslova, ve stejném pořadí. Vypuštěno: seznam postav a popis prostoru
+# z úvodu hry (jsou ve world.json), podtitul hry. Dlouhé repliky jsou rozdělené do dvou po sobě jdoucích `say`
+# (stejný mluvčí, beze změny slov). Rámečky „OLINOVA CHYBA č. N“ a věty z epilogu jsou titulky (`caption`).
+#
+# Postavy (autor, balík Pohovor): Olin = neúspěšný kandidát pod vlastním jménem (ol1n_pohovor, ve všech hrách balíku
+# stejný; skutečně 46, vypadá pod 40, blond, plnovous, brýle). Adam = úspěšný kandidát, tmavovlasý, oholený, bez brýlí,
+# aby se s Olinem nepletl. Komise: AI architekt (holá hlava, šedá bradka), CTO (stříbrné vlasy, knírek),
+# HR director (žena, kaštanový drdol), Moderátor (černé kudrny, hodinky).
+# Olin a Adam se nepotkají až do VI. dějství (jako ve hře); ani tam spolu nejsou v jednom obraze (drama: jedna postava
+# na panel), potkání nese wide bez lidí a detail podaných rukou.
+#
+# Prostředí (přebíjí popis prostoru ve hře): zasedačka v české kancelářské budově jako lidová ilustrace Josefa Lady:
+# kachlová kamna v rohu, muškáty na parapetu, velký whiteboard, projektor, skleněná stěna, za oknem zasněžená vesnice
+# se špičatými střechami, na stole voda a nedotčené občerstvení. Varianty: plné světlo (komise, prolog, rozhodnutí),
+# reflektor na levém pultu (Olin), na pravém pultu (Adam), tma se svítícím whiteboardem (epilog).
+# Whiteboard, projekce a notebooky nikdy s čitelným textem; co je na nich napsané, je jen v titulcích.
+# Styl: pohovor_lada.
+
+schema: 1
+id: pohovor_chatgpt
+title: "Dva kandidáti, jedna židle (ChatGPT)"
+title_i18n: {en: "Two Candidates, One Chair (ChatGPT)", de: "Zwei Kandidaten, ein Stuhl (ChatGPT)", fr: "Deux candidats, une chaise (ChatGPT)", it: "Due candidati, una sedia (ChatGPT)", ja: "二人の候補者、一つの椅子（ChatGPT）", ko: "두 명의 후보, 하나의 의자 (ChatGPT)", pl: "Dwóch kandydatów, jedno krzesło (ChatGPT)", pt-BR: "Dois candidatos, uma cadeira (ChatGPT)", ru: "Два кандидата, один стул (ChatGPT)", uk: "Два кандидати, один стілець (ChatGPT)", vi: "Hai ứng viên, một chiếc ghế (ChatGPT)"}
+world: w_pohovor_chatgpt
+audience: adult
+language: cs
+style_id: pohovor_lada
+profile: drama
+product_id: pack_pohovor_1
+start: p0
+
+premise: >
+  Dva kandidáti na pozici AI Engineer, stejné zadání, stejná komise, stejné otázky. Olin a Adam se nikdy nepotkají,
+  vystupují střídavě. Olin ukazuje, co všechno dokáže postavit; Adam se nejdřív ptá, co komise potřebuje.
+
+characters: [ol1n_pohovor, adam_pohovor_chatgpt, architekt_pohovor_chatgpt, cto_pohovor_chatgpt, hr_pohovor_chatgpt, moderator_pohovor_chatgpt]
+
+locations:
+  - {id: l_zasedacka, name: Zasedačka, description: "plné světlo, kamna, muškáty, zasněžená vesnice za oknem"}
+  - {id: l_zasedacka_olin, name: Zasedačka – Olinův pult, description: "reflektor na levém pultu"}
+  - {id: l_zasedacka_adam, name: Zasedačka – Adamův pult, description: "reflektor na pravém pultu"}
+  - {id: l_zasedacka_tma, name: Zasedačka – epilog, description: "tma, svítí jen whiteboard"}
+
+draft:
+  speakers: {Olin: olin, Adam: adam, AI architekt: architekt, CTO: cto, HR director: hr, Moderátor: moderator}
+  faces:
+    olin: [[confident smile, looking at another], [eager expression, gesturing], [restless, talking fast]]
+    adam: [[calm expression, looking at another], [attentive, slight smile], [thinking, hand on chin]]
+    architekt: [[stern expression, arms crossed], [skeptical, raised eyebrow], [serious, looking at another]]
+    cto: [[neutral expression, looking at another], [thinking, hands clasped], [slight smile, nodding]]
+    hr: [[attentive, looking at another], [gentle smile, holding a pen], [serious expression, taking notes]]
+    moderator: [[neutral expression, looking at a wristwatch], [polite smile], [serious, holding papers]]
+  speaking: {olin: [upper body, standing at a lectern, from front], adam: [upper body, standing at a lectern, from front], moderator: [upper body, standing, from front], default: [upper body, sitting at a meeting table, from front]}
+
+nodes:
+  p0:
+    title: "Prolog: Představení"
+    location: l_zasedacka
+    cast: {olin: ol1n_pohovor, adam: adam_pohovor_chatgpt, architekt: architekt_pohovor_chatgpt, cto: cto_pohovor_chatgpt, hr: hr_pohovor_chatgpt, moderator: moderator_pohovor_chatgpt}
+    next: p1
+    script:
+      - {see: "Zasedačka. Kachlová kamna v rohu, muškáty na parapetu, za oknem zasněžená vesnice. Na stole voda a nedotčené občerstvení.", shot: establishing, tags: [tiled stove, geraniums on the windowsill, snowy village outside the window, meeting table, water bottles], gap: medium, animate: "snow falling softly outside the window, geranium leaves trembling, static camera"}
+      - {see: "Na scéně stojí dva řečnické pulty. Olin vlevo, Adam vpravo.", shot: wide, tags: [two empty wooden lecterns, blank whiteboard, glass wall]}
+      - {see: "Komise sedí u stolu.", shot: medium, who: cto, tags: [sitting at a meeting table, hands clasped, water bottle, open laptop]}
+      - {say: moderator, text: "Máme před sebou dva kandidáty na pozici AI Engineer. Jejich úkolem bylo navrhnout software factory pro regulovanou tradingovou firmu.", tags: [holding papers, formal expression]}
+      - {say: moderator, text: "Oba dostali stejné zadání. Oba měli čtyři hodiny na přípravu. Oba postavili funkční prototyp.", tags: [looking at a wristwatch, neutral expression]}
+      - {say: cto, text: "Tak se podívejme, co nám předvedou.", tags: [slight smile, leaning back]}
+      - {see: "Zhasne světlo. Rozsvítí se Olin.", shot: wide, loc: l_zasedacka_olin, tags: [spotlight on an empty left lectern, dim room], gap: large}
+
+  p1:
+    title: "I. dějství: Vize"
+    location: l_zasedacka
+    cast: {olin: ol1n_pohovor, adam: adam_pohovor_chatgpt, architekt: architekt_pohovor_chatgpt, cto: cto_pohovor_chatgpt}
+    next: p2
+    script:
+      - {see: "Olin stojí u levého pultu v kuželu světla.", shot: establishing, loc: l_zasedacka_olin, tags: [spotlight on the left lectern, blank whiteboard, tiled stove in shadow], gap: medium}
+      - {say: cto, text: "Olíne, začněme jednoduše. Co pro vás znamená software factory?", tags: [hands clasped, neutral expression, looking at another]}
+      - {say: olin, text: "Software factory je podle mě prostředí, kde agenti spolupracují na vývoji softwaru. Máme planner, implementera, review agenta, evaluaci, kontextové úložiště, orchestraci.", loc: l_zasedacka_olin, tags: [eager expression, counting on fingers]}
+      - {say: olin, text: "Já jsem to pojal jako komplexní systém. Ukážu vám architekturu.", loc: l_zasedacka_olin, tags: [confident smile, pointing at a whiteboard]}
+      - {see: "Otočí se k whiteboardu. Začne kreslit. Přibývají šipky, boxy, názvy agentů.", shot: medium, who: olin, loc: l_zasedacka_olin, tags: [standing, from side, drawing on a whiteboard, holding a marker, boxes and arrows, no readable text, focused], animate: "the marker moving across the whiteboard, lines and arrows appearing"}
+      - {say: architekt, text: "A proč právě takhle?", tags: [skeptical, raised eyebrow, arms crossed]}
+      - {say: olin, text: "Protože současné nástroje mají několik zásadních omezení. Kontext se ztrácí, agenti neumí dlouhodobě plánovat, review není nezávislé, bezpečnost je nedostatečná. Tohle všechno lze řešit.", loc: l_zasedacka_olin, tags: [talking fast, gesturing, marker in hand]}
+      - {say: cto, text: "A co byste řešil jako první?", tags: [thinking, looking at another]}
+      - {say: olin, text: "To je právě ono, ono to všechno souvisí. Bez orchestrátoru nemáte kontext, bez kontextu nemáte kvalitní review, bez review nemáte důvěru…", loc: l_zasedacka_olin, tags: [restless, waving a marker, eager expression]}
+      - {say: cto, text: "Rozumím. Adame?", tags: [polite nod, turning to the side]}
+      - {see: "Rozsvítí se pravá strana.", shot: wide, loc: l_zasedacka_adam, tags: [spotlight on the right lectern, dim room, snowy window], gap: medium}
+      - {say: adam, text: "Pro mě je software factory především bezpečný a opakovatelný způsob, jak dostat změnu od zadání až do produkce.", loc: l_zasedacka_adam, tags: [calm expression, hands resting on a lectern]}
+      - {say: adam, text: "Agent může napsat kód, připravit testy a navrhnout pull request. Člověk ale zůstává vlastníkem změny.", loc: l_zasedacka_adam, tags: [slight smile, open palm gesture]}
+      - {say: cto, text: "Co byste řešil jako první?", tags: [thinking, hands clasped]}
+      - {say: adam, text: "Nejdřív bych si ověřil, kde dnes vzniká největší bolest. Z předloženého zadání vidím tři kandidáty: nekontrolované PR od early adopters, ztrátu kontextu u dlouhých úloh a bezpečnostní rizika agentů.", loc: l_zasedacka_adam, tags: [thinking, counting on fingers]}
+      - {say: adam, text: "Nezačínal bych vším najednou.", loc: l_zasedacka_adam, tags: [calm expression, looking at another]}
+      - {say: architekt, text: "Takže byste nestavěl orchestrátor?", tags: [stern expression, arms crossed]}
+      - {say: adam, text: "Možná ano, ale až ve chvíli, kdy budeme vědět, jaký problém má řešit. Nechci zavádět další infrastrukturu jen proto, že je technicky zajímavá.", loc: l_zasedacka_adam, tags: [attentive, slight smile]}
+      - {see: "Krátké ticho.", shot: wide, tags: [quiet meeting room, untouched snacks, water bottles, snowy window]}
+      - {say: cto, text: "Dobře. Pokračujme.", tags: [slight smile, nodding]}
+      - {see: "Na whiteboardu se rozsvítí nápis.", shot: close-up, loc: l_zasedacka_olin, caption: "OLINOVA CHYBA č. 1: Vlastní architektura před prioritami.", tags: [blank whiteboard, marker tray, no readable text, spotlight]}
+      - {see: "Olinův pult a hustý nákres na tabuli.", shot: wide, loc: l_zasedacka_olin, caption: "Olin předvádí šíři svého technického myšlení. Adam nejdřív definuje výsledek a vybírá priority.", tags: [empty left lectern, crowded whiteboard of boxes and arrows, no readable text], gap: large}
+
+  p2:
+    title: "II. dějství: Lidé"
+    location: l_zasedacka
+    cast: {olin: ol1n_pohovor, adam: adam_pohovor_chatgpt, architekt: architekt_pohovor_chatgpt, hr: hr_pohovor_chatgpt}
+    next: p3
+    script:
+      - {see: "Zasedačka, odpoledne. Na stole nedotčené chlebíčky.", shot: establishing, tags: [meeting table, untouched snacks, water bottles, geraniums, snowy village outside], gap: medium}
+      - {say: hr, text: "V zadání máme sedm různých uživatelů. Skeptického seniorního inženýra, nadšeného early adoptera, team leada, platform inženýra, compliance a další. Jak je získáte na svou stranu?", tags: [holding a pen, attentive, looking at another]}
+      - {say: olin, text: "To je podle mě především otázka otevřené komunikace. Tým se nesmí bát zeptat, když něco nejde. Musí existovat sdílení know-how a transparentnost.", loc: l_zasedacka_olin, tags: [confident smile, open arms]}
+      - {say: hr, text: "A co když seniorní inženýr nechce AI používat?", tags: [serious expression, taking notes]}
+      - {say: olin, text: "Tak ho nemůžete nutit. Musí vidět přínos.", loc: l_zasedacka_olin, tags: [shrugging, confident expression]}
+      - {say: olin, text: "Já mám třeba servisáka, který teď sám vajbí. Není to programátor, ale s AI si dokáže vytvořit nástroje, které potřebuje.", loc: l_zasedacka_olin, tags: [proud smile, gesturing]}
+      - {say: hr, text: "To je zajímavé. Jak byste podobnou zkušenost přenesl do prostředí legal nebo HR?", tags: [gentle smile, head tilted]}
+      - {say: olin, text: "Právě tak, že jim umožníte používat AI. Nesmíte jim stavět překážky.", loc: l_zasedacka_olin, tags: [eager expression, pointing]}
+      - {say: hr, text: "A jak zajistíte, aby nevznikaly nekontrolované aplikace s přístupem k citlivým datům?", tags: [serious expression, pen raised]}
+      - {say: olin, text: "Tak samozřejmě bezpečnost. Ale nesmíme adopci zabít byrokracií.", loc: l_zasedacka_olin, tags: [dismissive wave, restless]}
+      - {see: "Olin se vrací k whiteboardu a kreslí další komponentu.", shot: medium, who: olin, loc: l_zasedacka_olin, tags: [standing, from side, drawing a box on a whiteboard, holding a marker, no readable text]}
+      - {say: architekt, text: "Adame?", tags: [neutral expression, looking to the side]}
+      - {say: adam, text: "Nezačal bych školením všech zaměstnanců. Nejdřív bych zjistil, co konkrétně potřebují dělat.", loc: l_zasedacka_adam, tags: [calm expression, hands resting on a lectern]}
+      - {say: hr, text: "Jak?", tags: [attentive, looking at another]}
+      - {say: adam, text: "Udělal bych rozhovory s několika lidmi z engineeringu, legal a operations. U každého bych hledal konkrétní úlohu, její riziko a současný způsob práce.", loc: l_zasedacka_adam, tags: [thinking, counting on fingers]}
+      - {say: hr, text: "A co ten skeptický seniorní inženýr?", tags: [gentle smile, holding a pen]}
+      - {say: adam, text: "Neříkal bych mu, že musí používat AI. Zeptal bych se ho, co mu na agentickém kódu vadí.", loc: l_zasedacka_adam, tags: [attentive, slight smile]}
+      - {say: adam, text: "Pokud je problém v tom, že review zabere víc času než napsání kódu, nabídnu mu experiment: nezávislé testy, menší PR, měření času review. Když to nepomůže, nebudu tvrdit, že jsme uspěli.", loc: l_zasedacka_adam, tags: [serious, open palm gesture]}
+      - {say: hr, text: "A lidé mimo engineering?", tags: [taking notes, looking up]}
+      - {say: adam, text: "Ti potřebují jinou vstupní cestu. Například schválené šablony, omezené datové zdroje, sandbox a jednoduché schvalování.", loc: l_zasedacka_adam, tags: [calm expression, gesturing]}
+      - {say: adam, text: "Nechci z každého analytika dělat programátora ani bezpečnostního experta.", loc: l_zasedacka_adam, tags: [slight smile, looking at another]}
+      - {say: hr, text: "To zní rozumně.", tags: [gentle smile, nodding]}
+      - {say: adam, text: "A ještě bych se jich zeptal, co už si sami postavili. Nechci jim přinášet řešení problému, který už vyřešili lépe.", loc: l_zasedacka_adam, tags: [thinking, hand on chin]}
+      - {see: "Olin se nepatrně zamračí.", shot: close-up, who: olin, loc: l_zasedacka_olin, tags: [slight frown, portrait, spotlight from above, in dim light]}
+      - {see: "Na whiteboardu se rozsvítí nápis.", shot: close-up, loc: l_zasedacka_olin, caption: "OLINOVA CHYBA č. 2: Odpovídání argumentem místo zkoumání problému.", tags: [blank whiteboard, marker tray, no readable text, spotlight]}
+      - {see: "Prázdný stůl komise, poznámky, voda.", shot: wide, caption: "Olin má pravdu, že adopce musí být dobrovolná. Ale přeskočí zjišťování konkrétních překážek. Adam nejprve zjišťuje, co lidi brzdí, a teprve potom navrhuje intervenci.", tags: [empty meeting table, notepads and pens, water bottles, snowy window], gap: large}
+
+  p3:
+    title: "III. dějství: Konfrontace s AI architektem"
+    location: l_zasedacka
+    cast: {olin: ol1n_pohovor, adam: adam_pohovor_chatgpt, architekt: architekt_pohovor_chatgpt, cto: cto_pohovor_chatgpt}
+    next: p4
+    script:
+      - {see: "Zasedačka, světlo na whiteboardu.", shot: establishing, tags: [big blank whiteboard, projector, glass wall, tiled stove], gap: medium}
+      - {see: "AI architekt vstává a jde k whiteboardu.", shot: medium, who: architekt, tags: [standing up from a chair, walking to a whiteboard, serious expression]}
+      - {say: architekt, text: "My už máme nějaké vlastní experimenty. Máme několik agentických workflow a určitou představu o cílové architektuře.", pose: [upper body, standing, from front], tags: [standing by a whiteboard, arms crossed, stern expression]}
+      - {say: olin, text: "Jasně. Ale právě proto je důležité mít centrální orchestrace. Pokud každý tým používá něco jiného, vzniká chaos.", loc: l_zasedacka_olin, tags: [eager expression, gesturing]}
+      - {say: architekt, text: "To ale není úplně tak. My už jsme některé věci standardizovali.", pose: [upper body, standing, from front], tags: [skeptical, raised eyebrow]}
+      - {say: olin, text: "Ano, ale standardizace sama o sobě neřeší problém. Potřebujete skutečně funkční systém.", loc: l_zasedacka_olin, tags: [confident smile, pointing]}
+      - {say: architekt, text: "A proč si myslíte, že to, co máme, nefunguje?", pose: [upper body, standing, from front], tags: [annoyed, arms crossed, narrowed eyes]}
+      - {say: olin, text: "To neříkám. Jen říkám, že…", loc: l_zasedacka_olin, tags: [raising a hand, defensive expression]}
+      - {say: architekt, text: "Ale vy jste to ještě neviděl.", shot: close-up, pose: [upper body, standing, from front], tags: [stern expression, looking at another]}
+      - {say: olin, text: "To je pravda, ale z principu…", loc: l_zasedacka_olin, tags: [restless, open mouth, gesturing]}
+      - {say: cto, text: "Pojďme dál.", tags: [neutral expression, raising a hand]}
+      - {see: "Olin ustoupí.", shot: medium, who: olin, loc: l_zasedacka_olin, tags: [stepping back from a lectern, frustrated, looking down]}
+      - {see: "Adam přistoupí k whiteboardu.", shot: wide, loc: l_zasedacka_adam, tags: [spotlight on the right lectern, blank whiteboard, dim room], gap: medium}
+      - {say: architekt, text: "My už máme nějaké vlastní experimenty. Máme několik agentických workflow a určitou představu o cílové architektuře.", pose: [upper body, standing, from front], tags: [standing by a whiteboard, arms crossed, stern expression]}
+      - {say: adam, text: "Výborně. Můžete mi ukázat, co už máte v produkci a co je zatím experiment?", loc: l_zasedacka_adam, tags: [interested, slight smile]}
+      - {say: architekt, text: "Něco máme v CI, něco běží lokálně. Zkoušíme různé modely a nástroje.", pose: [upper body, standing, from front], tags: [arms uncrossing, thinking]}
+      - {say: adam, text: "A kde vidíte největší problém?", loc: l_zasedacka_adam, tags: [attentive, head tilted]}
+      - {say: architekt, text: "Konzistence. Každý si to dělá trochu jinak. A nemáme dostatečnou kontrolu nad tím, co agenti skutečně provedli.", pose: [upper body, standing, from front], tags: [serious, rubbing his chin]}
+      - {say: adam, text: "Rozumím. Takže možná nepotřebujete další agentický framework, ale společnou provozní vrstvu a standardy pro audit a evaluaci?", loc: l_zasedacka_adam, tags: [thinking, hand on chin]}
+      - {say: architekt, text: "Přesně. To je jeden z našich směrů.", pose: [upper body, standing, from front], tags: [surprised, nodding]}
+      - {say: adam, text: "To bych rád pochopil podrobněji. Které části už fungují a které byste chtěli změnit?", loc: l_zasedacka_adam, tags: [attentive, slight smile]}
+      - {say: architekt, text: "To vám můžeme ukázat.", pose: [upper body, standing, from front], tags: [relaxed, open palm gesture]}
+      - {say: adam, text: "Skvělé. Pak můžeme porovnat váš směr s mým prototypem a najít, kde se doplňujeme.", loc: l_zasedacka_adam, tags: [smile, open palm gesture]}
+      - {see: "AI architekt se poprvé usměje.", shot: close-up, who: architekt, tags: [first smile, portrait, softened eyes]}
+      - {see: "Na whiteboardu se rozsvítí nápis.", shot: close-up, loc: l_zasedacka_olin, caption: "OLINOVA CHYBA č. 3: Vstoupit do cizího prostředí jako jeho opravář.", tags: [blank whiteboard, marker tray, no readable text, spotlight]}
+      - {see: "Prázdný levý pult.", shot: wide, loc: l_zasedacka_olin, caption: "Olin předpokládá, co je potřeba, aniž zná existující řešení. Adam neustupuje ze své odbornosti. Ale nejprve uzná práci ostatních a zjistí její limity.", tags: [empty left lectern, spotlight, dim room, snowy window], gap: large}
+
+  p4:
+    title: "IV. dějství: Prototyp"
+    location: l_zasedacka
+    cast: {olin: ol1n_pohovor, adam: adam_pohovor_chatgpt, architekt: architekt_pohovor_chatgpt, cto: cto_pohovor_chatgpt, moderator: moderator_pohovor_chatgpt}
+    next: p5
+    script:
+      - {see: "Projektor se rozsvítí, na plátně světlý obdélník.", shot: establishing, tags: [ceiling projector beam, bright blank projection screen, meeting table, laptops], gap: medium, animate: "dust motes drifting in the projector beam, static camera"}
+      - {say: moderator, text: "Přejdeme k prototypu. Ukažte nám, co jste vytvořili.", tags: [polite smile, holding papers]}
+      - {see: "Olin se okamžitě chopí notebooku.", shot: medium, who: olin, loc: l_zasedacka_olin, tags: [grabbing a laptop, eager expression, typing fast]}
+      - {say: olin, text: "Tady mám kompletní workflow. Planner rozdělí úlohu, implementer vytvoří kód, reviewer provede kontrolu.", loc: l_zasedacka_olin, tags: [pointing at a projection, eager expression]}
+      - {say: olin, text: "Je tu persistentní kontext, evaluace, konfigurace modelů. Všechno jsem postavil pomocí Claude.", loc: l_zasedacka_olin, tags: [proud smile, hand on a laptop]}
+      - {say: architekt, text: "Jak jste ověřoval kvalitu výstupu?", tags: [skeptical, arms crossed]}
+      - {say: olin, text: "Máme testy, review agenta, kontrolu výsledků.", loc: l_zasedacka_olin, tags: [talking fast, counting on fingers]}
+      - {say: architekt, text: "A reviewer je nezávislý na implementerovi?", tags: [raised eyebrow, looking at another]}
+      - {say: olin, text: "Ano, je to jiná role.", loc: l_zasedacka_olin, tags: [confident smile]}
+      - {say: architekt, text: "Ale používá stejný model a stejné instrukce?", shot: close-up, tags: [stern expression, narrowed eyes]}
+      - {say: olin, text: "To můžeme upravit.", loc: l_zasedacka_olin, tags: [awkward smile, scratching his head]}
+      - {say: cto, text: "Co byste v prvních devadesáti dnech nasadil?", tags: [hands clasped, serious expression]}
+      - {say: olin, text: "V podstatě celý systém bych postupně rozšířil…", loc: l_zasedacka_olin, tags: [eager expression, sweeping gesture]}
+      - {say: cto, text: "A co byste zatím nedělal?", tags: [thinking, looking at another]}
+      - {say: olin, text: "To je těžké říct. Všechno má nějakou hodnotu.", loc: l_zasedacka_olin, tags: [hesitant, shrugging]}
+      - {see: "Olin pokračuje v demonstraci. Na projekci přibývají další komponenty.", shot: wide, loc: l_zasedacka_olin, tags: [crowded projection of boxes and arrows, no readable text, laptop on a lectern], animate: "more boxes and arrows appearing on the projection, static camera"}
+      - {see: "Adam zapne svůj notebook.", shot: close-up, loc: l_zasedacka_adam, tags: [hand opening a laptop, lectern, spotlight, no readable text]}
+      - {say: adam, text: "Já jsem záměrně postavil jen jednu úzkou část. Workflow, které vezme úlohu, provede změnu v testovacím repozitáři a připraví pull request s doloženými výsledky.", loc: l_zasedacka_adam, tags: [calm expression, hand on a laptop]}
+      - {say: architekt, text: "Proč tak malý rozsah?", tags: [skeptical, raised eyebrow]}
+      - {say: adam, text: "Protože jsem chtěl ověřit jednu konkrétní hypotézu: zda dokážeme agentovi svěřit implementaci a přitom neztratit kontrolu nad výsledkem.", loc: l_zasedacka_adam, tags: [thinking, one finger raised]}
+      - {say: architekt, text: "Co je na tom nejrizikovější?", tags: [serious, looking at another]}
+      - {say: adam, text: "To, že agent může vytvořit přesvědčivý výsledek, který je chybný. Proto mám nezávislé testy, omezené oprávnění a lidské schválení.", loc: l_zasedacka_adam, tags: [serious, counting on fingers]}
+      - {say: adam, text: "A samozřejmě zatím žádné automatické nasazení do produkce.", loc: l_zasedacka_adam, tags: [slight smile, open palm gesture]}
+      - {say: cto, text: "Co jste nechal mimo?", tags: [interested, leaning forward]}
+      - {say: adam, text: "Automatickou orchestraci více týmů, univerzální agentický framework a přístup k produkčním datům. Pro první experiment to není nutné.", loc: l_zasedacka_adam, tags: [calm expression, gesturing]}
+      - {say: architekt, text: "A co jste se naučil?", tags: [curious, arms uncrossed]}
+      - {say: adam, text: "Že největší problém nebylo napsat kód. Bylo obtížnější určit, jak ověřit, že výsledek skutečně splňuje zadání, a jak předat odpovědnost člověku.", loc: l_zasedacka_adam, tags: [thoughtful, looking down, slight smile]}
+      - {say: cto, text: "Dobře.", tags: [slight smile, nodding]}
+      - {see: "Na whiteboardu se rozsvítí nápis.", shot: close-up, loc: l_zasedacka_olin, caption: "OLINOVA CHYBA č. 4: Šíře místo průkaznosti.", tags: [blank whiteboard, marker tray, no readable text, spotlight]}
+      - {see: "Dva notebooky na dvou pultech.", shot: wide, caption: "Zadání výslovně říká: úzká funkční věc je lepší než široká nedokončená. Olin se snaží demonstrovat schopnosti systému jako celku. Adam demonstruje jednu ověřitelnou hodnotu.", tags: [two laptops on two lecterns, projector beam, snowy window], gap: large}
+
+  p5:
+    title: "V. dějství: Diskuse a naslouchání"
+    location: l_zasedacka
+    cast: {olin: ol1n_pohovor, adam: adam_pohovor_chatgpt, architekt: architekt_pohovor_chatgpt, cto: cto_pohovor_chatgpt, hr: hr_pohovor_chatgpt, moderator: moderator_pohovor_chatgpt}
+    next: p6
+    script:
+      - {see: "Za oknem se stmívá, v kamnech praská.", shot: establishing, tags: [tiled stove, winter dusk outside the window, snowy village, geraniums], gap: medium, animate: "snow falling outside the window, warm glow from the stove, static camera"}
+      - {see: "Moderátor se podívá na hodinky.", shot: close-up, who: moderator, tags: [looking at a wristwatch, raised wrist, serious]}
+      - {say: moderator, text: "Zbývá nám deset minut.", tags: [holding up a wristwatch, polite smile]}
+      - {say: cto, text: "Olíne, jak byste měřil úspěch adopce?", tags: [hands clasped, looking at another]}
+      - {say: olin, text: "Počet uživatelů, počet PR, počet úloh, které agenti dokončí, úspora času, spokojenost…", loc: l_zasedacka_olin, tags: [talking fast, counting on fingers]}
+      - {say: cto, text: "To je hodně metrik. Která je nejdůležitější?", tags: [raised eyebrow, thinking]}
+      - {say: olin, text: "Záleží na kontextu. Musíme sledovat celý ekosystém.", loc: l_zasedacka_olin, tags: [sweeping gesture, confident expression]}
+      - {say: architekt, text: "Ale jak zjistíte, jestli se skutečně zlepšila kvalita?", tags: [skeptical, arms crossed]}
+      - {say: olin, text: "To je právě kombinace metrik. Můžeme dělat evaluace, sledovat incidenty, review…", loc: l_zasedacka_olin, tags: [restless, gesturing]}
+      - {say: architekt, text: "A jak poznáte, že review nezanedbává kvalitu?", tags: [stern expression, looking at another]}
+      - {say: olin, text: "To musí být součást procesu. Jak říkám, tým se musí nebát komunikovat.", loc: l_zasedacka_olin, tags: [slightly impatient, open arms]}
+      - {say: cto, text: "Dobře. Děkujeme.", tags: [neutral expression, closing a notepad]}
+      - {see: "Olin se posadí. Vypadá trochu překvapeně, že už je konec.", shot: medium, who: olin, loc: l_zasedacka_olin, tags: [sitting down on a chair, surprised expression, blinking]}
+      - {see: "Rozsvítí se Adam.", shot: wide, loc: l_zasedacka_adam, tags: [spotlight on the right lectern, dim room], gap: medium}
+      - {say: cto, text: "Jak byste měřil úspěch adopce?", tags: [hands clasped, looking at another]}
+      - {say: adam, text: "Nezačal bych počtem uživatelů. To může být zavádějící.", loc: l_zasedacka_adam, tags: [calm expression, slight head shake]}
+      - {say: cto, text: "Co tedy?", tags: [interested, leaning forward]}
+      - {say: adam, text: "Tři věci. Zaprvé, zda lidé skutečně dodávají změny rychleji. Zadruhé, zda se nezhoršuje kvalita, bezpečnost a náklady na review.", loc: l_zasedacka_adam, tags: [counting on fingers, calm expression]}
+      - {say: adam, text: "Zatřetí, zda se zlepšuje zkušenost lidí, kteří s tím pracují.", loc: l_zasedacka_adam, tags: [three fingers raised, slight smile]}
+      - {say: architekt, text: "Co když budou výsledky negativní?", tags: [skeptical, raised eyebrow]}
+      - {say: adam, text: "Pak změním hypotézu. Nechci adopci vykazovat jako úspěch jen proto, že lidé používají nový nástroj.", loc: l_zasedacka_adam, tags: [serious, looking at another]}
+      - {say: hr, text: "A co když budou inženýři proti?", tags: [serious expression, holding a pen]}
+      - {say: adam, text: "Pak se vrátím k jejich problémům. Možná jim nabízíme špatnou věc. Nechci vyhrát debatu. Chci, aby se zlepšila jejich práce.", loc: l_zasedacka_adam, tags: [gentle expression, hand on chest]}
+      - {say: cto, text: "To je dobrá odpověď.", tags: [slight smile, nodding]}
+      - {say: architekt, text: "Ještě jedna věc. Co když vám řeknu, že váš návrh je příliš komplikovaný?", shot: close-up, tags: [stern expression, testing look]}
+      - {say: adam, text: "Zeptám se, která část vám připadá komplikovaná a proč. Pokud je to skutečně zbytečná komplexita, odstraním ji.", loc: l_zasedacka_adam, tags: [attentive, head tilted]}
+      - {say: adam, text: "Pokud řeší konkrétní riziko, vysvětlím, proč ji tam mám. Ale rád si nechám návrh rozporovat.", loc: l_zasedacka_adam, tags: [smile, open palm gesture]}
+      - {see: "Krátká pauza.", shot: wide, tags: [quiet meeting room, untouched snacks, water bottles, dusk window]}
+      - {say: architekt, text: "Dobře. Děkujeme.", tags: [slight smile, nodding]}
+      - {see: "Na whiteboardu se rozsvítí nápis.", shot: close-up, loc: l_zasedacka_olin, caption: "OLINOVA CHYBA č. 5: Považovat diskusi za prostor pro dokončení vlastní argumentace.", tags: [blank whiteboard, marker tray, no readable text, spotlight]}
+      - {see: "Olinova prázdná židle u pultu.", shot: wide, loc: l_zasedacka_olin, caption: "Adam dokáže přijmout, že se jeho původní představa může změnit. Olin se snaží vysvětlit, proč jeho původní představa dává smysl.", tags: [empty chair by the left lectern, spotlight, dim room], gap: large}
+
+  p6:
+    title: "VI. dějství: Rozhodnutí"
+    location: l_zasedacka
+    cast: {olin: ol1n_pohovor, adam: adam_pohovor_chatgpt, architekt: architekt_pohovor_chatgpt, cto: cto_pohovor_chatgpt, hr: hr_pohovor_chatgpt}
+    next: p7
+    script:
+      - {see: "Plné světlo. Komise zůstává na scéně.", shot: establishing, tags: [bright meeting room, long meeting table, tiled stove, snowy village outside], gap: medium}
+      - {see: "Kandidáti stojí vedle sebe. Poprvé se setkávají.", shot: wide, tags: [two lecterns side by side, two water glasses, bright room, glass wall]}
+      - {say: hr, text: "Oba kandidáti jsou technicky zajímaví. Oba prokázali schopnost pracovat s AI. Oba postavili funkční prototyp.", tags: [serious expression, hands folded on a folder]}
+      - {say: cto, text: "Jeden nám ukázal, jak by mohl vypadat jeho systém.", tags: [neutral expression, looking at another]}
+      - {say: architekt, text: "Druhý nám ukázal, jak by mohl fungovat náš tým.", tags: [slight smile, arms crossed]}
+      - {say: olin, text: "Počkejte. To přece není fér. Já jsem splnil zadání.", pose: [upper body, standing, from front], tags: [indignant, raising a hand]}
+      - {say: olin, text: "Připravil jsem prezentaci, postavil prototyp, odpověděl na otázky. Všechno v časovém limitu.", pose: [upper body, standing, from front], tags: [upset, counting on fingers]}
+      - {say: hr, text: "To nezpochybňujeme.", tags: [calm expression, gentle look]}
+      - {say: olin, text: "Tak v čem je problém?", pose: [upper body, standing, from front], tags: [confused, open arms]}
+      - {say: cto, text: "Vy jste nám chtěl ukázat, co všechno dokážete postavit. Adam nám ukázal, jak by s námi dokázal pracovat.", tags: [serious, looking at another]}
+      - {say: olin, text: "Ale já jsem přece mluvil o otevřené komunikaci!", pose: [upper body, standing, from front], tags: [frustrated, hand on chest]}
+      - {say: architekt, text: "Ano. Ale komunikace není jen schopnost vysvětlit vlastní názor. Je to také schopnost nechat druhého změnit ten váš.", shot: close-up, tags: [calm, serious, looking at another]}
+      - {see: "Olin mlčí.", shot: close-up, who: olin, tags: [silent, closed mouth, looking down, portrait]}
+      - {say: olin, text: "A co když máte špatnou architekturu?", pose: [upper body, standing, from front], tags: [defiant, looking up]}
+      - {say: architekt, text: "Pak potřebujeme člověka, který nám to dokáže ukázat tak, abychom to sami chtěli změnit.", tags: [slight smile, open palm gesture]}
+      - {say: cto, text: "A ne člověka, který nám to vysvětlí dřív, než zjistí, proč jsme ji postavili.", tags: [serious, hands clasped]}
+      - {see: "Pauza.", shot: wide, tags: [quiet meeting room, untouched snacks, water bottles, snowy window]}
+      - {say: hr, text: "Rozhodli jsme se.", tags: [serious expression, holding an envelope]}
+      - {see: "Otevře obálku.", shot: close-up, tags: [hands opening a white envelope, folded paper, no readable text]}
+      - {say: hr, text: "Vybraným kandidátem je Adam.", tags: [gentle smile, holding a letter]}
+      - {see: "Adam ve světle.", shot: medium, who: adam, caption: "VÍTĚZ: ADAM", tags: [standing, calm smile, bright window light]}
+      - {say: olin, text: "Takže jsem prohrál?", pose: [upper body, standing, from front], tags: [stunned, quiet]}
+      - {say: cto, text: "Ne. Jen jste v tomto kole neukázal dostatečně přesvědčivě jednu důležitou věc.", tags: [kind expression, looking at another]}
+      - {say: olin, text: "Jakou?", pose: [upper body, standing, from front], tags: [looking up, searching expression]}
+      - {say: cto, text: "Že dokážete nejen měnit technologie, ale také měnit způsob, jakým o nich přemýšlejí ostatní.", shot: close-up, tags: [warm, serious, looking at another]}
+      - {see: "Adam podá Olinovi ruku.", shot: close-up, tags: [handshake, two hands, sweater sleeve and blazer sleeve]}
+      - {say: adam, text: "Mimochodem, váš prototyp mě zaujal. Rád bych se na něj podíval.", pose: [upper body, standing, from front], tags: [friendly smile, looking at another]}
+      - {say: olin, text: "Jasně. Je tam několik věcí, které bych ještě chtěl vysvětlit…", pose: [upper body, standing, from front], tags: [eager expression, gesturing]}
+      - {say: adam, text: "Super. Ale nejdřív mi řekněte, co jste se při jeho stavbě naučil.", pose: [upper body, standing, from front], tags: [gentle smile, raised hand]}
+      - {see: "Olin se nadechne. Poprvé neodpoví okamžitě.", shot: close-up, who: olin, tags: [taking a breath, closed mouth, thoughtful, portrait]}
+      - {see: "Zhasne světlo.", shot: wide, loc: l_zasedacka_tma, tags: [dark meeting room, empty chairs, moonlit snowy window], gap: large}
+
+  p7:
+    title: "Epilog: Co si z toho odnést"
+    location: l_zasedacka_tma
+    cast: {olin: ol1n_pohovor, adam: adam_pohovor_chatgpt}
+    ending: good
+    script:
+      - {see: "Na scéně zůstane svítit pouze whiteboard.", shot: establishing, tags: [glowing blank whiteboard, dark room, empty chairs, moonlit snowy village], gap: medium, animate: "the whiteboard glow slowly brightening, snow falling outside the window, static camera"}
+      - {see: "Objeví se na něm pět dvojic vět.", shot: close-up, caption: "Olin – neúčinný přístup. Adam – účinný přístup.", tags: [glowing whiteboard, no readable text, marker tray]}
+      - {see: "První dvojice.", shot: close-up, caption: "„Takhle bych to postavil.“ – „Nejdřív zjistím, co potřebujete.“", tags: [glowing whiteboard, a single marker, no readable text]}
+      - {see: "Druhá dvojice.", shot: medium, caption: "„Tohle všechno souvisí.“ – „Vyberu dvě největší priority.“", tags: [empty left lectern in the dark, whiteboard glow]}
+      - {see: "Třetí dvojice.", shot: medium, caption: "„My to můžeme udělat lépe.“ – „Co už funguje a proč?“", tags: [empty right lectern in the dark, whiteboard glow]}
+      - {see: "Čtvrtá dvojice.", shot: close-up, caption: "„Tohle řeší můj systém.“ – „Tady je jedna ověřená funkční část.“", tags: [closed laptop on a lectern, whiteboard glow]}
+      - {see: "Pátá dvojice.", shot: wide, caption: "„Nechte mě dokončit myšlenku.“ – „Rozumím. Pojďme se podívat na to, co je pro vás důležité.“", tags: [dark meeting room, glowing whiteboard, tiled stove, geraniums, snowy village], gap: large}

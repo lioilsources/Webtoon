@@ -1,0 +1,833 @@
+{
+  "title": "Obraz druhý: Kořeny",
+  "title_i18n": {
+    "de": "Zweites Bild: Wurzeln",
+    "en": "Scene Two: Roots",
+    "fr": "Deuxième tableau : Les racines",
+    "it": "Quadro secondo: Radici",
+    "ja": "第二場：根",
+    "ko": "제2장: 뿌리",
+    "pl": "Obraz drugi: Korzenie",
+    "pt-BR": "Segundo quadro: Raízes",
+    "ru": "Картина вторая: Корни",
+    "uk": "Картина друга: Коріння",
+    "vi": "Cảnh hai: Cội rễ"
+  },
+  "panels": [
+    {
+      "shot": "establishing",
+      "location_id": "l_cekarna",
+      "characters": [],
+      "visual_tags": [
+        "small table",
+        "wilted rose",
+        "bowl of soil",
+        "steering wheel",
+        "row of plastic chairs",
+        "no humans",
+        "no humans"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "korenarka_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "walking in",
+        "carrying a big bundle of herbs",
+        "small glass bottles",
+        "sack over the shoulder",
+        "determined expression"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "medium"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "korenarka_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "cheerful expression",
+        "raised index finger"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "korenarka_cekarna",
+          "text": "Kdo je tady nemocný?",
+          "kind": "speech",
+          "i18n": {
+            "de": "Wer ist hier krank?",
+            "en": "Who’s sick here?",
+            "fr": "Qui est malade ici ?",
+            "it": "Chi è malato qui?",
+            "ja": "病人はどなた？",
+            "ko": "여기 누가 아파요?",
+            "pl": "Kto tu jest chory?",
+            "pt-BR": "Quem está doente aqui?",
+            "ru": "Кто здесь болен?",
+            "uk": "Хто тут хворий?",
+            "vi": "Ai ở đây bị bệnh?"
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "prvni_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "blank stare",
+        "looking up"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "prvni_cekarna",
+          "text": "Všichni.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Alle.",
+            "en": "Everyone.",
+            "fr": "Tout le monde.",
+            "it": "Tutti.",
+            "ja": "全員。",
+            "ko": "다.",
+            "pl": "Wszyscy.",
+            "pt-BR": "Todos.",
+            "ru": "Все.",
+            "uk": "Усі.",
+            "vi": "Tất cả."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "korenarka_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "confident expression",
+        "holding herbs"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "korenarka_cekarna",
+          "text": "Výborně. To bude jednoduché.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Ausgezeichnet. Das wird einfach.",
+            "en": "Excellent. That’ll be easy.",
+            "fr": "Parfait. Ce sera simple.",
+            "it": "Benissimo. Sarà semplice.",
+            "ja": "結構。それなら簡単ですね。",
+            "ko": "좋아요. 그럼 간단하겠네요.",
+            "pl": "Świetnie. To będzie proste.",
+            "pt-BR": "Ótimo. Vai ser fácil.",
+            "ru": "Отлично. Это будет просто.",
+            "uk": "Чудово. Це буде просто.",
+            "vi": "Tuyệt. Thế thì dễ thôi."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "druha_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "slight sad smile",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "druha_cekarna",
+          "text": "Umíte vyléčit i prázdnotu?",
+          "kind": "speech",
+          "i18n": {
+            "de": "Können Sie auch die Leere heilen?",
+            "en": "Can you cure emptiness too?",
+            "fr": "Vous savez guérir le vide aussi ?",
+            "it": "Sa curare anche il vuoto?",
+            "ja": "空虚も治せる？",
+            "ko": "공허도 고칠 수 있어요?",
+            "pl": "Umie pani wyleczyć i pustkę?",
+            "pt-BR": "Você cura também o vazio?",
+            "ru": "А пустоту вы тоже лечите?",
+            "uk": "А порожнечу ви теж вилікуєте?",
+            "vi": "Bà chữa được cả sự trống rỗng không?"
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "korenarka_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "serious expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "korenarka_cekarna",
+          "text": "Prázdnota je nedostatek něčeho.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Leere ist ein Mangel an etwas.",
+            "en": "Emptiness is a lack of something.",
+            "fr": "Le vide, c’est le manque de quelque chose.",
+            "it": "Il vuoto è la mancanza di qualcosa.",
+            "ja": "空虚とは、何かが足りないことです。",
+            "ko": "공허란 무언가가 모자란 거예요.",
+            "pl": "Pustka to brak czegoś.",
+            "pt-BR": "O vazio é a falta de alguma coisa.",
+            "ru": "Пустота — это нехватка чего-то.",
+            "uk": "Порожнеча — це брак чогось.",
+            "vi": "Trống rỗng là thiếu một thứ gì đó."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "prvni_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "apathetic expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "prvni_cekarna",
+          "text": "Čeho?",
+          "kind": "speech",
+          "i18n": {
+            "de": "Woran?",
+            "en": "Of what?",
+            "fr": "De quoi ?",
+            "it": "Di cosa?",
+            "ja": "何が？",
+            "ko": "뭐가요?",
+            "pl": "Czego?",
+            "pt-BR": "De quê?",
+            "ru": "Чего?",
+            "uk": "Чого?",
+            "vi": "Thiếu gì?"
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "korenarka_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "cheerful expression",
+        "raised index finger"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "korenarka_cekarna",
+          "text": "Toho, co vám chybí.",
+          "kind": "speech",
+          "i18n": {
+            "de": "An dem, was Ihnen fehlt.",
+            "en": "Of what you’re missing.",
+            "fr": "De ce qui vous manque.",
+            "it": "Di ciò che vi manca.",
+            "ja": "あなたがたに欠けているものが。",
+            "ko": "여러분에게 없는 것이요.",
+            "pl": "Tego, czego wam brakuje.",
+            "pt-BR": "Daquilo que falta a vocês.",
+            "ru": "Того, чего вам не хватает.",
+            "uk": "Того, чого вам бракує.",
+            "vi": "Thứ mà các vị đang thiếu."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "prvni_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "blank stare",
+        "looking up"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "prvni_cekarna",
+          "text": "A co nám chybí?",
+          "kind": "speech",
+          "i18n": {
+            "de": "Und was fehlt uns?",
+            "en": "And what are we missing?",
+            "fr": "Et qu’est-ce qui nous manque ?",
+            "it": "E che cosa ci manca?",
+            "ja": "じゃあ、何が欠けてる？",
+            "ko": "그럼 우리한테 뭐가 없는데요?",
+            "pl": "A czego nam brakuje?",
+            "pt-BR": "E o que nos falta?",
+            "ru": "А чего нам не хватает?",
+            "uk": "А чого нам бракує?",
+            "vi": "Thế chúng tôi thiếu gì?"
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "korenarka_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "confident expression",
+        "holding herbs"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "korenarka_cekarna",
+          "text": "To musíte vědět vy.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Das müssen Sie selbst wissen.",
+            "en": "That’s for you to know.",
+            "fr": "Ça, c’est à vous de le savoir.",
+            "it": "Questo dovete saperlo voi.",
+            "ja": "それはご自分で知るべきことです。",
+            "ko": "그건 여러분이 알아야죠.",
+            "pl": "To wy musicie wiedzieć.",
+            "pt-BR": "Isso vocês é que têm que saber.",
+            "ru": "Это вы должны знать сами.",
+            "uk": "Це маєте знати ви.",
+            "vi": "Cái đó các vị phải tự biết."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "nevestka_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "knowing smirk",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "nevestka_cekarna",
+          "text": "Mně chybí dětství.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Mir fehlt meine Kindheit.",
+            "en": "I miss my childhood.",
+            "fr": "Moi, il me manque l’enfance.",
+            "it": "A me manca l'infanzia.",
+            "ja": "私には子ども時代が欠けてる。",
+            "ko": "나는 어린 시절이 없어요.",
+            "pl": "Mnie brakuje dzieciństwa.",
+            "pt-BR": "Eu sinto falta da infância.",
+            "ru": "Мне не хватает детства.",
+            "uk": "Мені бракує дитинства.",
+            "vi": "Tôi thiếu tuổi thơ."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "korenarka_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "serious expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "korenarka_cekarna",
+          "text": "Na to mám mateřídoušku.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Dafür habe ich Thymian.",
+            "en": "For that I have wild thyme.",
+            "fr": "Pour ça, j’ai du serpolet.",
+            "it": "Per quello ho il timo serpillo.",
+            "ja": "それにはイブキジャコウソウを。",
+            "ko": "그런 데는 백리향이 있어요.",
+            "pl": "Na to mam macierzankę.",
+            "pt-BR": "Para isso eu tenho tomilho.",
+            "ru": "От этого у меня есть чабрец.",
+            "uk": "На це в мене є чебрець.",
+            "vi": "Cái đó tôi có cỏ xạ hương."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "nevestka_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "bored expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "nevestka_cekarna",
+          "text": "A na to, že jsem nikdy nebyla matkou?",
+          "kind": "speech",
+          "i18n": {
+            "de": "Und dafür, dass ich nie Mutter war?",
+            "en": "And for never having been a mother?",
+            "fr": "Et pour n’avoir jamais été mère ?",
+            "it": "E per non essere mai stata madre?",
+            "ja": "じゃあ、母親になれなかったことには？",
+            "ko": "그럼 한 번도 엄마가 못 돼 본 건요?",
+            "pl": "A na to, że nigdy nie byłam matką?",
+            "pt-BR": "E para nunca ter sido mãe?",
+            "ru": "А от того, что я так и не стала матерью?",
+            "uk": "А на те, що я ніколи не була матір'ю?",
+            "vi": "Còn chuyện tôi chưa bao giờ được làm mẹ?"
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "korenarka_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "cheerful expression",
+        "raised index finger"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "korenarka_cekarna",
+          "text": "Pampelišku.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Löwenzahn.",
+            "en": "Dandelion.",
+            "fr": "Du pissenlit.",
+            "it": "Tarassaco.",
+            "ja": "タンポポを。",
+            "ko": "민들레요.",
+            "pl": "Mniszek.",
+            "pt-BR": "Dente-de-leão.",
+            "ru": "Одуванчик.",
+            "uk": "Кульбаба.",
+            "vi": "Bồ công anh."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "druha_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "thoughtful expression",
+        "looking down"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "druha_cekarna",
+          "text": "A na neopětovanou lásku?",
+          "kind": "speech",
+          "i18n": {
+            "de": "Und für unerwiderte Liebe?",
+            "en": "And for unrequited love?",
+            "fr": "Et pour l’amour non partagé ?",
+            "it": "E per l'amore non corrisposto?",
+            "ja": "じゃあ、報われない恋には？",
+            "ko": "그럼 짝사랑은요?",
+            "pl": "A na nieodwzajemnioną miłość?",
+            "pt-BR": "E para amor não correspondido?",
+            "ru": "А от безответной любви?",
+            "uk": "А на нерозділене кохання?",
+            "vi": "Còn tình yêu đơn phương?"
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "korenarka_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "confident expression",
+        "holding herbs"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "korenarka_cekarna",
+          "text": "Třezalku.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Johanniskraut.",
+            "en": "St John’s wort.",
+            "fr": "Du millepertuis.",
+            "it": "Iperico.",
+            "ja": "セイヨウオトギリソウを。",
+            "ko": "세인트존스워트요.",
+            "pl": "Dziurawiec.",
+            "pt-BR": "Erva-de-são-joão.",
+            "ru": "Зверобой.",
+            "uk": "Звіробій.",
+            "vi": "Cỏ ban."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "prvni_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "tired expression",
+        "half-closed eyes"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "prvni_cekarna",
+          "text": "A na smrt?",
+          "kind": "speech",
+          "i18n": {
+            "de": "Und für den Tod?",
+            "en": "And for death?",
+            "fr": "Et pour la mort ?",
+            "it": "E per la morte?",
+            "ja": "じゃあ、死には？",
+            "ko": "그럼 죽음은요?",
+            "pl": "A na śmierć?",
+            "pt-BR": "E para a morte?",
+            "ru": "А от смерти?",
+            "uk": "А на смерть?",
+            "vi": "Còn cái chết?"
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "korenarka_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "serious expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "korenarka_cekarna",
+          "text": "Na smrt nemám nic.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Für den Tod habe ich nichts.",
+            "en": "For death I have nothing.",
+            "fr": "Pour la mort, je n’ai rien.",
+            "it": "Per la morte non ho niente.",
+            "ja": "死に効くものはありません。",
+            "ko": "죽음에 듣는 건 없어요.",
+            "pl": "Na śmierć nie mam nic.",
+            "pt-BR": "Para a morte eu não tenho nada.",
+            "ru": "От смерти у меня ничего нет.",
+            "uk": "На смерть у мене нічого немає.",
+            "vi": "Cái chết thì tôi chẳng có gì."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "prvni_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "apathetic expression",
+        "looking at another"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "prvni_cekarna",
+          "text": "Tak k čemu jste?",
+          "kind": "speech",
+          "i18n": {
+            "de": "Wozu sind Sie dann gut?",
+            "en": "Then what are you for?",
+            "fr": "Alors à quoi servez-vous ?",
+            "it": "Allora a che cosa serve?",
+            "ja": "じゃあ、何のためにいるの？",
+            "ko": "그럼 당신은 왜 있는 거죠?",
+            "pl": "To po co pani jest?",
+            "pt-BR": "Então para que você serve?",
+            "ru": "Тогда зачем вы нужны?",
+            "uk": "То навіщо ви тоді?",
+            "vi": "Thế bà có ích gì?"
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "close-up",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "korenarka_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "cheerful expression",
+        "raised index finger"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "korenarka_cekarna",
+          "text": "Abych vám pomohla dožít se smrti v lepším zdravotním stavu.",
+          "kind": "speech",
+          "i18n": {
+            "de": "Damit Sie Ihren Tod bei besserer Gesundheit erleben.",
+            "en": "To help you live to your death in better health.",
+            "fr": "À vous aider à arriver jusqu’à la mort en meilleure santé.",
+            "it": "Ad aiutarvi ad arrivare alla morte in condizioni di salute migliori.",
+            "ja": "少しでも健康な状態で死を迎えられるよう、お手伝いするためです。",
+            "ko": "조금이라도 더 건강한 상태로 죽음을 맞도록 돕기 위해서요.",
+            "pl": "Żeby pomóc wam dożyć śmierci w lepszym zdrowiu.",
+            "pt-BR": "Para ajudar vocês a chegar à morte com a saúde em melhor estado.",
+            "ru": "Чтобы помочь вам дожить до смерти в лучшем состоянии здоровья.",
+            "uk": "Щоб допомогти вам дожити до смерті в кращому стані здоров'я.",
+            "vi": "Để giúp các vị sống đến lúc chết với sức khỏe tốt hơn."
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "sofer_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "upper body",
+        "sitting on a chair",
+        "from front",
+        "shouting",
+        "standing in a doorway",
+        "from front"
+      ],
+      "bubbles": [
+        {
+          "speaker_id": "sofer_cekarna",
+          "text": "To bych potřeboval!",
+          "kind": "speech",
+          "i18n": {
+            "de": "Das könnte ich brauchen!",
+            "en": "I could use that!",
+            "fr": "Ça, j’en aurais besoin !",
+            "it": "Ecco cosa mi ci vorrebbe!",
+            "ja": "そいつは俺に必要だ！",
+            "ko": "그거 나한테 딱 필요하네!",
+            "pl": "To by mi się przydało!",
+            "pt-BR": "Disso eu estou precisando!",
+            "ru": "Вот это мне бы пригодилось!",
+            "uk": "Оце мені б знадобилося!",
+            "vi": "Cái đó tôi đang cần đây!"
+          }
+        }
+      ],
+      "sfx": [],
+      "gap_after": "small"
+    },
+    {
+      "shot": "medium",
+      "location_id": "l_cekarna",
+      "characters": [
+        {
+          "id": "sofer_cekarna"
+        }
+      ],
+      "visual_tags": [
+        "walking in through a door",
+        "confused expression",
+        "looking around",
+        "holding a cap"
+      ],
+      "bubbles": [],
+      "sfx": [],
+      "gap_after": "large"
+    }
+  ]
+}

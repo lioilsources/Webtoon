@@ -16,13 +16,22 @@ import 'screens/reader_screen.dart';
 import 'screens/settings_screen.dart';
 import 'screens/store_screen.dart';
 import 'screens/worlds_screen.dart';
+import 'telemetry/telemetry_setup.dart';
 import 'theme.dart';
 
-class WebtoonApp extends ConsumerWidget {
+class WebtoonApp extends ConsumerStatefulWidget {
   const WebtoonApp({super.key});
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) {
+  ConsumerState<WebtoonApp> createState() => _WebtoonAppState();
+}
+
+class _WebtoonAppState extends ConsumerState<WebtoonApp> {
+  // Anonymous statistics: screens by route name (no-op unless measuring, docs/telemetry.md).
+  final _screens = ToonforkScreenObserver();
+
+  @override
+  Widget build(BuildContext context) {
     // The interface language drives the system widgets (back button, dialogs) and the text
     // direction: ar / he / ur mirror, and every comic panel keeps its own left-to-right layout.
     final lang = ref.watch(uiLanguageProvider);
@@ -39,6 +48,7 @@ class WebtoonApp extends ConsumerWidget {
         GlobalWidgetsLocalizations.delegate,
         GlobalCupertinoLocalizations.delegate,
       ],
+      navigatorObservers: [_screens],
       home: const HomeScreen(),
     );
   }
@@ -79,6 +89,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
     if (ref.watch(apiProvider).canEdit) return _studio();
     final boot = ref.watch(packBootstrapProvider);
     if (!boot.isReady) {
+      reportHomeScreen(context, 'splash');
       return PackSplash(
         state: boot,
         onRetry: () => ref.read(packBootstrapProvider.notifier).start(),
@@ -86,9 +97,17 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
     }
     final profile = ref.watch(readerProfileProvider);
     if (!profile.loaded) {
+      reportHomeScreen(context, 'splash');
       return PackSplash(state: const PackBootstrapState(), onRetry: () {});
     }
-    if (profile.profile == null) return const ProfileChooserScreen();
+    if (profile.profile == null) {
+      reportHomeScreen(context, 'profile_chooser');
+      return const ProfileChooserScreen();
+    }
+    reportHomeScreen(
+      context,
+      const ['library', 'store', 'settings'][_tab.clamp(0, 2)],
+    );
     final lang = ref.watch(uiLanguageProvider);
     return _tabs(
       const [LibraryScreen(), StoreScreen(), SettingsScreen()],

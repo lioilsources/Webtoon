@@ -49,14 +49,20 @@ class Receipt {
   );
 }
 
-/// Persistence of the receipts; tests use [MemoryEntitlementStore].
+/// Persistence of the receipts and the grandfathered gamebooks; tests use
+/// [MemoryEntitlementStore].
 abstract class EntitlementStore {
   Future<List<Receipt>> load();
   Future<void> save(List<Receipt> receipts);
+
+  /// Gamebook ids installed while the catalog had them `free` (see [Entitlements.grandfathered]).
+  Future<Set<String>> loadGrandfathered();
+  Future<void> saveGrandfathered(Set<String> ids);
 }
 
 class PrefsEntitlementStore implements EntitlementStore {
   static const _key = 'entitlements_v1';
+  static const _grandfatheredKey = 'grandfathered_gamebooks_v1';
 
   @override
   Future<List<Receipt>> load() async {
@@ -78,36 +84,96 @@ class PrefsEntitlementStore implements EntitlementStore {
       );
     } catch (_) {}
   }
+
+  @override
+  Future<Set<String>> loadGrandfathered() async {
+    try {
+      final ids = (await SharedPreferences.getInstance()).getStringList(
+        _grandfatheredKey,
+      );
+      return {...?ids};
+    } catch (_) {
+      return {};
+    }
+  }
+
+  @override
+  Future<void> saveGrandfathered(Set<String> ids) async {
+    try {
+      await (await SharedPreferences.getInstance()).setStringList(
+        _grandfatheredKey,
+        ids.toList()..sort(),
+      );
+    } catch (_) {}
+  }
 }
 
 class MemoryEntitlementStore implements EntitlementStore {
   List<Receipt> saved;
-  MemoryEntitlementStore([List<Receipt>? saved]) : saved = saved ?? [];
+  Set<String> grandfathered;
+  MemoryEntitlementStore([List<Receipt>? saved, Set<String>? grandfathered])
+    : saved = saved ?? [],
+      grandfathered = grandfathered ?? {};
 
   @override
   Future<List<Receipt>> load() async => List.of(saved);
 
   @override
   Future<void> save(List<Receipt> receipts) async => saved = List.of(receipts);
+
+  @override
+  Future<Set<String>> loadGrandfathered() async => {...grandfathered};
+
+  @override
+  Future<void> saveGrandfathered(Set<String> ids) async =>
+      grandfathered = {...ids};
 }
 
 /// Owned product ids → unlocked packs / gamebooks / kits. Immutable; [grant] returns a copy.
 class Entitlements {
   final Map<String, Receipt> receipts;
-  const Entitlements([this.receipts = const {}]);
+
+  /// Gamebook ids the reader installed while the catalog had them `free`: they stay unlocked
+  /// (book and kit) after a later catalog makes them paid.
+  final Set<String> grandfathered;
+
+  const Entitlements([
+    this.receipts = const {},
+    this.grandfathered = const {},
+    this.pass = false,
+  ]);
+
+  /// Ol1n Pass: every product counts as owned while it lasts. Never saved with the
+  /// receipts: the Pass package keeps its own cache, and a refunded Pass takes it back.
+  final bool pass;
+
+  Entitlements withPass(bool pass) =>
+      Entitlements(receipts, grandfathered, pass);
 
   Set<String> get productIds => receipts.keys.toSet();
 
-  bool ownsProduct(String id) => receipts.containsKey(id);
+  bool ownsProduct(String id) => pass || receipts.containsKey(id);
 
-  Entitlements grant(Receipt r) => Entitlements({...receipts, r.productId: r});
+  Entitlements grant(Receipt r) =>
+      Entitlements({...receipts, r.productId: r}, grandfathered, pass);
+
+  Entitlements withGrandfathered(Iterable<String> ids) =>
+      Entitlements(receipts, {...grandfathered, ...ids}, pass);
+
+  bool _grandfatheredPack(CatalogPack pack) =>
+      pack.gamebook &&
+      pack.id.startsWith(CatalogGamebook.packPrefix) &&
+      grandfathered.contains(
+        pack.id.substring(CatalogGamebook.packPrefix.length),
+      );
 
   /// Free packs need no purchase; paid ones need their product or a bundle over their type.
   bool unlocksPack(Catalog catalog, CatalogPack pack) {
     if (pack.free || pack.bundled) return true;
     if (pack.productId != null && ownsProduct(pack.productId!)) return true;
     if (pack.gamebook) {
-      return pack.kitProductId != null && ownsProduct(pack.kitProductId!);
+      return _grandfatheredPack(pack) ||
+          (pack.kitProductId != null && ownsProduct(pack.kitProductId!));
     }
     return bundlesFor(catalog, pack).isNotEmpty;
   }
@@ -130,13 +196,17 @@ class Entitlements {
   /// `gamebook_<id>` or `kit_<id>` (the kit includes the gamebook).
   bool unlocksGamebook(CatalogGamebook g) =>
       g.free ||
+      grandfathered.contains(g.id) ||
       ownsProduct(g.productId) ||
       (g.kitProductId != null && ownsProduct(g.kitProductId!));
 
   bool unlocksKit(CatalogGamebook g) =>
-      g.free || (g.kitProductId != null && ownsProduct(g.kitProductId!));
+      g.free ||
+      grandfathered.contains(g.id) ||
+      (g.kitProductId != null && ownsProduct(g.kitProductId!));
 
-  /// Packs a product unlocks in [catalog] (for "download after purchase").
+  /// Packs a product unlocks in [catalog] (for "download after purchase"); a gamebook product
+  /// shared by several gamebooks returns all of them.
   List<CatalogPack> packsOfProduct(Catalog catalog, String productId) {
     final bundle = catalog.bundles.where((b) => b.productId == productId);
     if (bundle.isNotEmpty) {
@@ -166,11 +236,28 @@ class EntitlementRepository {
   Entitlements get current => _current;
 
   Future<Entitlements> load() async {
-    _current = Entitlements({
-      for (final r in await store.load()) r.productId: r,
-    });
+    _current = Entitlements(
+      {for (final r in await store.load()) r.productId: r},
+      await store.loadGrandfathered(),
+      _current.pass,
+    );
     return _current;
   }
+
+  /// Adds gamebook ids to the grandfathered set; saves only when something is new.
+  Future<Entitlements> grandfather(Iterable<String> ids) async {
+    final fresh = [
+      for (final id in ids)
+        if (!_current.grandfathered.contains(id)) id,
+    ];
+    if (fresh.isEmpty) return _current;
+    _current = _current.withGrandfathered(fresh);
+    await store.saveGrandfathered(_current.grandfathered);
+    return _current;
+  }
+
+  /// Ol1n Pass gained or lost; nothing is saved.
+  Entitlements setPass(bool pass) => _current = _current.withPass(pass);
 
   Future<Entitlements> grant(Receipt r) async {
     _current = _current.grant(r);

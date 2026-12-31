@@ -96,11 +96,16 @@ class InAppPurchaseGateway implements StoreGateway {
     : _iap = iap ?? InAppPurchase.instance {
     _sub = _iap.purchaseStream.listen((list) {
       for (final p in list) {
+        // Ol1n Pass belongs to RevenueCat, which finishes its transactions.
+        if (isPassProduct(p.productID)) continue;
         _pending[_key(p.productID, p.purchaseID)] = p;
         _events.add(_event(p));
       }
     }, onError: (Object e) => _events.addError(e));
   }
+
+  static bool isPassProduct(String id) =>
+      id.startsWith('com.ol1n.pass.') || id.startsWith('pass_');
 
   static String _key(String product, String? purchase) =>
       '$product/${purchase ?? ''}';
@@ -193,10 +198,10 @@ class FakeStoreGateway implements StoreGateway {
     : owned = owned ?? {};
 
   static String priceFor(String id) {
-    if (id == 'bundle_all') return r'$6.99';
-    if (id.startsWith('bundle_')) return r'$2.99';
-    if (id.startsWith('kit_')) return r'$3.99';
-    if (id.startsWith('gamebook_')) return r'$1.99';
+    if (id == 'bundle_all') return r'$4.99';
+    if (id.startsWith('bundle_')) return r'$1.99';
+    if (id.startsWith('kit_')) return r'$0.99';
+    if (id.startsWith('gamebook_')) return r'$0.99';
     return r'$0.99';
   }
 

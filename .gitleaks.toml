@@ -1,0 +1,10 @@
+# The public API hostname in deploy/deploy.sh looks like an API key to the generic rule.
+title = "Webtoon gitleaks config"
+
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "public API hostname"
+regexTarget = "match"
+regexes = ['''HOSTNAME_API=[a-z0-9.-]+''']

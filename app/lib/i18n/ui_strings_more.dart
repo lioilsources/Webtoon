@@ -218,6 +218,16 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
     'branches.choices.two': 'خياران',
     'branches.images.zero': '{n} صورة',
     'branches.images.two': 'صورتان',
+    'gamebook.set.one': 'كتاب لعب واحد',
+    'gamebook.set.few': '{n} كتب لعب',
+    'gamebook.set.many': '{n} كتاب لعب',
+    'gamebook.setInfo': 'عملية شراء واحدة تفتحها كلها',
+    'settings.rate': 'قيّم التطبيق',
+    'settings.stats': 'إحصاءات مجهولة',
+    'settings.statsHint':
+        'تُظهر ما يعمل في التطبيق وأين يضيع القرّاء. بلا اسم ولا حساب ولا شيء من القصص. إيقافها يحذف أيضاً ما ينتظر على هذا الجهاز.',
+    'gamebook.set.two': 'كتابا لعب',
+    'gamebook.set.zero': '{n} كتاب لعب',
   },
   'bn': {
     'tab.store': 'স্টোর',
@@ -424,6 +434,14 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
     'error.unknownProduct': 'স্টোর {id} পণ্যটি চেনে না।',
     'error.connectionEnded':
         '{expected} বাইটের মধ্যে {got} বাইটের পর সংযোগ শেষ হয়েছে',
+    'gamebook.set.one': '{n}টি গেমবুক',
+    'gamebook.set.few': '{n}টি গেমবুক',
+    'gamebook.set.many': '{n}টি গেমবুক',
+    'gamebook.setInfo': 'একবার কিনলেই সবগুলো খুলে যায়',
+    'settings.rate': 'অ্যাপটিকে রেট দিন',
+    'settings.stats': 'নামহীন পরিসংখ্যান',
+    'settings.statsHint':
+        'অ্যাপের কোনটি কাজ করছে আর পাঠকেরা কোথায় আটকে যাচ্ছেন, তা বুঝতে সাহায্য করে। নাম নেই, অ্যাকাউন্ট নেই, গল্পের কিছুই নেই। বন্ধ করলে এই ডিভাইসে অপেক্ষমাণ তথ্যও মুছে যায়।',
   },
   'ca': {
     'tab.store': 'Botiga',
@@ -637,6 +655,14 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
     'error.unknownProduct': 'La botiga no coneix el producte {id}.',
     'error.connectionEnded':
         'la connexió s\'ha acabat després de {got} de {expected} B',
+    'gamebook.set.one': '{n} llibre joc',
+    'gamebook.set.few': '{n} llibres joc',
+    'gamebook.set.many': '{n} llibres joc',
+    'gamebook.setInfo': 'Una sola compra els desbloqueja tots',
+    'settings.rate': "Valora l'app",
+    'settings.stats': 'Estadístiques anònimes',
+    'settings.statsHint':
+        "Mostren què funciona a l'app i on es perden els lectors. Sense nom, sense compte, res de les històries. Desactivar-les també esborra el que espera en aquest dispositiu.",
   },
   'da': {
     'tab.store': 'Butik',
@@ -848,6 +874,14 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
     'error.unknownProduct': 'Butikken kender ikke produktet {id}.',
     'error.connectionEnded':
         'forbindelsen sluttede efter {got} af {expected} B',
+    'gamebook.set.one': '{n} spilbog',
+    'gamebook.set.few': '{n} spilbøger',
+    'gamebook.set.many': '{n} spilbøger',
+    'gamebook.setInfo': 'Ét køb låser dem alle op',
+    'settings.rate': 'Bedøm appen',
+    'settings.stats': 'Anonym statistik',
+    'settings.statsHint':
+        'Viser, hvad der virker i appen, og hvor læserne farer vild. Intet navn, ingen konto, intet fra historierne. Slår du den fra, slettes også det, der venter på denne enhed.',
   },
   'el': {
     'tab.store': 'Κατάστημα',
@@ -1064,6 +1098,14 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
     'error.unknownProduct': 'Το κατάστημα δεν γνωρίζει το προϊόν {id}.',
     'error.connectionEnded':
         'η σύνδεση τερματίστηκε μετά από {got} από {expected} B',
+    'gamebook.set.one': '{n} βιβλίο-παιχνίδι',
+    'gamebook.set.few': '{n} βιβλία-παιχνίδια',
+    'gamebook.set.many': '{n} βιβλία-παιχνίδια',
+    'gamebook.setInfo': 'Μία αγορά τα ξεκλειδώνει όλα',
+    'settings.rate': 'Βαθμολογήστε την εφαρμογή',
+    'settings.stats': 'Ανώνυμα στατιστικά',
+    'settings.statsHint':
+        'Δείχνουν τι λειτουργεί στην εφαρμογή και πού χάνονται οι αναγνώστες. Χωρίς όνομα, χωρίς λογαριασμό, τίποτα από τις ιστορίες. Αν τα απενεργοποιήσετε, διαγράφονται και όσα περιμένουν σε αυτή τη συσκευή.',
   },
   'es': {
     'tab.store': 'Tienda',
@@ -1277,6 +1319,14 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
         'Versión de catálogo no compatible (esquema {schema}).',
     'error.unknownProduct': 'La tienda no conoce el producto {id}.',
     'error.connectionEnded': 'la conexión terminó tras {got} de {expected} B',
+    'gamebook.set.one': '{n} librojuego',
+    'gamebook.set.few': '{n} librojuegos',
+    'gamebook.set.many': '{n} librojuegos',
+    'gamebook.setInfo': 'Una sola compra los desbloquea todos',
+    'settings.rate': 'Valorar la app',
+    'settings.stats': 'Estadísticas anónimas',
+    'settings.statsHint':
+        'Muestran qué funciona en la app y dónde se pierden los lectores. Sin nombre, sin cuenta, nada de las historias. Al desactivarlas, también se borra lo que espera en este dispositivo.',
   },
   'fi': {
     'tab.store': 'Kauppa',
@@ -1487,6 +1537,14 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
     'error.unknownProduct': 'Kauppa ei tunne tuotetta {id}.',
     'error.connectionEnded':
         'yhteys päättyi {got} tavun jälkeen {expected} tavusta',
+    'gamebook.set.one': '{n} pelikirja',
+    'gamebook.set.few': '{n} pelikirjaa',
+    'gamebook.set.many': '{n} pelikirjaa',
+    'gamebook.setInfo': 'Yksi ostos avaa ne kaikki',
+    'settings.rate': 'Arvioi sovellus',
+    'settings.stats': 'Anonyymit tilastot',
+    'settings.statsHint':
+        'Näyttävät, mikä sovelluksessa toimii ja missä lukijat eksyvät. Ei nimeä, ei tiliä, ei mitään tarinoista. Kun ne kytketään pois, poistuu myös tällä laitteella odottava data.',
   },
   'gu': {
     'tab.store': 'સ્ટોર',
@@ -1697,6 +1755,14 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
     'error.unknownProduct': 'સ્ટોર ઉત્પાદન {id} ઓળખતો નથી.',
     'error.connectionEnded':
         '{expected} માંથી {got} બાઇટ પછી કનેક્શન સમાપ્ત થયું',
+    'gamebook.set.one': '{n} ગેમબુક',
+    'gamebook.set.few': '{n} ગેમબુક',
+    'gamebook.set.many': '{n} ગેમબુક',
+    'gamebook.setInfo': 'એક ખરીદીથી બધી ખુલી જાય છે',
+    'settings.rate': 'એપને રેટ કરો',
+    'settings.stats': 'અનામી આંકડા',
+    'settings.statsHint':
+        'એપમાં શું કામ કરે છે અને વાચકો ક્યાં અટકે છે તે જાણવામાં મદદ કરે છે. નામ નથી, ખાતું નથી, વાર્તાઓમાંથી કંઈ નથી. બંધ કરવાથી આ ઉપકરણ પર રાહ જોતી માહિતી પણ ભૂંસાઈ જાય છે.',
   },
   'he': {
     'tab.store': 'חנות',
@@ -1905,6 +1971,15 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
     'gamebook.endings.two': 'שני סופים',
     'branches.choices.two': 'שתי בחירות',
     'branches.images.two': 'שתי תמונות',
+    'gamebook.set.one': 'ספר משחק אחד',
+    'gamebook.set.few': '{n} ספרי משחק',
+    'gamebook.set.many': '{n} ספרי משחק',
+    'gamebook.setInfo': 'רכישה אחת פותחת את כולם',
+    'settings.rate': 'דרגו את האפליקציה',
+    'settings.stats': 'סטטיסטיקה אנונימית',
+    'settings.statsHint':
+        'מראה מה עובד באפליקציה ואיפה הקוראים הולכים לאיבוד. בלי שם, בלי חשבון, שום דבר מהסיפורים. כיבוי מוחק גם את מה שממתין במכשיר הזה.',
+    'gamebook.set.two': 'שני ספרי משחק',
   },
   'hi': {
     'tab.store': 'स्टोर',
@@ -2114,6 +2189,14 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
     'error.unknownProduct': 'स्टोर उत्पाद {id} को नहीं जानता।',
     'error.connectionEnded':
         '{expected} बाइट में से {got} के बाद कनेक्शन खत्म हुआ',
+    'gamebook.set.one': '{n} गेमबुक',
+    'gamebook.set.few': '{n} गेमबुक',
+    'gamebook.set.many': '{n} गेमबुक',
+    'gamebook.setInfo': 'एक खरीद से सभी खुल जाती हैं',
+    'settings.rate': 'ऐप को रेट करें',
+    'settings.stats': 'अनाम आँकड़े',
+    'settings.statsHint':
+        'ये बताते हैं कि ऐप में क्या काम करता है और पाठक कहाँ अटक जाते हैं। न नाम, न खाता, कहानियों का कुछ भी नहीं। बंद करने पर इस डिवाइस पर इंतज़ार कर रहा डेटा भी मिट जाता है।',
   },
   'hr': {
     'tab.store': 'Trgovina',
@@ -2324,6 +2407,14 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
     'error.catalogSchema': 'Nepodržana verzija kataloga (shema {schema}).',
     'error.unknownProduct': 'Trgovina ne poznaje proizvod {id}.',
     'error.connectionEnded': 'veza je završila nakon {got} od {expected} B',
+    'gamebook.set.one': '{n} igrokrnjiga',
+    'gamebook.set.few': '{n} igrokrnjige',
+    'gamebook.set.many': '{n} igrokrnjiga',
+    'gamebook.setInfo': 'Jedna kupnja otključava sve',
+    'settings.rate': 'Ocijeni aplikaciju',
+    'settings.stats': 'Anonimna statistika',
+    'settings.statsHint':
+        'Pokazuje što u aplikaciji radi i gdje se čitatelji izgube. Bez imena, bez računa, ništa iz priča. Isključivanjem se briše i ono što čeka na ovom uređaju.',
   },
   'hu': {
     'tab.store': 'Áruház',
@@ -2537,6 +2628,14 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
     'error.unknownProduct': 'Az áruház nem ismeri a(z) {id} terméket.',
     'error.connectionEnded':
         'a kapcsolat {expected} bájtból {got} bájt után megszakadt',
+    'gamebook.set.one': '{n} játékkönyv',
+    'gamebook.set.few': '{n} játékkönyv',
+    'gamebook.set.many': '{n} játékkönyv',
+    'gamebook.setInfo': 'Egyetlen vásárlás mindet feloldja',
+    'settings.rate': 'Értékeld az appot',
+    'settings.stats': 'Névtelen statisztika',
+    'settings.statsHint':
+        'Megmutatja, mi működik az appban, és hol tévednek el az olvasók. Nincs név, nincs fiók, semmi a történetekből. Kikapcsolva törlődik az is, ami ezen az eszközön vár.',
   },
   'id': {
     'tab.store': 'Toko',
@@ -2748,6 +2847,14 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
     'error.catalogSchema': 'Versi katalog tidak didukung (skema {schema}).',
     'error.unknownProduct': 'Toko tidak mengenal produk {id}.',
     'error.connectionEnded': 'koneksi berakhir setelah {got} dari {expected} B',
+    'gamebook.set.one': '{n} buku permainan',
+    'gamebook.set.few': '{n} buku permainan',
+    'gamebook.set.many': '{n} buku permainan',
+    'gamebook.setInfo': 'Satu pembelian membuka semuanya',
+    'settings.rate': 'Beri nilai aplikasi',
+    'settings.stats': 'Statistik anonim',
+    'settings.statsHint':
+        'Menunjukkan apa yang berjalan baik di aplikasi dan di mana pembaca tersesat. Tanpa nama, tanpa akun, tanpa isi cerita. Mematikannya juga menghapus data yang menunggu di perangkat ini.',
   },
   'kn': {
     'tab.store': 'ಸ್ಟೋರ್',
@@ -2961,6 +3068,14 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
     'error.unknownProduct': 'ಸ್ಟೋರ್‌ಗೆ ಉತ್ಪನ್ನ {id} ಗೊತ್ತಿಲ್ಲ.',
     'error.connectionEnded':
         '{expected} B ರಲ್ಲಿ {got} B ನಂತರ ಸಂಪರ್ಕ ಕೊನೆಗೊಂಡಿತು',
+    'gamebook.set.one': '{n} ಗೇಮ್‌ಬುಕ್',
+    'gamebook.set.few': '{n} ಗೇಮ್‌ಬುಕ್‌ಗಳು',
+    'gamebook.set.many': '{n} ಗೇಮ್‌ಬುಕ್‌ಗಳು',
+    'gamebook.setInfo': 'ಒಂದು ಖರೀದಿಯಿಂದ ಎಲ್ಲವೂ ತೆರೆಯುತ್ತವೆ',
+    'settings.rate': 'ಆ್ಯಪ್‌ಗೆ ರೇಟ್ ಮಾಡಿ',
+    'settings.stats': 'ಅನಾಮಧೇಯ ಅಂಕಿಅಂಶಗಳು',
+    'settings.statsHint':
+        'ಆ್ಯಪ್‌ನಲ್ಲಿ ಏನು ಕೆಲಸ ಮಾಡುತ್ತದೆ ಮತ್ತು ಓದುಗರು ಎಲ್ಲಿ ಕಳೆದುಹೋಗುತ್ತಾರೆ ಎಂದು ತೋರಿಸುತ್ತವೆ. ಹೆಸರಿಲ್ಲ, ಖಾತೆಯಿಲ್ಲ, ಕಥೆಗಳಿಂದ ಏನೂ ಇಲ್ಲ. ಆಫ್ ಮಾಡಿದರೆ ಈ ಸಾಧನದಲ್ಲಿ ಕಾಯುತ್ತಿರುವುದೂ ಅಳಿಸಲ್ಪಡುತ್ತದೆ.',
   },
   'ml': {
     'tab.store': 'സ്റ്റോർ',
@@ -3178,6 +3293,14 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
     'error.unknownProduct': 'സ്റ്റോറിന് ഉൽപ്പന്നം {id} അറിയില്ല.',
     'error.connectionEnded':
         '{expected} B-യിൽ {got} B കഴിഞ്ഞ് കണക്ഷൻ അവസാനിച്ചു',
+    'gamebook.set.one': '{n} ഗെയിംബുക്ക്',
+    'gamebook.set.few': '{n} ഗെയിംബുക്കുകൾ',
+    'gamebook.set.many': '{n} ഗെയിംബുക്കുകൾ',
+    'gamebook.setInfo': 'ഒരു വാങ്ങൽ എല്ലാം തുറക്കും',
+    'settings.rate': 'ആപ്പിന് റേറ്റ് ചെയ്യുക',
+    'settings.stats': 'അജ്ഞാത സ്ഥിതിവിവരക്കണക്കുകൾ',
+    'settings.statsHint':
+        'ആപ്പിൽ എന്താണ് പ്രവർത്തിക്കുന്നതെന്നും വായനക്കാർ എവിടെയാണ് വഴിതെറ്റുന്നതെന്നും കാണിക്കുന്നു. പേരില്ല, അക്കൗണ്ടില്ല, കഥകളിൽ നിന്ന് ഒന്നുമില്ല. ഓഫ് ചെയ്താൽ ഈ ഉപകരണത്തിൽ കാത്തിരിക്കുന്നതും ഇല്ലാതാകും.',
   },
   'mr': {
     'tab.store': 'स्टोअर',
@@ -3385,6 +3508,14 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
     'error.catalogSchema': 'असमर्थित कॅटलॉग आवृत्ती (स्कीमा {schema}).',
     'error.unknownProduct': 'स्टोअरला उत्पादन {id} माहीत नाही.',
     'error.connectionEnded': '{expected} B पैकी {got} B नंतर कनेक्शन संपले',
+    'gamebook.set.one': '{n} गेमबुक',
+    'gamebook.set.few': '{n} गेमबुक',
+    'gamebook.set.many': '{n} गेमबुक',
+    'gamebook.setInfo': 'एका खरेदीने सर्व उघडतात',
+    'settings.rate': 'अ‍ॅपला रेट करा',
+    'settings.stats': 'निनावी आकडेवारी',
+    'settings.statsHint':
+        'अ‍ॅपमध्ये काय चालते आणि वाचक कुठे अडकतात ते दाखवते. नाव नाही, खाते नाही, कथांमधून काहीच नाही. बंद केल्यास या उपकरणावर प्रतीक्षेत असलेले डेटाही हटवले जाते.',
   },
   'ms': {
     'tab.store': 'Kedai',
@@ -3598,6 +3729,14 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
     'error.unknownProduct': 'Kedai tidak mengenali produk {id}.',
     'error.connectionEnded':
         'sambungan tamat selepas {got} daripada {expected} B',
+    'gamebook.set.one': '{n} buku permainan',
+    'gamebook.set.few': '{n} buku permainan',
+    'gamebook.set.many': '{n} buku permainan',
+    'gamebook.setInfo': 'Satu pembelian membuka semuanya',
+    'settings.rate': 'Nilaikan apl',
+    'settings.stats': 'Statistik tanpa nama',
+    'settings.statsHint':
+        'Menunjukkan apa yang berfungsi dalam apl dan di mana pembaca tersesat. Tiada nama, tiada akaun, tiada apa-apa daripada cerita. Mematikannya turut memadam data yang menunggu pada peranti ini.',
   },
   'nb': {
     'tab.store': 'Butikk',
@@ -3808,6 +3947,14 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
     'error.catalogSchema': 'Katalogversjonen støttes ikke (skjema {schema}).',
     'error.unknownProduct': 'Butikken kjenner ikke produktet {id}.',
     'error.connectionEnded': 'forbindelsen sluttet etter {got} av {expected} B',
+    'gamebook.set.one': '{n} spillbok',
+    'gamebook.set.few': '{n} spillbøker',
+    'gamebook.set.many': '{n} spillbøker',
+    'gamebook.setInfo': 'Ett kjøp låser opp alle',
+    'settings.rate': 'Vurder appen',
+    'settings.stats': 'Anonym statistikk',
+    'settings.statsHint':
+        'Viser hva som fungerer i appen og hvor leserne går seg vill. Ikke noe navn, ingen konto, ingenting fra historiene. Slår du den av, slettes også det som venter på denne enheten.',
   },
   'nl': {
     'tab.store': 'Winkel',
@@ -4020,6 +4167,14 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
         'Niet-ondersteunde catalogusversie (schema {schema}).',
     'error.unknownProduct': 'De winkel kent het product {id} niet.',
     'error.connectionEnded': 'de verbinding eindigde na {got} van {expected} B',
+    'gamebook.set.one': '{n} spelboek',
+    'gamebook.set.few': '{n} spelboeken',
+    'gamebook.set.many': '{n} spelboeken',
+    'gamebook.setInfo': 'Eén aankoop ontgrendelt ze allemaal',
+    'settings.rate': 'Beoordeel de app',
+    'settings.stats': 'Anonieme statistieken',
+    'settings.statsHint':
+        'Laten zien wat in de app werkt en waar lezers de weg kwijtraken. Geen naam, geen account, niets uit de verhalen. Uitschakelen verwijdert ook wat op dit apparaat wacht.',
   },
   'or': {
     'tab.store': 'ଷ୍ଟୋର',
@@ -4227,6 +4382,14 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
     'error.catalogSchema': 'ଅସମର୍ଥିତ କ୍ୟାଟାଲଗ୍ ସଂସ୍କରଣ (ସ୍କିମା {schema})।',
     'error.unknownProduct': 'ଷ୍ଟୋର୍ {id} ଉତ୍ପାଦକୁ ଚିହ୍ନେ ନାହିଁ।',
     'error.connectionEnded': '{expected} B ମଧ୍ୟରୁ {got} B ପରେ ସଂଯୋଗ ଶେଷ ହେଲା',
+    'gamebook.set.one': '{n}ଟି ଗେମବୁକ୍',
+    'gamebook.set.few': '{n}ଟି ଗେମବୁକ୍',
+    'gamebook.set.many': '{n}ଟି ଗେମବୁକ୍',
+    'gamebook.setInfo': 'ଗୋଟିଏ କିଣାରେ ସବୁ ଖୋଲିଯାଏ',
+    'settings.rate': 'ଆପ୍କୁ ରେଟ୍ କରନ୍ତୁ',
+    'settings.stats': 'ବେନାମ ପରିସଂଖ୍ୟାନ',
+    'settings.statsHint':
+        'ଆପ୍ରେ କଣ କାମ କରୁଛି ଏବଂ ପାଠକମାନେ କେଉଁଠି ଅଟକି ଯାଉଛନ୍ତି ତାହା ଦେଖାଏ। ନାମ ନାହିଁ, ଖାତା ନାହିଁ, କାହାଣୀରୁ କିଛି ନାହିଁ। ବନ୍ଦ କଲେ ଏହି ଡିଭାଇସରେ ଅପେକ୍ଷା କରିଥିବା ତଥ୍ୟ ମଧ୍ୟ ଲିଭିଯାଏ।',
   },
   'pa': {
     'tab.store': 'ਸਟੋਰ',
@@ -4436,6 +4599,14 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
     'error.unknownProduct': 'ਸਟੋਰ ਉਤਪਾਦ {id} ਨੂੰ ਨਹੀਂ ਜਾਣਦਾ।',
     'error.connectionEnded':
         '{expected} B ਵਿੱਚੋਂ {got} B ਮਗਰੋਂ ਕਨੈਕਸ਼ਨ ਖ਼ਤਮ ਹੋ ਗਿਆ',
+    'gamebook.set.one': '{n} ਗੇਮਬੁੱਕ',
+    'gamebook.set.few': '{n} ਗੇਮਬੁੱਕ',
+    'gamebook.set.many': '{n} ਗੇਮਬੁੱਕ',
+    'gamebook.setInfo': 'ਇੱਕ ਖਰੀਦ ਨਾਲ ਸਾਰੀਆਂ ਖੁੱਲ੍ਹ ਜਾਂਦੀਆਂ ਹਨ',
+    'settings.rate': 'ਐਪ ਨੂੰ ਰੇਟ ਕਰੋ',
+    'settings.stats': 'ਗੁਮਨਾਮ ਅੰਕੜੇ',
+    'settings.statsHint':
+        'ਇਹ ਦਿਖਾਉਂਦੇ ਹਨ ਕਿ ਐਪ ਵਿੱਚ ਕੀ ਚੱਲਦਾ ਹੈ ਅਤੇ ਪਾਠਕ ਕਿੱਥੇ ਅਟਕਦੇ ਹਨ। ਕੋਈ ਨਾਮ ਨਹੀਂ, ਕੋਈ ਖਾਤਾ ਨਹੀਂ, ਕਹਾਣੀਆਂ ਵਿੱਚੋਂ ਕੁਝ ਨਹੀਂ। ਬੰਦ ਕਰਨ ਨਾਲ ਇਸ ਡਿਵਾਈਸ ਉੱਤੇ ਉਡੀਕ ਕਰ ਰਿਹਾ ਡਾਟਾ ਵੀ ਮਿਟ ਜਾਂਦਾ ਹੈ।',
   },
   'pt-PT': {
     'tab.store': 'Loja',
@@ -4647,6 +4818,14 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
         'Versão do catálogo não suportada (esquema {schema}).',
     'error.unknownProduct': 'A loja não conhece o produto {id}.',
     'error.connectionEnded': 'a ligação terminou após {got} de {expected} B',
+    'gamebook.set.one': '{n} livro-jogo',
+    'gamebook.set.few': '{n} livros-jogo',
+    'gamebook.set.many': '{n} livros-jogo',
+    'gamebook.setInfo': 'Uma só compra desbloqueia todos',
+    'settings.rate': 'Avaliar a app',
+    'settings.stats': 'Estatísticas anónimas',
+    'settings.statsHint':
+        'Mostram o que funciona na app e onde os leitores se perdem. Sem nome, sem conta, nada das histórias. Ao desativá-las, apaga-se também o que está à espera neste dispositivo.',
   },
   'ro': {
     'tab.store': 'Magazin',
@@ -4857,6 +5036,14 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
     'error.unknownProduct': 'Magazinul nu cunoaște produsul {id}.',
     'error.connectionEnded':
         'conexiunea s-a încheiat după {got} din {expected} B',
+    'gamebook.set.one': '{n} carte-joc',
+    'gamebook.set.few': '{n} cărți-joc',
+    'gamebook.set.many': '{n} de cărți-joc',
+    'gamebook.setInfo': 'O singură achiziție le deblochează pe toate',
+    'settings.rate': 'Evaluează aplicația',
+    'settings.stats': 'Statistici anonime',
+    'settings.statsHint':
+        'Arată ce funcționează în aplicație și unde se pierd cititorii. Fără nume, fără cont, nimic din povești. Dezactivarea șterge și ce așteaptă pe acest dispozitiv.',
   },
   'sk': {
     'tab.store': 'Obchod',
@@ -5067,6 +5254,14 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
     'error.catalogSchema': 'Nepodporovaná verzia katalógu (schéma {schema}).',
     'error.unknownProduct': 'Obchod nepozná produkt {id}.',
     'error.connectionEnded': 'spojenie skončilo po {got} z {expected} B',
+    'gamebook.set.one': '{n} gamebook',
+    'gamebook.set.few': '{n} gamebooky',
+    'gamebook.set.many': '{n} gamebookov',
+    'gamebook.setInfo': 'Jeden nákup odomkne všetky',
+    'settings.rate': 'Ohodnotiť aplikáciu',
+    'settings.stats': 'Anonymné štatistiky',
+    'settings.statsHint':
+        'Ukazujú, čo v aplikácii funguje a kde sa čitatelia strácajú. Bez mena, bez účtu, nič z príbehov. Vypnutím sa zmaže aj to, čo čaká v tomto zariadení.',
   },
   'sl': {
     'tab.store': 'Trgovina',
@@ -5282,6 +5477,15 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
     'gamebook.endings.two': '{n} konca',
     'branches.choices.two': '{n} izbiri',
     'branches.images.two': '{n} sliki',
+    'gamebook.set.one': '{n} igralna knjiga',
+    'gamebook.set.few': '{n} igralne knjige',
+    'gamebook.set.many': '{n} igralnih knjig',
+    'gamebook.setInfo': 'En nakup odklene vse',
+    'settings.rate': 'Oceni aplikacijo',
+    'settings.stats': 'Anonimna statistika',
+    'settings.statsHint':
+        'Pokaže, kaj v aplikaciji deluje in kje se bralci izgubijo. Brez imena, brez računa, nič iz zgodb. Z izklopom se izbriše tudi to, kar čaka v tej napravi.',
+    'gamebook.set.two': '{n} igralni knjigi',
   },
   'sv': {
     'tab.store': 'Butik',
@@ -5493,6 +5697,14 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
     'error.unknownProduct': 'Butiken känner inte till produkten {id}.',
     'error.connectionEnded':
         'anslutningen avslutades efter {got} av {expected} B',
+    'gamebook.set.one': '{n} spelbok',
+    'gamebook.set.few': '{n} spelböcker',
+    'gamebook.set.many': '{n} spelböcker',
+    'gamebook.setInfo': 'Ett köp låser upp alla',
+    'settings.rate': 'Betygsätt appen',
+    'settings.stats': 'Anonym statistik',
+    'settings.statsHint':
+        'Visar vad som fungerar i appen och var läsarna går vilse. Inget namn, inget konto, inget från berättelserna. Stänger du av den raderas också det som väntar på den här enheten.',
   },
   'ta': {
     'tab.store': 'ஸ்டோர்',
@@ -5708,6 +5920,14 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
     'error.unknownProduct': 'ஸ்டோருக்கு {id} பொருள் தெரியாது.',
     'error.connectionEnded':
         '{expected} B-இல் {got} B-க்குப் பிறகு இணைப்பு முடிந்தது',
+    'gamebook.set.one': '{n} விளையாட்டு நூல்',
+    'gamebook.set.few': '{n} விளையாட்டு நூல்கள்',
+    'gamebook.set.many': '{n} விளையாட்டு நூல்கள்',
+    'gamebook.setInfo': 'ஒரு வாங்குதலில் அனைத்தும் திறக்கும்',
+    'settings.rate': 'ஆப்பை மதிப்பிடுங்கள்',
+    'settings.stats': 'பெயரற்ற புள்ளிவிவரங்கள்',
+    'settings.statsHint':
+        'ஆப்பில் எது வேலை செய்கிறது, வாசகர்கள் எங்கே தடுமாறுகிறார்கள் என்பதைக் காட்டும். பெயர் இல்லை, கணக்கு இல்லை, கதைகளிலிருந்து எதுவும் இல்லை. அணைத்தால் இந்தச் சாதனத்தில் காத்திருப்பதும் நீக்கப்படும்.',
   },
   'te': {
     'tab.store': 'స్టోర్',
@@ -5920,6 +6140,14 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
     'error.unknownProduct': 'స్టోర్‌కు ఉత్పత్తి {id} తెలియదు.',
     'error.connectionEnded':
         '{expected} B లో {got} B తర్వాత కనెక్షన్ ముగిసింది',
+    'gamebook.set.one': '{n} గేమ్‌బుక్',
+    'gamebook.set.few': '{n} గేమ్‌బుక్‌లు',
+    'gamebook.set.many': '{n} గేమ్‌బుక్‌లు',
+    'gamebook.setInfo': 'ఒక్క కొనుగోలుతో అన్నీ తెరుచుకుంటాయి',
+    'settings.rate': 'యాప్‌కు రేట్ చేయండి',
+    'settings.stats': 'అనామక గణాంకాలు',
+    'settings.statsHint':
+        'యాప్‌లో ఏది పని చేస్తుందో, పాఠకులు ఎక్కడ తప్పిపోతున్నారో చూపిస్తాయి. పేరు లేదు, ఖాతా లేదు, కథల నుండి ఏదీ లేదు. ఆఫ్ చేస్తే ఈ పరికరంలో వేచి ఉన్నది కూడా తొలగిపోతుంది.',
   },
   'th': {
     'tab.store': 'ร้านค้า',
@@ -6127,6 +6355,14 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
     'error.unknownProduct': 'ร้านค้าไม่รู้จักสินค้า {id}',
     'error.connectionEnded':
         'การเชื่อมต่อสิ้นสุดหลังจาก {got} จาก {expected} B',
+    'gamebook.set.one': 'เกมบุ๊ก {n} เล่ม',
+    'gamebook.set.few': 'เกมบุ๊ก {n} เล่ม',
+    'gamebook.set.many': 'เกมบุ๊ก {n} เล่ม',
+    'gamebook.setInfo': 'ซื้อครั้งเดียวปลดล็อกทั้งหมด',
+    'settings.rate': 'ให้คะแนนแอป',
+    'settings.stats': 'สถิติแบบไม่ระบุตัวตน',
+    'settings.statsHint':
+        'แสดงว่าอะไรในแอปใช้ได้ดีและผู้อ่านหลงทางตรงไหน ไม่มีชื่อ ไม่มีบัญชี ไม่มีเนื้อหาจากเรื่องราว การปิดจะลบสิ่งที่รอส่งบนอุปกรณ์นี้ด้วย',
   },
   'tr': {
     'tab.store': 'Mağaza',
@@ -6338,6 +6574,14 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
     'error.unknownProduct': 'Mağaza {id} ürününü tanımıyor.',
     'error.connectionEnded':
         'bağlantı {expected} B\'ın {got} B\'ından sonra bitti',
+    'gamebook.set.one': '{n} oyun kitabı',
+    'gamebook.set.few': '{n} oyun kitabı',
+    'gamebook.set.many': '{n} oyun kitabı',
+    'gamebook.setInfo': 'Tek satın alma hepsinin kilidini açar',
+    'settings.rate': 'Uygulamayı değerlendir',
+    'settings.stats': 'Anonim istatistikler',
+    'settings.statsHint':
+        'Uygulamada neyin işe yaradığını ve okurların nerede kaybolduğunu gösterir. İsim yok, hesap yok, hikâyelerden hiçbir şey yok. Kapatmak, bu cihazda bekleyenleri de siler.',
   },
   'ur': {
     'tab.store': 'اسٹور',
@@ -6547,6 +6791,14 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
     'error.unknownProduct': 'اسٹور پروڈکٹ {id} کو نہیں جانتا۔',
     'error.connectionEnded':
         '{expected} B میں سے {got} B کے بعد کنکشن ختم ہو گیا',
+    'gamebook.set.one': '{n} گیم بک',
+    'gamebook.set.few': '{n} گیم بکس',
+    'gamebook.set.many': '{n} گیم بکس',
+    'gamebook.setInfo': 'ایک خریداری سب کھول دیتی ہے',
+    'settings.rate': 'ایپ کو ریٹ کریں',
+    'settings.stats': 'گمنام اعداد و شمار',
+    'settings.statsHint':
+        'یہ دکھاتے ہیں کہ ایپ میں کیا کام کرتا ہے اور قارئین کہاں الجھ جاتے ہیں۔ نہ نام، نہ اکاؤنٹ، کہانیوں میں سے کچھ نہیں۔ بند کرنے سے اس ڈیوائس پر منتظر ڈیٹا بھی حذف ہو جاتا ہے۔',
   },
   'zh-Hans': {
     'tab.store': '商店',
@@ -6744,6 +6996,14 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
     'error.catalogSchema': '不支持的目录版本（架构 {schema}）。',
     'error.unknownProduct': '商店不认识产品 {id}。',
     'error.connectionEnded': '连接在 {got} / {expected} B 后结束',
+    'gamebook.set.one': '{n} 本游戏书',
+    'gamebook.set.few': '{n} 本游戏书',
+    'gamebook.set.many': '{n} 本游戏书',
+    'gamebook.setInfo': '一次购买即可解锁全部',
+    'settings.rate': '给应用评分',
+    'settings.stats': '匿名统计',
+    'settings.statsHint':
+        '帮助了解应用里哪些地方好用、读者在哪里迷路。不含姓名、账号，也不含任何故事内容。关闭后，此设备上待发送的数据也会被删除。',
   },
   'zh-Hant': {
     'tab.store': '商店',
@@ -6941,5 +7201,13 @@ const Map<String, Map<String, String>> kMoreUiStrings = {
     'error.catalogSchema': '不支援的目錄版本（架構 {schema}）。',
     'error.unknownProduct': '商店不認識產品 {id}。',
     'error.connectionEnded': '連線在 {got} / {expected} B 後結束',
+    'gamebook.set.one': '{n} 本遊戲書',
+    'gamebook.set.few': '{n} 本遊戲書',
+    'gamebook.set.many': '{n} 本遊戲書',
+    'gamebook.setInfo': '一次購買即可解鎖全部',
+    'settings.rate': '為應用程式評分',
+    'settings.stats': '匿名統計',
+    'settings.statsHint':
+        '幫助了解應用程式裡哪些地方好用、讀者在哪裡迷路。不含姓名、帳號，也不含任何故事內容。關閉後，此裝置上待傳送的資料也會被刪除。',
   },
 };

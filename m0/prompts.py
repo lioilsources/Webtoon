@@ -133,6 +133,9 @@ def _natural(panel, chars, design_of, locs, styles, preset, world, sfw):
     if len(people) == 2:
         # Photoreal models drop the second person unless the pair leads the prompt.
         lead = [NATURAL["couple_lead"]] + action + [NATURAL["couple_person"].format(p=p) for p in people]
+    elif len(people) == 1 and chars[0].get("count_tag") in ("2girls", "2boys"):
+        # One character drawn as two (twins): the pair leads, never "one person".
+        lead = [NATURAL["group_lead"].format(n=2), NATURAL["one_person"].format(p=people[0])] + action
     elif len(people) == 1:
         lead = [NATURAL["one_lead"], NATURAL["one_person"].format(p=people[0])] + action
     elif people:
@@ -149,6 +152,10 @@ def _natural(panel, chars, design_of, locs, styles, preset, world, sfw):
         loc_tags = [t for t in loc_tags if "people" not in t][:R["close_up_location_tags"]]
         quality = [t for t in quality if "face" not in t]
         extra_neg = ["face", "head", "portrait", "person sitting", "old man"]
+    elif not people:
+        # An object insert: people words in the preset ("actors in costume", "skin texture") paint a person anyway.
+        quality = [t for t in quality if not re.search(r"\b(actors?|people|person|performance|skin|faces?|portrait)\b", t)]
+        extra_neg = ["person", "people", "man", "woman", "actor", "face", "portrait"]
     pos = dedupe(quality + shot + lead + loc_tags + preset["aesthetic_tags"])
     neg = dedupe(preset["quality_neg"] + styles["always_negative"] + (styles["sfw_negative"] if sfw else [])
                  + audience_negative(world, styles) + extra_neg)

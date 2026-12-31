@@ -1,0 +1,159 @@
+# Gamebook — Dva pohovory. Verze „DeepSeek“: balík Pohovor, scénář napsal model DeepSeek (data/scripts/pohovor/deepseek.md).
+# Tragikomedie o jednom kole pohovoru: nejdřív NEDO (neúspěšný, Olinova podoba), pak IDO (úspěšný), každá scéna dvakrát,
+# mezi nimi TMA. Lineární, bez voleb, čtyři scény = čtyři uzly p1–p4.
+# Text je hra modelu, jak ji napsal: repliky doslova, scénické poznámky jako obrazy (`see`), čísla slidů a „Potlesk“
+# v titulcích (`caption`). Vynechané jsou jen hlavička hry (žánr, místo, seznam postav) a poznámka o souběžných kolech.
+#
+# Prostředí (přepisuje místo ze hry, regulovanou tradingovou firmu): zasedací síň čínské univerzity, tmavé dřevěné obložení,
+# svitky s kaligrafií, bambus a mlžné kopce za mřížovým oknem, bílá tabule, plátno projektoru, dlouhý stůl pro tři.
+# Tři varianty: rozsvícená síň (l_sin), tma mezi koly (l_tma), vyhlášení a závěrečná poklona (l_poklona).
+# Styl: pohovor_tus (čínská tuš a vodovky). Tabule, plátno, slidy a notebooky nikdy s čitelným textem.
+#
+# Postavy: Nedo = sdílená Olinova postava ol1n_pohovor (ve všech světech balíku stejná, tady se jmenuje Nedo):
+# 46, vypadá pod 40, krátké blond vlasy, plnovous, brýle. Ido a komise (Architekt, Lead, HR) jsou vlastní postavy
+# tohoto světa, nikdo z nich není blond s plnovousem a brýlemi. HR mlčí a zapisuje, promluví dvakrát.
+# Nedo a Ido nikdy v jednom obraze, ani ve vyhlášení, kdy stojí proti sobě: každý ve vlastním panelu.
+#
+# Kreslí se z `script` (m0/gamebook.py draft): `say` = replika ve vlastním panelu mluvčího, `see` = scénická poznámka
+# jako obraz, `caption` = text na plátně nebo zvuk ze tmy, vždy jen v titulku.
+
+schema: 1
+id: pohovor_deepseek
+title: "Dva pohovory (DeepSeek)"
+title_i18n: {de: "Zwei Vorstellungsgespräche (DeepSeek)", en: "Two Interviews (DeepSeek)", fr: "Deux entretiens (DeepSeek)", it: "Due colloqui (DeepSeek)", ja: "二つの面接（DeepSeek）", ko: "두 번의 면접 (DeepSeek)", pl: "Dwie rozmowy kwalifikacyjne (DeepSeek)", pt-BR: "Duas entrevistas (DeepSeek)", ru: "Два собеседования (DeepSeek)", uk: "Дві співбесіди (DeepSeek)", vi: "Hai cuộc phỏng vấn (DeepSeek)"}
+world: w_pohovor_deepseek
+audience: adult
+language: cs
+style_id: pohovor_tus
+profile: drama
+product_id: pack_pohovor_1
+start: p1
+
+premise: >
+  Jedna komise, jedno kolo pohovoru a dva uchazeči, kteří se na scéně nepotkají. Nedo přijde s devíti tématy
+  a hotovým řešením, Ido přijde s otázkou. Divák vidí obě kola za sebou a kontrast mezi nimi.
+
+characters: [ol1n_pohovor, ido_pohovor_deepseek, architekt_pohovor_deepseek, lead_pohovor_deepseek, hr_pohovor_deepseek]
+
+locations:
+  - {id: l_sin, name: Zasedací síň, description: "síň čínské univerzity, rozsvíceno"}
+  - {id: l_tma, name: Zasedací síň – tma, description: "tma mezi koly, prázdná síň"}
+  - {id: l_poklona, name: Zasedací síň – vyhlášení, description: "světlo shora, závěrečná poklona"}
+
+draft:
+  speakers: {NEDO: nedo, IDO: ido, ARCHITEKT: architekt, LEAD: lead, HR: hr}
+  faces:
+    nedo: [[eager expression, talking fast], [nervous smile, looking at a laptop], [defensive expression, looking at another]]
+    ido: [[calm expression, looking at another], [slight smile, attentive], [thoughtful expression, looking at another]]
+    architekt: [[neutral expression, looking at another], [raised eyebrow, looking at another], [serious expression, hands folded]]
+    lead: [[gentle expression, looking at another], [slight smile, looking at another], [serious expression, looking at another]]
+    hr: [[serious expression, writing in a notebook], [quiet, looking at another], [slight smile, looking at another]]
+  speaking: {architekt: [upper body, sitting at a long table, from front], lead: [upper body, sitting at a long table, from front], hr: [upper body, sitting at a long table, from front], default: [upper body, standing, from front]}
+
+nodes:
+  p1:
+    title: "Příchod a úvod"
+    location: l_sin
+    cast: {nedo: ol1n_pohovor, ido: ido_pohovor_deepseek, architekt: architekt_pohovor_deepseek, lead: lead_pohovor_deepseek, hr: hr_pohovor_deepseek}
+    next: p2
+    script:
+      - {see: "Zasedací síň. Za dlouhým stolem sedí tříčlenná komise.", shot: establishing, tags: [long wooden table, three empty chairs, teacups, calligraphy scrolls, lattice window with bamboo, no humans], gap: medium, animate: "bamboo swaying behind the lattice window, mist drifting over the hills"}
+      - {see: "Nedo vchází s notebookem a hledá zásuvku.", shot: medium, who: nedo, tags: [walking in, holding a laptop, looking around for a socket, hurried]}
+      - {see: "Klopýtne o kabel.", shot: close-up, tags: [foot tripping over a cable, power cable, wooden floor, a laptop slipping]}
+      - {say: architekt, text: "Dobrý den, máte 35 minut na prezentaci a demo, pak 20 minut diskuse. Můžete začít.", tags: [neutral expression, hands folded on the table]}
+      - {see: "Nedo otevírá notebook a řeší, že se nepřipojil k projektoru.", shot: medium, who: nedo, tags: [bent over a laptop, fiddling with a cable, flustered, blank projector screen behind]}
+      - {say: nedo, text: "No… takže já jsem si připravil prezentaci o tom, jak bych postavil software factory. Mám tam 9 témat, projdu je postupně.", tags: [nervous smile, looking at a laptop]}
+      - {say: lead, text: "Devět témat na 35 minut – to je dost. Nechcete něco vynechat?", tags: [gentle expression, head tilted, looking at another]}
+      - {say: nedo, text: "Ne, všechno je důležité. AI adopce je široké téma.", tags: [confident expression, waving a hand, looking at a laptop]}
+      - {see: "Spouští první slide.", shot: wide, caption: "slide 1 ze 47", tags: [lit projector screen, blank slide, no readable text, light beam from a projector, long table]}
+      - {see: "TMA.", shot: wide, loc: l_tma, tags: [dark empty room, silhouette of a long table, faint moonlight through a lattice window], gap: large}
+      - {see: "Světlo. Ido vchází a usedá.", shot: medium, who: ido, tags: [sitting down at a small desk, laptop, calm expression, from front]}
+      - {see: "Otevře notebook, ale nejdřív se podívá na komisi.", shot: close-up, who: ido, tags: [hand resting on an open laptop, looking up at another, attentive]}
+      - {say: ido, text: "Dobrý den. Než začnu – mám připravených pět bodů, ale chci se zeptat: co z toho je pro vás dnes nejdůležitější? Abych to netrefil vedle.", pose: [upper body, sitting, from front], tags: [calm expression, open hand, looking at another]}
+      - {say: architekt, text: "Zajímavý přístup. Pro nás je klíčové, jak řešíte lidi a adopci. Technický design je až druhý.", tags: [surprised, pleased expression, leaning forward]}
+      - {say: ido, text: "Díky. Tak to udělám takto: pět minut na lidi a adopci, pak deset minut na design, zbytek na demo a otázky. Sedí to?", pose: [upper body, sitting, from front], tags: [slight smile, counting on fingers]}
+      - {say: lead, text: "Sedí.", tags: [slight smile, nodding]}
+      - {see: "TMA.", shot: wide, loc: l_tma, tags: [dark empty room, silhouette of a long table, faint moonlight through a lattice window], gap: large}
+
+  p2:
+    title: "Prezentace prototypu"
+    location: l_sin
+    cast: {nedo: ol1n_pohovor, ido: ido_pohovor_deepseek, architekt: architekt_pohovor_deepseek, lead: lead_pohovor_deepseek, hr: hr_pohovor_deepseek}
+    next: p3
+    script:
+      - {see: "Zasedací síň. Komise za stolem, bílá tabule čeká.", shot: establishing, tags: [long wooden table, blank white board, projector screen, calligraphy scrolls, lattice window], gap: medium}
+      - {see: "Nedo u tabule kreslí složitý diagram.", shot: medium, who: nedo, tags: [drawing on a white board, holding a marker, back half turned, tangled boxes and arrows, no readable text]}
+      - {say: nedo, text: "Tady je můj harness. Agent dostane task, udělá PR, reviewer to zkontroluje. Mám tam tři agenty – planner, implementer, reviewer. Je to docela cool, podívejte.", tags: [excited, pointing at a white board, talking fast]}
+      - {see: "Kliká, demo běží. Mluví k němu, ne k lidem.", shot: medium, who: nedo, tags: [looking at a laptop, back to the committee, clicking, lit by a projector screen, no readable text]}
+      - {see: "Po patnácti minutách.", shot: close-up, tags: [cold teacups, long wooden table, a notebook and a pen, no readable text], gap: medium}
+      - {say: architekt, text: "Promiňte, my jsme se chtěli zeptat – jak to zapadá do toho, co už u nás běží?", tags: [polite expression, raising a hand]}
+      - {say: nedo, text: "No… já nevím, co u vás běží. Ale tohle je podle mě nejlepší způsob.", tags: [shrugging, confident expression, looking at a laptop]}
+      - {see: "Pokračuje ve slidu.", shot: wide, caption: "slide 23 ze 47", tags: [lit projector screen, blank slide, no readable text, light beam from a projector]}
+      - {say: lead, text: "On se neptal, co máme.", pose: [upper body, sitting at a long table, from side], tags: [whispering, leaning sideways, hand beside the mouth]}
+      - {say: architekt, text: "Všiml jsem si.", pose: [upper body, sitting at a long table, from side], tags: [whispering, flat expression, eyes on the screen]}
+      - {see: "TMA.", shot: wide, loc: l_tma, tags: [dark empty room, silhouette of a long table, faint moonlight through a lattice window], gap: large}
+      - {see: "Světlo. Ido stojí u tabule, ale bokem, a ukazuje na komisi.", shot: medium, who: ido, tags: [standing beside a white board, from side, open hand towards another, attentive]}
+      - {say: ido, text: "Než vám ukážu prototyp, chci říct, co jsem pochopil z vašeho zadání: máte dva stacky, dva soubory zvyků, a lidi, kteří si AI používají po svém.", tags: [calm expression, open hand, looking at another]}
+      - {say: ido, text: "Takže jsem nestavěl „svůj\" factory – postavil jsem slice, který se dá napojit na to, co už máte. Tady je.", tags: [slight smile, gesturing to a laptop]}
+      - {see: "Ukáže tři slidy, pak demo.", shot: wide, caption: "slide 3 ze 3", tags: [lit projector screen, blank slide, no readable text, light beam from a projector, long table]}
+      - {say: architekt, text: "A co když to, co máme, je jiné, než si myslíte?", tags: [raised eyebrow, testing expression]}
+      - {say: ido, text: "Pak to rád upravím. Proto se ptám – co už běží? Co bolí? Můžete mi to říct teď, nebo po demu?", tags: [attentive, slight smile, looking at another]}
+      - {say: lead, text: "Teď.", tags: [smile, leaning forward]}
+      - {see: "Lead mluví tři minuty o jejich stavu.", shot: medium, who: lead, tags: [talking, gesturing with both hands, sitting at a long table, animated expression]}
+      - {see: "Ido si zapisuje.", shot: close-up, who: ido, tags: [writing in a notebook, listening, no readable text]}
+      - {say: ido, text: "Aha. Takže tenhle předpoklad v mém designu je špatný. Dobře, to je přesně to, co potřebuju vědět.", tags: [thoughtful expression, nodding, holding a notebook]}
+      - {see: "Opravuje diagram na tabuli.", shot: close-up, tags: [hand erasing a white board, simple diagram, marker, no readable text]}
+      - {see: "TMA.", shot: wide, loc: l_tma, tags: [dark empty room, silhouette of a long table, faint moonlight through a lattice window], gap: large}
+
+  p3:
+    title: "Diskuse a feedback"
+    location: l_sin
+    cast: {nedo: ol1n_pohovor, ido: ido_pohovor_deepseek, architekt: architekt_pohovor_deepseek, lead: lead_pohovor_deepseek, hr: hr_pohovor_deepseek}
+    next: p4
+    script:
+      - {see: "Nedo a komise.", shot: establishing, tags: [long wooden table, three teacups, white board covered in tangled lines, no readable text, calligraphy scrolls, no humans], gap: medium}
+      - {say: architekt, text: "Máte dobrý technický základ. Ale přijde mi, že jste na nás naložil příliš mnoho témat a moc jste neposlouchal, co říkáme.", tags: [serious expression, hands folded]}
+      - {say: nedo, text: "Byla to ale moje prezentace. A AI adopce je široké téma, takže výtce nerozumím.", tags: [defensive expression, arms crossed, looking at another]}
+      - {see: "Pauza.", shot: close-up, tags: [teacup on a wooden table, steam rising, silence], gap: medium}
+      - {say: lead, text: "Dobře. A co jste si odnesl z toho, co jsme říkali o našich lidech?", tags: [calm expression, looking at another]}
+      - {say: nedo, text: "No… vy jste mluvili, já jsem poslouchal, občas řekli, že je málo času, tak jsem dokončil myšlenku a zeptal se, co dál.", tags: [uncertain expression, looking aside, scratching the beard]}
+      - {say: architekt, text: "A napadlo vás zeptat se, co řešíme my?", tags: [raised eyebrow, looking at another]}
+      - {say: nedo, text: "Ne. Ale řekl jsem jim o svém servisákovi, který teď vajbí sám. To je dobrý příklad.", tags: [hesitant expression, pointing a finger]}
+      - {say: lead, text: "To není odpověď na naši otázku.", tags: [quiet, serious expression, looking down]}
+      - {say: architekt, text: "Poslední věc. Když se něco pokazí, co uděláte?", tags: [serious expression, leaning forward]}
+      - {say: nedo, text: "No, podle mě je to hlavně o tom, že komunikace musí být otevřená a tým se nesmí bát zeptat, když něco nejde.", tags: [confident expression, explaining, open hands]}
+      - {say: hr, text: "A zeptal jste se vy jich, když něco nešlo?", tags: [writing in a notebook, looking up for the first time, calm]}
+      - {see: "Nedo mlčí.", shot: close-up, who: nedo, tags: [silent, mouth closed, frozen expression, looking down]}
+      - {see: "Dlouhá pauza.", shot: wide, tags: [misty hills, bamboo, lattice window, still, no humans], gap: medium}
+      - {say: architekt, text: "Myslím, že by vás to tady asi nebavilo. Hodně z té práce je poslouchat lidi a mapovat, co mají. Vy jste přišel s hotovým řešením.", tags: [calm expression, hands folded, looking at another]}
+      - {say: nedo, text: "Takže mě nechcete?", tags: [disappointed expression, shoulders dropped, looking at another]}
+      - {say: lead, text: "Řekli jsme, že jsme impressed. Ale hledáme někoho, kdo nejdřív pochopí, pak staví. Vy jste stavěl první.", tags: [kind but firm expression, looking at another]}
+      - {see: "TMA.", shot: wide, loc: l_tma, tags: [dark empty room, silhouette of a long table, faint moonlight through a lattice window], gap: large}
+      - {see: "Světlo. Ido a komise.", shot: medium, who: ido, tags: [sitting at a small desk, hands resting on a closed laptop, attentive, from front]}
+      - {say: architekt, text: "Vaše demo bylo menší než jeho. Proč?", tags: [curious expression, looking at another]}
+      - {say: ido, text: "Protože jsem chtěl ukázat myšlení, ne produkt. A protože jsem si nebyl jistý vaším kontextem, tak jsem radši nechal prostor na to, co mi řeknete. Ten prototyp je záměrně úzký – a proto ho můžu rozšířit podle vás.", pose: [upper body, sitting, from front], tags: [calm expression, open hand, looking at another]}
+      - {say: lead, text: "Co kdybychom vám řekli, že to, co jste postavil, se k nám nehodí?", tags: [testing expression, slight smile]}
+      - {say: ido, text: "Pak bych se zeptal proč. A pak bych to předělal. Nejde o můj prototyp, jde o váš problém. Já jsem jen nástroj.", pose: [upper body, sitting, from front], tags: [thoughtful expression, looking at another]}
+      - {say: architekt, text: "A co když vám řekneme, že jste toho na prezentaci měl moc?", tags: [raised eyebrow, looking at another]}
+      - {say: ido, text: "Pak se omlouvám – to je moje chyba. Můžete mi říct, které téma bylo zbytečné? Chci to příště udělat líp.", pose: [upper body, sitting, from front], tags: [sincere expression, hand on the chest]}
+      - {see: "HR zapisuje a kývá hlavou.", shot: medium, who: hr, tags: [writing in a notebook, nodding, slight smile, sitting at a long table, no readable text]}
+      - {see: "Pauza.", shot: close-up, tags: [teacup on a wooden table, steam rising, silence], gap: medium}
+      - {say: architekt, text: "Dobře. Myslím, že to je ono.", tags: [slight smile, leaning back]}
+      - {see: "TMA.", shot: wide, loc: l_tma, tags: [dark empty room, silhouette of a long table, faint moonlight through a lattice window], gap: large}
+
+  p4:
+    title: "Vyhlášení"
+    location: l_poklona
+    cast: {nedo: ol1n_pohovor, ido: ido_pohovor_deepseek, architekt: architekt_pohovor_deepseek, lead: lead_pohovor_deepseek, hr: hr_pohovor_deepseek}
+    script:
+      - {see: "Komise stojí. Nedo a Ido stojí proti sobě, poprvé na scéně spolu.", shot: establishing, tags: [long wooden table, three chairs pushed back, a spotlight on the wooden floor, dusk light through a lattice window, no humans], gap: medium, animate: "dust drifting in the spotlight, dusk mist moving over the hills"}
+      - {see: "Nedo na jedné straně.", shot: medium, who: nedo, tags: [standing, from side, looking at another, tense expression, hands at sides]}
+      - {see: "Ido na druhé.", shot: medium, who: ido, tags: [standing, from side, looking at another, calm expression, hands at sides]}
+      - {say: architekt, text: "Oba jste technicky zdatní. Oba jste měli dobré nápady. Ale hledali jsme někoho, kdo do týmu přinese zvědavost vůči našemu světu, ne hotové řešení.", pose: [upper body, standing, from front], tags: [serious expression, hands folded]}
+      - {say: lead, text: "NEDO – vy jste přišel s odpovědí na otázku, kterou jste si nepoložil. To je nejčastější důvod, proč lidé v této roli neuspějí.", pose: [upper body, standing, from front], tags: [serious expression, looking at another]}
+      - {say: architekt, text: "IDO – vy jste přišel s otázkou. A to je důvod, proč vás bereme.", pose: [upper body, standing, from front], tags: [slight smile, looking at another]}
+      - {say: hr, text: "Vítejte v týmu.", pose: [upper body, standing, from front], tags: [smile, reaching out a hand, handshake]}
+      - {see: "Nedo odchází.", shot: wide, who: nedo, tags: [walking away towards a door, from behind, laptop under the arm, shoulders dropped]}
+      - {see: "Ido zůstává.", shot: medium, who: ido, tags: [standing alone in a spotlight, quiet expression, from front]}
+      - {say: ido, text: "Nebyl jsem lepší inženýr. Byl jsem jen zvědavější. A to je celé.", shot: close-up, tags: [quiet, looking at the viewer, slight smile, spotlight]}
+      - {see: "TMA. Potlesk.", shot: wide, loc: l_tma, caption: "Potlesk.", tags: [dark empty room, silhouette of a long table, faint moonlight through a lattice window], gap: large}

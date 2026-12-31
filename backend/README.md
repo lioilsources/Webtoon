@@ -78,12 +78,14 @@ příběhů/dílů/panelů/smyček, bajty a sha256, na stderr poznámky o zkrác
 
 ### Konfigurace (env)
 
+Výchozí `$SPARK_HOST` je v kódu (`internal/config/config.go`); vlastní hodnoty patří do `backend/.env` (vzor `backend/.env.example`).
+
 | proměnná | výchozí | |
 |---|---|---|
-| `WEBTOON_LLM` | `http://localhost:8080/v1` (na SPARKu `http://<spark-host>:8080/v1`) | OpenAI-kompatibilní endpoint (LiteLLM/vLLM) |
+| `WEBTOON_LLM` | `http://$SPARK_HOST:8080/v1` | OpenAI-kompatibilní endpoint (LiteLLM/vLLM) |
 | `WEBTOON_LLM_MODEL` | `openclaw-default` | |
-| `WEBTOON_COMFY` | `http://localhost:8188` | ComfyUI. Služba ho **nikdy nespouští**, jen se ptá `/system_stats` |
-| `WEBTOON_WD14` | `http://localhost:8097` | WD14 tagger (`POST /tag`) |
+| `WEBTOON_COMFY` | `http://$SPARK_HOST:8188` | ComfyUI. Služba ho **nikdy nespouští**, jen se ptá `/system_stats` |
+| `WEBTOON_WD14` | `http://$SPARK_HOST:8097` | WD14 tagger (`POST /tag`) |
 | `WEBTOON_IMAGE_API` | – | AiStack Image API (`https://llm.ol1n.com`); nastavené = místo `WEBTOON_COMFY` a `WEBTOON_WD14` |
 | `WEBTOON_CF_ACCESS_ID`, `WEBTOON_CF_ACCESS_SECRET` | – | service token Cloudflare Access pro Image API i LLM za `llm.ol1n.com` |
 | `WEBTOON_LANGS` | 12 jazyků Lexify | cílové jazyky překladu bublin (`en,de,…`, `none` = vypnuto); zdrojový jazyk světa se přeskočí |
@@ -210,6 +212,9 @@ GET    /media/{path}                    soubory z MEDIA_DIR
 GET    /health
 ```
 
+Vlastní hlas hráče appky Toonfork (`/v1/player/*` s tokenem zařízení, `/v1/worker/*` pro worker na SPARKu,
+`webtoon voice-worker`) popisuje [`../docs/voice-backend.md`](../docs/voice-backend.md).
+
 Postavy a lokace v odpovědích mají navíc `reference_urls` (URL k `reference_images`). `tag_prompt` se při
 uložení normalizuje (booru zápis, bez prázdných a duplicitních tagů).
 
@@ -272,6 +277,8 @@ internal/store/         Postgres store (implementuje worker.Store)
 internal/tags/          booru tagy, WD14 slovník, překlad frází (port m0/common.py)
 internal/wd14/          WD14 klient, safety, identity recall
 internal/worker/        job loop, episode/panel joby, backoff
+internal/voice/         vlastní hlas hráče: zařízení, vzorek (šifrovaně), řádky, kvóty, úklid; receipt/ = App Store + Play
+internal/voiceworker/   worker na SPARKu: fronta na JODĚ → lease brokeru `tts` → AiStack audio, trim + loudnorm
 internal/fakes/, testutil/, testdata/, integration/   testy
 ```
 
